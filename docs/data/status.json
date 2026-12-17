@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:00:18+00:00",
+  "updated_at": "2026-12-17T17:00:36+00:00",
   "running": false,
-  "round": 49,
+  "round": 50,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -13,18 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 49,
-    "founder_tasks": 148,
+    "runs": 50,
+    "founder_tasks": 149,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
   "batch": [],
   "superagent": {
-    "summary": "Lauf 49: Yasmin baut die Landingpage für SchichtStart. Danach fehlt nur noch der Launch-Plan.",
+    "summary": "Lauf 50: Yasmin schließt den Launch-Plan ab. Alle 21 Startups haben jetzt alle 7 Phasen durchlaufen.",
     "directives": [
-      "Interviews vor jedem Ausbau."
+      "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:00:18+00:00"
+    "updated_at": "2026-12-17T17:00:36+00:00"
   },
   "startups": [
     {
@@ -1074,22 +1074,22 @@
       "field": "Reisen & Mobilität",
       "name": "SchichtStart",
       "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften – als Add-on für Dienstplan-Software.",
-      "status": "aktiv",
-      "phase_index": 6,
-      "phase_name": "Go-to-Market & Launch-Plan",
-      "progress_pct": 86,
-      "current_activity": "Go-to-Market: 10 Interviews führen (Entscheidungsregel), 1 Pilot-Einrichtung, Partneranfrage an Dienstplananbieter.",
-      "score": 724,
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Launchbereit",
+      "progress_pct": 100,
+      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "score": 732,
       "scores": {
         "problem": 74,
         "markt": 66,
-        "umsetzbarkeit": 76,
+        "umsetzbarkeit": 78,
         "geschaeftsmodell": 68,
-        "qualitaet": 78
+        "qualitaet": 80
       },
       "rank": 17,
-      "directive": "Plane im Go-to-Market die 10 Interviews mit Terminen, 1 Pilot-Einrichtung und die Partneranfrage.",
-      "feedback": "Demo erklärt das Produkt in Sekunden, MVP mit offenen Daten günstig. Kernannahme weiter ungeprüft.",
+      "directive": "Übergib die Menschen-Checkliste und terminiere die Interviews.",
+      "feedback": "Konsequenter Plan: erst Interviews, dann Pilot, dann Partner. Betriebsverfassungsrecht richtig erkannt. Launchbereit mit Vorbehalt.",
       "pivots": 1,
       "landing_page": "startups/f19/",
       "history": [
@@ -1124,6 +1124,10 @@
         {
           "round": 49,
           "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 50,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
         }
       ],
       "summaries": {
@@ -1132,7 +1136,8 @@
         "Marktanalyse & Wettbewerb": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
         "Geschäftsmodell & Preise": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
         "Pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden."
+        "MVP & Landingpage": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage."
       }
     },
     {
@@ -1398,18 +1403,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:56:01+00:00",
-      "text": "Lauf 43 startet mit Lea, Karim, Sophie"
-    },
-    {
-      "time": "2026-12-17T16:56:38+00:00",
-      "text": "GrünAntwort ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:56:38+00:00",
-      "text": "RetourRadar ist launchbereit!"
-    },
-    {
       "time": "2026-12-17T16:56:38+00:00",
       "text": "SchnellZusage ist launchbereit!"
     },
@@ -1516,21 +1509,21 @@
     {
       "time": "2026-12-17T17:00:18+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:00:21+00:00",
+      "text": "Lauf 50 startet mit Yasmin"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "text": "SchichtStart ist launchbereit!"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Demo-Aufsatz anschaulich, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Bildstrecke und Wizard-of-Oz-MVP stark, freigegeben"
-    },
     {
       "time": "2026-12-17T16:49:52+00:00",
       "who": "f05",
@@ -1998,6 +1991,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchichtStart: Demo verständlich, MVP einfach, freigegeben"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Go-to-Market: 10 Interviews, Pilot-Einrichtung, Partneranfrage"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Plan steht und fällt mit den Interviews – launchbereit mit Vorbehalt"
     }
   ]
 }

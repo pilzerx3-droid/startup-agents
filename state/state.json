@@ -1,10 +1,10 @@
 {
-  "round": 49,
+  "round": 50,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 49,
-    "founder_tasks": 148
+    "runs": 50,
+    "founder_tasks": 149
   },
   "startups": [
     {
@@ -1184,30 +1184,31 @@
       "field": "Reisen & Mobilität",
       "startup_name": "SchichtStart",
       "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften – als Add-on für Dienstplan-Software.",
-      "phase_index": 6,
+      "phase_index": 7,
       "attempts": 0,
-      "status": "aktiv",
+      "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "Go-to-Market: 10 Interviews führen (Entscheidungsregel), 1 Pilot-Einrichtung, Partneranfrage an Dienstplananbieter.",
+      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
         "markt": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
         "modell": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
         "pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
-        "mvp": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden."
+        "mvp": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
+        "launch": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage."
       },
-      "score": 724,
+      "score": 732,
       "rank": 17,
       "scores": {
         "problem": 74,
         "markt": 66,
-        "umsetzbarkeit": 76,
+        "umsetzbarkeit": 78,
         "geschaeftsmodell": 68,
-        "qualitaet": 78
+        "qualitaet": 80
       },
-      "directive": "Plane im Go-to-Market die 10 Interviews mit Terminen, 1 Pilot-Einrichtung und die Partneranfrage.",
-      "feedback": "Demo erklärt das Produkt in Sekunden, MVP mit offenen Daten günstig. Kernannahme weiter ungeprüft.",
+      "directive": "Übergib die Menschen-Checkliste und terminiere die Interviews.",
+      "feedback": "Konsequenter Plan: erst Interviews, dann Pilot, dann Partner. Betriebsverfassungsrecht richtig erkannt. Launchbereit mit Vorbehalt.",
       "landing_page": "startups/f19/",
       "history": [
         {
@@ -1241,9 +1242,13 @@
         {
           "round": 49,
           "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 50,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
         }
       ],
-      "last_round": 49
+      "last_round": 50
     },
     {
       "id": "f20",
@@ -1377,11 +1382,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 49: Yasmin baut die Landingpage für SchichtStart. Danach fehlt nur noch der Launch-Plan.",
+    "summary": "Lauf 50: Yasmin schließt den Launch-Plan ab. Alle 21 Startups haben jetzt alle 7 Phasen durchlaufen.",
     "directives": [
-      "Interviews vor jedem Ausbau."
+      "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:00:18+00:00"
+    "updated_at": "2026-12-17T17:00:36+00:00"
   },
   "log": [
     {
@@ -1891,23 +1896,23 @@
     {
       "time": "2026-12-17T17:00:18+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:00:21+00:00",
+      "text": "Lauf 50 startet mit Yasmin"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "text": "SchichtStart ist launchbereit!"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "batch": [],
-  "session_start_round": 48,
+  "session_start_round": 49,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:24:58+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Fällt ein digitaler Familien-Assistent unter § 3 Nr. 34a EStG? Und was kosten pme & Benefit-Plattformen?"
-    },
-    {
-      "time": "2026-12-17T16:24:58+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Wer bietet schon Technikhilfe für Senioren an, und zu welchen Preisen?"
-    },
     {
       "time": "2026-12-17T16:24:58+00:00",
       "who": "f19",
@@ -3100,6 +3105,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchichtStart: Demo verständlich, MVP einfach, freigegeben"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Go-to-Market: 10 Interviews, Pilot-Einrichtung, Partneranfrage"
+    },
+    {
+      "time": "2026-12-17T17:00:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Plan steht und fällt mit den Interviews – launchbereit mit Vorbehalt"
     }
   ]
 }
