@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:21:26+00:00",
-  "running": false,
-  "round": 16,
+  "updated_at": "2026-12-17T16:21:29+00:00",
+  "running": true,
+  "round": 17,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Lauf 16: Felix, Nina und David schließen die Marktanalyse ab. Nina liefert die beste RDG-Klärung im Portfolio. Alle freigegeben.",
     "directives": [
@@ -353,7 +357,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl Milchviehbetriebe Bayern nach Größe, Wettbewerber (365FarmNet, LfL-Programme, Agrirouter-Apps) und Kontrollquoten.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -523,7 +527,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl Physiopraxen, Selbstzahler-Preise, Wettbewerber (Physitrack, Medbridge, DiGA wie Vivira) und ihre Preise.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -848,7 +852,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl laufender Abhilfeklagen und Anmeldezahlen, Zahlungsbereitschaft von Verbänden/Prozessfinanzierern, RDG-Gutachten.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -919,10 +923,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T15:52:35+00:00",
-      "text": "Lauf 2 startet mit Felix, Nina, David"
-    },
     {
       "time": "2026-12-17T15:54:48+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1038,6 +1038,10 @@
     {
       "time": "2026-12-17T16:21:26+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:21:29+00:00",
+      "text": "Lauf 17 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
