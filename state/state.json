@@ -1369,7 +1369,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Schrumpfender Markt: weniger Anfragen, aber jede zählt mehr – Problemstärke kann sinken, Wert pro Termin steigt",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -2079,24 +2079,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:43:12+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Praxisrechnung überzeugend, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:44:07+00:00",
-      "who": "f15",
-      "kind": "recherchiert",
-      "text": "DSEE-Programm 100xDigital, NRW 2000 x 1000 Euro digitales Ehrenamt, Hessen Ehrenamt digitalisiert"
-    },
-    {
-      "time": "2026-12-17T16:44:07+00:00",
-      "who": "f14",
-      "kind": "schreibt",
-      "text": "Pitch mit Leipziger Pilotclub-Zielliste und Monatsrechnung"
-    },
     {
       "time": "2026-12-17T16:44:07+00:00",
       "who": "f16",
@@ -3316,6 +3298,26 @@
       "who": "f19",
       "kind": "fertig",
       "text": "Interviewunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:04:18+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "BSW Q1 2026: Eigenheim-PV −21 %, Heimspeicher stagnieren, Gewerbespeicher +42 %",
+      "source": "https://www.solarserver.de/2026/05/04/q1-26-photovoltaik-ausbau-lahmt-batteriespeicher-boomen/"
+    },
+    {
+      "time": "2026-12-17T18:04:18+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "ZVEH 03/2026: Anteil E-Betriebe mit PV sinkt von 57,1 % auf 52,1 %",
+      "source": "https://www.solarserver.de/2026/03/20/zveh-fruehjahrkonjunkturumfrage-e-handwerk-zieht-sich-aus-photovoltaik-zurueck/"
+    },
+    {
+      "time": "2026-12-17T18:04:18+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Schrumpfender Markt: weniger Anfragen, aber jede zählt mehr – Problemstärke kann sinken, Wert pro Termin steigt"
     }
   ]
 }
