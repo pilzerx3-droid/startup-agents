@@ -603,7 +603,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Gebühren von Eventim Light, Pretix, tixly und Zahlungsabwicklung mit Vorautorisierung.",
+      "current_activity": "fertig: FanKasse als Modul auf pretix, Reservierung ohne Zahlung.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club."
@@ -1101,12 +1101,6 @@
   ],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:53:58+00:00",
-      "who": "f09",
-      "kind": "entscheidet",
-      "text": "Favorit: Verwaltungs-Assistent für private Kleinvermieter mit 1 bis 10 Wohnungen"
-    },
     {
       "time": "2026-12-17T15:53:58+00:00",
       "who": "f09",
@@ -2338,6 +2332,12 @@
       "who": "f16",
       "kind": "recherchiert",
       "text": "Preise PlaytestCloud und Discord-Feedback-Bots; Zahl kleiner Studios in DACH."
+    },
+    {
+      "time": "2026-12-17T16:23:49+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "FanKasse als Modul auf pretix, Reservierung ohne Zahlung."
     }
   ]
 }
