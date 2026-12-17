@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:00:55+00:00",
+  "updated_at": "2026-12-17T18:01:47+00:00",
   "running": true,
   "round": 56,
   "phases": [
@@ -821,7 +821,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "entscheidet: Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1627,25 +1627,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T17:41:43+00:00",
-      "who": "f01",
-      "kind": "schreibt",
-      "text": "Kontaktliste mit 20 Organisationen und drei Anschreiben"
-    },
-    {
-      "time": "2026-12-17T17:41:51+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben"
-    },
-    {
-      "time": "2026-12-17T17:42:51+00:00",
-      "who": "f02",
-      "kind": "liest",
-      "text": "IWW PFB: Umsatzsteuerfreiheit bei Physio nur mit Verordnung – Belege pro Behandlung sind steuerlich heikel",
-      "source": "https://www.iww.de/pfb/wirtschaftsberatung/gesundheitsfachberufe-aktuelle-probleme-aus-beratungssicht-f91332"
-    },
-    {
       "time": "2026-12-17T17:42:51+00:00",
       "who": "f02",
       "kind": "recherchiert",
@@ -2137,6 +2118,26 @@
       "who": "f17",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:01:47+00:00",
+      "who": "f18",
+      "kind": "liest",
+      "text": "Bitkom 01/2026: 74 % der Menschen ab 65 online, ab 80 nur 49 %; 54 % lernen über Familie und Freunde",
+      "source": "https://www.bitkom.org/Presse/Presseinformation/Drei-Viertel-der-Senioren-online"
+    },
+    {
+      "time": "2026-12-17T18:01:47+00:00",
+      "who": "f18",
+      "kind": "recherchiert",
+      "text": "Kostenlose Konkurrenz: 'Digitaler Engel' (DsiN/BMBFSFJ) tourt mit Infomobil",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-engel-1792892"
+    },
+    {
+      "time": "2026-12-17T18:01:47+00:00",
+      "who": "f18",
+      "kind": "entscheidet",
+      "text": "Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027"
     }
   ]
 }

@@ -1213,7 +1213,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "entscheidet: Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
@@ -2053,24 +2053,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:42:17+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "Pitch mit Beispielrechnung 40-Plätze-Restaurant, ready2order als Erstpartner"
-    },
-    {
-      "time": "2026-12-17T16:42:17+00:00",
-      "who": "f09",
-      "kind": "schreibt",
-      "text": "Pitch mit Haus & Grund-Ortsverein als Pilotpartner und Landesverband-Gespräch"
-    },
-    {
-      "time": "2026-12-17T16:42:17+00:00",
-      "who": "f10",
-      "kind": "schreibt",
-      "text": "Pitch um CRA-Fristen und Kanzleikanal"
-    },
     {
       "time": "2026-12-17T16:42:18+00:00",
       "who": "superagent",
@@ -3286,6 +3268,26 @@
       "who": "f17",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:01:47+00:00",
+      "who": "f18",
+      "kind": "liest",
+      "text": "Bitkom 01/2026: 74 % der Menschen ab 65 online, ab 80 nur 49 %; 54 % lernen über Familie und Freunde",
+      "source": "https://www.bitkom.org/Presse/Presseinformation/Drei-Viertel-der-Senioren-online"
+    },
+    {
+      "time": "2026-12-17T18:01:47+00:00",
+      "who": "f18",
+      "kind": "recherchiert",
+      "text": "Kostenlose Konkurrenz: 'Digitaler Engel' (DsiN/BMBFSFJ) tourt mit Infomobil",
+      "source": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-engel-1792892"
+    },
+    {
+      "time": "2026-12-17T18:01:47+00:00",
+      "who": "f18",
+      "kind": "entscheidet",
+      "text": "Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027"
     }
   ]
 }
