@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:53:16+00:00",
-  "running": false,
-  "round": 39,
+  "updated_at": "2026-12-17T16:53:19+00:00",
+  "running": true,
+  "round": 40,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "superagent": {
     "summary": "Lauf 39: Ben, Clara und Luca liefern funktionierende Landingpages. Alle drei haben klare Demos; die Zahlungsbereitschaft bleibt bei FestFertig und PlaytestHub die offene Frage.",
     "directives": [
@@ -753,7 +757,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Gutschein-Kauf (Warteliste) und Abo-Anfrage bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 752,
       "scores": {
         "problem": 78,
@@ -923,7 +927,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage für HR-Abteilungen mit Beispiel (Kitamail → Termine) und Demo-Anfrage bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 728,
       "scores": {
         "problem": 74,
@@ -1218,7 +1222,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Interviews durchführen; Partnergespräch mit einem Dienstplananbieter (ordio oder CrewLinQ) über Add-on prüfen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 684,
       "scores": {
         "problem": 70,
@@ -1262,10 +1266,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:36:08+00:00",
-      "text": "Lauf 25 startet mit Ben, Clara, Luca"
-    },
     {
       "time": "2026-12-17T16:37:05+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1381,6 +1381,10 @@
     {
       "time": "2026-12-17T16:53:16+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:53:19+00:00",
+      "text": "Lauf 40 startet mit Sarah, Emil, Yasmin"
     }
   ],
   "thoughts": [
