@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 29,
-    "founder_tasks": 91
+    "runs": 30,
+    "founder_tasks": 94
   },
   "startups": [
     {
@@ -192,7 +192,7 @@
         "pitch": "Pitch mit Demo-Folge: Maler schickt 3 Fotos + 40-Sekunden-Sprachnachricht → MeisterZeit fragt 2 Rückfragen (Deckenhöhe, Farbe) → Angebot als PDF mit Positionen nach Betriebs-Preisliste in ca. 4 Minuten → Maler gibt mit 'OK' frei. Großhändler-Pilot: ein Farbengroßhändler (Ziel MEGA eG-Niederlassung oder regional), 20 Betriebe, 3 Monate gratis, Erfolgsmaß Zeit je Angebot (Ziel unter 10 statt 45 Minuten) und Übergang ins Abo (Ziel 50 %). Preis 39 €/Monat, Break-even 115 Betriebe. Ask 35 T€."
       },
       "score": 800,
-      "rank": 2,
+      "rank": 3,
       "scores": {
         "problem": 82,
         "markt": 74,
@@ -398,29 +398,30 @@
       "background": "Hobbykoch und Food-Blogger",
       "field": "Essen & Gastronomie",
       "startup_name": "TellerMarge",
-      "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht gerade unter die Zielmarge rutscht – mit Preisvorschlag.",
-      "phase_index": 4,
+      "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht unter die Zielmarge rutscht – mit Preisvorschlag.",
+      "phase_index": 5,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Pitch",
+      "current_activity": "Landingpage mit Rechnungsfoto-Demo und Margen-Rechner bauen.",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
         "markt": "Marktanalyse: Kassen-Schnittstellen geklärt – ready2order hat eine öffentlich dokumentierte API, Lightspeed Restaurant bietet API und Integrationsmarktplatz (Apicbase, FoodNotify, ordio sind integriert), orderbird öffnet Daten vor allem über Partner. Wettbewerber: Apicbase und gastronovi (umfassende Warenwirtschaft, Preise auf Anfrage, Größenordnung 100–300+ €/Monat), FoodNotify, meez (USA, Rezeptkalkulation ab ca. 15–40 $/Monat). Lücke: einfacher Alarm aus Rechnungsfotos für kleine Betriebe unter 89 €/Monat. Zielgruppe ca. 70 Tsd. Speiserestaurants (Schätzung, Destatis/DEHOGA zu verifizieren).",
-        "modell": "Geschäftsmodell: Erkennungskosten je Rechnung ca. 1–4 Cent (Dokumenten-KI), bei 60 Rechnungen/Monat unter 3 €. Preise 49 € (Basis) / 89 € (mit Kassenanbindung) + optional 149 € Einrichtung. Partnermodell ready2order: Integration über öffentliche API, Listung als Integrationspartner, 20 % Empfehlungsprovision an ready2order-Vertriebspartner bzw. Co-Marketing; ready2order hat ein Affiliate-Programm. CAC: Direkt 150–250 €, über Kassenpartner/Gastro-Berater ca. 100 €. Break-even bei ca. 70 Restaurants."
+        "modell": "Geschäftsmodell: Erkennungskosten je Rechnung ca. 1–4 Cent (Dokumenten-KI), bei 60 Rechnungen/Monat unter 3 €. Preise 49 € (Basis) / 89 € (mit Kassenanbindung) + optional 149 € Einrichtung. Partnermodell ready2order: Integration über öffentliche API, Listung als Integrationspartner, 20 % Empfehlungsprovision an ready2order-Vertriebspartner bzw. Co-Marketing; ready2order hat ein Affiliate-Programm. CAC: Direkt 150–250 €, über Kassenpartner/Gastro-Berater ca. 100 €. Break-even bei ca. 70 Restaurants.",
+        "pitch": "Pitch mit Beispielrechnung 40-Plätze-Restaurant: Umsatz ca. 600 T€/Jahr, Wareneinsatz 30 % = 180 T€; Preissteigerungen bei 5 Hauptzutaten unbemerkt 3 Monate → ca. 2–4 T€ Margenverlust/Jahr; mit TellerMarge Preisanpassung nach 2 Wochen → ca. 3 T€ gerettet bei 588–1.068 €/Jahr Kosten. Erstpartner: ready2order (öffentliche API, Affiliate-Programm; Listung angestrebt, noch nicht angefragt). Ask 30 T€; Break-even 70 Restaurants."
       },
-      "score": 752,
+      "score": 760,
       "rank": 8,
       "scores": {
-        "problem": 78,
+        "problem": 76,
         "markt": 72,
-        "umsetzbarkeit": 76,
-        "geschaeftsmodell": 74,
-        "qualitaet": 76
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 76,
+        "qualitaet": 78
       },
-      "directive": "Zeige im Pitch eine Beispielrechnung für ein Restaurant mit 40 Plätzen und nenne den Erstpartner.",
-      "feedback": "Klares Partnermodell mit ready2order, Break-even bei 65–70 Restaurants nachvollziehbar. Der Cent-Betrag je Rechnung muss im Pitch an einem Beispielbetrieb gezeigt werden.",
+      "directive": "Baue die Landingpage mit Margen-Rechner (Zutat, alter/neuer Preis, Gericht) und Warteliste.",
+      "feedback": "Restaurantrechnung macht den Nutzen greifbar; ready2order ehrlich als 'noch nicht angefragt' markiert.",
       "landing_page": null,
       "history": [
         {
@@ -438,9 +439,13 @@
         {
           "round": 23,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 30,
+          "event": "Phase freigegeben: Pitch"
         }
       ],
-      "last_round": 23
+      "last_round": 30
     },
     {
       "id": "f09",
@@ -449,28 +454,29 @@
       "field": "Wohnen & Immobilien",
       "startup_name": "VermieterLeicht",
       "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
-      "phase_index": 4,
+      "phase_index": 5,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Pitch",
+      "current_activity": "Landingpage mit Pflichten-Check (Anzahl Wohnungen, Heizung, Baujahr) und Warteliste bauen.",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
         "markt": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
-        "modell": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18)."
+        "modell": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
+        "pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€."
       },
-      "score": 748,
+      "score": 756,
       "rank": 9,
       "scores": {
         "problem": 76,
         "markt": 72,
         "umsetzbarkeit": 78,
-        "geschaeftsmodell": 72,
-        "qualitaet": 76
+        "geschaeftsmodell": 74,
+        "qualitaet": 78
       },
-      "directive": "Bereite den Pitch mit einem Haus & Grund-Ortsverein als Pilotpartner vor und plane ein Gespräch mit einem Landesverband.",
-      "feedback": "Preisentscheidung sauber begründet, Haus & Grund-Kanal mit CAC durchgerechnet. Break-even ehrlich nach hinten verschoben. Risiko: Verband könnte eigene Lösung anbieten.",
+      "directive": "Baue die Landingpage mit Pflichten-Check und Warteliste für Ortsvereins-Mitglieder.",
+      "feedback": "Pilot mit Ortsverein realistisch und günstig; Landesverband-Schritt sinnvoll. Wettbewerb über Preis bleibt eng.",
       "landing_page": null,
       "history": [
         {
@@ -488,9 +494,13 @@
         {
           "round": 23,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 30,
+          "event": "Phase freigegeben: Pitch"
         }
       ],
-      "last_round": 23
+      "last_round": 30
     },
     {
       "id": "f10",
@@ -499,28 +509,29 @@
       "field": "Entwickler-Tools",
       "startup_name": "CRA-Ready",
       "one_liner": "CRA-Pflichten-Paket für kleine Hersteller vernetzter Produkte: SBOM, Schwachstellenprozess und Meldepflicht-Vorbereitung – ab 290 € im Monat.",
-      "phase_index": 4,
+      "phase_index": 5,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Pitch",
+      "current_activity": "Landingpage mit CRA-Fristen-Check (Produktart, Firmware, Vertrieb in EU) und Erstgespräch-Formular bauen.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt.",
         "idee": "David entscheidet sich für einen geführten CRA-Pfad für Hersteller mit 5–100 Mitarbeitern in der Standardkategorie (Selbstbewertung möglich). Kern: SBOM aus dem Build, Schwachstellen-Monitoring, Meldeprozess für die Pflicht ab 11.9.2026, Vorlagen für technische Dokumentation und EU-Konformitätserklärung. Kanzlei-Partner für Einordnung. Zielkunden-Typen statt erfundener Namen; echte Firmen in der Marktanalyse.",
         "markt": "Marktanalyse: 6 echte deutsche Zielfirmen mit eigener Firmware/Software benannt (Wiesemann & Theis, KUNBUS, Gude Systems, ALLNET, eQ-3, devolo; Größen geschätzt, nicht kontaktiert). Wettbewerber: SBOM/Schwachstellen-Tools (Dependency-Track kostenlos, Anchore, Snyk ab ca. 25 $/Entwickler/Monat, Cybellum/ONEKEY für Firmware im fünfstelligen Bereich), Berater (Ebner Stolz, EY, PwC, Protiviti, usd, VDE-Prüfung) im fünfstelligen Projektbereich. Lücke: geführter Komplettpfad für 5–100-MA-Hersteller zu 199–449 €/Monat.",
-        "modell": "Erlöse: Abo 290 €/Monat (1 Produktlinie), 590 € (bis 5), Onboarding 1.500 €. Kanzlei-Partnerschaft: IT-Rechtskanzleien empfehlen CRA-Ready, 15 % Umsatzbeteiligung im 1. Jahr; Kanzlei verkauft Rechtsprüfung dazu. CAC über Kanzlei ca. 900 € vs. ca. 2.500 € Direktvertrieb (Schätzung). LTV ca. 10.000 € (3 Jahre). 10 Erstgespräche über 8 IHK-CRA-Veranstaltungen (Nürnberg, OWL, Aschaffenburg, Konstanz 25.02.2027, Gera, Dortmund, München) geplant. 12 Monate: 25 Kunden, ca. 100 T€ ARR (Schätzung)."
+        "modell": "Erlöse: Abo 290 €/Monat (1 Produktlinie), 590 € (bis 5), Onboarding 1.500 €. Kanzlei-Partnerschaft: IT-Rechtskanzleien empfehlen CRA-Ready, 15 % Umsatzbeteiligung im 1. Jahr; Kanzlei verkauft Rechtsprüfung dazu. CAC über Kanzlei ca. 900 € vs. ca. 2.500 € Direktvertrieb (Schätzung). LTV ca. 10.000 € (3 Jahre). 10 Erstgespräche über 8 IHK-CRA-Veranstaltungen (Nürnberg, OWL, Aschaffenburg, Konstanz 25.02.2027, Gera, Dortmund, München) geplant. 12 Monate: 25 Kunden, ca. 100 T€ ARR (Schätzung).",
+        "pitch": "Pitch um zwei Fristen: Meldepflicht für aktiv ausgenutzte Schwachstellen seit 11.09.2026, volle CRA-Pflichten ab 11.12.2027. Kanzleikanal: Zielkanzleien mit Produkt-/IT-Recht-Schwerpunkt (z. B. Taylor Wessing, Noerr – noch nicht kontaktiert), 15 % Umsatzbeteiligung im 1. Jahr. Zielkunden: Wiesemann & Theis, KUNBUS, Gude Systems u. a. (nicht kontaktiert). Ask 50 T€; 25 Kunden in 12 Monaten."
       },
-      "score": 788,
-      "rank": 3,
+      "score": 804,
+      "rank": 2,
       "scores": {
-        "problem": 82,
-        "markt": 76,
+        "problem": 84,
+        "markt": 78,
         "umsetzbarkeit": 78,
-        "geschaeftsmodell": 80,
-        "qualitaet": 78
+        "geschaeftsmodell": 82,
+        "qualitaet": 80
       },
-      "directive": "Stelle im Pitch die Fristen (11.09.2026 / 11.12.2027) und den Kanzleikanal in den Mittelpunkt; nenne eine Zielkanzlei.",
-      "feedback": "Sehr konkreter Vertriebsplan über 8 IHK-Veranstaltungen, LTV/CAC 6–7 plausibel. Die Meldepflicht seit September 2026 ist ein starker Dringlichkeitshebel.",
+      "directive": "Baue die Landingpage mit CRA-Fristen-Check (Betrifft mich der CRA?) und Erstgespräch-Formular.",
+      "feedback": "Sehr starker Pitch: Fristen erzeugen echte Dringlichkeit, Kanzleikanal und Zielkunden konkret, ehrlich als nicht kontaktiert markiert.",
       "landing_page": null,
       "history": [
         {
@@ -538,9 +549,13 @@
         {
           "round": 23,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 30,
+          "event": "Phase freigegeben: Pitch"
         }
       ],
-      "last_round": 23
+      "last_round": 30
     },
     {
       "id": "f11",
@@ -1092,11 +1107,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 29: Lea, Karim und Sophie schließen den Pitch ab. RetourRadar zeigt einen klaren ROI, GrünAntwort einen greifbaren Musterbericht, SchnellZusage legt vorbildliche Abbruchkriterien fest.",
+    "summary": "Lauf 30: Felix, Nina und David schließen den Pitch ab. CRA-Ready hat mit den gesetzlichen Fristen den stärksten Dringlichkeitshebel im Portfolio.",
     "directives": [
-      "MVP-Phase: jede Landingpage bekommt ein Formular mit genau einer Handlungsaufforderung."
+      "MVP-Phase: Landingpage mit genau einer Handlungsaufforderung und funktionierendem Formular."
     ],
-    "updated_at": "2026-12-17T16:41:18+00:00"
+    "updated_at": "2026-12-17T16:42:18+00:00"
   },
   "log": [
     {
@@ -1370,51 +1385,15 @@
     {
       "time": "2026-12-17T16:41:25+00:00",
       "text": "Lauf 30 startet mit Felix, Nina, David"
+    },
+    {
+      "time": "2026-12-17T16:42:18+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f08",
-    "f09",
-    "f10"
-  ],
+  "batch": [],
   "session_start_round": 29,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:05:58+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Lea: klarer Zahler und Auslöser, Bankvorteil noch unbelegt – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:05:58+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Karim: gute Rechnung mit offenen Annahmen, 3-Punkte-Ziel muss im Pilot belegt werden – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:05:59+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Sophie: saubere Begründung, AI-Act-Abgrenzung stark – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:06:16+00:00",
-      "who": "f08",
-      "kind": "recherchiert",
-      "text": "Suche Belege zu Wareneinsatzquoten und Preissteigerungen im Großhandel für Restaurants."
-    },
-    {
-      "time": "2026-12-17T16:06:16+00:00",
-      "who": "f09",
-      "kind": "recherchiert",
-      "text": "Vergleiche Vermietet.de, Objego und Immocloud: Preise, Funktionen, Lücken."
-    },
-    {
-      "time": "2026-12-17T16:06:16+00:00",
-      "who": "f10",
-      "kind": "recherchiert",
-      "text": "Prüfe CRA-Produktklassen und suche kleine deutsche Softwarehersteller als Beispielkunden."
-    },
     {
       "time": "2026-12-17T16:06:49+00:00",
       "who": "f08",
@@ -2604,6 +2583,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchnellZusage: ehrliche Abbruchkriterien, Potenzial mittel, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:42:17+00:00",
+      "who": "f08",
+      "kind": "schreibt",
+      "text": "Pitch mit Beispielrechnung 40-Plätze-Restaurant, ready2order als Erstpartner"
+    },
+    {
+      "time": "2026-12-17T16:42:17+00:00",
+      "who": "f09",
+      "kind": "schreibt",
+      "text": "Pitch mit Haus & Grund-Ortsverein als Pilotpartner und Landesverband-Gespräch"
+    },
+    {
+      "time": "2026-12-17T16:42:17+00:00",
+      "who": "f10",
+      "kind": "schreibt",
+      "text": "Pitch um CRA-Fristen und Kanzleikanal"
+    },
+    {
+      "time": "2026-12-17T16:42:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: anschauliche Restaurantrechnung, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:42:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: Pilot mit Ortsverein realistisch, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:42:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: Fristen als starker Dringlichkeitshebel, freigegeben"
     }
   ]
 }
