@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:53:10+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:53:15+00:00",
+  "running": false,
   "round": 89,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 88,
-    "founder_tasks": 263,
+    "runs": 89,
+    "founder_tasks": 266,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
       "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:53:08+00:00"
+    "updated_at": "2026-12-17T19:53:15+00:00"
   },
   "startups": [
     {
@@ -124,28 +120,24 @@
       "one_liner": "CRA-Pflichten-Paket für kleine Hersteller vernetzter Produkte: SBOM, Schwachstellenprozess und Meldepflicht-Vorbereitung – ab 290 € im Monat.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 868,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 872,
       "scores": {
         "problem": 90,
         "markt": 80,
-        "umsetzbarkeit": 88,
+        "umsetzbarkeit": 89,
         "geschaeftsmodell": 84,
-        "qualitaet": 92
+        "qualitaet": 93
       },
       "rank": 2,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Portfolio. Bitkom-Zahl in Pitch und Seite übernehmen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (LinkedIn-Ansprache von Geschäftsführern/Entwicklungsleitern ) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f10/",
       "history": [
-        {
-          "round": 16,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 23,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -181,6 +173,10 @@
         {
           "round": 82,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 89,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -195,7 +191,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Software-Stücklisten, Schwachstelleninfos (vertraulich), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14); Rechtsberatung (RDG); Vertraulichkeit (GeschGehG). Anwältin prüft: Haftungsbegrenzung, Provisionsmodell mit Kanzleien (§ 49b BRAO).",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 110 Hersteller in Monat 36, Umsatz ca. 50909 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 800 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ab wann gilt der Cyber Resilience Act?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Portfolio. Bitkom-Zahl in Pitch und Seite übernehmen."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Portfolio. Bitkom-Zahl in Pitch und Seite übernehmen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 6 zahlende Hersteller in 90 Tagen über LinkedIn-Ansprache von Geschäftsführern/Entwicklungsleitern kleiner Hersteller; Budget ca. 1500 €."
       }
     },
     {
@@ -960,28 +957,24 @@
       "one_liner": "Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS – eingerichtet vom Maschinenring.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 792,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 796,
       "scores": {
         "problem": 80,
         "markt": 70,
-        "umsetzbarkeit": 83,
+        "umsetzbarkeit": 84,
         "geschaeftsmodell": 74,
-        "qualitaet": 89
+        "qualitaet": 90
       },
       "rank": 12,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Erzeugerringe und Molkerei-Rundbriefe in Bayern) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f12/",
       "history": [
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 24,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -1017,6 +1010,10 @@
         {
           "round": 82,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 89,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -1031,7 +1028,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Betriebsdaten, Tierarzneimittelbelege, Betriebsinhaber-Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Keine amtliche Bestätigung (BGB); Behördendaten (DSGVO, HIT-Nutzungsbedingungen); SMS-Dienst (Art. 44 DSGVO). Anwältin prüft: gering; AGB-Haftung, Partnervertrag.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1500 Betriebe in Monat 36, Umsatz ca. 33056 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Bayern), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert mit meinen Daten?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 100 zahlende Betriebe in 90 Tagen über Erzeugerringe und Molkerei-Rundbriefe in Bayern; Budget ca. 1500 €."
       }
     },
     {
@@ -1626,28 +1624,24 @@
       "one_liner": "Sammelklagen-Finder: führt Betroffene in 5 Minuten zur Anmeldung im Verbandsklageregister – als White-Label-Modul für Rechtsschutzversicherer und Verbraucherzentralen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 720,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 724,
       "scores": {
         "problem": 70,
         "markt": 60,
-        "umsetzbarkeit": 79,
+        "umsetzbarkeit": 80,
         "geschaeftsmodell": 64,
-        "qualitaet": 87
+        "qualitaet": 88
       },
       "rank": 20,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Direktvertrieb an Rechtsschutzversicherer) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f11/",
       "history": [
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 24,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -1683,6 +1677,10 @@
         {
           "round": 82,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 89,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -1697,7 +1695,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten Betroffener, Angaben zu Verträgen/Schäden, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§ 2 RDG); Datenweitergabe an Versicherer (Art. 6, 26 DSGVO); Werbung (UWG § 5). Anwältin prüft: RDG-Prüfung des Checks.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 10 Lizenzkunden (Versicherer/VZ) in Monat 36, Umsatz ca. 15000 €/Monat; Break-even inkl. Gehalt Monat 15; Finanzierungsbedarf ca. 13500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das Rechtsberatung?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 3 zahlende Lizenzkunden in 90 Tagen über Direktvertrieb an Rechtsschutzversicherer; Budget ca. 1500 €."
       }
     },
     {
@@ -1785,10 +1784,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:49:16+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T19:49:18+00:00",
       "text": "Lauf 75 startet mit David, Elif, Paul"
@@ -1904,81 +1899,13 @@
     {
       "time": "2026-12-17T19:53:10+00:00",
       "text": "Lauf 89 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-17T19:53:15+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:51:42+00:00",
-      "who": "f11",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:42+00:00",
-      "who": "f11",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:42+00:00",
-      "who": "f12",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:42+00:00",
-      "who": "f12",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:42+00:00",
-      "who": "f12",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:43+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Po"
-    },
-    {
-      "time": "2026-12-17T19:51:43+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind "
-    },
-    {
-      "time": "2026-12-17T19:51:43+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-"
-    },
-    {
-      "time": "2026-12-17T19:51:48+00:00",
-      "who": "f13",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:48+00:00",
-      "who": "f13",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:48+00:00",
-      "who": "f13",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:48+00:00",
-      "who": "f14",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
     {
       "time": "2026-12-17T19:51:48+00:00",
       "who": "f14",
@@ -2386,6 +2313,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "VermieterLeicht: Klarer Hauptkanal (Haus & Grund-Ortsvereine (Mitgliederrabatt)) und messbare Zielzahl; realistisch, wenn der F"
+    },
+    {
+      "time": "2026-12-17T19:53:13+00:00",
+      "who": "f10",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:13+00:00",
+      "who": "f10",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:13+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:13+00:00",
+      "who": "f11",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:13+00:00",
+      "who": "f11",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:14+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:14+00:00",
+      "who": "f12",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:14+00:00",
+      "who": "f12",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:14+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:14+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: Klarer Hauptkanal (LinkedIn-Ansprache von Geschäftsführern/Entwicklungsleitern ) und messbare Zielzahl; realis"
+    },
+    {
+      "time": "2026-12-17T19:53:15+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Klarer Hauptkanal (Direktvertrieb an Rechtsschutzversicherer) und messbare Zielzahl; realistisch, wenn der For"
+    },
+    {
+      "time": "2026-12-17T19:53:15+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Klarer Hauptkanal (Erzeugerringe und Molkerei-Rundbriefe in Bayern) und messbare Zielzahl; realistisch, wenn d"
     }
   ]
 }
