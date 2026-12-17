@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T22:47:23+00:00",
-  "running": false,
-  "round": 101,
+  "updated_at": "2026-12-17T22:47:25+00:00",
+  "running": true,
+  "round": 102,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 bringt Primärquellen statt Vorlagen. In diesem Paket korrigieren zwei Teams ihr Verkaufsargument ehrlich (RetourRadar streicht das Vernichtungsverbot, GrünAntwort wartet mit der Wertschöpfungsketten-Regel auf die Anwältin), MeisterZeit entdeckt mit Angebot vs. Aufmaß und Widerrufsbelehrung echten Zusatznutzen. Plattformrisiken (WhatsApp, Shopify) sind jetzt konkret benannt. Ranking bleibt eng; den Ausschlag geben echte Gespräche.",
     "directives": [
@@ -545,7 +549,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 808,
       "scores": {
         "problem": 80,
@@ -797,7 +801,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 804,
       "scores": {
         "problem": 80,
@@ -1553,7 +1557,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 728,
       "scores": {
         "problem": 72,
@@ -1796,10 +1800,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:52:57+00:00",
-      "text": "Lauf 87 startet mit Tobias, Lea, Karim"
-    },
-    {
       "time": "2026-12-17T19:53:01+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T22:47:23+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T22:47:25+00:00",
+      "text": "Lauf 102 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
