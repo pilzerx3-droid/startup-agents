@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T18:25:50+00:00",
-  "running": false,
-  "round": 57,
+  "updated_at": "2026-12-17T19:43:38+00:00",
+  "running": true,
+  "round": 58,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Lauf 57 schließt die Vertiefung 'Kundengespräche vorbereiten' für alle 21 Startups ab. AnfrageProfi und KanzleiKompass liefern präzise Hypothesen mit Schwellen und sauber belegte Zielkontakte; SchichtStart hat einen klaren Leitfaden, muss aber den Zugang zu Schichtbetrieben über Verbände noch beweisen. Nächster Schritt für alle: echte Gespräche führen und Ergebnisse gegen die Schwellen auswerten.",
     "directives": [
@@ -42,7 +46,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich frage die Anbieterliste bei der Stadt Bochum an und führe die ersten 10 Anbieter-Anrufe.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 868,
       "scores": {
         "problem": 90,
@@ -397,7 +401,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich filtere 30 Kanzleien mit Fachberater Gesundheitswesen in NRW und verschicke die ersten 10 E-Mails.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 800,
       "scores": {
         "problem": 82,
@@ -1036,7 +1040,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich stelle die Landingpage auf AIS.chat um und schicke die ersten 6 Fachschafts-Mails.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 756,
       "scores": {
         "problem": 78,
@@ -1533,10 +1537,6 @@
   "log": [
     {
       "time": "2026-12-17T16:58:33+00:00",
-      "text": "FestFertig ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:58:33+00:00",
       "text": "PlaytestHub ist launchbereit!"
     },
     {
@@ -1650,6 +1650,10 @@
     {
       "time": "2026-12-17T18:25:50+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:43:38+00:00",
+      "text": "Lauf 58 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
