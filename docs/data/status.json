@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:51:35+00:00",
-  "running": false,
-  "round": 53,
+  "updated_at": "2026-12-17T17:51:37+00:00",
+  "running": true,
+  "round": 54,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Lauf 53: SchnellZusage, TellerMarge und VermieterLeicht bereiten Gespräche vor. VermieterLeicht hat mit der Haus & Grund-Befragung 2026 die beste Datenbasis dieses Laufs und passt den Kanal an die ältere Zielgruppe an. TellerMarge findet mit schwankenden Einkaufspreisen ein neues Argument. SchnellZusage bleibt das schwächste Modell, ehrlich mit klarem Abbruchkriterium. Neun von 21 Gründern haben die Gesprächsvorbereitung jetzt abgeschlossen.",
     "directives": [
@@ -183,7 +187,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 840,
       "scores": {
         "problem": 88,
@@ -670,7 +674,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -1414,7 +1418,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 692,
       "scores": {
         "problem": 68,
@@ -1470,10 +1474,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:57:21+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:57:23+00:00",
       "text": "Lauf 45 startet mit Elif, Paul, Hannah"
@@ -1589,6 +1589,10 @@
     {
       "time": "2026-12-17T17:51:35+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:51:37+00:00",
+      "text": "Lauf 54 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
