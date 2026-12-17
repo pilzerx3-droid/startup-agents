@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:21:06+00:00",
+  "updated_at": "2026-12-17T13:21:13+00:00",
   "running": true,
   "round": 1,
   "phases": [
@@ -44,7 +44,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade",
       "score": null,
       "scores": {},
       "rank": null,
@@ -479,6 +479,10 @@
     {
       "time": "2026-12-17T13:21:06+00:00",
       "text": "Lauf 1 startet mit Mara, Jonas, Aylin, Tobias, Lea, Karim, Sophie"
+    },
+    {
+      "time": "2026-12-17T13:21:13+00:00",
+      "text": "Mara: Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade"
     }
   ]
 }

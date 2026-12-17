@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade",
       "summaries": {},
       "score": null,
       "rank": null,
@@ -479,6 +479,10 @@
     {
       "time": "2026-12-17T13:21:06+00:00",
       "text": "Lauf 1 startet mit Mara, Jonas, Aylin, Tobias, Lea, Karim, Sophie"
+    },
+    {
+      "time": "2026-12-17T13:21:13+00:00",
+      "text": "Mara: Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade"
     }
   ],
   "batch": [
