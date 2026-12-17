@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:11:02+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:11:36+00:00",
+  "running": false,
   "round": 11,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 10,
-    "founder_tasks": 34,
+    "runs": 11,
+    "founder_tasks": 37,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f14",
-    "f15",
-    "f16"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 10: Elif, Paul und Hannah haben die Anweisungen sauber umgesetzt. Alle freigegeben. Bei Elif ist das Erlösmodell die größte Unsicherheit.",
+    "summary": "Lauf 11: Ben, Clara und Luca haben die Anweisungen umgesetzt. Alle freigegeben. Clara hat das beste Partnermodell, aber den längsten Vertriebszyklus.",
     "directives": [
-      "Marktanalyse: echte Zahlen zur Zielgruppengröße mit Quelle, nicht nur Schätzungen."
+      "Marktanalyse: echte Wettbewerberpreise und Zielgruppengröße mit Quelle."
     ],
-    "updated_at": "2026-12-17T16:09:50+00:00"
+    "updated_at": "2026-12-17T16:11:36+00:00"
   },
   "startups": [
     {
@@ -392,6 +388,46 @@
       }
     },
     {
+      "id": "f16",
+      "founder": "Luca",
+      "background": "Gamer und Community-Manager",
+      "field": "Gaming & Communities",
+      "name": "PlaytestHub",
+      "one_liner": "Ein Discord-Bot für Indie-Studios mit 2–10 Leuten: sammelt Playtest-Feedback aus Kanälen und Formularen, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Liste der Top-Bugs und Wünsche – spart 3–5 Stunden pro Playtest-Woche.",
+      "status": "aktiv",
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Marktanalyse: Anzahl kleiner Studios DACH (game-Verband), Wettbewerber (PlaytestCloud, Discord-Bots, Steam-Feedback-Tools) und Zahlungsbereitschaft.",
+      "score": 70,
+      "scores": {
+        "problem": 7,
+        "markt": 6,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 6,
+        "qualitaet": 8
+      },
+      "rank": 10,
+      "directive": "Prüfe Preise von PlaytestCloud und bestehenden Discord-Feedback-Bots und schätze die Zahl kleiner Studios in DACH.",
+      "feedback": "Klarer kleinster Nutzen, gute Kandidaten mit Quellen. Zahlungsbereitschaft kleiner Studios ist das Risiko.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 11,
+          "event": "Phase freigegeben: Idee & Problem"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio."
+      }
+    },
+    {
       "id": "f09",
       "founder": "Nina",
       "background": "Immobilienmaklerin",
@@ -411,7 +447,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 10,
+      "rank": 11,
       "directive": "Klär in der Marktanalyse die RDG-Grenze mit Quellen und belege die Wettbewerberpreise je Einheit.",
       "feedback": "Gute Abgrenzung als Lotse neben Verwaltungssoftware. Rechtsdienstleistungsgesetz ist ein echtes Risiko.",
       "pivots": 0,
@@ -429,6 +465,46 @@
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung."
+      }
+    },
+    {
+      "id": "f15",
+      "founder": "Clara",
+      "background": "Eventplanerin",
+      "field": "Events & Freizeit",
+      "name": "FestFertig",
+      "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Landessportbünden, Versicherern oder Kommunen als Service für ihre Vereine.",
+      "status": "aktiv",
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Marktanalyse: Gespräche mit 2 LSB-Versicherungsbüros und 1 Kommune vorbereiten, Vereinszahlen je Bundesland, Wettbewerber-Preise (easyVerein, ClubDesk, Helferplaner).",
+      "score": 68,
+      "scores": {
+        "problem": 7,
+        "markt": 6,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 7,
+        "qualitaet": 7
+      },
+      "rank": 12,
+      "directive": "Finde heraus, welche Digitalangebote Landessportbünde Vereinen heute machen, und plane eine Pilot-Kommune als Brücke.",
+      "feedback": "Partnermodell über LSB-Versicherungsbüros ist klug und gut belegt. Vertriebszyklus ist lang.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 11,
+          "event": "Phase freigegeben: Idee & Problem"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest."
       }
     },
     {
@@ -451,7 +527,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 11,
+      "rank": 13,
       "directive": "Wähle in der Ideenphase eine Startbranche mit hohem Auftragswert (z. B. Solar, Sanierung, IT-Dienstleister) und zeige, wie der Assistent ohne CRM-Umstellung funktioniert.",
       "feedback": "Klarer Schmerz mit hohem Geldwert pro Anfrage und ein Gründer, der verkaufen kann.",
       "pivots": 0,
@@ -486,7 +562,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 12,
+      "rank": 14,
       "directive": "Finde in der Marktanalyse mindestens 2 Banken, die VSME-Daten ausdrücklich im Rating berücksichtigen, und nenne Preise von 3 Wettbewerbern.",
       "feedback": "Klarer Zahler, drei Auslöser, ehrliche Risiken. Der Zinsvorteil durch VSME ist aber nur behauptet.",
       "pivots": 0,
@@ -526,7 +602,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 8
       },
-      "rank": 13,
+      "rank": 15,
       "directive": "Prüfe in der Marktanalyse, wie viele Abhilfeklagen laufen und wie viele Anmeldungen es gibt, und finde 2 Prozessfinanzierer, die Verbandsklagen finanzieren.",
       "feedback": "Sehr gute RDG-sichere Wahl, echte Reichweitenlücke. Erlösmodell hängt an Partnern, deren Zahlungsbereitschaft unbelegt ist.",
       "pivots": 0,
@@ -566,7 +642,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 6
       },
-      "rank": 14,
+      "rank": 16,
       "directive": "Rechne in der Ideenphase ein Abo vor (Preis, Paten-Stunden, Marge) und teste es gedanklich mit 10 Familien.",
       "feedback": "Kluger Zahler-Ansatz und sofort startbar. Achte auf Datenschutz und Vertrauen bei Fernzugriff.",
       "pivots": 0,
@@ -601,7 +677,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 15,
+      "rank": 17,
       "directive": "Vergleiche in der Marktanalyse 5 Wettbewerber mit Preis und Funktionen und belege, dass Lehrkräfte privat zahlen.",
       "feedback": "Verantwortungsvoller Ansatz mit guter Quellenlage. Hauptrisiko ist der Wettbewerb mit fobizz und Co.",
       "pivots": 0,
@@ -619,6 +695,46 @@
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz."
+      }
+    },
+    {
+      "id": "f14",
+      "founder": "Ben",
+      "background": "Musiker und Content Creator",
+      "field": "Creator Economy & Medien",
+      "name": "FanKasse",
+      "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren Tickets für ein Konzert in ihrer Stadt, der Club bestätigt ab 60 % Auslastung – Musiker bekommen planbare Gigs und direkte Fan-Daten.",
+      "status": "aktiv",
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Marktanalyse: Clubs in Leipzig (LiveKomm, Clubkataster), Ticketing-Wettbewerber (Eventim Light, Pretix, tixly) mit Gebühren.",
+      "score": 64,
+      "scores": {
+        "problem": 6,
+        "markt": 6,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 6,
+        "qualitaet": 7
+      },
+      "rank": 18,
+      "directive": "Klär in der Marktanalyse die Zahlungsabwicklung (Stripe-Vorautorisierung, SEPA) und finde Gebühren von Eventim Light, Pretix und tixly.",
+      "feedback": "Ehrliche Analyse von Songkick Detour, die Slot-Mechanik löst die Hauptprobleme. Zahlung mit Vorautorisierung ist noch ungelöst.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 11,
+          "event": "Phase freigegeben: Idee & Problem"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club."
       }
     },
     {
@@ -641,7 +757,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 16,
+      "rank": 19,
       "directive": "Prüfe in der Ideenphase, ob die Nischen-Workflows (Feld 2) differenzierter sind als Schulungen, und wähle eine Branche.",
       "feedback": "Aktuelle, belastbare Zahlen und gute Einordnung der KI-Verordnung. Schulungen sind ein umkämpfter Markt mit kostenlosen Angeboten.",
       "pivots": 0,
@@ -654,41 +770,6 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt."
-      }
-    },
-    {
-      "id": "f16",
-      "founder": "Luca",
-      "background": "Gamer und Community-Manager",
-      "field": "Gaming & Communities",
-      "name": "Arbeitstitel: PlaytestHub",
-      "one_liner": "Fokus: kleine Indie-Studios, die ohne Marketingbudget eine Community aufbauen und ihr Spiel früh testen müssen",
-      "status": "aktiv",
-      "phase_index": 1,
-      "phase_name": "Idee & Problem",
-      "progress_pct": 14,
-      "current_activity": "entscheidet: Kleinster Nutzen: Playtest-Feedback aus Discord automatisch in eine sortierte Bug- und Wunschliste.",
-      "score": 68,
-      "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 8,
-        "geschaeftsmodell": 6,
-        "qualitaet": 7
-      },
-      "rank": 17,
-      "directive": "Definiere in der Ideenphase den kleinsten Nutzen, der Studios sofort Zeit spart, und finde 5 Studios für Gespräche.",
-      "feedback": "Gute Branchenkenntnis und internationaler Markt. Discord kann Funktionen selbst nachbauen.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 4,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt."
       }
     },
     {
@@ -711,7 +792,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 6
       },
-      "rank": 18,
+      "rank": 20,
       "directive": "Finde in der Ideenphase heraus, welche Benefit-Budgets Arbeitgeber haben und wie lange ein HR-Kaufprozess dauert.",
       "feedback": "Echter, gut belegter Schmerz. Familien-Apps scheitern oft an Zahlungsbereitschaft; der Arbeitgeber-Ansatz ist richtig, braucht aber Belege.",
       "pivots": 0,
@@ -724,76 +805,6 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt."
-      }
-    },
-    {
-      "id": "f14",
-      "founder": "Ben",
-      "background": "Musiker und Content Creator",
-      "field": "Creator Economy & Medien",
-      "name": "Arbeitstitel: FanKasse",
-      "one_liner": "Fokus: kleine Musiker und Creator, die trotz Reichweite kaum Geld verdienen und vom Algorithmus abhängig sind",
-      "status": "aktiv",
-      "phase_index": 1,
-      "phase_name": "Idee & Problem",
-      "progress_pct": 14,
-      "current_activity": "fertig: FanKasse: Club-Slots statt Kampagnen, Start Leipzig.",
-      "score": 60,
-      "scores": {
-        "problem": 6,
-        "markt": 5,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 5,
-        "qualitaet": 7
-      },
-      "rank": 19,
-      "directive": "Recherchiere in der Ideenphase gescheiterte Vorgänger und begründe, warum es diesmal klappt. Starte in einer Stadt mit 5 Clubs.",
-      "feedback": "Originell und ehrlich zu Lücken. Ähnliche Konzert-Crowdfunding-Modelle sind früher gescheitert; das musst du erklären.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 4,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt."
-      }
-    },
-    {
-      "id": "f15",
-      "founder": "Clara",
-      "background": "Eventplanerin",
-      "field": "Events & Freizeit",
-      "name": "Arbeitstitel: FestFertig",
-      "one_liner": "Fokus: Vereine und Ehrenamtliche, die Feste und Veranstaltungen trotz Bürokratie und Helfermangel stemmen",
-      "status": "aktiv",
-      "phase_index": 1,
-      "phase_name": "Idee & Problem",
-      "progress_pct": 14,
-      "current_activity": "fertig: FestFertig: Partnerlizenz über LSB-Versicherungsbüros, Vereine kostenlos.",
-      "score": 58,
-      "scores": {
-        "problem": 7,
-        "markt": 5,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 4,
-        "qualitaet": 6
-      },
-      "rank": 20,
-      "directive": "Prüfe Kommunen, Landessportbünde oder Versicherer als zahlende Partner statt einzelner Vereine.",
-      "feedback": "Sauberer Bürokratiebefund mit Quellen. Schwäche: Vereine zahlen ungern für Software.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 4,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt."
       }
     },
     {
@@ -948,33 +959,13 @@
     {
       "time": "2026-12-17T16:09:53+00:00",
       "text": "Lauf 11 startet mit Ben, Clara, Luca"
+    },
+    {
+      "time": "2026-12-17T16:11:36+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:59:45+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Pendler leiden täglich, aber Entschädigungen im Nahverkehr werden kaum beantragt"
-    },
-    {
-      "time": "2026-12-17T15:59:45+00:00",
-      "who": "f19",
-      "kind": "entscheidet",
-      "text": "Favorit: automatische Fahrgastrechte für Deutschlandticket-Pendler"
-    },
-    {
-      "time": "2026-12-17T15:59:45+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Experten-Dossier Mobilität abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:59:45+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale (Sarah): starker Schmerz, Arbeitgeber als Zahler ist der Schlüssel"
-    },
     {
       "time": "2026-12-17T15:59:46+00:00",
       "who": "superagent",
@@ -1447,6 +1438,30 @@
       "kind": "entscheidet",
       "text": "Kleinster Nutzen: Playtest-Feedback aus Discord automatisch in eine sortierte Bug- und Wunschliste.",
       "source": "https://www.pcgames.de/Medieval-Frontiers-Spiel-75308/News/Steam-Playtest-Games-Forged-in-Germany-1478222/"
+    },
+    {
+      "time": "2026-12-17T16:11:35+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "PlaytestHub: täglicher Feedback-Digest aus Discord, 5 Gesprächskandidaten."
+    },
+    {
+      "time": "2026-12-17T16:11:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Ben: Vorgänger ehrlich analysiert, neue Mechanik plausibel – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:11:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Clara: Partnerkanal überzeugend, langer Vertriebszyklus – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:11:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Luca: kleinster Nutzen glasklar, 5 Kandidaten benannt – freigegeben."
     }
   ]
 }
