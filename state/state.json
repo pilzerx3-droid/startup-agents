@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 96,
-    "founder_tasks": 287
+    "runs": 97,
+    "founder_tasks": 290
   },
   "startups": [
     {
@@ -1218,7 +1218,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -1227,7 +1227,7 @@
         "pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
         "mvp": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
         "launch": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
+        "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Persönliche Demo in Physio-Praxen (eigene Region), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG.",
         "v-finanzen": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt.",
@@ -1243,8 +1243,8 @@
         "geschaeftsmodell": 78,
         "qualitaet": 90
       },
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Persönliche Demo in Physio-Praxen (eigene Region)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "landing_page": "startups/f13/",
       "history": [
         {
@@ -1298,10 +1298,14 @@
         {
           "round": 90,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 97,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 90,
-      "deepen_index": 6
+      "last_round": 97,
+      "deepen_index": 7
     },
     {
       "id": "f14",
@@ -1314,7 +1318,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
@@ -1323,7 +1327,7 @@
         "pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€.",
         "mvp": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot.",
         "launch": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig.",
+        "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Clubs und Booker in Leipzig/Dresden, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung.",
         "v-finanzen": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert, wenn das Konzert nicht stattfindet?“) und Passt-zu-mir-Check ergänzt.",
@@ -1339,8 +1343,8 @@
         "geschaeftsmodell": 70,
         "qualitaet": 89
       },
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Clubs und Booker in Leipzig/Dresden) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "landing_page": "startups/f14/",
       "history": [
         {
@@ -1394,10 +1398,14 @@
         {
           "round": 90,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 97,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 90,
-      "deepen_index": 6
+      "last_round": 97,
+      "deepen_index": 7
     },
     {
       "id": "f15",
@@ -1410,7 +1418,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
@@ -1419,7 +1427,7 @@
         "pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
         "mvp": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
         "launch": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig.",
+        "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Gemeinden und Ehrenamtsbüros, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO.",
         "v-finanzen": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Genehmigung durch das Amt?“) und Passt-zu-mir-Check ergänzt.",
@@ -1435,8 +1443,8 @@
         "geschaeftsmodell": 66,
         "qualitaet": 87
       },
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Gemeinden und Ehrenamtsbüros) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "landing_page": "startups/f15/",
       "history": [
         {
@@ -1490,10 +1498,14 @@
         {
           "round": 90,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 97,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 90,
-      "deepen_index": 6
+      "last_round": 97,
+      "deepen_index": 7
     },
     {
       "id": "f16",
@@ -2085,13 +2097,9 @@
     "directives": [
       "Echte Gespräche vor weiterer Dokumentenarbeit."
     ],
-    "updated_at": "2026-12-17T19:54:51+00:00"
+    "updated_at": "2026-12-17T19:54:58+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:05:59+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:06:06+00:00",
       "text": "Lauf 9 startet mit Felix, Nina, David"
@@ -2887,87 +2895,15 @@
     {
       "time": "2026-12-17T19:54:54+00:00",
       "text": "Lauf 97 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:54:58+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "session_start_round": 92,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:51:28+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:28+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:29+00:00",
-      "who": "f06",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:29+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:29+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:29+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Wettbewerb ist da, setzt aber eine Handwerkersoftware voraus. Unsere Lücke: kleine Malerbetriebe ohne Software"
-    },
-    {
-      "time": "2026-12-17T19:51:29+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Kostenlose Leitfäden erklären, nehmen aber keine Arbeit ab. Unser Festpreis-Bericht in 9 Tagen bleibt das Ange"
-    },
-    {
-      "time": "2026-12-17T19:51:30+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Stu"
-    },
-    {
-      "time": "2026-12-17T19:51:34+00:00",
-      "who": "f07",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:35+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:35+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:35+00:00",
-      "who": "f08",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
     {
       "time": "2026-12-17T19:51:35+00:00",
       "who": "f08",
@@ -4095,6 +4031,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:54:56+00:00",
+      "who": "f13",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:54:56+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:54:56+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:54:56+00:00",
+      "who": "f14",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:54:56+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:54:56+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:54:57+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:54:57+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:54:57+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:54:57+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:54:57+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:54:57+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
     }
   ]
 }
