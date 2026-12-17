@@ -722,7 +722,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Lücke bei Versicherern bestätigt; Volumen pro Verfahren ist groß, die Zahl der Verfahren klein",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
@@ -2003,12 +2003,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T16:36:55+00:00",
-      "who": "f14",
-      "kind": "schreibt",
-      "text": "Pilotökonomie 5 Leipziger Clubs und Abbruchquote bei 60 %-Schwelle gerechnet"
-    },
-    {
-      "time": "2026-12-17T16:36:55+00:00",
       "who": "f15",
       "kind": "schreibt",
       "text": "Break-even mit Kommunen und Versicherungsbüro, Förderprogramme Ehrenamt geprüft"
@@ -3222,6 +3216,12 @@
       "who": "f11",
       "kind": "denkt",
       "text": "Lücke bei Versicherern bestätigt; Volumen pro Verfahren ist groß, die Zahl der Verfahren klein"
+    },
+    {
+      "time": "2026-12-17T17:53:45+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
