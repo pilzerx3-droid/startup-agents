@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:51:37+00:00",
+  "updated_at": "2026-12-17T17:52:31+00:00",
   "running": true,
   "round": 54,
   "phases": [
@@ -187,7 +187,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "liest: Bitkom 10.09.2026: 67 % kennen den CRA, nur 29 % verstehen die Folgen",
       "score": 840,
       "scores": {
         "problem": 88,
@@ -1597,18 +1597,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:56:37+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Abbruchkriterien angewendet, launchbereit mit Vorbehalt"
-    },
-    {
-      "time": "2026-12-17T16:57:19+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 5 Pilotrestaurants in einer Stadt, Wochenziele"
-    },
-    {
       "time": "2026-12-17T16:57:19+00:00",
       "who": "f09",
       "kind": "schreibt",
@@ -2093,6 +2081,20 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "VermieterLeicht: beste Datenbasis des Laufs, Kanal passt zur älteren Zielgruppe"
+    },
+    {
+      "time": "2026-12-17T17:52:31+00:00",
+      "who": "f10",
+      "kind": "liest",
+      "text": "PwC Product Security Survey 2026: nur 3 % voll CRA-konform, 34 % der kleineren Firmen haben nicht begonnen, 50 % ohne Meldekanal",
+      "source": "https://www.pwc.de/de/pressemitteilungen/2026/nur-3-prozent-der-deutschen-industrieunternehmen-sind-vollstaendig-auf-eu-cyber-resilience-act-vorbereitet.html"
+    },
+    {
+      "time": "2026-12-17T17:52:31+00:00",
+      "who": "f10",
+      "kind": "liest",
+      "text": "Bitkom 10.09.2026: 67 % kennen den CRA, nur 29 % verstehen die Folgen",
+      "source": "https://www.bitkom.org/index.php/Presse/Presseinformation/Cyber-Resilience-Act-3-von-10-Unternehmen-vorbereitet"
     }
   ]
 }
