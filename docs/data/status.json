@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T23:00:44+00:00",
-  "running": false,
-  "round": 105,
+  "updated_at": "2026-12-17T23:00:46+00:00",
+  "running": true,
+  "round": 106,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f19",
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 hat bei inzwischen sieben Teams ein Verkaufs- oder Erlösargument korrigiert. In diesem Paket fällt das Steuerfrei-Argument von FamilienZentrale weg, PlaytestHub baut seine Architektur wegen der Discord-Regeln um, TechPate macht aus dem Betrugsrisiko seines eigenen Musters ein Verkaufsargument. Die ehrlichen Korrekturen erhöhen die Glaubwürdigkeit, senken aber teilweise die Geschäftsmodell-Werte.",
     "directives": [
@@ -293,7 +297,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 836,
       "scores": {
         "problem": 84,
@@ -713,7 +717,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 808,
       "scores": {
         "problem": 82,
@@ -1301,7 +1305,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 772,
       "scores": {
         "problem": 76,
@@ -1796,10 +1800,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:53:24+00:00",
-      "text": "Lauf 91 startet mit Luca, Sarah, Emil"
-    },
-    {
       "time": "2026-12-17T19:53:28+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T23:00:44+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T23:00:46+00:00",
+      "text": "Lauf 106 startet mit Yasmin, Max, Ida"
     }
   ],
   "thoughts": [
