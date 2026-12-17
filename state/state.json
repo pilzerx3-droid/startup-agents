@@ -1998,7 +1998,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Die Bestandskunden-Ausnahme (§ 7 Abs. 3 UWG) braucht einen Verkauf; eine Anfrage reicht nicht. Nachfassen nur mit Zustimmung in der ersten Antwort",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -3006,30 +3006,6 @@
   ],
   "session_start_round": 99,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
     {
       "time": "2026-12-17T19:54:38+00:00",
       "who": "f06",
@@ -4224,6 +4200,31 @@
       "who": "f19",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T23:01:59+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "Eigene Tabelle v1: KI-Transparenz ab 2.8.2026 und Nachfass-Mails"
+    },
+    {
+      "time": "2026-12-17T23:01:59+00:00",
+      "who": "f20",
+      "kind": "recherchiert",
+      "text": "Gilt Art. 50 AI Act seit 2.8.2026 unverändert, oder hat der Digital Omnibus etwas verschoben?"
+    },
+    {
+      "time": "2026-12-17T23:02:47+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "Art. 50 AI Act gilt seit 2.8.2026 ohne Aufschub; der Omnibus (VO 2026/1744) verschiebt nur Hochrisiko-Pflichten",
+      "source": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "time": "2026-12-17T23:02:47+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Die Bestandskunden-Ausnahme (§ 7 Abs. 3 UWG) braucht einen Verkauf; eine Anfrage reicht nicht. Nachfassen nur mit Zustimmung in der ersten Antwort"
     }
   ]
 }

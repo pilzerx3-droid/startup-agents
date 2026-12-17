@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:01:49+00:00",
+  "updated_at": "2026-12-17T23:02:47+00:00",
   "running": true,
   "round": 106,
   "phases": [
@@ -297,7 +297,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Die Bestandskunden-Ausnahme (§ 7 Abs. 3 UWG) braucht einen Verkauf; eine Anfrage reicht nicht. Nachfassen nur mit Zustimmung in der ersten Antwort",
       "score": 836,
       "scores": {
         "problem": 84,
@@ -1922,30 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:49:23+00:00",
-      "who": "f08",
-      "kind": "entscheidet",
-      "text": "Netto-Kalkulation mit Steuersatz je Position, Vorschläge als glatte Endpreise, Kartellklausel in den AGB"
-    },
-    {
-      "time": "2026-12-17T22:49:23+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:49:32+00:00",
-      "who": "f09",
-      "kind": "liest",
-      "text": "Eigene Risiko-Tabelle v1: RDG mit Smartlaw-Urteil, Nebenkosten-Check als Grauzone"
-    },
-    {
-      "time": "2026-12-17T22:49:32+00:00",
-      "who": "f09",
-      "kind": "recherchiert",
-      "text": "Was hat der BGH im Smartlaw-Urteil genau erlaubt, und was gilt 2026 im Mietrecht neu?"
-    },
-    {
       "time": "2026-12-17T22:50:29+00:00",
       "who": "f09",
       "kind": "liest",
@@ -2411,6 +2387,31 @@
       "who": "f19",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T23:01:59+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "Eigene Tabelle v1: KI-Transparenz ab 2.8.2026 und Nachfass-Mails"
+    },
+    {
+      "time": "2026-12-17T23:01:59+00:00",
+      "who": "f20",
+      "kind": "recherchiert",
+      "text": "Gilt Art. 50 AI Act seit 2.8.2026 unverändert, oder hat der Digital Omnibus etwas verschoben?"
+    },
+    {
+      "time": "2026-12-17T23:02:47+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "Art. 50 AI Act gilt seit 2.8.2026 ohne Aufschub; der Omnibus (VO 2026/1744) verschiebt nur Hochrisiko-Pflichten",
+      "source": "https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force"
+    },
+    {
+      "time": "2026-12-17T23:02:47+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Die Bestandskunden-Ausnahme (§ 7 Abs. 3 UWG) braucht einen Verkauf; eine Anfrage reicht nicht. Nachfassen nur mit Zustimmung in der ersten Antwort"
     }
   ]
 }
