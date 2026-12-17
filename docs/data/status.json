@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:52:19+00:00",
-  "running": false,
-  "round": 38,
+  "updated_at": "2026-12-17T16:52:22+00:00",
+  "running": true,
+  "round": 39,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f14",
+    "f15",
+    "f16"
+  ],
   "superagent": {
     "summary": "Lauf 38: Elif, Paul und Hannah liefern funktionierende Landingpages. WeiterStark und HofAkte haben die einfachsten MVPs ohne eigene App.",
     "directives": [
@@ -918,7 +922,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage für Clubs und Bands mit Schwellen-Demo und Pilotanmeldung bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 716,
       "scores": {
         "problem": 72,
@@ -1033,7 +1037,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Fest-Checkliste-Demo und Formular für Versicherungsbüros bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 688,
       "scores": {
         "problem": 70,
@@ -1148,7 +1152,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage (Englisch) mit Beispiel-Morgenliste und Beta-Anmeldung bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 680,
       "scores": {
         "problem": 66,
@@ -1247,10 +1251,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:34:52+00:00",
-      "text": "Lauf 24 startet mit Elif, Paul, Hannah"
-    },
     {
       "time": "2026-12-17T16:36:05+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1366,6 +1366,10 @@
     {
       "time": "2026-12-17T16:52:19+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:52:22+00:00",
+      "text": "Lauf 39 startet mit Ben, Clara, Luca"
     }
   ],
   "thoughts": [
