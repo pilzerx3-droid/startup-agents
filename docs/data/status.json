@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:51:59+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:52:03+00:00",
+  "running": false,
   "round": 85,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 84,
-    "founder_tasks": 251,
+    "runs": 85,
+    "founder_tasks": 254,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
     "directives": [
       "Neue Wettbewerber beobachten und Positionierung schärfen."
     ],
-    "updated_at": "2026-12-17T19:51:56+00:00"
+    "updated_at": "2026-12-17T19:52:03+00:00"
   },
   "startups": [
     {
@@ -289,10 +285,10 @@
       "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 832,
       "scores": {
         "problem": 84,
@@ -302,15 +298,11 @@
         "qualitaet": 89
       },
       "rank": 4,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst.",
       "pivots": 0,
       "landing_page": "startups/f20/",
       "history": [
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 20,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -346,6 +338,10 @@
         {
           "round": 78,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 85,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -359,7 +355,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Anfragen von Endkunden (Name, Adresse, Verbrauch, Fotos), AGB-Kernpunkte. Top-Risiken: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026)); Auftragsverarbeitung (Art. 28 DSGVO); Keine technischen Zusagen (BGB, UWG). Anwältin prüft: KI-Kennzeichnung, AV-Vertrag.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 550 Betriebe in Monat 36, Umsatz ca. 99000 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 1700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Antwortet da ein Roboter meinen Kunden?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Antwortet da ein Roboter meinen Kunden?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst."
       }
     },
     {
@@ -620,10 +617,10 @@
       "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 804,
       "scores": {
         "problem": 82,
@@ -633,15 +630,11 @@
         "qualitaet": 89
       },
       "rank": 8,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen",
       "pivots": 0,
       "landing_page": "startups/f21/",
       "history": [
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 20,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -677,6 +670,10 @@
         {
           "round": 78,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 85,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -690,7 +687,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 320 Kanzleien in Monat 36, Umsatz ca. 58438 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 2500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit der Verschwiegenheitspflicht vereinbar?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit der Verschwiegenheitspflicht vereinbar?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen."
       }
     },
     {
@@ -1366,28 +1364,24 @@
       "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und löst am Vorabend Ersatz oder Fahrgemeinschaften aus – als Add-on für Dienstplan-Software.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
-      "score": 764,
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "score": 768,
       "scores": {
         "problem": 76,
         "markt": 68,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 70,
-        "qualitaet": 87
+        "qualitaet": 88
       },
       "rank": 17,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen.",
       "pivots": 1,
       "landing_page": "startups/f19/",
       "history": [
-        {
-          "round": 26,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 33,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -1423,6 +1417,10 @@
         {
           "round": 78,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 85,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -1436,7 +1434,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pendelstrecken (Wohnort-Bezug), Dienstbeginne, Telefonnummern von Mitarbeitenden, AGB-Kernpunkte. Top-Risiken: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG); Freiwilligkeit (§ 26 Abs. 2 BDSG); Open Data (Lizenz der Datenquelle). Anwältin prüft: Muster-Betriebsvereinbarung.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 800 Standorte (über Partner) in Monat 36, Umsatz ca. 20000 €/Monat; Break-even inkl. Gehalt Monat 22; Finanzierungsbedarf ca. 41900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen."
       }
     },
     {
@@ -1774,10 +1773,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:46:52+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:46:54+00:00",
       "text": "Lauf 71 startet mit Yasmin, Max, Ida"
     },
@@ -1892,81 +1887,13 @@
     {
       "time": "2026-12-17T19:51:59+00:00",
       "text": "Lauf 85 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T19:52:03+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:49:40+00:00",
-      "who": "f20",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:40+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:40+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:40+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:40+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:41+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:41+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:41+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:51:21+00:00",
-      "who": "f01",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:21+00:00",
-      "who": "f01",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:21+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:21+00:00",
-      "who": "f02",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
     {
       "time": "2026-12-17T19:51:21+00:00",
       "who": "f02",
@@ -2374,6 +2301,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "TechPate: Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt "
+    },
+    {
+      "time": "2026-12-17T19:52:01+00:00",
+      "who": "f19",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:52:01+00:00",
+      "who": "f19",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:52:01+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:01+00:00",
+      "who": "f20",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:52:02+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:52:02+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:02+00:00",
+      "who": "f21",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:52:02+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:52:02+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:02+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch daf"
+    },
+    {
+      "time": "2026-12-17T19:52:03+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf "
+    },
+    {
+      "time": "2026-12-17T19:52:03+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Poste"
     }
   ]
 }
