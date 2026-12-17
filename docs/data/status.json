@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:48:51+00:00",
-  "running": false,
-  "round": 35,
+  "updated_at": "2026-12-17T16:48:53+00:00",
+  "running": true,
+  "round": 36,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f05",
+    "f06",
+    "f07"
+  ],
   "superagent": {
     "summary": "Lauf 35: Jonas, Aylin und Tobias liefern funktionierende Landingpages. MeisterZeit hat mit dem Wizard-of-Oz-MVP den schnellsten Weg zu echten Kunden.",
     "directives": [
@@ -328,7 +332,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Musterbericht-Vorschau und Erstgespräch-Formular bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 776,
       "scores": {
         "problem": 78,
@@ -383,7 +387,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Retouren-Rechner und Pilotanmeldung bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 776,
       "scores": {
         "problem": 78,
@@ -938,7 +942,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit SLA-Ampel-Demo und Anmeldung für JOIN-Kunden bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 692,
       "scores": {
         "problem": 70,
@@ -1203,10 +1207,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:28:42+00:00",
-      "text": "Lauf 21 startet mit Jonas, Aylin, Tobias"
-    },
-    {
       "time": "2026-12-17T16:30:31+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1321,6 +1321,10 @@
     {
       "time": "2026-12-17T16:48:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:48:53+00:00",
+      "text": "Lauf 36 startet mit Lea, Karim, Sophie"
     }
   ],
   "thoughts": [
