@@ -578,7 +578,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Familienalltag: Mental Load, Kita-Plätze, Vereinbarkeit",
+      "current_activity": "fertig: Experten-Dossier Familie abgegeben",
       "summaries": {},
       "score": null,
       "rank": 17,
@@ -1066,6 +1066,25 @@
       "who": "f18",
       "kind": "recherchiert",
       "text": "Generation 60+: Digitalisierung, Alleinleben, Pflegeprävention"
+    },
+    {
+      "time": "2026-12-17T15:59:07+00:00",
+      "who": "f17",
+      "kind": "liest",
+      "text": "R+V-Umfrage Mental Load 2026 und ZDF-Bericht zu Familienstress",
+      "source": "https://www.zdfheute.de/politik/deutschland/familie-mental-load-stress-psychische-belastung-100.html"
+    },
+    {
+      "time": "2026-12-17T15:59:07+00:00",
+      "who": "f17",
+      "kind": "entscheidet",
+      "text": "Favorit: Arbeitgeber zahlen für Entlastung berufstätiger Eltern"
+    },
+    {
+      "time": "2026-12-17T15:59:08+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "Experten-Dossier Familie abgegeben"
     }
   ]
 }
