@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:15:53+00:00",
+  "updated_at": "2026-12-17T16:16:05+00:00",
   "running": true,
   "round": 14,
   "phases": [
@@ -87,7 +87,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Wie viele Malerbetriebe gibt es, und wie viele arbeiten ohne Software?",
       "score": 76,
       "scores": {
         "problem": 8,
@@ -447,7 +447,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Wie viele selbstständige Physios, Hebammen, Heilpraktiker gibt es? Und Steuerberater mit Heilberufe-Fokus?",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -807,7 +807,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Fünf Wettbewerber für KI-Korrekturhilfen vergleichen: fobizz, to-teach, schulKI, Fiete, ChatGPT.",
       "score": 64,
       "scores": {
         "problem": 7,
@@ -1000,25 +1000,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:02:48+00:00",
-      "who": "f03",
-      "kind": "entscheidet",
-      "text": "Idee: Feedback-Assistent, der niemals Noten vergibt, für Lehrkräfte als direkte Zahler"
-    },
-    {
-      "time": "2026-12-17T16:02:49+00:00",
-      "who": "f03",
-      "kind": "fertig",
-      "text": "Idee FeedbackFuchs abgegeben"
-    },
-    {
-      "time": "2026-12-17T16:02:49+00:00",
-      "who": "f04",
-      "kind": "liest",
-      "text": "Handwerksblatt und Deutsche Handwerks Zeitung: KI-Angebote bei Hero, Das Programm, Synatos",
-      "source": "https://www.deutsche-handwerks-zeitung.de/3-stunden-fuer-ein-angebot-ein-zimmerer-will-das-per-ki-aendern-382985/"
-    },
     {
       "time": "2026-12-17T16:03:22+00:00",
       "who": "f04",
@@ -1497,6 +1478,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Ida: Vergleich sauber, Nische mit Berufsrecht-Hürde gut gewählt – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:16:05+00:00",
+      "who": "f02",
+      "kind": "recherchiert",
+      "text": "Wie viele selbstständige Physios, Hebammen, Heilpraktiker gibt es? Und Steuerberater mit Heilberufe-Fokus?"
+    },
+    {
+      "time": "2026-12-17T16:16:05+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Fünf Wettbewerber für KI-Korrekturhilfen vergleichen: fobizz, to-teach, schulKI, Fiete, ChatGPT."
+    },
+    {
+      "time": "2026-12-17T16:16:05+00:00",
+      "who": "f04",
+      "kind": "recherchiert",
+      "text": "Wie viele Malerbetriebe gibt es, und wie viele arbeiten ohne Software?"
     }
   ]
 }
