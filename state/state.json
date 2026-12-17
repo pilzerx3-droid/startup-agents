@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 69,
-    "founder_tasks": 206
+    "runs": 70,
+    "founder_tasks": 209
   },
   "startups": [
     {
@@ -1233,7 +1233,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
@@ -1243,19 +1243,20 @@
         "mvp": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
         "launch": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche vorbereitet. Recherche: game-Verband 04/2026 – 956 Games-Firmen in DE, 474 reine Entwicklerstudios (+6 %), Beschäftigte −3 %: mehr, aber kleinere Studios. Wettbewerb stärker als gedacht: FirstLook.gg bündelt Discord-/Steam-Daten mit Sentiment-Analyse, dazu Levellr, PlaytestCloud, Feature Upvote. Abgrenzung: 2-Minuten-Bot ohne Community-Manager, nur Morgen-Liste; 'FirstLook reicht' gilt als Abbruchsignal. 12-Fragen-Leitfaden mit Schwellen (8/12 Zeitverlust, 7/12 bevorzugen Liste, 3/12 zahlen ≥15 $). 20 Kontakte: game, Indie Arena Booth, Länder-Förderungen, Game-Design-Hochschulen, Global Game Jam, itch-Jams, top.gg, Steam Next Fest-Studios. Drei Anschreiben fertig.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS."
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS.",
+        "v-finanzen": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule."
       },
-      "score": 712,
+      "score": 716,
       "rank": 21,
       "scores": {
         "problem": 70,
         "markt": 58,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 62,
-        "qualitaet": 85
+        "qualitaet": 86
       },
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Discord-Bedingungen ist richtig erkannt und mit Discord Developer Policy belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 18 und Finanzierungsbedarf von ca. 14100 €. Annahmen sauber gekennzeichnet.",
       "landing_page": "startups/f16/",
       "history": [
         {
@@ -1293,10 +1294,14 @@
         {
           "round": 63,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 70,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 63,
-      "deepen_index": 2
+      "last_round": 70,
+      "deepen_index": 3
     },
     {
       "id": "f17",
@@ -1309,7 +1314,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat.",
@@ -1319,19 +1324,20 @@
         "mvp": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
         "launch": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
         "v-kunden": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung."
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung.",
+        "v-finanzen": "Finanzplan 36 Monate: 6000 aktive Elternteile in Monat 36, Umsatz ca. 27000 €/Monat; Break-even inkl. Gehalt Monat 17; Finanzierungsbedarf ca. 25100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       },
-      "score": 776,
+      "score": 780,
       "rank": 14,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 79,
+        "umsetzbarkeit": 80,
         "geschaeftsmodell": 72,
-        "qualitaet": 85
+        "qualitaet": 86
       },
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Daten Dritter in Mails ist richtig erkannt und mit Art. 5, 6 DSGVO belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 17 und Finanzierungsbedarf von ca. 25100 €. Annahmen sauber gekennzeichnet.",
       "landing_page": "startups/f17/",
       "history": [
         {
@@ -1369,10 +1375,14 @@
         {
           "round": 63,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 70,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 63,
-      "deepen_index": 2
+      "last_round": 70,
+      "deepen_index": 3
     },
     {
       "id": "f18",
@@ -1385,7 +1395,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
@@ -1395,19 +1405,20 @@
         "mvp": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
         "launch": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
         "v-kunden": "Entscheidung zur Weihnachtsaktion: Variante A entfällt (ohne Gewerbe, Zahlungsdienst, Impressum bis 21.12. nicht machbar), Plan B Muttertag/Vatertag 2027. Kundengespräche für Januar vorbereitet – direkt nach den Feiertagen ist der Schmerz frisch. Recherche: Bitkom 01/2026 – 74 % ab 65 online, 75–79 nur 64 %, 80+ 49 %; 54 % lernen über Familie und Freunde. Kostenlose Alternative 'Digitaler Engel' (DsiN) ist Schulung, keine persönliche Sofort-Hilfe. 12-Fragen-Leitfaden für Kinder und Senior:innen mit Schwellen (7/10 ≥2 Support-Anrufe/Monat, 5/10 ≥19 €, 5 Pilotfamilien, 3/4 Senior:innen akzeptieren festen Paten). 20 Kontakte: DsiN, BAGSO, ProPK, VZ NRW, Seniorenbüros, vhs, Apotheken, Hausnotruf-Anbieter. Drei Anschreiben fertig.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät."
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät.",
+        "v-finanzen": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       },
-      "score": 784,
+      "score": 788,
       "rank": 13,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 79,
+        "umsetzbarkeit": 80,
         "geschaeftsmodell": 74,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Fernzugriff ist richtig erkannt und mit DSGVO, § 202a StGB belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 14 und Finanzierungsbedarf von ca. 8000 €. Annahmen sauber gekennzeichnet.",
       "landing_page": "startups/f18/",
       "history": [
         {
@@ -1445,10 +1456,14 @@
         {
           "round": 63,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 70,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 63,
-      "deepen_index": 2
+      "last_round": 70,
+      "deepen_index": 3
     },
     {
       "id": "f19",
@@ -1692,7 +1707,7 @@
     "directives": [
       "Finanzierungsbedarf vor dem Start mit Förderung oder Ersparnissen decken."
     ],
-    "updated_at": "2026-12-17T19:46:44+00:00"
+    "updated_at": "2026-12-17T19:46:52+00:00"
   },
   "log": [
     {
@@ -2370,123 +2385,15 @@
     {
       "time": "2026-12-17T19:46:46+00:00",
       "text": "Lauf 70 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T19:46:52+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "session_start_round": 64,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:43:43+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Saubere Risikoliste; das Hauptrisiko Patientendaten auf Belegen ist richtig erkannt und mit § 203 StGB, Art. 9"
-    },
-    {
-      "time": "2026-12-17T19:43:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Saubere Risikoliste; das Hauptrisiko Schülerdaten ist richtig erkannt und mit Art. 28 DSGVO, Schulgesetze der "
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für WhatsApp-Angebotsassistent für Malerbetriebe geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Fotos aus Wohnungen (DSGVO Art. 5, 6)"
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "entscheidet",
-      "text": "Umgang: können Personen/Privates zeigen – Hinweis an Betriebe, Löschung nach Angebotserstellung"
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Dienstleistung VSME-Nachhaltigkeitsbericht für KMU geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Haftung für Kennzahlen (BGB § 634 ff., § 280)"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "entscheidet",
-      "text": "Umgang: Bericht beruht auf Kundendaten; keine Prüfung/Testierung – klar im Vertrag"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Shopify-Analyse-App für Retouren und Größenhinweise geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Auftragsverarbeitung (Art. 28 DSGVO)"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "entscheidet",
-      "text": "Umgang: RetourRadar verarbeitet Endkundendaten im Auftrag der Shops → AV-Vertrag Pflicht, Datenmin"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Saubere Risikoliste; das Hauptrisiko Fotos aus Wohnungen ist richtig erkannt und mit DSGVO Art. 5, 6 belegt. T"
-    },
     {
       "time": "2026-12-17T19:43:51+00:00",
       "who": "superagent",
@@ -3578,6 +3485,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: Nachvollziehbarer Plan mit Break-even in Monat 27 und Finanzierungsbedarf von ca. 38700 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:49+00:00",
+      "who": "f16",
+      "kind": "denkt",
+      "text": "Annahmen: 16 € je Server, 6 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:49+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:49+00:00",
+      "who": "f16",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 18"
+    },
+    {
+      "time": "2026-12-17T19:46:49+00:00",
+      "who": "f16",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, international"
+    },
+    {
+      "time": "2026-12-17T19:46:49+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:50+00:00",
+      "who": "f17",
+      "kind": "denkt",
+      "text": "Annahmen: 4.5 € je aktive, 2.5 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:50+00:00",
+      "who": "f17",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:50+00:00",
+      "who": "f17",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 17"
+    },
+    {
+      "time": "2026-12-17T19:46:50+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:50+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:50+00:00",
+      "who": "f18",
+      "kind": "denkt",
+      "text": "Annahmen: 34 € je Abos, 4 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:51+00:00",
+      "who": "f18",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:51+00:00",
+      "who": "f18",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 14"
+    },
+    {
+      "time": "2026-12-17T19:46:51+00:00",
+      "who": "f18",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:51+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:52+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Nachvollziehbarer Plan mit Break-even in Monat 18 und Finanzierungsbedarf von ca. 14100 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:52+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Nachvollziehbarer Plan mit Break-even in Monat 17 und Finanzierungsbedarf von ca. 25100 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:52+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: Nachvollziehbarer Plan mit Break-even in Monat 14 und Finanzierungsbedarf von ca. 8000 €. Annahmen sauber geke"
     }
   ]
 }
