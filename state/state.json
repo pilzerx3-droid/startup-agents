@@ -1,5 +1,5 @@
 {
-  "round": 9,
+  "round": 10,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -418,7 +418,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Prüft RDG-Grenzen für den Anspruchs-Finder",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt."
       },
@@ -453,7 +453,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Spricht gedanklich mit Familienbetrieben über ihren Büroalltag",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt."
       },
@@ -488,7 +488,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Prüft Zahlungsbereitschaft von Patienten und Praxen",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt."
       },
@@ -904,9 +904,17 @@
     {
       "time": "2026-12-17T16:07:58+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:08:00+00:00",
+      "text": "Lauf 10 startet mit Elif, Paul, Hannah"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "session_start_round": 8,
   "thoughts": [
     {

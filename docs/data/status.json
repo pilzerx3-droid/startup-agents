@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:07:58+00:00",
-  "running": false,
-  "round": 9,
+  "updated_at": "2026-12-17T16:08:00+00:00",
+  "running": true,
+  "round": 10,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Lauf 9: Felix, Nina und David haben starke, gut abgegrenzte Ideen. Alle freigegeben. David schuldet noch echte Beispielfirmen.",
     "directives": [
@@ -543,7 +547,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft Zahlungsbereitschaft von Patienten und Praxen",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -613,7 +617,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Spricht gedanklich mit Familienbetrieben über ihren Büroalltag",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 66,
       "scores": {
         "problem": 8,
@@ -683,7 +687,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft RDG-Grenzen für den Anspruchs-Finder",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 60,
       "scores": {
         "problem": 7,
@@ -917,6 +921,10 @@
     {
       "time": "2026-12-17T16:07:58+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:08:00+00:00",
+      "text": "Lauf 10 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
