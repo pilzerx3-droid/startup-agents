@@ -643,7 +643,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Welche Digitalangebote machen Landessportbünde Vereinen heute?",
+      "current_activity": "fertig: LSB vermitteln statt kaufen – Zahler: Versicherungsbüro und Kommunen.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest."
@@ -683,7 +683,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Preise PlaytestCloud und Discord-Feedback-Bots; Zahl kleiner Studios in DACH.",
+      "current_activity": "schreibt: game-Verband 2026: 956 Games-Unternehmen in Deutschland, Beschäftigung sinkt – kleiner, aber klarer Markt.",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio."
@@ -1101,18 +1101,6 @@
   ],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:53:58+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Experten-Dossier Wohnen abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:53:58+00:00",
-      "who": "f10",
-      "kind": "recherchiert",
-      "text": "Entwickler-Tools: Open-Source-Finanzierung, CRA, KI-Coding-Assistenten"
-    },
     {
       "time": "2026-12-17T15:54:31+00:00",
       "who": "f10",
@@ -2338,6 +2326,19 @@
       "who": "f14",
       "kind": "fertig",
       "text": "FanKasse als Modul auf pretix, Reservierung ohne Zahlung."
+    },
+    {
+      "time": "2026-12-17T16:24:16+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "LSB vermitteln statt kaufen – Zahler: Versicherungsbüro und Kommunen."
+    },
+    {
+      "time": "2026-12-17T16:24:16+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "game-Verband 2026: 956 Games-Unternehmen in Deutschland, Beschäftigung sinkt – kleiner, aber klarer Markt.",
+      "source": "https://www.game.de/en/german-games-industry-employees-companies-2026/"
     }
   ]
 }
