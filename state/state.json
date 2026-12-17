@@ -333,7 +333,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "entscheidet: Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
+      "current_activity": "fertig: VermieterLeicht: Pflichten-Lotse neben jeder Verwaltungssoftware.",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt."
       },
@@ -368,7 +368,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Prüfe CRA-Produktklassen und suche kleine deutsche Softwarehersteller als Beispielkunden.",
+      "current_activity": "entscheidet: CRA-Ready: geführter Pfad für Hersteller der Standardkategorie, die 90 % der Produkte ausmacht.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt."
       },
@@ -1576,6 +1576,19 @@
       "kind": "entscheidet",
       "text": "Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
       "source": "https://trusted.de/beste-nebenkostenabrechnung-software"
+    },
+    {
+      "time": "2026-12-17T16:07:17+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "VermieterLeicht: Pflichten-Lotse neben jeder Verwaltungssoftware."
+    },
+    {
+      "time": "2026-12-17T16:07:17+00:00",
+      "who": "f10",
+      "kind": "entscheidet",
+      "text": "CRA-Ready: geführter Pfad für Hersteller der Standardkategorie, die 90 % der Produkte ausmacht.",
+      "source": "https://www.sit.fraunhofer.de/fileadmin/dokumente/studien_und_technical_reports/CRA_Kurzfassung_EU-Cyber-Resilience-Act.pdf"
     }
   ]
 }
