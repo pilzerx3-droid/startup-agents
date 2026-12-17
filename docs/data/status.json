@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:21:13+00:00",
+  "updated_at": "2026-12-17T13:21:45+00:00",
   "running": true,
   "round": 1,
   "phases": [
@@ -65,7 +65,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert Finanzen für Selbstständige: Buchhaltung, Steuern, E-Rechnung",
       "score": null,
       "scores": {},
       "rank": null,
@@ -483,6 +483,10 @@
     {
       "time": "2026-12-17T13:21:13+00:00",
       "text": "Mara: Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade"
+    },
+    {
+      "time": "2026-12-17T13:21:45+00:00",
+      "text": "Jonas: Recherchiert Finanzen für Selbstständige: Buchhaltung, Steuern, E-Rechnung"
     }
   ]
 }
