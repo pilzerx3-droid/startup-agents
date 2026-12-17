@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:44:21+00:00",
-  "running": false,
-  "round": 63,
+  "updated_at": "2026-12-17T19:44:23+00:00",
+  "running": true,
+  "round": 64,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f19",
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
@@ -267,7 +271,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich spreche die ersten 20 von 40 Installateuren an und frage Krannich nach einem Gespräch.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 820,
       "scores": {
         "problem": 84,
@@ -642,7 +646,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich frage den DStV-Landesverband Westfalen-Lippe an und bereite die Vorlage für den KI-Tool-Verzeichnis-Eintrag vor.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 792,
       "scores": {
         "problem": 82,
@@ -1245,7 +1249,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich terminiere die 10 Interviews und wende danach die Entscheidungsregel an.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 752,
       "scores": {
         "problem": 76,
@@ -1619,10 +1623,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T17:00:18+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T17:00:21+00:00",
       "text": "Lauf 50 startet mit Yasmin"
     },
@@ -1737,6 +1737,10 @@
     {
       "time": "2026-12-17T19:44:21+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:44:23+00:00",
+      "text": "Lauf 64 startet mit Yasmin, Max, Ida"
     }
   ],
   "thoughts": [
