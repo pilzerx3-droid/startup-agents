@@ -361,7 +361,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Shopify-Agenturen DE: Latori (Asphaltgold), tante-e (Premier), eBakery, ecom flow, NICCOS",
       "summaries": {
         "expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
         "idee": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
@@ -1950,18 +1950,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:30:30+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Jonas: Kanzlei-Modell solide, Zahlen weiter unbelegt (Netzsperre) – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:30:31+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Aylin: Kosten sauber, telli-Risiko ernst genommen – freigegeben."
-    },
-    {
       "time": "2026-12-17T16:30:31+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -3160,6 +3148,20 @@
       "who": "f05",
       "kind": "fertig",
       "text": "Leitfaden, Kontakte und Anschreiben abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:47:40+00:00",
+      "who": "f06",
+      "kind": "liest",
+      "text": "EHI Retourenmanagement 2026: 67,8 % der Modehändler über 20 % Quote, über ein Viertel kennt Kosten je Retoure nicht",
+      "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
+    },
+    {
+      "time": "2026-12-17T17:47:40+00:00",
+      "who": "f06",
+      "kind": "recherchiert",
+      "text": "Shopify-Agenturen DE: Latori (Asphaltgold), tante-e (Premier), eBakery, ecom flow, NICCOS",
+      "source": "https://www.drweb.de/shopify-agentur-vergleich/"
     }
   ]
 }
