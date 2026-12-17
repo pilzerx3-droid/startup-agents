@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T15:58:10+00:00",
-  "running": false,
-  "round": 4,
+  "updated_at": "2026-12-17T15:58:13+00:00",
+  "running": true,
+  "round": 5,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "superagent": {
     "summary": "Paket 4: Ben, Clara und Luca haben ihre Einarbeitung abgeschlossen. Ben hat mit fan-finanzierten Konzerten einen originellen Ansatz, der ein echtes Risiko auf beiden Seiten senkt. Luca adressiert ein tägliches Problem kleiner Studios in einem internationalen Markt. Clara trifft einen echten Bürokratieschmerz, aber Vereine haben wenig Budget.",
     "directives": [
@@ -600,7 +604,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 17,
@@ -622,7 +626,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 18,
@@ -644,7 +648,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 19,
@@ -764,6 +768,10 @@
     {
       "time": "2026-12-17T15:58:10+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T15:58:13+00:00",
+      "text": "Lauf 5 startet mit Sarah, Emil, Yasmin"
     }
   ],
   "thoughts": [
