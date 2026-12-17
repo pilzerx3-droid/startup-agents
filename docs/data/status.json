@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:01:39+00:00",
+  "updated_at": "2026-12-17T16:01:49+00:00",
   "running": true,
   "round": 7,
   "phases": [
@@ -259,7 +259,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: KI-Angebotserstellung im Handwerk: was bieten Hero, Plancraft, ToolTime schon?",
       "score": 70,
       "scores": {
         "problem": 8,
@@ -504,7 +504,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Buchhaltung für Heilberufe und Steuerberater-Übergabe: gibt es Nischenanbieter?",
       "score": 62,
       "scores": {
         "problem": 7,
@@ -1337,6 +1337,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "PflegeKompass (Mara): zweiseitiger Markt mit klarer Zahlerseite, Idee freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:01:49+00:00",
+      "who": "f02",
+      "kind": "recherchiert",
+      "text": "Buchhaltung für Heilberufe und Steuerberater-Übergabe: gibt es Nischenanbieter?"
+    },
+    {
+      "time": "2026-12-17T16:01:49+00:00",
+      "who": "f04",
+      "kind": "recherchiert",
+      "text": "KI-Angebotserstellung im Handwerk: was bieten Hero, Plancraft, ToolTime schon?"
     }
   ]
 }
