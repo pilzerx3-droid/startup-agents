@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:59:08+00:00",
+  "updated_at": "2026-12-17T15:59:11+00:00",
   "running": true,
   "round": 5,
   "phases": [
@@ -626,7 +626,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "recherchiert: Generation 60+: Digitalisierung, Alleinleben, Pflegeprävention",
+      "current_activity": "fertig: Experten-Dossier Generation 60+ abgegeben",
       "score": null,
       "scores": {},
       "rank": 18,
@@ -648,7 +648,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "liest: vzbv zum Deutschlandticket und ZDF zu Verspätungen im Nahverkehr",
       "score": null,
       "scores": {},
       "rank": 19,
@@ -1096,6 +1096,32 @@
       "who": "f17",
       "kind": "fertig",
       "text": "Experten-Dossier Familie abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:59:10+00:00",
+      "who": "f18",
+      "kind": "liest",
+      "text": "Bitkom 2026: Drei Viertel der Senioren sind online",
+      "source": "https://www.bitkom.org/Presse/Presseinformation/Drei-Viertel-der-Senioren-online"
+    },
+    {
+      "time": "2026-12-17T15:59:10+00:00",
+      "who": "f18",
+      "kind": "entscheidet",
+      "text": "Favorit: Digital-Hilfe auf Abruf, die von Kindern bezahlt wird"
+    },
+    {
+      "time": "2026-12-17T15:59:11+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Experten-Dossier Generation 60+ abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:59:11+00:00",
+      "who": "f19",
+      "kind": "liest",
+      "text": "vzbv zum Deutschlandticket und ZDF zu Verspätungen im Nahverkehr",
+      "source": "https://www.zdfheute.de/politik/deutschland/geduldsprobe-oeffentlicher-nahverkehr-100.html"
     }
   ]
 }
