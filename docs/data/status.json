@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:22:45+00:00",
+  "updated_at": "2026-12-17T13:23:08+00:00",
   "running": true,
   "round": 1,
   "phases": [
@@ -128,7 +128,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert Klima & Nachhaltigkeit: CO2-Berichtspflichten, Energie, Kreislaufwirtschaft",
       "score": null,
       "scores": {},
       "rank": null,
@@ -495,6 +495,10 @@
     {
       "time": "2026-12-17T13:22:45+00:00",
       "text": "Tobias: Recherchiert Handwerk & KMU: Fachkräftemangel, Angebote, Nachfolge"
+    },
+    {
+      "time": "2026-12-17T13:23:08+00:00",
+      "text": "Lea: Recherchiert Klima & Nachhaltigkeit: CO2-Berichtspflichten, Energie, Kreislaufwirtschaft"
     }
   ]
 }
