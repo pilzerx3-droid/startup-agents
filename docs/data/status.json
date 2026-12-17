@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:03:23+00:00",
-  "running": false,
-  "round": 7,
+  "updated_at": "2026-12-17T16:03:25+00:00",
+  "running": true,
+  "round": 8,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f05",
+    "f06",
+    "f07"
+  ],
   "superagent": {
     "summary": "Paket 7: Jonas, Aylin und Tobias haben ihre Ideen gewählt. Alle drei haben die Warnungen aus der Einarbeitung ernst genommen: Jonas meidet den überfüllten Generalistenmarkt und nutzt Steuerberater als Kanal, Tobias hat erkannt, dass große Handwerkersoftware KI-Angebote schon hat, und zielt auf Betriebe ohne Software. Aylin verzichtet bewusst auf KI-Noten, steht aber in starkem Wettbewerb.",
     "directives": [
@@ -160,7 +164,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Rechnet nach, welches Problemfeld kleinen Shops am meisten Geld spart",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -410,7 +414,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft, ob Tempo oder Auslandsrekrutierung das stärkere Problem ist",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -585,7 +589,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Entscheidet zwischen VSME-Bericht und Energiekosten-Thema",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 62,
       "scores": {
         "problem": 6,
@@ -873,6 +877,10 @@
     {
       "time": "2026-12-17T16:03:23+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:03:25+00:00",
+      "text": "Lauf 8 startet mit Lea, Karim, Sophie"
     }
   ],
   "thoughts": [
