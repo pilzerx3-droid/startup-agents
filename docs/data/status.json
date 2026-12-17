@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:16:48+00:00",
+  "updated_at": "2026-12-17T16:17:20+00:00",
   "running": true,
   "round": 14,
   "phases": [
@@ -87,7 +87,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Wie viele Malerbetriebe gibt es, und wie viele arbeiten ohne Software?",
+      "current_activity": "schreibt: Statista nennt Betriebszahl zum 31.12.2024, Detailwert hinter Bezahlschranke – Schätzung gekennzeichnet.",
       "score": 76,
       "scores": {
         "problem": 8,
@@ -807,7 +807,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Fünf Wettbewerber für KI-Korrekturhilfen vergleichen: fobizz, to-teach, schulKI, Fiete, ChatGPT.",
+      "current_activity": "fertig: 5 Wettbewerber verglichen, private Zahlung plausibel, aber Landeslizenzen drücken.",
       "score": 64,
       "scores": {
         "problem": 7,
@@ -1000,18 +1000,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:03:22+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Idee MeisterZeit abgegeben"
-    },
-    {
-      "time": "2026-12-17T16:03:22+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis (Jonas): Steuerberater als Vertriebskanal ist der Hebel"
-    },
     {
       "time": "2026-12-17T16:03:23+00:00",
       "who": "superagent",
@@ -1497,6 +1485,19 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Zielgruppe ca. 110–135 Tsd. (Schätzung), Steuerberater-Kanal identifiziert."
+    },
+    {
+      "time": "2026-12-17T16:17:19+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "5 Wettbewerber verglichen, private Zahlung plausibel, aber Landeslizenzen drücken."
+    },
+    {
+      "time": "2026-12-17T16:17:20+00:00",
+      "who": "f04",
+      "kind": "schreibt",
+      "text": "Statista nennt Betriebszahl zum 31.12.2024, Detailwert hinter Bezahlschranke – Schätzung gekennzeichnet.",
+      "source": "https://www.handwerksblatt.de/handwerkspolitik/der-druck-auf-das-maler-und-lackiererhandwerk-steigt"
     }
   ]
 }
