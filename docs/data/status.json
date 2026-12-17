@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:45:11+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:46:43+00:00",
+  "running": false,
   "round": 34,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 33,
-    "founder_tasks": 103,
+    "runs": 34,
+    "founder_tasks": 106,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f01",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 33: Sarah und Emil schließen den Pitch ab, Yasmin liefert eine ehrliche Marktanalyse für SchichtStart – Wettbewerb geprüft, Interviews noch offen.",
+    "summary": "Lauf 34: Mara baut als Erste ein funktionierendes MVP (Leistungs-Check in Euro), Max und Ida schließen den Pitch ab.",
     "directives": [
-      "Offene Interviews immer als offen markieren; keine Ergebnisse vorwegnehmen."
+      "Formulare ohne Versand ehrlich als Vormerkung kennzeichnen; ein Formulardienst wird für den echten Start gebraucht."
     ],
-    "updated_at": "2026-12-17T16:45:09+00:00"
+    "updated_at": "2026-12-17T16:46:43+00:00"
   },
   "startups": [
     {
@@ -39,23 +35,23 @@
       "name": "PflegeKompass",
       "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
       "status": "aktiv",
-      "phase_index": 5,
-      "phase_name": "MVP & Landingpage",
-      "progress_pct": 71,
-      "current_activity": "Arbeitet an: MVP & Landingpage",
-      "score": 820,
+      "phase_index": 6,
+      "phase_name": "Go-to-Market & Launch-Plan",
+      "progress_pct": 86,
+      "current_activity": "Go-to-Market: Pflegestützpunkte und Hausärzte in Bochum als ersten Kanal, Anbieterliste der Anerkennungsstelle abtelefonieren.",
+      "score": 840,
       "scores": {
-        "problem": 86,
-        "markt": 80,
-        "umsetzbarkeit": 80,
+        "problem": 88,
+        "markt": 82,
+        "umsetzbarkeit": 84,
         "geschaeftsmodell": 80,
-        "qualitaet": 84
+        "qualitaet": 86
       },
       "rank": 1,
-      "directive": "Baue die Landingpage mit funktionierendem Leistungs-Check (Pflegegrad → Ansprüche in Euro) und einem Anmeldeformular für Anbieter im Ruhrgebiet.",
-      "feedback": "Starker, konkreter Pitch: Familienweg in drei Bildern ist verständlich, der Pilot hat messbare Ziele. Team-Folie noch dünn (Beirat gesucht).",
+      "directive": "Plane im Go-to-Market die ersten 50 Familien über Pflegestützpunkte und Hausärzte in Bochum und die Anbieter-Akquise per Telefon mit Wochenzielen.",
+      "feedback": "Funktionierender, verständlicher Check mit korrekten Beträgen und klaren Hinweisen. Concierge-MVP ist der richtige Weg. Formular sendet noch nicht.",
       "pivots": 0,
-      "landing_page": null,
+      "landing_page": "startups/f01/",
       "history": [
         {
           "round": 1,
@@ -76,6 +72,10 @@
         {
           "round": 27,
           "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 34,
+          "event": "Phase freigegeben: MVP & Landingpage"
         }
       ],
       "summaries": {
@@ -83,7 +83,8 @@
         "Idee & Problem": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
         "Marktanalyse & Wettbewerb": "Marktanalyse NRW: rund 981.000 Pflegebedürftige werden ausschließlich von Angehörigen versorgt (Pflegegeld). Rechnerisches Entlastungsbetrag-Potenzial dieser Gruppe: ca. 1,54 Mrd. €/Jahr; bei der Annahme, dass 60 % ungenutzt bleiben, rund 0,9 Mrd. €. Erlös über Vermittlungsgebühr bei Alltagshelfern (10–15 % des abgerechneten Entlastungsbetrags). Wettbewerber: pflege.de, Pflegebox-Anbieter (curabox, Pflegebox), Kassen-Ratgeber/Apps, Pflegestützpunkte, Plattformen für Alltagshilfe. Lücke: Leistungs-Check + Fristen + Vermittlung in einem, kostenlos für Familien.",
         "Geschäftsmodell & Preise": "Geschäftsmodell: Familien kostenlos. Anbieter zahlen statt Provision eine Festgebühr (Starter 49 €/Monat + 19 € je vermitteltem Neukunden), weil eine Provision aus dem Entlastungsbetrag rechtlich unsicher ist (AnFöVO NRW verlangt transparente, angemessene Preise; mit Anerkennungsstelle/Anwalt klären). Ruhrgebiet-Rechnung: CAC Familie ca. 25–40 € (SEO, Pflegeberatung, Hausärzte), Anbieter-CAC ca. 150 €. Break-even bei ca. 60 zahlenden Anbietern und 600 vermittelten Familien/Jahr – ca. 4.000 € Monatsumsatz für eine Person, erreichbar in 12–18 Monaten (Schätzung).",
-        "Pitch": "Pitch: 60-Sekunden-Elevator-Pitch und 10 Folien. Kern ist der Ruhrgebiet-Pilot: Essen, Bochum, Dortmund, 20 anerkannte Anbieter, 200 Familien in 6 Monaten; Erfolgskriterien 70 % der Familien nutzen den Entlastungsbetrag innerhalb von 8 Wochen, 15 zahlende Anbieter nach Monat 6. Familienweg in 3 Bildern: Check (5 Minuten, Ansprüche in Euro) → Helfer finden (Anbieter mit freien Kapazitäten, Abtretung) → Erinnerung (Fristen 30.6., Restbetrag). Ask: 60 T€ Pre-Seed/Förderung (z. B. Gründungsstipendium NRW) für 12 Monate."
+        "Pitch": "Pitch: 60-Sekunden-Elevator-Pitch und 10 Folien. Kern ist der Ruhrgebiet-Pilot: Essen, Bochum, Dortmund, 20 anerkannte Anbieter, 200 Familien in 6 Monaten; Erfolgskriterien 70 % der Familien nutzen den Entlastungsbetrag innerhalb von 8 Wochen, 15 zahlende Anbieter nach Monat 6. Familienweg in 3 Bildern: Check (5 Minuten, Ansprüche in Euro) → Helfer finden (Anbieter mit freien Kapazitäten, Abtretung) → Erinnerung (Fristen 30.6., Restbetrag). Ask: 60 T€ Pre-Seed/Förderung (z. B. Gründungsstipendium NRW) für 12 Monate.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Leistungs-Check (Pflegegrad, Pflegeform, bereits genutzter Entlastungsbetrag → Ansprüche in Euro: Entlastungsbetrag 1.572 €/Jahr, Pflegegeld, Entlastungsbudget 3.539 €, Pflegehilfsmittel 504 €, Wohnraumanpassung 4.180 €; Stand 2025, ohne Gewähr) und Vormerk-Formular für Anbieter in Essen, Bochum, Dortmund. Im Browser getestet. Formular zeigt Bestätigung; echter Versand braucht einen Formulardienst (Konto nötig). MVP-Plan: Concierge-Vermittlung per Hand für die ersten 200 Familien."
       }
     },
     {
@@ -197,6 +198,61 @@
       }
     },
     {
+      "id": "f20",
+      "founder": "Max",
+      "background": "Vertriebler im B2B-SaaS",
+      "field": "Vertrieb & Marketing für KMU",
+      "name": "AnfrageProfi",
+      "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit Beispiel-Anfrage/Antwort und Pilotanmeldung bauen.",
+      "score": 788,
+      "scores": {
+        "problem": 80,
+        "markt": 74,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 82,
+        "qualitaet": 78
+      },
+      "rank": 4,
+      "directive": "Baue die Landingpage mit Beispiel-Anfrage/Antwort und einer Pilotanmeldung für Installateure.",
+      "feedback": "Beispiel-Anfrage zeigt den Nutzen sofort, Zielpartner konkret, ehrlich als nicht kontaktiert markiert.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 6,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 20,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 27,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 34,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: PV-Fachbetriebe in Deutschland geschätzt 10–15 Tsd. (E-Handwerk, SHK, reine Solarteure; ZVEH: Teil zieht sich zurück), Zielsegment 3–30 MA mit eigenem Lead-Einkauf ca. 4–6 Tsd. Lead-Preise: Portale (Leospardo, Aroundhome, solar.red u. a.) verkaufen PV-Anfragen; Marktberichte nennen Größenordnungen von ca. 30–150 € je geteiltem bzw. exklusivem Lead (Schätzung, Preise meist nur auf Anfrage). Bei 50 Leads/Monat à 80 € = 4.000 € Leadkosten – Verlust jeder dritten Anfrage durch langsame Antwort kostet mehr als AnfrageProfi. Wettbewerber: CRM (HubSpot, Pipedrive), Branchensoftware (Solarplanit, Reonic, Enerix-Partner-Tools), Chatbots; keiner arbeitet im bestehenden Postfach.",
+        "Geschäftsmodell & Preise": "KI-Kosten je Anfrage: ca. 3–6 Cent (2–4 Modellaufrufe à ca. 3.000 Token mit kleinem/mittlerem Modell, Schätzung); auch bei 300 Anfragen/Monat unter 20 €. Preis 149 €/Monat (bis 150 Anfragen), 249 € (unbegrenzt). Großhändler-Deal (z. B. PV-Großhändler mit Installateur-Netzwerk): Großhändler bietet AnfrageProfi seinen Installateuren 3 Monate gratis an und erhält 20 % Umsatzbeteiligung; CAC ca. 120 € statt ca. 600 € direkt. Bruttomarge ca. 90 %. 12 Monate: 120 Betriebe ≈ 230 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit Zielpartner PV-Großhändler (Zielliste: Krannich Solar, BayWa r.e. Solar Trade, Memodo – nicht kontaktiert); Deal 3 Monate gratis für Installateure, 20 % Umsatzbeteiligung. Beispiel-Anfrage: Hausbesitzer 'PV mit Speicher, Einfamilienhaus' → Antwort in 4 Minuten mit 4 Rückfragen (Dachausrichtung/Fotos, Jahresverbrauch, Wallbox, Zeitfenster) und 3 Terminvorschlägen. Preis 149/249 €. Ask 40 T€; 120 Betriebe in 12 Monaten."
+      }
+    },
+    {
       "id": "f05",
       "founder": "Lea",
       "background": "Nachhaltigkeitsberaterin",
@@ -216,7 +272,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 80
       },
-      "rank": 4,
+      "rank": 5,
       "directive": "Baue die Landingpage mit Musterbericht-Vorschau, Festpreis und Formular für ein Erstgespräch.",
       "feedback": "Musterbericht macht das Produkt greifbar, Validierungsplan mit klarem Erfolgskriterium. Kapazität einer Person begrenzt Wachstum.",
       "pivots": 0,
@@ -271,7 +327,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 80
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "Baue die Landingpage mit einem Retouren-Rechner (Umsatz, Quote) und Pilotanmeldung.",
       "feedback": "ROI-Rechnung ca. 5× ist überzeugend, Pilotdesign methodisch sauber. Annahme 20 % Reduktion ist der kritische Wert.",
       "pivots": 0,
@@ -304,56 +360,6 @@
         "Marktanalyse & Wettbewerb": "Marktanalyse: Größenberatung wirkt – Großhändler investieren massiv (Zalando 3D-Avatare, Bonprix KI-Größenempfehlung 2026, Deloitte-Briefing 2026 zu weniger Fashion-Retouren dank KI); Anbieter nennen Retourensenkungen im ein- bis niedrigen zweistelligen Prozentbereich (Herstellerangaben, nicht unabhängig). Für RetourRadar bleiben 3 Prozentpunkte eine Hypothese für den Pilot. Shopify-Modeshops DACH: Schätzung 8–15 Tsd., davon 2–4 Tsd. im Zielumsatz. Wettbewerber: Fit Finder, Easysize, Kiwisizing, ReturnGo/Loop/parcelLab und Shopify-Apps; Preise 20–500+ €/Monat.",
         "Geschäftsmodell & Preise": "Geschäftsmodell: Preisstaffel nach Retouren/Monat (Starter 79 € bis 300, Pro 149 € bis 1.000, Scale 299 €). Pilot mit 3 Shops: A/B-Test auf Artikelebene (Hälfte der Problemartikel mit Fit-Hinweis, Hälfte ohne, 8 Wochen), Retourenquote je Artikel als Messgröße, Saisoneffekte durch Kontrollgruppe neutralisiert. Variable Kosten ca. 5–10 €/Shop/Monat. CAC über Shopify App Store ca. 150–250 €, über Shopify-Agenturen ca. 200 €. Break-even 4.000 €/Monat bei ca. 35–40 Shops.",
         "Pitch": "Pitch: Beispielrechnung 1-Mio.-Shop – Ø Warenkorb 70 €, ca. 14.300 Bestellungen/Jahr, Retourenquote 40 % → 5.700 Retouren à ca. 15 € Prozesskosten ≈ 86 T€/Jahr; 30 % Passformretouren auf Problemartikeln, Fit-Hinweis senkt diese um 20 % (Annahme) → ca. 340 Retouren weniger, ≈ 5 T€ Kosten plus gerettete Marge ≈ 9–10 T€/Jahr gegenüber 1,8 T€ Abo (Pro 149 €). Pilotdesign: 3 Shops, Problemartikel zufällig halbiert, 8 Wochen, Retourenquote je Artikel, Kontrollgruppe gegen Saison. Ask 30 T€."
-      }
-    },
-    {
-      "id": "f20",
-      "founder": "Max",
-      "background": "Vertriebler im B2B-SaaS",
-      "field": "Vertrieb & Marketing für KMU",
-      "name": "AnfrageProfi",
-      "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 780,
-      "scores": {
-        "problem": 78,
-        "markt": 74,
-        "umsetzbarkeit": 80,
-        "geschaeftsmodell": 82,
-        "qualitaet": 76
-      },
-      "rank": 6,
-      "directive": "Nenne im Pitch einen konkreten PV-Großhändler als Zielpartner und zeige eine Beispiel-Anfrage mit Antwort.",
-      "feedback": "KI-Kosten sauber gerechnet und vernachlässigbar, Großhändlerdeal ist ein starker Kanal. Abhängigkeit von der PV-Konjunktur im Pitch ansprechen.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 6,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 20,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 27,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: PV-Fachbetriebe in Deutschland geschätzt 10–15 Tsd. (E-Handwerk, SHK, reine Solarteure; ZVEH: Teil zieht sich zurück), Zielsegment 3–30 MA mit eigenem Lead-Einkauf ca. 4–6 Tsd. Lead-Preise: Portale (Leospardo, Aroundhome, solar.red u. a.) verkaufen PV-Anfragen; Marktberichte nennen Größenordnungen von ca. 30–150 € je geteiltem bzw. exklusivem Lead (Schätzung, Preise meist nur auf Anfrage). Bei 50 Leads/Monat à 80 € = 4.000 € Leadkosten – Verlust jeder dritten Anfrage durch langsame Antwort kostet mehr als AnfrageProfi. Wettbewerber: CRM (HubSpot, Pipedrive), Branchensoftware (Solarplanit, Reonic, Enerix-Partner-Tools), Chatbots; keiner arbeitet im bestehenden Postfach.",
-        "Geschäftsmodell & Preise": "KI-Kosten je Anfrage: ca. 3–6 Cent (2–4 Modellaufrufe à ca. 3.000 Token mit kleinem/mittlerem Modell, Schätzung); auch bei 300 Anfragen/Monat unter 20 €. Preis 149 €/Monat (bis 150 Anfragen), 249 € (unbegrenzt). Großhändler-Deal (z. B. PV-Großhändler mit Installateur-Netzwerk): Großhändler bietet AnfrageProfi seinen Installateuren 3 Monate gratis an und erhält 20 % Umsatzbeteiligung; CAC ca. 120 € statt ca. 600 € direkt. Bruttomarge ca. 90 %. 12 Monate: 120 Betriebe ≈ 230 T€ ARR (Schätzung)."
       }
     },
     {
@@ -694,21 +700,21 @@
       "name": "KanzleiKompass",
       "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
       "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 736,
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit Posteingang-Demo und Pilotanmeldung für Kanzleien bauen.",
+      "score": 744,
       "scores": {
         "problem": 76,
         "markt": 70,
-        "umsetzbarkeit": 72,
+        "umsetzbarkeit": 74,
         "geschaeftsmodell": 76,
-        "qualitaet": 74
+        "qualitaet": 76
       },
       "rank": 13,
-      "directive": "Stelle im Pitch die Abgrenzung zu DATEV in einer Folie dar und frage die Marktplatz-Bedingungen bei DATEV an.",
-      "feedback": "DStV-Kanal plausibel; DATEV-Bedingungen ehrlich als offen markiert. Berufsrecht § 62a StBerG richtig adressiert.",
+      "directive": "Baue die Landingpage mit Posteingang-Demo (vorher/nachher) und Pilotanmeldung für Kanzleien.",
+      "feedback": "DATEV-Abgrenzung klar und glaubwürdig. Anfrage vorbereitet, aber nicht versendet – richtig gekennzeichnet.",
       "pivots": 0,
       "landing_page": null,
       "history": [
@@ -727,13 +733,18 @@
         {
           "round": 27,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 34,
+          "event": "Phase freigegeben: Pitch"
         }
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
         "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
-        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung)."
+        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€."
       }
     },
     {
@@ -1177,10 +1188,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:26:26+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:26:29+00:00",
       "text": "Lauf 20 startet mit Mara, Max, Ida"
     },
@@ -1295,46 +1302,13 @@
     {
       "time": "2026-12-17T16:45:11+00:00",
       "text": "Lauf 34 startet mit Mara, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T16:46:43+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:30:43+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Wie viele Stunden kostet mich ein VSME-Bericht wirklich? Und was frage ich Bankberater?"
-    },
-    {
-      "time": "2026-12-17T16:30:43+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Pilot so messen, dass Saison und Sortiment die Zahlen nicht verfälschen."
-    },
-    {
-      "time": "2026-12-17T16:30:43+00:00",
-      "who": "f07",
-      "kind": "recherchiert",
-      "text": "Hat JOIN eine offene Schnittstelle oder einen Partner-Marktplatz?"
-    },
-    {
-      "time": "2026-12-17T16:31:09+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Ziel 10 h je Bericht, Break-even bei ca. 3 Berichten pro Monat."
-    },
-    {
-      "time": "2026-12-17T16:31:33+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "A/B-Pilot auf Artikelebene, Break-even bei ca. 36 Shops."
-    },
-    {
-      "time": "2026-12-17T16:31:33+00:00",
-      "who": "f07",
-      "kind": "entscheidet",
-      "text": "JOIN hat offene Integrationen (Make, Partnerprogramm). Ich werde Erweiterung statt Konkurrenz.",
-      "source": "https://join.com/de/integrations"
-    },
     {
       "time": "2026-12-17T16:31:59+00:00",
       "who": "f07",
@@ -1779,6 +1753,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchichtStart: Wettbewerb gut geprüft, Interviews fehlen noch – freigegeben mit Auflage"
+    },
+    {
+      "time": "2026-12-17T16:46:33+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Landingpage mit Leistungs-Check und Anbieter-Formular gebaut und im Browser getestet"
+    },
+    {
+      "time": "2026-12-17T16:46:33+00:00",
+      "who": "f20",
+      "kind": "schreibt",
+      "text": "Pitch mit Großhändler-Zielpartner und Beispiel-Anfrage"
+    },
+    {
+      "time": "2026-12-17T16:46:33+00:00",
+      "who": "f21",
+      "kind": "schreibt",
+      "text": "Pitch mit DATEV-Abgrenzungsfolie und Anfrage an DATEV-Marktplatz"
+    },
+    {
+      "time": "2026-12-17T16:46:42+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: Leistungs-Check funktioniert, Concierge-MVP sinnvoll, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:46:42+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Beispiel-Anfrage überzeugt, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:46:42+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: DATEV-Abgrenzung klar, Anfrage vorbereitet, freigegeben"
     }
   ]
 }

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PflegeKompass – Ihre Pflege-Ansprüche in 5 Minuten</title>
+<style>
+:root{--g:#1f6f5c;--g2:#e8f3ef;--t:#1d2522;--m:#5b6763}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--t);line-height:1.55;background:#fbfcfb}
+header{background:var(--g);color:#fff;padding:56px 20px 64px}.w{max-width:960px;margin:0 auto}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px}header p{font-size:19px;max-width:640px;opacity:.95}
+.btn{display:inline-block;background:#fff;color:var(--g);padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin-top:10px;border:0;font-size:16px;cursor:pointer}
+section{padding:48px 20px}h2{font-size:28px;margin:0 0 18px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #dde6e2;border-radius:14px;padding:20px}.card b{color:var(--g)}
+.check{background:var(--g2);border-radius:16px;padding:24px}label{display:block;font-weight:600;margin:12px 0 6px}
+select,input{width:100%;padding:12px;border:1px solid #b9cbc4;border-radius:8px;font-size:16px;background:#fff}
+.go{background:var(--g);color:#fff}#res{margin-top:18px}table{width:100%;border-collapse:collapse;background:#fff;border-radius:10px;overflow:hidden}
+td{padding:10px 12px;border-bottom:1px solid #e6eeea}td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.sum{font-size:20px;margin:14px 0 4px}.note{font-size:13px;color:var(--m)}footer{padding:30px 20px;color:var(--m);font-size:14px;border-top:1px solid #e3e9e6}
+.ok{background:#fff;border-left:4px solid var(--g);padding:12px 14px;margin-top:12px;display:none}
+</style></head><body>
+<header><div class="w"><h1>Ihnen stehen Pflege-Leistungen zu, die Sie wahrscheinlich nicht nutzen.</h1>
+<p>PflegeKompass zeigt pflegenden Angehörigen in 5 Minuten, welche Leistungen der Pflegekasse ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer im Ruhrgebiet, die direkt mit der Kasse abrechnen. Für Familien kostenlos.</p>
+<a class="btn" href="#check">Jetzt Ansprüche prüfen</a></div></header>
+
+<section><div class="w"><h2>So funktioniert es</h2><div class="steps">
+<div class="card"><b>1. Prüfen</b><p>Pflegegrad und Wohnsituation angeben. Sie sehen sofort Ihre Ansprüche in Euro.</p></div>
+<div class="card"><b>2. Helfer finden</b><p>Anerkannte Anbieter in Essen, Bochum und Dortmund mit freien Terminen. Abrechnung direkt mit der Pflegekasse.</p></div>
+<div class="card"><b>3. Nichts verfallen lassen</b><p>Wir erinnern Sie, bevor nicht genutzter Entlastungsbetrag am 30.6. des Folgejahres verfällt.</p></div>
+</div></div></section>
+
+<section id="check"><div class="w check"><h2>Leistungs-Check</h2>
+<label for="pg">Pflegegrad</label><select id="pg"><option value="1">Pflegegrad 1</option><option value="2" selected>Pflegegrad 2</option><option value="3">Pflegegrad 3</option><option value="4">Pflegegrad 4</option><option value="5">Pflegegrad 5</option></select>
+<label for="who">Wer pflegt?</label><select id="who"><option value="a">Angehörige (Pflegegeld)</option><option value="d">Pflegedienst (Sachleistung)</option></select>
+<label for="used">Entlastungsbetrag in diesem Jahr bereits genutzt (€)</label><input id="used" type="number" min="0" value="0">
+<button class="btn go" onclick="calc()">Ansprüche berechnen</button>
+<div id="res"></div>
+<p class="note">Beträge nach SGB XI, Stand 2025, ohne Gewähr. Keine Rechtsberatung; im Einzelfall entscheidet die Pflegekasse. Ihre Angaben bleiben in Ihrem Browser.</p>
+</div></section>
+
+<section id="anbieter"><div class="w"><h2>Für Anbieter im Ruhrgebiet</h2>
+<p>Sie sind ein anerkanntes Angebot zur Unterstützung im Alltag in Essen, Bochum oder Dortmund und haben freie Kapazitäten? Nehmen Sie am Pilot teil: 6 Monate, die ersten 3 Monate kostenlos, danach 49 € im Monat plus 19 € je neuem Kunden. Keine Provision aus dem Entlastungsbetrag.</p>
+<form class="card" onsubmit="return sendForm(event)">
+<label for="n">Name des Angebots</label><input id="n" required>
+<label for="s">Stadt</label><select id="s"><option>Essen</option><option>Bochum</option><option>Dortmund</option><option>andere Stadt im Ruhrgebiet</option></select>
+<label for="e">E-Mail</label><input id="e" type="email" required>
+<label for="k">Freie Kapazität pro Woche (Stunden)</label><input id="k" type="number" min="0">
+<button class="btn go" type="submit">Für den Pilot vormerken</button>
+<div class="ok" id="ok">Danke! Ihre Vormerkung ist notiert. Wir melden uns vor Pilotstart persönlich bei Ihnen.</div>
+</form></div></section>
+
+<footer><div class="w">PflegeKompass – ein Projekt in Gründung. Pilot Ruhrgebiet 2027. Impressum und Datenschutz folgen vor dem öffentlichen Start.</div></footer>
+<script>
+const PG={1:0,2:347,3:599,4:800,5:990};
+function eur(x){return x.toLocaleString('de-DE')+' €'}
+function calc(){const p=+document.getElementById('pg').value,w=document.getElementById('who').value,u=Math.max(0,+document.getElementById('used').value||0);
+const eb=131*12,rest=Math.max(0,eb-u);const rows=[['Entlastungsbetrag (131 € pro Monat), davon noch offen',rest]];
+if(p>=2&&w==='a')rows.push(['Pflegegeld pro Jahr (12 × '+PG[p]+' €)',PG[p]*12]);
+if(p>=2)rows.push(['Entlastungsbudget (Verhinderungs- und Kurzzeitpflege) pro Jahr',3539]);
+rows.push(['Pflegehilfsmittel zum Verbrauch (bis 42 € pro Monat)',504]);
+rows.push(['Wohnraumanpassung (je Maßnahme, einmalig)',4180]);
+let t='<table>'+rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+eur(r[1])+'</td></tr>').join('')+'</table>';
+t+='<p class="sum">Allein der offene Entlastungsbetrag: <b>'+eur(rest)+'</b>. Damit lässt sich ein Alltagshelfer für viele Stunden bezahlen.</p><a class="btn go" href="#anbieter">Helfer im Ruhrgebiet finden</a>';
+document.getElementById('res').innerHTML=t}
+function sendForm(e){e.preventDefault();document.getElementById('ok').style.display='block';return false}
+</script></body></html>
