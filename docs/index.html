@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Startup-Agenten: Ranking</title>
+<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem}
+table{width:100%;border-collapse:collapse}td,th{padding:.4rem;border-bottom:1px solid #ddd;text-align:left}
+.bar{background:#eee;height:8px;border-radius:4px}.bar>div{background:#2f6fde;height:8px;border-radius:4px}</style></head>
+<body><h1>Startup-Agenten</h1><p id="meta">Lädt…</p><p id="summary"></p>
+<table><thead><tr><th>#</th><th>Startup</th><th>Gründer</th><th>Phase</th><th>Bis Launch</th><th>Score</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+const esc=v=>String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fetch("data/status.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  document.getElementById("meta").textContent=`Runde ${d.round} · aktualisiert ${new Date(d.updated_at).toLocaleString("de-DE")} · Budget ${d.budget.spent_usd.toFixed(2)} von ${d.budget.limit_usd} $`;
+  document.getElementById("summary").textContent=d.superagent.summary||"";
+  const tb=document.getElementById("rows");
+  for(const s of d.startups){const tr=document.createElement("tr");
+    const name=s.landing_page?`<a href="${esc(s.landing_page)}">${esc(s.name)}</a>`:(esc(s.name)||"(Idee folgt)");
+    tr.innerHTML=`<td>${s.rank??"–"}</td><td>${name}<br><small>${esc(s.current_activity)}</small></td><td>${esc(s.founder)}</td><td>${esc(s.phase_name)}</td><td><div class="bar"><div style="width:${s.progress_pct}%"></div></div>${s.progress_pct}%</td><td>${s.score??"–"}</td>`;
+    tb.appendChild(tr);}
+});
+</script></body></html>
