@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:09:50+00:00",
-  "running": false,
-  "round": 10,
+  "updated_at": "2026-12-17T16:09:53+00:00",
+  "running": true,
+  "round": 11,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f14",
+    "f15",
+    "f16"
+  ],
   "superagent": {
     "summary": "Lauf 10: Elif, Paul und Hannah haben die Anweisungen sauber umgesetzt. Alle freigegeben. Bei Elif ist das Erlösmodell die größte Unsicherheit.",
     "directives": [
@@ -663,7 +667,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft Zahlungsbereitschaft kleiner Studios",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -733,7 +737,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Vergleicht Fan-Mitgliedschaften und Konzert-Vorverkauf",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 60,
       "scores": {
         "problem": 6,
@@ -768,7 +772,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft, ob Vereine oder Kommunen zahlen würden",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 58,
       "scores": {
         "problem": 7,
@@ -940,6 +944,10 @@
     {
       "time": "2026-12-17T16:09:50+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:09:53+00:00",
+      "text": "Lauf 11 startet mit Ben, Clara, Luca"
     }
   ],
   "thoughts": [
