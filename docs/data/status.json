@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:51:18+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:51:23+00:00",
+  "running": false,
   "round": 79,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 78,
-    "founder_tasks": 233,
+    "runs": 79,
+    "founder_tasks": 236,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
+    "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
     "directives": [
-      "Vor Livegang: Formulardienst und Impressum anbinden."
+      "Neue Wettbewerber beobachten und Positionierung schärfen."
     ],
-    "updated_at": "2026-12-17T19:49:41+00:00"
+    "updated_at": "2026-12-17T19:51:23+00:00"
   },
   "startups": [
     {
@@ -40,10 +36,10 @@
       "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 880,
       "scores": {
         "problem": 90,
@@ -53,15 +49,11 @@
         "qualitaet": 93
       },
       "rank": 1,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
       "pivots": 0,
       "landing_page": "startups/f01/",
       "history": [
-        {
-          "round": 6,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 13,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -97,6 +89,10 @@
         {
           "round": 72,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 79,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -110,7 +106,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Bochum vorbereitet: 12-Fragen-Leitfaden in zwei Teilen (7 für Angehörige zu Problemstärke, 5 für Anbieter zu Zahlungsbereitschaft 49 €/Monat + 19 €/Neukunde), klare Erfolgsschwellen (7/12 Familien mit gescheitertem Versuch, 4/8 Anbieter-LOIs). 20 Zielkontakte als Organisationen/Rollen mit Quelle, u. a. Fachdienst Altenhilfe, Seniorenbüros, Alzheimer Gesellschaft Bochum, KKB-Sozialdienst, AOK-Pflegeberatung, wir pflegen NRW. Basis: Pflegeplanung Bochum 2024/25 (12.015 reine Pflegegeld-Bezieher, 88 anerkannte Anbieter). Drei fertige Anschreiben: E-Mail, LinkedIn, Telefon-Leitfaden mit Einwandbehandlung.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pflegegrad und Pflegesituation (Gesundheitsdaten, Art. 9 DSGVO), Kontaktdaten vo, AGB-Kernpunkte. Top-Risiken: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35); Anerkennung nach Landesrecht (AnFöVO NRW) (AnFöVO NRW, § 45a SGB XI); Pflegeberatung (§ 7a SGB XI). Anwältin prüft: Einwilligungstext Gesundheitsdaten, Anbieter-AGB (Vereinbarkeit mit § 45a SGB XI), Abgrenzung zur Pflegeberatung.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 zahlende Anbieter in Monat 36, Umsatz ca. 12100 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 16300 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen."
       }
     },
     {
@@ -450,10 +447,10 @@
       "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 812,
       "scores": {
         "problem": 82,
@@ -463,15 +460,11 @@
         "qualitaet": 87
       },
       "rank": 6,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
       "pivots": 0,
       "landing_page": "startups/f02/",
       "history": [
-        {
-          "round": 7,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 14,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -507,6 +500,10 @@
         {
           "round": 72,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 79,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -520,7 +517,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer."
       }
     },
     {
@@ -1188,28 +1186,24 @@
       "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
-      "score": 764,
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "score": 768,
       "scores": {
         "problem": 78,
         "markt": 68,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 70,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 15,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
       "pivots": 0,
       "landing_page": "startups/f03/",
       "history": [
-        {
-          "round": 7,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 14,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -1245,6 +1239,10 @@
         {
           "round": 72,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 79,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -1258,7 +1256,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Neu aus der Recherche: telli heißt seit 18.05.2026 AIS.chat, laut SchulMail NRW ohne Korrekturfunktion; Positionierung als Spezialwerkzeug daneben bleibt. 12-Fragen-Leitfaden zu Korrekturzeit, KI-Erfahrung, Noten-Haltung und Zahlungsbereitschaft mit Schwellen (9/12 >8 h je Klassensatz, 4/12 zahlen ≥6,90 €, 8/12 lehnen KI-Noten ab). 20 Zielkontakte: Fachverband Deutsch NW, QUA-LiS, Medienberatung NRW, FWU, GEW/VBE/PhV NRW, ZfsL-Fachleitungen, Uni Duisburg-Essen, eduki, Datenschutzbeauftragte der Bezirksregierungen, Startchancen-Schulen. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Schülertexte (pseudonymisiert), Kontaktdaten der Lehrkräfte, Schulname, AGB-Kernpunkte. Top-Risiken: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder); KI-Verordnung (VO (EU) 2024/1689 Anhang III); Urheberrecht an Schülertexten (UrhG). Anwältin prüft: Einordnung nach KI-VO Anhang III, AV-Vertrag-Muster für Schulen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1500 Lehrkräfte-Lizenzen (Mix Einzel/Schule) in Monat 36, Umsatz ca. 7500 €/Monat; Break-even inkl. Gehalt Monat 28; Finanzierungsbedarf ca. 38000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden."
       }
     },
     {
@@ -1756,10 +1755,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:44:28+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:46:05+00:00",
       "text": "Lauf 65 startet mit Mara, Jonas, Aylin"
     },
@@ -1874,81 +1869,13 @@
     {
       "time": "2026-12-17T19:51:18+00:00",
       "text": "Lauf 79 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T19:51:23+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f02",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f03",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f03",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f03",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:02+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:02+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:02+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:07+00:00",
-      "who": "f04",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:07+00:00",
-      "who": "f04",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:07+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:07+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:07+00:00",
       "who": "f05",
@@ -2356,6 +2283,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:51:21+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:21+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:21+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:21+00:00",
+      "who": "f02",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:21+00:00",
+      "who": "f02",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:22+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:22+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:22+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:22+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:22+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten p"
+    },
+    {
+      "time": "2026-12-17T19:51:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wi"
+    },
+    {
+      "time": "2026-12-17T19:51:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der"
     }
   ]
 }
