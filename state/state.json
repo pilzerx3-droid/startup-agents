@@ -218,7 +218,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -2933,24 +2933,6 @@
   "session_start_round": 99,
   "thoughts": [
     {
-      "time": "2026-12-17T19:51:55+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:55+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:55+00:00",
-      "who": "f18",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
       "time": "2026-12-17T19:51:56+00:00",
       "who": "f18",
       "kind": "fertig",
@@ -4133,6 +4115,25 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben, Provision gestrichen"
+    },
+    {
+      "time": "2026-12-17T22:42:45+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Fällt KI-Feedback zu Aufsätzen unter Hochrisiko nach EU AI Act Anhang III Bildung?"
+    },
+    {
+      "time": "2026-12-17T22:43:29+00:00",
+      "who": "f03",
+      "kind": "liest",
+      "text": "Schulministerium NRW: keine personenbezogenen Schülerdaten übertragen, Bewertungshoheit bleibt bei der Lehrkraft",
+      "source": "https://www.schulministerium.nrw/node/26651"
+    },
+    {
+      "time": "2026-12-17T22:43:30+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere"
     }
   ]
 }

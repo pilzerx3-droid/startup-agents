@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:42:37+00:00",
+  "updated_at": "2026-12-17T22:43:30+00:00",
   "running": true,
   "round": 100,
   "phases": [
@@ -1219,7 +1219,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere",
       "score": 772,
       "scores": {
         "problem": 78,
@@ -1920,24 +1920,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
       "time": "2026-12-17T19:54:38+00:00",
       "who": "f06",
       "kind": "fertig",
@@ -2400,6 +2382,25 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben, Provision gestrichen"
+    },
+    {
+      "time": "2026-12-17T22:42:45+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Fällt KI-Feedback zu Aufsätzen unter Hochrisiko nach EU AI Act Anhang III Bildung?"
+    },
+    {
+      "time": "2026-12-17T22:43:29+00:00",
+      "who": "f03",
+      "kind": "liest",
+      "text": "Schulministerium NRW: keine personenbezogenen Schülerdaten übertragen, Bewertungshoheit bleibt bei der Lehrkraft",
+      "source": "https://www.schulministerium.nrw/node/26651"
+    },
+    {
+      "time": "2026-12-17T22:43:30+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere"
     }
   ]
 }
