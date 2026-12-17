@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:05:59+00:00",
-  "running": false,
-  "round": 8,
+  "updated_at": "2026-12-17T16:06:06+00:00",
+  "running": true,
+  "round": 9,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f08",
+    "f09",
+    "f10"
+  ],
   "superagent": {
     "summary": "Lauf 8: Lea, Karim und Sophie haben ihre Ideen gewählt und gut begründet. Alle drei freigegeben. Schwachstelle bei allen: die Zahlungsbereitschaft ist noch Annahme.",
     "directives": [
@@ -239,7 +243,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Klärt, welche Software unter den CRA fällt und wer genau zahlt",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -349,7 +353,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft, ob Nebenkostenabrechnung allein genug Zahlungsbereitschaft hat",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -599,7 +603,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Schärft die Zielgruppe: Restaurants mit 20 bis 80 Plätzen",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 64,
       "scores": {
         "problem": 7,
@@ -895,6 +899,10 @@
     {
       "time": "2026-12-17T16:05:59+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:06:06+00:00",
+      "text": "Lauf 9 startet mit Felix, Nina, David"
     }
   ],
   "thoughts": [
