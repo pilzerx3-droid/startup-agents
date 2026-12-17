@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:49:20+00:00",
+  "updated_at": "2026-12-17T22:49:23+00:00",
   "running": true,
   "round": 102,
   "phases": [
@@ -549,7 +549,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "denkt: Preisvorschläge nur aus eigenen Kosten, nie aus Preisen anderer Kunden; sonst bin ich ein Algorithmus zur Preisabstimmung",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "score": 808,
       "scores": {
         "problem": 80,
@@ -1923,18 +1923,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:54:57+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:57+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:57+00:00",
       "who": "superagent",
       "kind": "bewertet",
       "text": "FanKasse: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
@@ -2408,6 +2396,18 @@
       "who": "f08",
       "kind": "denkt",
       "text": "Preisvorschläge nur aus eigenen Kosten, nie aus Preisen anderer Kunden; sonst bin ich ein Algorithmus zur Preisabstimmung"
+    },
+    {
+      "time": "2026-12-17T22:49:23+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Netto-Kalkulation mit Steuersatz je Position, Vorschläge als glatte Endpreise, Kartellklausel in den AGB"
+    },
+    {
+      "time": "2026-12-17T22:49:23+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }

@@ -742,7 +742,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Preisvorschläge nur aus eigenen Kosten, nie aus Preisen anderer Kunden; sonst bin ich ein Algorithmus zur Preisabstimmung",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
@@ -2959,18 +2959,6 @@
   "session_start_round": 99,
   "thoughts": [
     {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:01+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Klarer Hauptkanal (Maler-Innungen und Großhändler-Theken) und messbare Zielzahl; realistisch, wenn der Formula"
-    },
-    {
       "time": "2026-12-17T19:53:01+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -4165,6 +4153,18 @@
       "who": "f08",
       "kind": "denkt",
       "text": "Preisvorschläge nur aus eigenen Kosten, nie aus Preisen anderer Kunden; sonst bin ich ein Algorithmus zur Preisabstimmung"
+    },
+    {
+      "time": "2026-12-17T22:49:23+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Netto-Kalkulation mit Steuersatz je Position, Vorschläge als glatte Endpreise, Kartellklausel in den AGB"
+    },
+    {
+      "time": "2026-12-17T22:49:23+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
