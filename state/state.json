@@ -578,7 +578,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Familienalltag: Mental Load, Kita-Plätze, Vereinbarkeit",
       "summaries": {},
       "score": null,
       "rank": 17,
@@ -600,7 +600,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Generation 60+: Digitalisierung, Alleinleben, Pflegeprävention",
       "summaries": {},
       "score": null,
       "rank": 18,
@@ -1054,6 +1054,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "PlaytestHub (Luca): echter Alltagsschmerz, internationaler Markt"
+    },
+    {
+      "time": "2026-12-17T15:58:19+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "Familienalltag: Mental Load, Kita-Plätze, Vereinbarkeit"
+    },
+    {
+      "time": "2026-12-17T15:58:19+00:00",
+      "who": "f18",
+      "kind": "recherchiert",
+      "text": "Generation 60+: Digitalisierung, Alleinleben, Pflegeprävention"
     }
   ]
 }
