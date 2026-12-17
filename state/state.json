@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 12,
-    "founder_tasks": 40
+    "runs": 13,
+    "founder_tasks": 43
   },
   "startups": [
     {
@@ -14,26 +14,27 @@
       "field": "Gesundheit & Pflege",
       "startup_name": "PflegeKompass",
       "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
-      "phase_index": 2,
+      "phase_index": 3,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "fertig: Markt NRW: ca. 0,9 Mrd. € ungenutzter Entlastungsbetrag (Schätzung), Wettbewerber gelistet.",
+      "current_activity": "Geschäftsmodell & Preise: Provisionshöhe mit 5 NRW-Anbietern testen, Kosten pro gewonnener Familie, Break-even.",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
-        "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK."
+        "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
+        "markt": "Marktanalyse NRW: rund 981.000 Pflegebedürftige werden ausschließlich von Angehörigen versorgt (Pflegegeld). Rechnerisches Entlastungsbetrag-Potenzial dieser Gruppe: ca. 1,54 Mrd. €/Jahr; bei der Annahme, dass 60 % ungenutzt bleiben, rund 0,9 Mrd. €. Erlös über Vermittlungsgebühr bei Alltagshelfern (10–15 % des abgerechneten Entlastungsbetrags). Wettbewerber: pflege.de, Pflegebox-Anbieter (curabox, Pflegebox), Kassen-Ratgeber/Apps, Pflegestützpunkte, Plattformen für Alltagshilfe. Lücke: Leistungs-Check + Fristen + Vermittlung in einem, kostenlos für Familien."
       },
-      "score": 74,
-      "rank": 3,
+      "score": 76,
+      "rank": 1,
       "scores": {
         "problem": 8,
-        "markt": 7,
+        "markt": 8,
         "umsetzbarkeit": 7,
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "directive": "Rechne in der Marktanalyse Pflegehaushalte, ungenutzte Entlastungsbeträge und Anbieterzahl für NRW konkret durch und nenne echte Wettbewerber (z. B. Kassen-Apps, pflege.de, Pflegebox-Anbieter).",
-      "feedback": "Überzeugende Wahl mit Primärquellen, klarer Zahlerseite und sauberen RDG-Leitplanken. Schwachstelle: Anbieterdichte.",
+      "directive": "Kläre im Geschäftsmodell, ob die Vermittlungsgebühr vom Anbieter rechtlich zulässig ist, und rechne CAC und Break-even für das Ruhrgebiet.",
+      "feedback": "Gute NRW-Rechnung mit offengelegten Annahmen, klare Wettbewerbstabelle. Anbieterzahl aus PfAD.uia fehlt, Provision aus Kassenmitteln rechtlich offen.",
       "landing_page": null,
       "history": [
         {
@@ -43,9 +44,13 @@
         {
           "round": 6,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
         }
       ],
-      "last_round": 6
+      "last_round": 13
     },
     {
       "id": "f02",
@@ -64,7 +69,7 @@
         "idee": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare."
       },
       "score": 70,
-      "rank": 9,
+      "rank": 11,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -104,7 +109,7 @@
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz."
       },
       "score": 64,
-      "rank": 19,
+      "rank": 20,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -144,7 +149,7 @@
         "idee": "Idee: MeisterZeit für Maler- und Lackiererbetriebe mit 1–5 Beschäftigten ohne Handwerkersoftware. Ablauf: Fotos plus Sprachnachricht mit Maßen an eine WhatsApp-Nummer, KI erstellt Positionen nach betriebseigener Preisliste, Inhaber prüft per Link und schickt PDF-Angebot an den Kunden. Abgrenzung: Hero, Das Programm, Synatos, Plancraft haben KI-Angebote bereits eingebaut (Handwerksblatt, heise), richten sich aber an Betriebe, die eine Komplettsoftware nutzen. Viele Kleinstbetriebe schreiben Angebote noch in Word; ein Zimmerer berichtet von 3 Stunden pro Angebot (DHZ). Preis-Idee 29–49 €/Monat. Erweiterbar auf weitere Gewerke."
       },
       "score": 76,
-      "rank": 1,
+      "rank": 2,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -184,7 +189,7 @@
         "idee": "Lea wählt: Zahler ist der Zulieferer selbst, Auslöser sind Bankgespräche und Großkunden-Fragebögen. Produkt: geführter VSME-Basisbericht plus Scope-1/2-Bilanz und Antwortbibliothek für wiederkehrende Fragebögen. Festpreis statt Abo im Einstieg."
       },
       "score": 66,
-      "rank": 17,
+      "rank": 18,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -224,7 +229,7 @@
         "idee": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat."
       },
       "score": 72,
-      "rank": 6,
+      "rank": 7,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -264,7 +269,7 @@
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat."
       },
       "score": 72,
-      "rank": 7,
+      "rank": 8,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -304,7 +309,7 @@
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat."
       },
       "score": 76,
-      "rank": 2,
+      "rank": 3,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -344,7 +349,7 @@
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung."
       },
       "score": 68,
-      "rank": 13,
+      "rank": 15,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -424,7 +429,7 @@
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst."
       },
       "score": 66,
-      "rank": 18,
+      "rank": 19,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -504,7 +509,7 @@
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen."
       },
       "score": 72,
-      "rank": 8,
+      "rank": 9,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -544,7 +549,7 @@
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club."
       },
       "score": 64,
-      "rank": 20,
+      "rank": 21,
       "scores": {
         "problem": 6,
         "markt": 6,
@@ -584,7 +589,7 @@
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest."
       },
       "score": 68,
-      "rank": 14,
+      "rank": 16,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -624,7 +629,7 @@
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio."
       },
       "score": 70,
-      "rank": 10,
+      "rank": 12,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -664,7 +669,7 @@
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat."
       },
       "score": 70,
-      "rank": 11,
+      "rank": 13,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -704,7 +709,7 @@
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern."
       },
       "score": 70,
-      "rank": 12,
+      "rank": 14,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -744,7 +749,7 @@
         "idee": "Yasmin klärt zuerst die Entschädigung: Für Deutschlandticket-Inhaber gibt es laut DB nur 1,50 € je Verspätung ab 60 Minuten, ausgezahlt erst ab 4 €. Zu klein für ein Geschäftsmodell. Sie wechselt zu Problemfeld 3: Jobticket für Arbeitgeber. Kleine Firmen scheuen den Aufwand (Vertrag mit Verkehrsunternehmen, Mindestzuschuss 25 % für Rabatt, Lohnabrechnung, Ein- und Austritte). TicketPilot übernimmt Einrichtung und laufende Verwaltung."
       },
       "score": 68,
-      "rank": 15,
+      "rank": 17,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -772,78 +777,88 @@
       "founder": "Max",
       "background": "Vertriebler im B2B-SaaS",
       "field": "Vertrieb & Marketing für KMU",
-      "startup_name": "Arbeitstitel: AnfrageProfi",
-      "one_liner": "Fokus: kleine B2B- und Handwerksdienstleister, die Anfragen zu spät beantworten und Aufträge verlieren",
-      "phase_index": 1,
+      "startup_name": "AnfrageProfi",
+      "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Web- und Mail-Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach, ohne CRM-Umstellung.",
+      "phase_index": 2,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "fertig: AnfrageProfi: Sofortantwort und Qualifizierung für PV-Installateure, 149 €/Monat.",
+      "current_activity": "Marktanalyse: Zahl der PV-Installationsbetriebe, Lead-Kosten (Portale), Wettbewerber (HubSpot, Pipedrive, Branchensoftware wie Solarplanit, Lead-Portale) mit Preisen.",
       "summaries": {
-        "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt."
+        "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
+        "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal."
       },
       "score": 74,
-      "rank": 16,
+      "rank": 6,
       "scores": {
-        "problem": 8,
+        "problem": 7,
         "markt": 7,
         "umsetzbarkeit": 8,
         "geschaeftsmodell": 7,
-        "qualitaet": 7
+        "qualitaet": 8
       },
-      "directive": "Wähle in der Ideenphase eine Startbranche mit hohem Auftragswert (z. B. Solar, Sanierung, IT-Dienstleister) und zeige, wie der Assistent ohne CRM-Umstellung funktioniert.",
-      "feedback": "Klarer Schmerz mit hohem Geldwert pro Anfrage und ein Gründer, der verkaufen kann.",
+      "directive": "Finde in der Marktanalyse die Zahl der PV-Fachbetriebe und echte Lead-Preise der Portale.",
+      "feedback": "Sehr klare Branchenbegründung mit aktuellen Marktdaten, Ablauf ohne CRM überzeugend.",
       "landing_page": null,
       "history": [
         {
           "round": 6,
           "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Idee & Problem"
         }
       ],
-      "last_round": 6
+      "last_round": 13
     },
     {
       "id": "f21",
       "founder": "Ida",
       "background": "Data Scientist",
       "field": "KI-Werkzeuge für Nischen",
-      "startup_name": "Arbeitstitel: KI-Führerschein",
-      "one_liner": "Fokus: kleine Unternehmen, die KI nutzen wollen oder müssen, aber weder Kompetenz noch passende Nischenwerkzeuge haben",
-      "phase_index": 1,
+      "startup_name": "KanzleiKompass",
+      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform, mit KI-Kompetenznachweis nach Art. 4 KI-Verordnung fürs Team.",
+      "phase_index": 2,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "entscheidet: Nischen-Workflow schlägt Schulung: Mandanten-Posteingang für Steuerkanzleien, KI-Kompetenznachweis inklusive.",
+      "current_activity": "Marktanalyse: Zahl kleiner Kanzleien (BStBK-Statistik), Wettbewerber (DATEV Copilot/KI-Funktionen, taxandbytes-Tools, Clara, generische Mail-KI) mit Preisen.",
       "summaries": {
-        "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt."
+        "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
+        "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat."
       },
-      "score": 70,
-      "rank": 21,
+      "score": 72,
+      "rank": 10,
       "scores": {
         "problem": 7,
         "markt": 7,
-        "umsetzbarkeit": 8,
-        "geschaeftsmodell": 6,
-        "qualitaet": 7
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 7,
+        "qualitaet": 8
       },
-      "directive": "Prüfe in der Ideenphase, ob die Nischen-Workflows (Feld 2) differenzierter sind als Schulungen, und wähle eine Branche.",
-      "feedback": "Aktuelle, belastbare Zahlen und gute Einordnung der KI-Verordnung. Schulungen sind ein umkämpfter Markt mit kostenlosen Angeboten.",
+      "directive": "Prüfe in der Marktanalyse, was DATEV-KI-Funktionen schon im Posteingang abdecken, und finde die Zahl kleiner Kanzleien.",
+      "feedback": "Saubere Abwägung, gute Nische mit echter Hürde für generische KI. DATEV ist ein ernsthafter Wettbewerber.",
       "landing_page": null,
       "history": [
         {
           "round": 6,
           "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Idee & Problem"
         }
       ],
-      "last_round": 6
+      "last_round": 13
     }
   ],
   "superagent": {
-    "summary": "Lauf 12: Sarah, Emil und Yasmin liefern starke Ideenphasen. Yasmin hat ihr Startup nach Prüfung der Entschädigungshöhe zu TicketPilot gewechselt. Alle freigegeben.",
+    "summary": "Lauf 13: Mara schließt die Marktanalyse mit NRW-Zahlen ab, Max und Ida haben überzeugende Nischen gewählt. Alle freigegeben.",
     "directives": [
-      "Marktanalyse: echte Wettbewerberpreise und belegte Zielgruppengrößen."
+      "Geschäftsmodell-Phase: jede Rechnung mit Kosten pro gewonnenem Kunden (CAC) und Break-even."
     ],
-    "updated_at": "2026-12-17T16:13:44+00:00"
+    "updated_at": "2026-12-17T16:15:51+00:00"
   },
   "log": [
     {
@@ -977,13 +992,13 @@
     {
       "time": "2026-12-17T16:13:47+00:00",
       "text": "Lauf 13 startet mit Mara, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T16:15:51+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f01",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "session_start_round": 8,
   "thoughts": [
     {
@@ -1973,6 +1988,30 @@
       "kind": "entscheidet",
       "text": "Nischen-Workflow schlägt Schulung: Mandanten-Posteingang für Steuerkanzleien, KI-Kompetenznachweis inklusive.",
       "source": "https://www.bstbk.de/downloads/bstbk/digitalisierung/BStBK_FAQ-KI_end.pdf"
+    },
+    {
+      "time": "2026-12-17T16:15:50+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "KanzleiKompass: KI-Posteingang für kleine Steuerkanzleien, 39 €/Platz."
+    },
+    {
+      "time": "2026-12-17T16:15:50+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Mara: NRW-Zahlen geliefert, Anbieterzahl fehlt noch – freigegeben, Phase 3 erreicht."
+    },
+    {
+      "time": "2026-12-17T16:15:51+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Max: starke Branchenwahl, Ablauf ohne CRM klar – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:15:51+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Ida: Vergleich sauber, Nische mit Berufsrecht-Hürde gut gewählt – freigegeben."
     }
   ]
 }
