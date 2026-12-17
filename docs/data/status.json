@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:46:22+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:46:28+00:00",
+  "running": false,
   "round": 67,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 66,
-    "founder_tasks": 197,
+    "runs": 67,
+    "founder_tasks": 200,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f07",
-    "f08",
-    "f09"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Finanzplan: Die B2B-Modelle mit hohem Kundenwert (CRA-Ready, AnfrageProfi, MeisterZeit) erreichen den Break-even am schnellsten; Modelle mit sehr kleinen Preisen brauchen viele Kunden.",
     "directives": [
       "Finanzierungsbedarf vor dem Start mit Förderung oder Ersparnissen decken."
     ],
-    "updated_at": "2026-12-17T19:46:20+00:00"
+    "updated_at": "2026-12-17T19:46:28+00:00"
   },
   "startups": [
     {
@@ -511,21 +507,21 @@
       "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht unter die Zielmarge rutscht – mit Preisvorschlag.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 2,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
-      "score": 796,
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "score": 800,
       "scores": {
         "problem": 80,
         "markt": 74,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 78,
-        "qualitaet": 85
+        "qualitaet": 86
       },
       "rank": 7,
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Preisvorschläge ist richtig erkannt und mit BGB belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
       "landing_page": "startups/f08/",
       "history": [
@@ -564,6 +560,10 @@
         {
           "round": 60,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 67,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
       "summaries": {
@@ -575,7 +575,89 @@
         "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Margen-Rechner (Gericht, Verkaufspreis, Zutat, Menge, alter/neuer Einkaufspreis, Ziel-Marge → Marge vorher/nachher, Warnung und Preisvorschlag; Beispiel Lachs 24→29 €/kg: Marge 73→69 %, Vorschlag 24,40 statt 23,50 €) und Warteliste mit Kassensystem-Abfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: 5 Restaurants schicken Rechnungsfotos per WhatsApp, Felix pflegt Rezepturen in einer Tabelle und schickt wöchentlich den Margenalarm.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan in einer Stadt (Köln, hohe Restaurantdichte): Woche 1–2 Liste 60 inhabergeführte Restaurants, Besuch nachmittags 14–17 Uhr + Gespräche am Großmarkt; Woche 3–4 5 Pilotrestaurants (Concierge, kostenlos 6 Wochen); Woche 5–10 wöchentlicher Margenalarm; Woche 11–13 Umwandlung, Ziel 4 zahlende, dann Empfehlungen + ready2order-Anfrage. Erste 100 Kunden bis Monat 9 über Kassenpartner. Kennzahlen: Preisanpassungen je Betrieb, gerettete Marge, Zahlungsbereitschaft. Abbruch: < 3 von 5 passen Preise an oder < 2 zahlen. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Köln vorbereitet. Recherche: Einkaufspreise springen in beide Richtungen (HOGAPAGE 05/2026: Eier +15 %, Kaffee +11 %, Butter −25 %), Gäste sparen (Forsa 58 %) – neues Argument: Alarm zeigt auch Gerichte, die günstiger wurden. 12-Fragen-Leitfaden mit Schwellen (8/12 kennen Marge pro Gericht nicht, 6/12 fotografieren wöchentlich, 5 Pilotzusagen, 3/12 ≥49 €); Plan B digitale Großhändler-Rechnungen. 20 Kontakte aus IHK-Köln-Liste: DEHOGA Nordrhein, IG Gastro, KölnBusiness, Zentrale Anlaufstelle Gastronomie, Branchengremium, METRO, ready2order, Gastro-Gründerpreis, Berater, Fachpresse. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Rechnungsdaten von Großhändlern, Rezepturen, Betriebsdaten; kaum personenbezogen, AGB-Kernpunkte. Top-Risiken: Preisvorschläge (BGB); Preisangabenverordnung (PAngV); Kassen-Schnittstelle (Partnerbedingungen). Anwältin prüft: AGB-Haftungsbegrenzung (gering riskant)."
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Rechnungsdaten von Großhändlern, Rezepturen, Betriebsdaten; kaum personenbezogen, AGB-Kernpunkte. Top-Risiken: Preisvorschläge (BGB); Preisangabenverordnung (PAngV); Kassen-Schnittstelle (Partnerbedingungen). Anwältin prüft: AGB-Haftungsbegrenzung (gering riskant).",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 400 Restaurants in Monat 36, Umsatz ca. 31488 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Köln/bundesweit), EXIST nur mit Hochschule."
+      }
+    },
+    {
+      "id": "f09",
+      "founder": "Nina",
+      "background": "Immobilienmaklerin",
+      "field": "Wohnen & Immobilien",
+      "name": "VermieterLeicht",
+      "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 3,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "score": 796,
+      "scores": {
+        "problem": 80,
+        "markt": 72,
+        "umsetzbarkeit": 84,
+        "geschaeftsmodell": 74,
+        "qualitaet": 88
+      },
+      "rank": 8,
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 12900 €. Annahmen sauber gekennzeichnet.",
+      "pivots": 0,
+      "landing_page": "startups/f09/",
+      "history": [
+        {
+          "round": 2,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 9,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 16,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 23,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 30,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 37,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 44,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 53,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 60,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 67,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
+        "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
+        "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Pflichten-Check (Wohnungen, Heizungsart, Warmwasser-Großanlage, Neuvermietung → Liste der Pflichten: Nebenkostenfrist § 556 BGB, Rauchmelder, HeizkostenV, CO2-Kostenaufteilung, Legionellenprüfung, Energieausweis, Mietpreisbremse, Kappungsgrenze; allgemeine Übersicht, keine Einzelfallberatung) und Warteliste mit Ortsvereins-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig).",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Haus & Grund-Vermieterbefragung 2026 (24.000 Antworten) – 58 % vermieten 1–5 Einheiten, 59 % sind 60–79 Jahre, 29,5 % der Konflikte drehen sich um Betriebskosten, 90 % verwalten selbst. Konkrete Fristen als Vortragsaufhänger: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027. Folge: Gewinnung per Vortrag und Telefon statt App-Werbung. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (5/12 verpasste Frist, 7/12 Aufwand/Streit, 6/12 ≥49 €, 1/3 Ortsvereine sagt Vortrag zu). 20 Kontakte: drei NRW-Landesverbände, Ortsvereine Bochum/Dortmund/Essen, VHS, Verbraucherzentrale, Messdienstleister, Schornsteinfeger-Innung, Fachanwälte. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule."
       }
     },
     {
@@ -599,7 +681,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 87
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
       "feedback": "Saubere Risikoliste; das Hauptrisiko Berufsgeheimnis ist richtig erkannt und mit § 62a StBerG, § 203 StGB belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
@@ -675,7 +757,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 88
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
       "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 2900 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
@@ -756,7 +838,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 86
       },
-      "rank": 10,
+      "rank": 11,
       "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
       "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 600 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
@@ -814,82 +896,6 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. EHI Retourenmanagement 2026: 67,8 % der Modehändler über 20 % Quote, Kosten je Retoure meist unter 10 €, über ein Viertel kennt die Kosten nicht – unsere 15-€-Annahme wird oberes Szenario, 8 € kommt als vorsichtiges dazu. 12-Fragen-Leitfaden für Händler plus Agentur-Fragen; Schwellen 7/10 kennen Top-Artikel aber nicht den Grund, 4/10 zahlen ≥79 €, 2/4 Agenturen bringen Pilotshops; Plan B: Audit für 490 €. 20 Kontakte: Latori, tante-e, eBakery, ecom flow, NICCOS u. a. Agenturen, EHI, Uni Bamberg, Händlerbund, bevh, Fachpresse. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bestell- und Retourendaten mit Kundendaten der Shops (Auftragsverarbeitung), AGB-Kernpunkte. Top-Risiken: Auftragsverarbeitung (Art. 28 DSGVO); Shopify-Bedingungen (Shopify Partner Terms); Irreführende Größenhinweise (UWG § 5). Anwältin prüft: AV-Vertrag, AGB auf Shopify-Bedingungen abstimmen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 Shops in Monat 36, Umsatz ca. 33000 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 600 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
-      }
-    },
-    {
-      "id": "f09",
-      "founder": "Nina",
-      "background": "Immobilienmaklerin",
-      "field": "Wohnen & Immobilien",
-      "name": "VermieterLeicht",
-      "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 2,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
-      "score": 792,
-      "scores": {
-        "problem": 80,
-        "markt": 72,
-        "umsetzbarkeit": 83,
-        "geschaeftsmodell": 74,
-        "qualitaet": 87
-      },
-      "rank": 11,
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Rechtsdienstleistungsgesetz ist richtig erkannt und mit §§ 2, 3 RDG belegt. Texte sind Entwürfe, keine Prüfung.",
-      "pivots": 0,
-      "landing_page": "startups/f09/",
-      "history": [
-        {
-          "round": 2,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 9,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 16,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 23,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 30,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 37,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 44,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 53,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 60,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
-        "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
-        "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Pflichten-Check (Wohnungen, Heizungsart, Warmwasser-Großanlage, Neuvermietung → Liste der Pflichten: Nebenkostenfrist § 556 BGB, Rauchmelder, HeizkostenV, CO2-Kostenaufteilung, Legionellenprüfung, Energieausweis, Mietpreisbremse, Kappungsgrenze; allgemeine Übersicht, keine Einzelfallberatung) und Warteliste mit Ortsvereins-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig).",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Haus & Grund-Vermieterbefragung 2026 (24.000 Antworten) – 58 % vermieten 1–5 Einheiten, 59 % sind 60–79 Jahre, 29,5 % der Konflikte drehen sich um Betriebskosten, 90 % verwalten selbst. Konkrete Fristen als Vortragsaufhänger: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027. Folge: Gewinnung per Vortrag und Telefon statt App-Werbung. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (5/12 verpasste Frist, 7/12 Aufwand/Streit, 6/12 ≥49 €, 1/3 Ortsvereine sagt Vortrag zu). 20 Kontakte: drei NRW-Landesverbände, Ortsvereine Bochum/Dortmund/Essen, VHS, Verbraucherzentrale, Messdienstleister, Schornsteinfeger-Innung, Fachanwälte. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel."
       }
     },
     {
@@ -1442,21 +1448,21 @@
       "one_liner": "Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 2,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
-      "score": 716,
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "score": 720,
       "scores": {
         "problem": 72,
         "markt": 62,
-        "umsetzbarkeit": 79,
+        "umsetzbarkeit": 80,
         "geschaeftsmodell": 62,
-        "qualitaet": 83
+        "qualitaet": 84
       },
       "rank": 19,
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Bewerberdaten ist richtig erkannt und mit Art. 5, 17 DSGVO, § 26 BDSG belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 19 und Finanzierungsbedarf von ca. 20000 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
       "landing_page": "startups/f07/",
       "history": [
@@ -1495,6 +1501,10 @@
         {
           "round": 60,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 67,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
       "summaries": {
@@ -1506,7 +1516,8 @@
         "MVP & Landingpage": "MVP: Landingpage mit SLA-Ampel-Demo (Tabelle mit grün/gelb/rot nach Wartezeit), SMS-Beispiel und Warteliste für JOIN-Kunden. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). Anfrage an JOIN-Partnerprogramm als Text vorbereitet, noch nicht versendet (kein Absenderkonto). MVP-Ansatz: Make-Szenario JOIN → SMS-Dienst → Statusrückschreibung, erst für 3 Pilotbetriebe.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1 JOIN-Partneranfrage versenden (Entwurf liegt vor), Woche 1–4 3 Pilotbetriebe aus Warteliste/regionalen KMU (Handwerk, Logistik), Woche 4–12 Pilot mit Messung Zeit bis Rückmeldung. Abbruchkriterien angewendet: Monat 4 ohne JOIN-Listung → Personio-Marktplatz prüfen; < 15 zahlende Kunden bis Monat 6 oder < 30 % Verbesserung → einstellen. Erste 100 Kunden nur mit JOIN-Kanal realistisch. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: 61 % der Bewerbenden erwarten Rückmeldung binnen einer Woche (StepStone via IHK Lüneburg-Wolfsburg), DGFP betont Zusammenspiel HR/Fachbereich; JOIN nennt 2025/26 nur Job Studio als Neuheit, keine Freigabe-Funktion. Ehrlich: Abspringen wegen Wartezeit nur indirekt belegt. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/10 Fachabteilung als Engpass, 4/10 konkreter Verlust, 3/10 Pilot mit Folgepreis); sonst einstellen. 20 Kontakte: JOIN Partnerschaft/API, Make, Personio- und Recruitee-Marketplace, DGFP, KOFA, HWK Dortmund, IHK Bochum, bpa NRW, Logistikverbände. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bewerberdaten (Name, Stelle, Status), Telefonnummern von Fachabteilungen, AGB-Kernpunkte. Top-Risiken: Bewerberdaten (Art. 5, 17 DSGVO, § 26 BDSG); SMS-Dienst (Art. 44 DSGVO); Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG). Anwältin prüft: Mitbestimmung bei der SLA-Ampel, AV-Vertrag."
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bewerberdaten (Name, Stelle, Status), Telefonnummern von Fachabteilungen, AGB-Kernpunkte. Top-Risiken: Bewerberdaten (Art. 5, 17 DSGVO, § 26 BDSG); SMS-Dienst (Art. 44 DSGVO); Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG). Anwältin prüft: Mitbestimmung bei der SLA-Ampel, AV-Vertrag.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 180 Betriebe in Monat 36, Umsatz ca. 11700 €/Monat; Break-even inkl. Gehalt Monat 19; Finanzierungsbedarf ca. 20000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       }
     },
     {
@@ -1664,10 +1675,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T17:48:04+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T17:48:06+00:00",
       "text": "Lauf 53 startet mit Sophie, Felix, Nina"
     },
@@ -1782,117 +1789,13 @@
     {
       "time": "2026-12-17T19:46:22+00:00",
       "text": "Lauf 67 startet mit Sophie, Felix, Nina"
+    },
+    {
+      "time": "2026-12-17T19:46:28+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:44:12+00:00",
-      "who": "f15",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Fest-Checkliste für Vereine (B2B über Versicherungsbüros/Kom geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:12+00:00",
-      "who": "f15",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Versicherungsvermittlung (§ 34d GewO)"
-    },
-    {
-      "time": "2026-12-17T19:44:12+00:00",
-      "who": "f15",
-      "kind": "entscheidet",
-      "text": "Umgang: FestFertig darf keine Versicherungen vermitteln/empfehlen, sonst Erlaubnis nach § 34d GewO"
-    },
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "f15",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Saubere Risikoliste; das Hauptrisiko Medizinprodukt (MDR) ist richtig erkannt und mit VO (EU) 2017/745 Art. 2 "
-    },
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB bele"
-    },
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. T"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Discord-Bot für Playtest-Feedback (international) geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Discord-Bedingungen (Discord Developer Policy)"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "entscheidet",
-      "text": "Umgang: Developer Terms und Policy, Datennutzung nur für Bot-Zweck, keine Weitergabe"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Familienorganisations-App als Arbeitgeber-Benefit geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Daten Dritter in Mails (Art. 5, 6 DSGVO)"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "entscheidet",
-      "text": "Umgang: Kinder und andere Eltern sind betroffen → strenge Minimierung, sofortige Löschung nach Erk"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
     {
       "time": "2026-12-17T19:44:19+00:00",
       "who": "f18",
@@ -2264,6 +2167,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 600 €. Annahmen sauber gekenn"
+    },
+    {
+      "time": "2026-12-17T19:46:24+00:00",
+      "who": "f07",
+      "kind": "denkt",
+      "text": "Annahmen: 65 € je Betriebe, 3 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:24+00:00",
+      "who": "f07",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:25+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 19"
+    },
+    {
+      "time": "2026-12-17T19:46:25+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:25+00:00",
+      "who": "f07",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:25+00:00",
+      "who": "f08",
+      "kind": "denkt",
+      "text": "Annahmen: 70 € je Restaurants, 2.5 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:26+00:00",
+      "who": "f08",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:26+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 8"
+    },
+    {
+      "time": "2026-12-17T19:46:26+00:00",
+      "who": "f08",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, Köln/bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:26+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:26+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Annahmen: 4.5 € je Vermieter, 1.5 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:27+00:00",
+      "who": "f09",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:27+00:00",
+      "who": "f09",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 16"
+    },
+    {
+      "time": "2026-12-17T19:46:27+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, NRW"
+    },
+    {
+      "time": "2026-12-17T19:46:27+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: Nachvollziehbarer Plan mit Break-even in Monat 19 und Finanzierungsbedarf von ca. 20000 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennze"
+    },
+    {
+      "time": "2026-12-17T19:46:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 12900 €. Annahmen sauber gek"
     }
   ]
 }
