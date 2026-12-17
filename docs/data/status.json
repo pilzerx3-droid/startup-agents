@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T22:50:29+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T22:50:50+00:00",
+  "running": false,
   "round": 102,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 101,
-    "founder_tasks": 302,
+    "runs": 102,
+    "founder_tasks": 305,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f07",
-    "f08",
-    "f09"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 bringt Primärquellen statt Vorlagen. In diesem Paket korrigieren zwei Teams ihr Verkaufsargument ehrlich (RetourRadar streicht das Vernichtungsverbot, GrünAntwort wartet mit der Wertschöpfungsketten-Regel auf die Anwältin), MeisterZeit entdeckt mit Angebot vs. Aufmaß und Widerrufsbelehrung echten Zusatznutzen. Plattformrisiken (WhatsApp, Shopify) sind jetzt konkret benannt. Ranking bleibt eng; den Ausschlag geben echte Gespräche.",
+    "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 bringt bei jedem Team neue, belegte Produktregeln. In diesem Paket zeigt VermieterLeicht mit der heute beschlossenen Mietrechtsreform den Wert eines Pflichten-Lotsen, TellerMarge ergänzt Steuersatz-Logik und eine Kartellgrenze, SchnellZusage macht aus AGG und Löschfristen konkrete Funktionen. Ranking bleibt eng; echte Gespräche entscheiden.",
     "directives": [
       "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde, Kammer oder Plattform formulieren und versandfertig machen.",
-      "Verkaufsargumente streichen, die rechtlich nicht für die eigene Zielgruppe gelten.",
+      "Aktuelle Gesetzesänderungen als Anlass für Erstnachrichten nutzen, aber nur mit Stand und Quelle.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-17T22:47:23+00:00"
+    "updated_at": "2026-12-17T22:50:50+00:00"
   },
   "startups": [
     {
@@ -454,6 +450,90 @@
       }
     },
     {
+      "id": "f08",
+      "founder": "Felix",
+      "background": "Hobbykoch und Food-Blogger",
+      "field": "Essen & Gastronomie",
+      "name": "TellerMarge",
+      "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht unter die Zielmarge rutscht – mit Preisvorschlag.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
+      "progress_pct": 100,
+      "current_activity": "Ich baue die getrennte Kalkulation für 7 % und 19 % in die Demo ein und frage zwei Wirte, ob ihr Großhändler schon E-Rechnungen als XML schickt.",
+      "score": 816,
+      "scores": {
+        "problem": 80,
+        "markt": 74,
+        "umsetzbarkeit": 85,
+        "geschaeftsmodell": 78,
+        "qualitaet": 91
+      },
+      "rank": 6,
+      "directive": "Bei zwei Wirten und einem Großhändler klären, ob E-Rechnungen als XML ankommen, und die getrennte 7/19-%-Kalkulation in der Demo zeigen.",
+      "feedback": "Gut: 7 % auf Speisen seit 1.1.2026 korrekt in die Kalkulationslogik übersetzt, PAngV-Endpreise berücksichtigt, und die Kartellgrenze (keine Preise aus fremden Kundendaten) ist ein kluger, selten bedachter Punkt. E-Rechnungs-XML als Datenquelle ist sinnvoll, aber unbelegt, ob kleine Betriebe es bekommen.",
+      "pivots": 0,
+      "landing_page": "startups/f08/",
+      "history": [
+        {
+          "round": 37,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 44,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 53,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 60,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 67,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 74,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 81,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 88,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 95,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 102,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Kassen-Schnittstellen geklärt – ready2order hat eine öffentlich dokumentierte API, Lightspeed Restaurant bietet API und Integrationsmarktplatz (Apicbase, FoodNotify, ordio sind integriert), orderbird öffnet Daten vor allem über Partner. Wettbewerber: Apicbase und gastronovi (umfassende Warenwirtschaft, Preise auf Anfrage, Größenordnung 100–300+ €/Monat), FoodNotify, meez (USA, Rezeptkalkulation ab ca. 15–40 $/Monat). Lücke: einfacher Alarm aus Rechnungsfotos für kleine Betriebe unter 89 €/Monat. Zielgruppe ca. 70 Tsd. Speiserestaurants (Schätzung, Destatis/DEHOGA zu verifizieren).",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Erkennungskosten je Rechnung ca. 1–4 Cent (Dokumenten-KI), bei 60 Rechnungen/Monat unter 3 €. Preise 49 € (Basis) / 89 € (mit Kassenanbindung) + optional 149 € Einrichtung. Partnermodell ready2order: Integration über öffentliche API, Listung als Integrationspartner, 20 % Empfehlungsprovision an ready2order-Vertriebspartner bzw. Co-Marketing; ready2order hat ein Affiliate-Programm. CAC: Direkt 150–250 €, über Kassenpartner/Gastro-Berater ca. 100 €. Break-even bei ca. 70 Restaurants.",
+        "Pitch": "Pitch mit Beispielrechnung 40-Plätze-Restaurant: Umsatz ca. 600 T€/Jahr, Wareneinsatz 30 % = 180 T€; Preissteigerungen bei 5 Hauptzutaten unbemerkt 3 Monate → ca. 2–4 T€ Margenverlust/Jahr; mit TellerMarge Preisanpassung nach 2 Wochen → ca. 3 T€ gerettet bei 588–1.068 €/Jahr Kosten. Erstpartner: ready2order (öffentliche API, Affiliate-Programm; Listung angestrebt, noch nicht angefragt). Ask 30 T€; Break-even 70 Restaurants.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Margen-Rechner (Gericht, Verkaufspreis, Zutat, Menge, alter/neuer Einkaufspreis, Ziel-Marge → Marge vorher/nachher, Warnung und Preisvorschlag; Beispiel Lachs 24→29 €/kg: Marge 73→69 %, Vorschlag 24,40 statt 23,50 €) und Warteliste mit Kassensystem-Abfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: 5 Restaurants schicken Rechnungsfotos per WhatsApp, Felix pflegt Rezepturen in einer Tabelle und schickt wöchentlich den Margenalarm.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan in einer Stadt (Köln, hohe Restaurantdichte): Woche 1–2 Liste 60 inhabergeführte Restaurants, Besuch nachmittags 14–17 Uhr + Gespräche am Großmarkt; Woche 3–4 5 Pilotrestaurants (Concierge, kostenlos 6 Wochen); Woche 5–10 wöchentlicher Margenalarm; Woche 11–13 Umwandlung, Ziel 4 zahlende, dann Empfehlungen + ready2order-Anfrage. Erste 100 Kunden bis Monat 9 über Kassenpartner. Kennzahlen: Preisanpassungen je Betrieb, gerettete Marge, Zahlungsbereitschaft. Abbruch: < 3 von 5 passen Preise an oder < 2 zahlen. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Persönlicher Besuch bei Restaurants in Köln (Nachmittag), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit drei Produktfolgen. (1) Seit 1.1.2026 gilt dauerhaft 7 % USt auf Speisen, 19 % auf Getränke: TellerMarge rechnet Wareneinsatz netto und schlägt Endpreise je Steuersatz vor; Menüs mit Getränk werden getrennt kalkuliert. (2) PAngV/IHK: Speisekarten brauchen Endpreise inkl. USt, keine „ab“- oder „ca.“-Preise; Vorschläge werden als runde Endpreise ausgegeben. (3) Kartellrecht: Preisvorschläge entstehen nur aus eigenen Kosten und Zielmarge, nie aus Preisen anderer Kunden, um algorithmische Preisabstimmung (Art. 101 AEUV, § 1 GWB) auszuschließen. Dazu E-Rechnungs-XML als genauere Quelle als Fotos. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 400 Restaurants in Monat 36, Umsatz ca. 31488 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Köln/bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Wie viel Arbeit macht das jede Woche?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber).",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 18 zahlende Restaurants in 90 Tagen über Persönlicher Besuch bei Restaurants in Köln (Nachmittag); Budget ca. 650 €."
+      }
+    },
+    {
       "id": "f02",
       "founder": "Jonas",
       "background": "Steuerberater mit Faible für Automatisierung",
@@ -474,7 +554,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 93
       },
-      "rank": 6,
+      "rank": 7,
       "directive": "Pitch, Kanzlei-Landingpage und Finanzplan auf das provisionsfreie Modell umstellen und die Frage 'Reicht Zeitersparnis ohne Provision?' in die Kanzleigespräche aufnehmen; Anfrage an die Steuerberaterkammer zu § 9 und § 57 vorbereiten.",
       "feedback": "Wichtige und ehrliche Korrektur: § 9 StBerG verbietet Vorteile für die Vermittlung von Aufträgen, die 20-%-Provision ist damit raus. Gut erkannt sind auch § 57 Abs. 4 StBerG für die eigene Rolle als Steuerberater, die § 203-Lücke bei Heilpraktikern und die GoBD-Fassung vom 14.07.2025 zur E-Rechnung. Schwäche: Der Kanzleikanal verliert seinen finanziellen Anreiz; Pitch und Finanzplan beruhen noch auf der Provision.",
       "pivots": 0,
@@ -538,36 +618,32 @@
       }
     },
     {
-      "id": "f08",
-      "founder": "Felix",
-      "background": "Hobbykoch und Food-Blogger",
-      "field": "Essen & Gastronomie",
-      "name": "TellerMarge",
-      "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht unter die Zielmarge rutscht – mit Preisvorschlag.",
+      "id": "f09",
+      "founder": "Nina",
+      "background": "Immobilienmaklerin",
+      "field": "Wohnen & Immobilien",
+      "name": "VermieterLeicht",
+      "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
-      "score": 808,
+      "current_activity": "Ich lege für jede Reformregel einen Kalendereintrag mit Status „beschlossen, noch nicht in Kraft“ an und verfolge den Bundesrat.",
+      "score": 812,
       "scores": {
-        "problem": 80,
-        "markt": 74,
-        "umsetzbarkeit": 84,
-        "geschaeftsmodell": 78,
-        "qualitaet": 88
+        "problem": 81,
+        "markt": 72,
+        "umsetzbarkeit": 86,
+        "geschaeftsmodell": 74,
+        "qualitaet": 93
       },
-      "rank": 7,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "rank": 8,
+      "directive": "Bundesrat und Inkrafttreten verfolgen und die Reform als Anlass in die Erstnachricht an Haus & Grund-Vereine einbauen.",
+      "feedback": "Stark und tagesaktuell: Die am 17.12.2026 beschlossene Mietrechtsreform ist sauber zusammengefasst und direkt in Kalenderregeln mit Gültigkeitsdatum übersetzt. Die RDG-Grenze nach BGH Smartlaw ist präzise auf die eigenen Funktionen angewendet. Verbraucherrecht (Widerruf, Kündigungsbutton) ergänzt.",
       "pivots": 0,
-      "landing_page": "startups/f08/",
+      "landing_page": "startups/f09/",
       "history": [
-        {
-          "round": 30,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 37,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -603,22 +679,26 @@
         {
           "round": 95,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 102,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Kassen-Schnittstellen geklärt – ready2order hat eine öffentlich dokumentierte API, Lightspeed Restaurant bietet API und Integrationsmarktplatz (Apicbase, FoodNotify, ordio sind integriert), orderbird öffnet Daten vor allem über Partner. Wettbewerber: Apicbase und gastronovi (umfassende Warenwirtschaft, Preise auf Anfrage, Größenordnung 100–300+ €/Monat), FoodNotify, meez (USA, Rezeptkalkulation ab ca. 15–40 $/Monat). Lücke: einfacher Alarm aus Rechnungsfotos für kleine Betriebe unter 89 €/Monat. Zielgruppe ca. 70 Tsd. Speiserestaurants (Schätzung, Destatis/DEHOGA zu verifizieren).",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Erkennungskosten je Rechnung ca. 1–4 Cent (Dokumenten-KI), bei 60 Rechnungen/Monat unter 3 €. Preise 49 € (Basis) / 89 € (mit Kassenanbindung) + optional 149 € Einrichtung. Partnermodell ready2order: Integration über öffentliche API, Listung als Integrationspartner, 20 % Empfehlungsprovision an ready2order-Vertriebspartner bzw. Co-Marketing; ready2order hat ein Affiliate-Programm. CAC: Direkt 150–250 €, über Kassenpartner/Gastro-Berater ca. 100 €. Break-even bei ca. 70 Restaurants.",
-        "Pitch": "Pitch mit Beispielrechnung 40-Plätze-Restaurant: Umsatz ca. 600 T€/Jahr, Wareneinsatz 30 % = 180 T€; Preissteigerungen bei 5 Hauptzutaten unbemerkt 3 Monate → ca. 2–4 T€ Margenverlust/Jahr; mit TellerMarge Preisanpassung nach 2 Wochen → ca. 3 T€ gerettet bei 588–1.068 €/Jahr Kosten. Erstpartner: ready2order (öffentliche API, Affiliate-Programm; Listung angestrebt, noch nicht angefragt). Ask 30 T€; Break-even 70 Restaurants.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Margen-Rechner (Gericht, Verkaufspreis, Zutat, Menge, alter/neuer Einkaufspreis, Ziel-Marge → Marge vorher/nachher, Warnung und Preisvorschlag; Beispiel Lachs 24→29 €/kg: Marge 73→69 %, Vorschlag 24,40 statt 23,50 €) und Warteliste mit Kassensystem-Abfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: 5 Restaurants schicken Rechnungsfotos per WhatsApp, Felix pflegt Rezepturen in einer Tabelle und schickt wöchentlich den Margenalarm.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan in einer Stadt (Köln, hohe Restaurantdichte): Woche 1–2 Liste 60 inhabergeführte Restaurants, Besuch nachmittags 14–17 Uhr + Gespräche am Großmarkt; Woche 3–4 5 Pilotrestaurants (Concierge, kostenlos 6 Wochen); Woche 5–10 wöchentlicher Margenalarm; Woche 11–13 Umwandlung, Ziel 4 zahlende, dann Empfehlungen + ready2order-Anfrage. Erste 100 Kunden bis Monat 9 über Kassenpartner. Kennzahlen: Preisanpassungen je Betrieb, gerettete Marge, Zahlungsbereitschaft. Abbruch: < 3 von 5 passen Preise an oder < 2 zahlen. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Persönlicher Besuch bei Restaurants in Köln (Nachmittag), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Rechnungsdaten von Großhändlern, Rezepturen, Betriebsdaten; kaum personenbezogen, AGB-Kernpunkte. Top-Risiken: Preisvorschläge (BGB); Preisangabenverordnung (PAngV); Kassen-Schnittstelle (Partnerbedingungen). Anwältin prüft: AGB-Haftungsbegrenzung (gering riskant).",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 400 Restaurants in Monat 36, Umsatz ca. 31488 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Köln/bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Wie viel Arbeit macht das jede Woche?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber).",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 18 zahlende Restaurants in 90 Tagen über Persönlicher Besuch bei Restaurants in Köln (Nachmittag); Budget ca. 650 €."
+        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
+        "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
+        "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Pflichten-Check (Wohnungen, Heizungsart, Warmwasser-Großanlage, Neuvermietung → Liste der Pflichten: Nebenkostenfrist § 556 BGB, Rauchmelder, HeizkostenV, CO2-Kostenaufteilung, Legionellenprüfung, Energieausweis, Mietpreisbremse, Kappungsgrenze; allgemeine Übersicht, keine Einzelfallberatung) und Warteliste mit Ortsvereins-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig).",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Haus & Grund-Ortsvereine (Mitgliederrabatt), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit aktuellem Anlass: Der Bundestag hat am 17.12.2026 die Mietrechtsreform beschlossen (Indexmiete in Gebieten mit abgesenkter Kappungsgrenze nur zur Hälfte über 3 %, Möblierungszuschlag mit 10-%-Pauschale und Auskunftspflicht, Kurzzeitvermietung max. 6 bzw. 10 Monate, Schonfrist mit Ausnahme für Vermieter mit bis zu 3 Wohnungen). Bundesrat und Inkrafttreten stehen aus; der Pflichtenkalender bekommt dafür Regeln mit Gültigkeitsdatum. RDG-Grenze nach BGH Smartlaw (I ZR 113/20) präzisiert: fester Fragenbaum ja, menschliche Einzelfallprüfung nein; keine Werbung mit „wie vom Anwalt“. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       }
     },
     {
@@ -642,7 +722,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 90
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
       "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
@@ -726,7 +806,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 91
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "In den nächsten Händlergesprächen prüfen, wie Retourengründe heute erfasst werden (Feld, Freitext, gar nicht), und Pitch und Landingpage ohne Vernichtungsverbot aktualisieren.",
       "feedback": "Sauber: Shopify-Pflicht-Webhooks mit Fristen, Datenminimierung als Designprinzip, Mindestdaten für Fit-Hinweise gegen Irreführung. Starke ehrliche Korrektur beim Vernichtungsverbot (kleine Shops ausgenommen). Offen bleibt das größere Geschäftsrisiko: ob kleine Shops Retourengründe strukturiert erfassen.",
       "pivots": 0,
@@ -787,90 +867,6 @@
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Studie vor dem Verkaufsgespräch nachlesen.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 10 zahlende Shops in 90 Tagen über Shopify App Store; Budget ca. 650 €."
-      }
-    },
-    {
-      "id": "f09",
-      "founder": "Nina",
-      "background": "Immobilienmaklerin",
-      "field": "Wohnen & Immobilien",
-      "name": "VermieterLeicht",
-      "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
-      "progress_pct": 100,
-      "current_activity": "denkt: Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft",
-      "score": 804,
-      "scores": {
-        "problem": 80,
-        "markt": 72,
-        "umsetzbarkeit": 86,
-        "geschaeftsmodell": 74,
-        "qualitaet": 90
-      },
-      "rank": 10,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
-      "pivots": 0,
-      "landing_page": "startups/f09/",
-      "history": [
-        {
-          "round": 30,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 37,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 44,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 53,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 60,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 67,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 74,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 81,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        },
-        {
-          "round": 88,
-          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
-        },
-        {
-          "round": 95,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
-        "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
-        "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Pflichten-Check (Wohnungen, Heizungsart, Warmwasser-Großanlage, Neuvermietung → Liste der Pflichten: Nebenkostenfrist § 556 BGB, Rauchmelder, HeizkostenV, CO2-Kostenaufteilung, Legionellenprüfung, Energieausweis, Mietpreisbremse, Kappungsgrenze; allgemeine Übersicht, keine Einzelfallberatung) und Warteliste mit Ortsvereins-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig).",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Haus & Grund-Ortsvereine (Mitgliederrabatt), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich.",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       }
     },
     {
@@ -1554,28 +1550,24 @@
       "one_liner": "Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
-      "score": 728,
+      "current_activity": "Ich schreibe die einseitige Mustervereinbarung für Betriebsräte und baue die 6-Monats-Löschung in den Postfach-Modus ein.",
+      "score": 742,
       "scores": {
-        "problem": 72,
+        "problem": 73,
         "markt": 62,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 62,
-        "qualitaet": 86
+        "qualitaet": 91
       },
       "rank": 19,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Muster-Betriebsvereinbarung als einseitiges Dokument fertigstellen und in Gesprächen testen, ob Auto-Löschung und AGG-Dokumentation die Zahlungsbereitschaft erhöhen.",
+      "feedback": "Deutlich besser als v1: 6-Monats-Löschung aus § 15 Abs. 4 AGG und § 61b ArbGG hergeleitet und als Funktion gebaut, neutrale Absagekategorien statt SMS-Freitext, Ampel je Stelle plus Muster-Betriebsvereinbarung. Entgelttransparenz ehrlich als unsicher markiert. Das Grundproblem bleibt: schmale Zahlungsbereitschaft und knappes Geschäftsmodell.",
       "pivots": 0,
       "landing_page": "startups/f07/",
       "history": [
-        {
-          "round": 29,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 36,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -1611,6 +1603,10 @@
         {
           "round": 95,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 102,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1622,7 +1618,7 @@
         "MVP & Landingpage": "MVP: Landingpage mit SLA-Ampel-Demo (Tabelle mit grün/gelb/rot nach Wartezeit), SMS-Beispiel und Warteliste für JOIN-Kunden. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). Anfrage an JOIN-Partnerprogramm als Text vorbereitet, noch nicht versendet (kein Absenderkonto). MVP-Ansatz: Make-Szenario JOIN → SMS-Dienst → Statusrückschreibung, erst für 3 Pilotbetriebe.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1 JOIN-Partneranfrage versenden (Entwurf liegt vor), Woche 1–4 3 Pilotbetriebe aus Warteliste/regionalen KMU (Handwerk, Logistik), Woche 4–12 Pilot mit Messung Zeit bis Rückmeldung. Abbruchkriterien angewendet: Monat 4 ohne JOIN-Listung → Personio-Marktplatz prüfen; < 15 zahlende Kunden bis Monat 6 oder < 30 % Verbesserung → einstellen. Erste 100 Kunden nur mit JOIN-Kanal realistisch. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für JOIN-Marketplace/Partnerseite, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bewerberdaten (Name, Stelle, Status), Telefonnummern von Fachabteilungen, AGB-Kernpunkte. Top-Risiken: Bewerberdaten (Art. 5, 17 DSGVO, § 26 BDSG); SMS-Dienst (Art. 44 DSGVO); Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG). Anwältin prüft: Mitbestimmung bei der SLA-Ampel, AV-Vertrag.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit konkreten Regeln statt Stichworten. Löschung: Bewerberdaten automatisch 6 Monate nach Absage (§ 15 Abs. 4 AGG 2 Monate + § 61b ArbGG 3 Monate + 1 Monat Abwicklung), Talentpool nur mit Einwilligung. SMS enthalten keine Bewerberdaten, nur Stelle, Kürzel und Link mit Login. Absagegrund-Feld als Pflicht (AGG-Dokumentation), aber nur aus neutralen Kategorien. SLA-Ampel misst Prozesse, nicht Personen; im Betrieb mit Betriebsrat Mustervereinbarung nach § 87 Abs. 1 Nr. 6 BetrVG. Entgelttransparenz-RL (Frist 7.6.2026): deutsches Gesetz unsicher, optionales Gehaltsspannen-Feld in der Eingangsbestätigung vorbereitet. Kein KI-Ranking, daher kein Hochrisiko nach AI Act Anhang III Nr. 4.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 180 Betriebe in Monat 36, Umsatz ca. 11700 €/Monat; Break-even inkl. Gehalt Monat 19; Finanzierungsbedarf ca. 20000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Müssen unsere Abteilungsleiter ein neues Tool nutzen?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber.",
@@ -1800,10 +1796,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:53:01+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:53:04+00:00",
       "text": "Lauf 88 startet mit Sophie, Felix, Nina"
     },
@@ -1918,39 +1910,13 @@
     {
       "time": "2026-12-17T22:47:25+00:00",
       "text": "Lauf 102 startet mit Sophie, Felix, Nina"
+    },
+    {
+      "time": "2026-12-17T22:50:50+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:55:02+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:55:02+00:00",
-      "who": "f17",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:55:03+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:55:03+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:55:03+00:00",
-      "who": "f18",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
     {
       "time": "2026-12-17T19:55:03+00:00",
       "who": "f18",
@@ -2409,6 +2375,36 @@
       "who": "f09",
       "kind": "denkt",
       "text": "Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft"
+    },
+    {
+      "time": "2026-12-17T22:50:31+00:00",
+      "who": "f09",
+      "kind": "entscheidet",
+      "text": "Jede Regel bekommt Status und Gültigkeitsdatum; keine menschliche Einzelprüfung von Abrechnungen"
+    },
+    {
+      "time": "2026-12-17T22:50:31+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:50:49+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: Löschfristen und AGG sauber als Funktionen, Geschäftsmodell bleibt knapp"
+    },
+    {
+      "time": "2026-12-17T22:50:49+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: Steuersatz-Logik und Kartellgrenze überzeugen"
+    },
+    {
+      "time": "2026-12-17T22:50:49+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: Mietrechtsreform vom 17.12.2026 direkt in den Pflichtenkalender übersetzt"
     }
   ]
 }
