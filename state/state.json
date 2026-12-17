@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 74,
-    "founder_tasks": 221
+    "runs": 75,
+    "founder_tasks": 224
   },
   "startups": [
     {
@@ -792,7 +792,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt.",
         "idee": "David entscheidet sich für einen geführten CRA-Pfad für Hersteller mit 5–100 Mitarbeitern in der Standardkategorie (Selbstbewertung möglich). Kern: SBOM aus dem Build, Schwachstellen-Monitoring, Meldeprozess für die Pflicht ab 11.9.2026, Vorlagen für technische Dokumentation und EU-Konformitätserklärung. Kanzlei-Partner für Einordnung. Zielkunden-Typen statt erfundener Namen; echte Firmen in der Marktanalyse.",
@@ -803,19 +803,20 @@
         "launch": "90-Tage-Plan: Woche 1–2 Anmeldung zu IHK-Webinar Ostwestfalen und BIHK-Webinar Nürnberg (Termine aus Veranstaltungsseiten prüfen), Woche 3–6 Teilnahme + LinkedIn-Nachfassen → 10 Erstgespräche, Woche 7–10 3 Piloten zum halben Preis (SBOM + Monitoring + Playbook), Woche 11–13 Kanzlei-Partner ansprechen mit Pilot-Fallstudien. Konstanz-Seminar 25.02.2027 vor Ort. Erste 100 Kunden nicht in 90 Tagen; Ziel 25 Kunden in 12 Monaten. Kennzahlen: Gespräche→Pilot 30 %, Aufwand je Pilot ≤ 15 h. Abbruch: < 5 Erstgespräche nach 2 Webinaren → Kanzleikanal priorisieren. Menschen-Checkliste inkl. Vermögensschadenhaftpflicht.",
         "v-kunden": "Kundengespräche vorbereitet. Recherche seit Start der Meldepflicht (11.09.2026): PwC-Survey – nur 3 % voll konform, 50 % ohne externen Meldekanal, 34 % der kleineren Firmen nicht begonnen; Bitkom – nur 29 % verstehen die Folgen. Neues Einstiegspaket: Meldekanal + Playbook in 2 Wochen, dann SBOM/Monitoring. 12-Fragen-Leitfaden für Hersteller plus Kanzlei-Fragen; Schwellen 6/10 ohne geübten Meldeprozess, 3/10 Pilot, 5/10 halten 290 € für angemessen, ≥5 Erstgespräche aus 2 Webinaren. 20 Kontakte: sieben IHK-CRA-Angebote, BSI, ZVEI, VDMA, Bitkom, VDE TIC, Mittelstand-Digital, IT-Rechtskanzleien. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Software-Stücklisten, Schwachstelleninfos (vertraulich), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14); Rechtsberatung (RDG); Vertraulichkeit (GeschGehG). Anwältin prüft: Haftungsbegrenzung, Provisionsmodell mit Kanzleien (§ 49b BRAO).",
-        "v-finanzen": "Finanzplan 36 Monate: 110 Hersteller in Monat 36, Umsatz ca. 50909 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 800 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "v-finanzen": "Finanzplan 36 Monate: 110 Hersteller in Monat 36, Umsatz ca. 50909 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 800 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ab wann gilt der Cyber Resilience Act?“) und Passt-zu-mir-Check ergänzt."
       },
-      "score": 860,
+      "score": 864,
       "rank": 2,
       "scores": {
         "problem": 90,
         "markt": 80,
-        "umsetzbarkeit": 86,
+        "umsetzbarkeit": 87,
         "geschaeftsmodell": 84,
-        "qualitaet": 90
+        "qualitaet": 91
       },
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 800 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "landing_page": "startups/f10/",
       "history": [
         {
@@ -857,10 +858,14 @@
         {
           "round": 68,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 75,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 68,
-      "deepen_index": 3
+      "last_round": 75,
+      "deepen_index": 4
     },
     {
       "id": "f11",
@@ -873,7 +878,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
@@ -884,19 +889,20 @@
         "launch": "90-Tage-Plan: Woche 1–2 Verfahrensdatenbank aus dem Verbandsklageregister aufbauen; Woche 2–4 je 1 Ansprechperson Schaden/Innovation bei ARAG, ROLAND, ADVOCARD (LinkedIn, Innovationsprogramme) → 3 Demo-Termine Woche 5–8; Woche 9–13 Pilotangebot (3 Monate, 5 T€). Parallel kostenlose B2C-Seite für Sichtbarkeit. Abbruch: kein unterschriebener Pilot bis Monat 6 → Projekt einstellen oder an Verbraucherorganisation abgeben. Erste 100 Kunden nicht relevant (B2B, wenige Großkunden). Menschen-Checkliste.",
         "v-kunden": "B2B-Kundengespräche vorbereitet. Recherche: über 856.000 Beteiligte seit 2018, laufende Verfahren mit großen Zahlen (Amazon 199.333, Vodafone 114.291 Anmeldungen, BfJ 01/2026), aber konzentriert auf wenige Verfahren. ARAG bietet nur Beratung/JuraTel, keine Anmeldehilfe – Lücke bestätigt. 12-Fragen-Leitfaden für Verbraucherzentralen und Versicherer (Anfrageaufwand, Kosten von Einzelklagen, Einkaufsweg) mit Schwellen und Abbruchkriterium (kein Pilot bis Monat 6 → einstellen/abgeben). 20 Kontakte: vzbv, VZ NRW/Niedersachsen/Sachsen/Bayern/Hamburg, BfJ, ARAG, ROLAND, ADVOCARD, GDV, InsurLab, BMJV. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten Betroffener, Angaben zu Verträgen/Schäden, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§ 2 RDG); Datenweitergabe an Versicherer (Art. 6, 26 DSGVO); Werbung (UWG § 5). Anwältin prüft: RDG-Prüfung des Checks.",
-        "v-finanzen": "Finanzplan 36 Monate: 10 Lizenzkunden (Versicherer/VZ) in Monat 36, Umsatz ca. 15000 €/Monat; Break-even inkl. Gehalt Monat 15; Finanzierungsbedarf ca. 13500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "v-finanzen": "Finanzplan 36 Monate: 10 Lizenzkunden (Versicherer/VZ) in Monat 36, Umsatz ca. 15000 €/Monat; Break-even inkl. Gehalt Monat 15; Finanzierungsbedarf ca. 13500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das Rechtsberatung?“) und Passt-zu-mir-Check ergänzt."
       },
-      "score": 716,
+      "score": 720,
       "rank": 20,
       "scores": {
         "problem": 70,
         "markt": 60,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 64,
-        "qualitaet": 86
+        "qualitaet": 87
       },
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 15 und Finanzierungsbedarf von ca. 13500 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "landing_page": "startups/f11/",
       "history": [
         {
@@ -938,10 +944,14 @@
         {
           "round": 68,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 75,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 68,
-      "deepen_index": 3
+      "last_round": 75,
+      "deepen_index": 4
     },
     {
       "id": "f12",
@@ -954,7 +964,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
         "idee": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
@@ -965,19 +975,20 @@
         "launch": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Betriebsdaten, Tierarzneimittelbelege, Betriebsinhaber-Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Keine amtliche Bestätigung (BGB); Behördendaten (DSGVO, HIT-Nutzungsbedingungen); SMS-Dienst (Art. 44 DSGVO). Anwältin prüft: gering; AGB-Haftung, Partnervertrag.",
-        "v-finanzen": "Finanzplan 36 Monate: 1500 Betriebe in Monat 36, Umsatz ca. 33056 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Bayern), EXIST nur mit Hochschule."
+        "v-finanzen": "Finanzplan 36 Monate: 1500 Betriebe in Monat 36, Umsatz ca. 33056 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Bayern), EXIST nur mit Hochschule.",
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert mit meinen Daten?“) und Passt-zu-mir-Check ergänzt."
       },
-      "score": 788,
+      "score": 792,
       "rank": 12,
       "scores": {
         "problem": 80,
         "markt": 70,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 74,
-        "qualitaet": 88
+        "qualitaet": 89
       },
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "landing_page": "startups/f12/",
       "history": [
         {
@@ -1019,10 +1030,14 @@
         {
           "round": 68,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 75,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 68,
-      "deepen_index": 3
+      "last_round": 75,
+      "deepen_index": 4
     },
     {
       "id": "f13",
@@ -1767,7 +1782,7 @@
     "directives": [
       "Vor Livegang: Formulardienst und Impressum anbinden."
     ],
-    "updated_at": "2026-12-17T19:49:16+00:00"
+    "updated_at": "2026-12-17T19:49:22+00:00"
   },
   "log": [
     {
@@ -2485,87 +2500,15 @@
     {
       "time": "2026-12-17T19:49:18+00:00",
       "text": "Lauf 75 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-17T19:49:22+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "session_start_round": 71,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB bele"
-    },
-    {
-      "time": "2026-12-17T19:44:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. T"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Discord-Bot für Playtest-Feedback (international) geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Discord-Bedingungen (Discord Developer Policy)"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "entscheidet",
-      "text": "Umgang: Developer Terms und Policy, Datennutzung nur für Bot-Zweck, keine Weitergabe"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:44:18+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Familienorganisations-App als Arbeitgeber-Benefit geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Daten Dritter in Mails (Art. 5, 6 DSGVO)"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "entscheidet",
-      "text": "Umgang: Kinder und andere Eltern sind betroffen → strenge Minimierung, sofortige Löschung nach Erk"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
     {
       "time": "2026-12-17T19:44:19+00:00",
       "who": "f18",
@@ -3693,6 +3636,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "VermieterLeicht: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:20+00:00",
+      "who": "f10",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:20+00:00",
+      "who": "f10",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f11",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f11",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f12",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f12",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:21+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:22+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:22+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:22+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
     }
   ]
 }
