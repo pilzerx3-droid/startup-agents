@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:57:21+00:00",
-  "running": false,
-  "round": 44,
+  "updated_at": "2026-12-17T16:57:23+00:00",
+  "running": true,
+  "round": 45,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Lauf 44: Felix, Nina und David schließen den Launch-Plan ab. CRA-Ready bleibt das Startup mit der stärksten Dringlichkeit.",
     "directives": [
@@ -553,7 +557,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: 5 Pilotpraxen über Physio-Verbände, Kaufquote 8 Wochen messen.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -613,7 +617,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: KBM kontaktieren, einen Maschinenring für den Winter-Pilot mit 30 Betrieben gewinnen.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 776,
       "scores": {
         "problem": 78,
@@ -1286,7 +1290,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: 3 Rechtsschutzversicherer anschreiben, Demo-Termin mit einer Schadenabteilung.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 680,
       "scores": {
         "problem": 66,
@@ -1337,10 +1341,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:46:45+00:00",
-      "text": "Lauf 35 startet mit Jonas, Aylin, Tobias"
-    },
     {
       "time": "2026-12-17T16:48:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1456,6 +1456,10 @@
     {
       "time": "2026-12-17T16:57:21+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:57:23+00:00",
+      "text": "Lauf 45 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
