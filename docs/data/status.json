@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:19:36+00:00",
-  "running": false,
-  "round": 15,
+  "updated_at": "2026-12-17T16:19:42+00:00",
+  "running": true,
+  "round": 16,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f08",
+    "f09",
+    "f10"
+  ],
   "superagent": {
     "summary": "Lauf 15: Lea, Karim und Sophie haben ehrliche Marktanalysen geliefert. Bei Sophie ist die Lücke deutlich kleiner als gedacht – Warnsignal. Alle freigegeben.",
     "directives": [
@@ -218,7 +222,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl inhabergeführter Restaurants, Wettbewerber (gastronovi, Apicbase, meez, Excel) mit Preisen, Partnerkanal Kasse.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 76,
       "scores": {
         "problem": 8,
@@ -258,7 +262,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: 10 echte Zielfirmen (Embedded, Industrie-Software, Desktop-Tools) recherchieren, Wettbewerber (Anchore, Dependency-Track, Berater) und Kanzleien.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -713,7 +717,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl Kleinvermieter, Preise der drei Wettbewerber belegen, Partnerkanal Haus & Grund prüfen.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -905,10 +909,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T13:24:18+00:00",
-      "text": "Mara: Wartet auf Bewertung durch den Superagent"
-    },
-    {
       "time": "2026-12-17T13:24:41+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1023,6 +1023,10 @@
     {
       "time": "2026-12-17T16:19:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:19:42+00:00",
+      "text": "Lauf 16 startet mit Felix, Nina, David"
     }
   ],
   "thoughts": [
