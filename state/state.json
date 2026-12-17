@@ -683,7 +683,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Vertrieb & Marketing für KMU: Lead-Generierung, CRM-Nutzung, Website-Anfragen",
+      "current_activity": "fertig: Experten-Dossier Vertrieb abgegeben",
       "summaries": {},
       "score": null,
       "rank": 20,
@@ -1206,6 +1206,25 @@
       "who": "f21",
       "kind": "recherchiert",
       "text": "KI-Werkzeuge für Nischen: Einsatz in KMU, EU-KI-Verordnung, Branchen ohne Lösungen"
+    },
+    {
+      "time": "2026-12-17T16:00:48+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "Artikel: Wer drei Tage braucht, hat den Lead schon verloren",
+      "source": "https://mybusinessfuture.com/wer-drei-tage-braucht-hat-den-lead-schon-verloren/"
+    },
+    {
+      "time": "2026-12-17T16:00:48+00:00",
+      "who": "f20",
+      "kind": "entscheidet",
+      "text": "Favorit: Anfragen-Turbo für Dienstleister, die Website-Leads zu langsam beantworten"
+    },
+    {
+      "time": "2026-12-17T16:00:48+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Experten-Dossier Vertrieb abgegeben"
     }
   ]
 }
