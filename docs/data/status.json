@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:26:26+00:00",
-  "running": false,
-  "round": 19,
+  "updated_at": "2026-12-17T16:26:29+00:00",
+  "running": true,
+  "round": 20,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Lauf 19: Sarah und Emil freigegeben. Yasmin hat ehrlich festgestellt, dass TicketPilot keinen Platz im Markt hat – Superagent ordnet einen Pivot an.",
     "directives": [
@@ -38,7 +42,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell & Preise: Provisionshöhe mit 5 NRW-Anbietern testen, Kosten pro gewonnener Familie, Break-even.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 76,
       "scores": {
         "problem": 8,
@@ -443,7 +447,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl der PV-Installationsbetriebe, Lead-Kosten (Portale), Wettbewerber (HubSpot, Pipedrive, Branchensoftware wie Solarplanit, Lead-Portale) mit Preisen.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -708,7 +712,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl kleiner Kanzleien (BStBK-Statistik), Wettbewerber (DATEV Copilot/KI-Funktionen, taxandbytes-Tools, Clara, generische Mail-KI) mit Preisen.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -955,10 +959,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T15:59:46+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T15:59:49+00:00",
       "text": "Lauf 6 startet mit Max, Ida, Mara"
     },
@@ -1073,6 +1073,10 @@
     {
       "time": "2026-12-17T16:26:26+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:26:29+00:00",
+      "text": "Lauf 20 startet mit Mara, Max, Ida"
     }
   ],
   "thoughts": [
