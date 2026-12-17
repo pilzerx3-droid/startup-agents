@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:50:14+00:00",
+  "updated_at": "2026-12-17T17:51:10+00:00",
   "running": true,
   "round": 53,
   "phases": [
@@ -796,7 +796,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Fristen Ende 2026 und September 2027 sind der perfekte Vortragsaufhänger für Ortsvereine",
       "score": 768,
       "scores": {
         "problem": 78,
@@ -1582,24 +1582,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:55:58+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Datenschutzweg realistisch, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:55:58+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Theken-Aktion sehr konkret, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:56:36+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 5 Bankberater-Interviews mit Terminplan, 2 Pilotkunden"
-    },
-    {
       "time": "2026-12-17T16:56:36+00:00",
       "who": "f06",
       "kind": "schreibt",
@@ -2076,6 +2058,26 @@
       "who": "f08",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:51:10+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Haus & Grund Vermieterbefragung 2026: 24.000 Antworten, 58 % vermieten 1–5 Einheiten, 29,5 % Streit um Betriebskosten",
+      "source": "https://www.hausundgrund.de/sites/default/files/downloads/20260504-hug-vermieterbefragung-2026-alle-ergebnisse.pdf"
+    },
+    {
+      "time": "2026-12-17T17:51:10+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Neue Pflichten: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027",
+      "source": "https://www.hausundgrund.de/verein/eutin/blog/neue-gesetze-was-aendert-sich-2026"
+    },
+    {
+      "time": "2026-12-17T17:51:10+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Fristen Ende 2026 und September 2027 sind der perfekte Vortragsaufhänger für Ortsvereine"
     }
   ]
 }

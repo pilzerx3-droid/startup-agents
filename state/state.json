@@ -574,7 +574,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Fristen Ende 2026 und September 2027 sind der perfekte Vortragsaufhänger für Ortsvereine",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
@@ -1976,25 +1976,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:32:14+00:00",
-      "who": "f10",
-      "kind": "recherchiert",
-      "text": "Welche IHKs bieten 2026/27 CRA-Veranstaltungen an?"
-    },
-    {
-      "time": "2026-12-17T16:32:38+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "1–4 Cent je Rechnung, Break-even ca. 70 Restaurants, Kassenpartner als Kanal."
-    },
-    {
-      "time": "2026-12-17T16:32:38+00:00",
-      "who": "f09",
-      "kind": "liest",
-      "text": "Haus & Grund Vermieterbefragung 2026 – Zahlen zu Gebäudebestand und Sorgen der Mitglieder.",
-      "source": "https://www.hausundgrund.de/vermieterbefragung/2026/gebaeudebestand"
-    },
-    {
       "time": "2026-12-17T16:34:11+00:00",
       "who": "f09",
       "kind": "schreibt",
@@ -3191,6 +3172,26 @@
       "who": "f08",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:51:10+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Haus & Grund Vermieterbefragung 2026: 24.000 Antworten, 58 % vermieten 1–5 Einheiten, 29,5 % Streit um Betriebskosten",
+      "source": "https://www.hausundgrund.de/sites/default/files/downloads/20260504-hug-vermieterbefragung-2026-alle-ergebnisse.pdf"
+    },
+    {
+      "time": "2026-12-17T17:51:10+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Neue Pflichten: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027",
+      "source": "https://www.hausundgrund.de/verein/eutin/blog/neue-gesetze-was-aendert-sich-2026"
+    },
+    {
+      "time": "2026-12-17T17:51:10+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Fristen Ende 2026 und September 2027 sind der perfekte Vortragsaufhänger für Ortsvereine"
     }
   ]
 }
