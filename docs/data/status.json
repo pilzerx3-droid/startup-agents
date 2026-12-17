@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:53:19+00:00",
+  "updated_at": "2026-12-17T15:53:21+00:00",
   "running": true,
   "round": 2,
   "phases": [
@@ -290,7 +290,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "entscheidet: Favorit: Wareneinsatz und Kalkulation für kleine Restaurants ohne Warenwirtschaft",
+      "current_activity": "fertig: Experten-Dossier Gastronomie abgegeben",
       "score": null,
       "scores": {},
       "rank": 8,
@@ -312,7 +312,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Wohnungsmarkt: Mieten, Neubau, Eigentümer, Makler-Provision",
       "score": null,
       "scores": {},
       "rank": 9,
@@ -659,6 +659,18 @@
       "who": "f08",
       "kind": "entscheidet",
       "text": "Favorit: Wareneinsatz und Kalkulation für kleine Restaurants ohne Warenwirtschaft"
+    },
+    {
+      "time": "2026-12-17T15:53:21+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Experten-Dossier Gastronomie abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:53:21+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Wohnungsmarkt: Mieten, Neubau, Eigentümer, Makler-Provision"
     }
   ]
 }
