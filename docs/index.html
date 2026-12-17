@@ -1,20 +1,198 @@
 <!DOCTYPE html>
-<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Startup-Agenten: Ranking</title>
-<style>body{font-family:system-ui,sans-serif;max-width:900px;margin:2rem auto;padding:0 1rem}
-table{width:100%;border-collapse:collapse}td,th{padding:.4rem;border-bottom:1px solid #ddd;text-align:left}
-.bar{background:#eee;height:8px;border-radius:4px}.bar>div{background:#2f6fde;height:8px;border-radius:4px}</style></head>
-<body><h1>Startup-Agenten</h1><p id="meta">Lädt…</p><p id="summary"></p>
-<table><thead><tr><th>#</th><th>Startup</th><th>Gründer</th><th>Phase</th><th>Bis Launch</th><th>Score</th></tr></thead><tbody id="rows"></tbody></table>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Startup-Agenten · Live-Dashboard</title>
+<style>
+:root{--bg:#f7f6f3;--panel:#fff;--fg:#1d1d1b;--muted:#6b6a66;--line:#e4e2dc;--accent:#2f6fde;--ok:#1f8a4c;--warn:#b7791f;--bad:#c0392b;--grid:#ecebe6;--r:10px}
+@media (prefers-color-scheme:dark){:root{--bg:#191917;--panel:#232321;--fg:#ecebe6;--muted:#a3a29c;--line:#383835;--accent:#6b9cf0;--ok:#4cc27e;--warn:#e0a84a;--bad:#e5655a;--grid:#33332f}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:24px}
+h1{font:400 30px/1.2 Georgia,serif;margin:0}
+h2{font-size:17px;font-weight:600;margin:0 0 10px}
+.muted,.sub{color:var(--muted)}.sub{font-size:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-width:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.kpi-val{font:400 30px/1.2 Georgia,serif;font-variant-numeric:tabular-nums;margin-top:4px}
+.bar{height:6px;border-radius:3px;background:var(--grid);margin-top:6px;overflow:hidden;min-width:60px}
+.bar>span{display:block;height:100%;border-radius:3px;background:var(--accent)}
+.super{border-left:3px solid var(--ok)}
+.super ul{margin:8px 0 0;padding-left:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+tr.row{cursor:pointer}tr.row:hover td{background:var(--grid)}
+tr.det td{background:var(--bg);font-size:14px}
+.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid currentColor;white-space:nowrap}
+.st-aktiv{color:var(--ok)}.st-launchbereit{color:var(--accent)}
+.live{display:inline-flex;align-items:center;gap:6px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
+.dot.on{background:var(--ok);animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot.on{animation:none}}
+.phases{display:flex;flex-direction:column;gap:8px}
+.ph{display:grid;grid-template-columns:minmax(120px,190px) 1fr 28px;gap:10px;align-items:center;font-size:14px}
+.ph .bar{height:16px;margin:0}
+.feed{list-style:none;margin:0;padding:0;max-height:360px;overflow:auto}
+.feed li{display:grid;grid-template-columns:48px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.feed time{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;padding-top:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.agent{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;display:flex;flex-direction:column;gap:6px}
+.agent-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.steps{display:flex;gap:3px}.steps i{flex:1;height:4px;border-radius:2px;background:var(--grid)}.steps i.on{background:var(--ok)}
+.scores{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0}
+a{color:var(--accent)}
+.err{color:var(--bad)}
+details{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Startup-Agenten · Live-Dashboard</h1>
+    <p class="muted" id="lead" style="margin:6px 0 0">Lädt…</p>
+    <p class="sub" style="margin:4px 0 0"><span class="live"><span class="dot" id="dot"></span><span id="live-text"></span></span> <span id="meta"></span></p>
+  </header>
+
+  <section class="kpis">
+    <div class="card"><div class="sub">Agenten aktiv</div><div class="kpi-val" id="k-aktiv">—</div><div class="sub" id="k-aktiv-sub"></div></div>
+    <div class="card"><div class="sub">Ø % bis Launch</div><div class="kpi-val" id="k-avg">—</div><div class="sub">Durchschnitt aller Ideen</div></div>
+    <div class="card"><div class="sub">Launchbereit</div><div class="kpi-val" id="k-launch">—</div><div class="sub">alle Phasen abgeschlossen</div></div>
+    <div class="card"><div class="sub">Kosten diesen Monat (USD)</div><div class="kpi-val" id="k-kosten">—</div><div class="sub" id="k-kosten-sub"></div><div class="bar"><span id="k-kosten-bar" style="width:0"></span></div></div>
+  </section>
+
+  <section class="card super">
+    <h2>Superagent</h2>
+    <p id="sa-summary" style="margin:0">—</p>
+    <ul id="sa-dir"></ul>
+  </section>
+
+  <section class="card">
+    <h2>Ranking des Superagenten</h2>
+    <p class="sub" style="margin:0 0 8px">Sortiert nach Rang. Ein Klick auf eine Zeile zeigt Bewertung, Feedback und Verlauf.</p>
+    <div class="tw"><table>
+      <thead><tr><th class="num">#</th><th>Startup</th><th>Gründer</th><th>Phase</th><th class="num">% bis Launch</th><th class="num">Score</th><th>Status</th><th>Arbeitet gerade an</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+  </section>
+
+  <div class="two">
+    <section class="card"><h2>Wie viele Ideen in welcher Phase sind</h2><div class="phases" id="phases"></div></section>
+    <section class="card"><h2>Live-Aktivität</h2><ul class="feed" id="feed"></ul></section>
+  </div>
+
+  <section>
+    <h2>Alle Agenten: woran sie gerade arbeiten</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <details>
+    <summary>Wie „% bis Launch“ berechnet wird</summary>
+    <p>Jede Idee durchläuft sechs Phasen. Der Superagent prüft das Ergebnis jeder Phase, erst nach Freigabe geht es weiter. Der Prozentwert ergibt sich aus den abgeschlossenen Phasen. Der Score (0–100) ist die Gesamtbewertung des Superagenten aus Problem, Markt, Umsetzbarkeit, Geschäftsmodell und Qualität.</p>
+  </details>
+</div>
+
 <script>
-const esc=v=>String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-fetch("data/status.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  document.getElementById("meta").textContent=`Runde ${d.round} · aktualisiert ${new Date(d.updated_at).toLocaleString("de-DE")} · Budget ${d.budget.spent_usd.toFixed(2)} von ${d.budget.limit_usd} $`;
-  document.getElementById("summary").textContent=d.superagent.summary||"";
-  const tb=document.getElementById("rows");
-  for(const s of d.startups){const tr=document.createElement("tr");
-    const name=s.landing_page?`<a href="${esc(s.landing_page)}">${esc(s.name)}</a>`:(esc(s.name)||"(Idee folgt)");
-    tr.innerHTML=`<td>${s.rank??"–"}</td><td>${name}<br><small>${esc(s.current_activity)}</small></td><td>${esc(s.founder)}</td><td>${esc(s.phase_name)}</td><td><div class="bar"><div style="width:${s.progress_pct}%"></div></div>${s.progress_pct}%</td><td>${s.score??"–"}</td>`;
-    tb.appendChild(tr);}
-});
-</script></body></html>
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const fmt = (v, d = 0) => (+v || 0).toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
+const hhmm = (iso) => { const t = new Date(iso); return isNaN(t) ? '' : t.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'}); };
+const safeLink = (p) => (typeof p === 'string' && !/^[a-z][a-z0-9+.-]*:/i.test(p) && !p.startsWith('//')) ? p : null;
+const SCORE_LABELS = {problem: 'Problem', markt: 'Markt', umsetzbarkeit: 'Umsetzbarkeit', geschaeftsmodell: 'Geschäftsmodell', qualitaet: 'Qualität'};
+const openRows = new Set();
+
+function render(d) {
+  const S = d.startups || [], n = S.length, phases = d.phases || [];
+  const aktiv = S.filter((s) => s.status === 'aktiv').length;
+  const launch = S.filter((s) => s.status === 'launchbereit').length;
+  const avg = n ? Math.round(S.reduce((a, s) => a + (+s.progress_pct || 0), 0) / n) : 0;
+  const top = S.filter((s) => s.rank != null).sort((a, b) => a.rank - b.rank)[0];
+  const b = d.budget || {}, spent = +b.spent_usd || 0, limit = +b.limit_usd || 20;
+
+  $('lead').textContent = (top ? `${top.name || top.founder} führt das Ranking an. ` : 'Noch kein Ranking. ') +
+    `${aktiv} von ${n} Agenten arbeiten, im Schnitt sind die Ideen zu ${avg} % bis zum Launch fertig.`;
+  $('dot').className = 'dot' + (d.running ? ' on' : '');
+  $('live-text').textContent = d.running ? 'Runde läuft' : 'wartet auf die nächste Runde';
+  $('meta').textContent = ` · Runde ${d.round ?? 0} · zuletzt aktualisiert ${d.updated_at ? new Date(d.updated_at).toLocaleString('de-DE') : '—'}`;
+
+  $('k-aktiv').textContent = fmt(aktiv); $('k-aktiv-sub').textContent = `von ${n}, Status „aktiv“`;
+  $('k-avg').textContent = fmt(avg) + ' %';
+  $('k-launch').textContent = fmt(launch);
+  $('k-kosten').textContent = fmt(spent, 2);
+  $('k-kosten-sub').textContent = `Budget: ${fmt(limit)} USD · ${fmt(b.calls)} API-Aufrufe`;
+  const share = Math.min(1, spent / limit), kb = $('k-kosten-bar');
+  kb.style.width = share * 100 + '%';
+  kb.style.background = share > .85 ? 'var(--bad)' : share > .6 ? 'var(--warn)' : 'var(--ok)';
+
+  const sa = d.superagent || {};
+  $('sa-summary').textContent = sa.summary || 'Der Superagent hat noch nicht bewertet.';
+  $('sa-dir').replaceChildren(...(sa.directives || []).map((t) => el('li', null, t)));
+
+  const rows = [];
+  for (const s of S) {
+    const tr = el('tr', 'row');
+    const name = el('td'); name.append(el('div', null, s.name || '(Idee folgt)'), el('div', 'sub', s.one_liner || s.field || ''));
+    const pct = el('td', 'num'); const bar = el('div', 'bar'); const f = el('span');
+    f.style.width = (+s.progress_pct || 0) + '%'; bar.append(f); pct.append(el('div', null, fmt(s.progress_pct)), bar);
+    const st = el('td'); st.append(el('span', 'pill st-' + s.status, s.status));
+    tr.append(el('td', 'num', s.rank ?? '–'), name, el('td', null, s.founder), el('td', null, s.phase_name), pct, el('td', 'num', s.score ?? '–'), st, el('td', null, s.current_activity || ''));
+    const det = el('tr', 'det'); det.hidden = !openRows.has(s.id);
+    const dt = el('td'); dt.colSpan = 8;
+    const sc = el('div', 'scores');
+    for (const [k, label] of Object.entries(SCORE_LABELS)) if (s.scores && s.scores[k] != null) sc.append(el('span', null, `${label}: ${s.scores[k]}/10`));
+    if (sc.childElementCount) dt.append(sc);
+    if (s.directive) dt.append(el('p', null, 'Anweisung: ' + s.directive));
+    if (s.feedback) dt.append(el('p', 'muted', 'Feedback: ' + s.feedback));
+    if (s.pivots) dt.append(el('p', 'sub', `Pivots bisher: ${s.pivots}`));
+    const lp = safeLink(s.landing_page);
+    if (lp) { const p = el('p'); const a = el('a', null, 'Landingpage öffnen'); a.href = lp; a.target = '_blank'; a.rel = 'noopener'; p.append(a); dt.append(p); }
+    if (s.history && s.history.length) { const ul = el('ul'); s.history.slice().reverse().forEach((h) => ul.append(el('li', 'sub', `Runde ${h.round}: ${h.event}`))); dt.append(ul); }
+    if (!dt.childElementCount) dt.append(el('p', 'sub', 'Noch keine Bewertung.'));
+    det.append(dt);
+    tr.onclick = () => { det.hidden = !det.hidden; det.hidden ? openRows.delete(s.id) : openRows.add(s.id); };
+    rows.push(tr, det);
+  }
+  $('rows').replaceChildren(...rows);
+
+  const names = [...phases, 'Launchbereit'];
+  const counts = names.map((p, i) => i === phases.length ? launch : S.filter((s) => s.status !== 'launchbereit' && s.phase_index === i).length);
+  const max = Math.max(1, ...counts);
+  $('phases').replaceChildren(...names.map((p, i) => {
+    const row = el('div', 'ph'); const bar = el('div', 'bar'); const f = el('span');
+    f.style.width = (counts[i] / max * 100) + '%'; if (i === phases.length) f.style.background = 'var(--ok)';
+    bar.append(f); row.append(el('span', null, p), bar, el('span', 'num', counts[i]));
+    return row;
+  }));
+
+  const log = (d.log || []).slice().reverse();
+  $('feed').replaceChildren(...(log.length ? log.map((l) => { const li = el('li'); li.append(el('time', null, hhmm(l.time)), el('span', null, l.text)); return li; }) : [el('li', 'sub', 'Noch keine Aktivität.')]));
+
+  $('grid').replaceChildren(...S.map((s) => {
+    const c = el('div', 'agent'), t = el('div', 'agent-top');
+    t.append(el('strong', null, `${s.founder} · ${s.name || '(Idee folgt)'}`), el('span', 'pill st-' + s.status, s.status));
+    const steps = el('div', 'steps'); steps.setAttribute('aria-label', `Phase ${Math.min(s.phase_index + 1, phases.length)} von ${phases.length}`);
+    for (let i = 0; i < phases.length; i++) steps.append(el('i', (s.status === 'launchbereit' || i < s.phase_index) ? 'on' : ''));
+    c.append(t, steps, el('div', 'sub', `${s.phase_name} · ${fmt(s.progress_pct)} % bis Launch`), el('div', null, s.current_activity || ''));
+    return c;
+  }));
+}
+
+async function load() {
+  try {
+    const r = await fetch('data/status.json?t=' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    render(await r.json());
+  } catch (e) {
+    $('lead').replaceChildren(el('span', 'err', 'Noch keine Daten: data/status.json fehlt oder ist fehlerhaft. Sie entsteht nach der ersten Runde.'));
+  }
+}
+load();
+setInterval(load, 60000);
+</script>
+</body>
+</html>
