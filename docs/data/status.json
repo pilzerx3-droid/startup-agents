@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T22:47:05+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T22:47:23+00:00",
+  "running": false,
   "round": 101,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 100,
-    "founder_tasks": 299,
+    "runs": 101,
+    "founder_tasks": 302,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f04",
-    "f05",
-    "f06"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Alle 21 Startups sind launchbereit und in der zweiten Vertiefungsrunde. Die Rechtstexte-Runde v2 liefert erstmals echte Primärquellen statt Vorlagen und deckt bei mehreren Teams Modellrisiken auf: KlarBeleg muss die Kanzlei-Provision wegen § 9 StBerG streichen, PflegeKompass muss die Anbietergebühr gegen die Preisregel der AnFöVO NRW absichern, FeedbackFuchs muss Schülernamen vor dem Upload entfernen. Das Ranking bleibt eng; den Ausschlag geben jetzt echte Gespräche und Behördenauskünfte, nicht weitere Dokumente.",
+    "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 bringt Primärquellen statt Vorlagen. In diesem Paket korrigieren zwei Teams ihr Verkaufsargument ehrlich (RetourRadar streicht das Vernichtungsverbot, GrünAntwort wartet mit der Wertschöpfungsketten-Regel auf die Anwältin), MeisterZeit entdeckt mit Angebot vs. Aufmaß und Widerrufsbelehrung echten Zusatznutzen. Plattformrisiken (WhatsApp, Shopify) sind jetzt konkret benannt. Ranking bleibt eng; den Ausschlag geben echte Gespräche.",
     "directives": [
-      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde oder Kammer formulieren und versandfertig machen.",
-      "Primärquellen (Gesetz, Verordnung, Behördenmerkblatt) vor Sekundärquellen nutzen und mit Fassungsdatum zitieren.",
+      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde, Kammer oder Plattform formulieren und versandfertig machen.",
+      "Verkaufsargumente streichen, die rechtlich nicht für die eigene Zielgruppe gelten.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-17T22:44:06+00:00"
+    "updated_at": "2026-12-17T22:47:23+00:00"
   },
   "startups": [
     {
@@ -210,28 +206,24 @@
       "one_liner": "MeisterZeit macht aus Fotos und einer Sprachnachricht per WhatsApp in wenigen Minuten ein fertiges Angebot für kleine Malerbetriebe – ohne neue Software.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
-      "score": 856,
+      "current_activity": "Ich baue Aufmaß-Klausel und Widerrufsbaustein in das Demo-Angebot ein und frage zwei Malermeister, wie sie heute Angebote absichern.",
+      "score": 860,
       "scores": {
         "problem": 86,
         "markt": 78,
-        "umsetzbarkeit": 92,
+        "umsetzbarkeit": 91,
         "geschaeftsmodell": 82,
-        "qualitaet": 90
+        "qualitaet": 93
       },
       "rank": 3,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Den Wortlaut der WhatsApp Business Solution Terms selbst lesen und die Aufmaß-Vorlage mit Widerrufsbaustein im Demo-Angebot zeigen; zwei Malermeister fragen, ob sie Aufmaß oder Festpreis schreiben.",
+      "feedback": "Sehr gute Vertiefung mit Produktwirkung: Die WhatsApp-Regel für KI-Anbieter (seit 15.01.2026) ist richtig eingeordnet und mit Ersatzkanal abgesichert. Angebot vs. Kostenvoranschlag (HWK-Merkblatt, § 649 BGB) und Widerrufsbelehrung bei Fernabsatz sind echte Zusatznutzen für kleine Betriebe. Die Meta-Bedingungen wurden nur über eine Sekundärquelle gelesen.",
       "pivots": 0,
       "landing_page": "startups/f04/",
       "history": [
-        {
-          "round": 28,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 35,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -267,6 +259,10 @@
         {
           "round": 94,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 101,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -278,7 +274,7 @@
         "MVP & Landingpage": "MVP: Landingpage mit Demo-Bildstrecke (5 Schritte, 08:12–08:17: Sprachnachricht → Rückfrage → Angebot → OK), Pilotangebot über Farbengroßhändler und Pilotanmeldung (Betrieb, E-Mail, WhatsApp-Nummer, Großhändler). Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Wizard of Oz – WhatsApp-Business-Nummer, Sprachnachricht wird per KI transkribiert, Tobias erstellt mit Vorlage und Preisliste das Angebot, Ziel unter 10 Minuten.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: 1 Farbengroßhändler-Niederlassung (Zielliste MEGA eG, regionale Händler), Theken-Aktion an 4 Vormittagen (Demo am Tablet, Aufsteller mit QR, Gratis-Pilot), Wochenziele: W1–2 Niederlassung gewinnen, W3–4 Theken-Aktion → 12 Betriebe, W5–6 → 20 Betriebe, W7–13 Nutzung ≥ 5 Angebote/Betrieb, ab Monat 4 zahlend (Ziel 10). Kennzahlen: Zeit bis Angebot < 10 min, Auftragsquote, Wechsel ins Abo 50 %. Abbruch: < 8 Betriebe nach Theken-Aktion. Rechtliches inkl. WhatsApp-Business-API, AV-Vertrag. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Maler-Innungen und Großhändler-Theken, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fotos aus Kundenwohnungen, Sprachnachrichten, Kunden- und Betriebsdaten, AGB-Kernpunkte. Top-Risiken: Fotos aus Wohnungen (DSGVO Art. 5, 6); WhatsApp Business API (Art. 44 ff. DSGVO); Haftung für Angebotsfehler (BGB §§ 305 ff.). Anwältin prüft: Haftungsbegrenzung, Drittlandtransfer WhatsApp.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit drei neuen Produktfolgen. (1) WhatsApp: Seit 15.01.2026 verbietet Meta KI-Anbieter, deren Kernprodukt ein Allzweck-Assistent ist; MeisterZeit bleibt zulässig, wenn der Bot nur Angebote erstellt und keine freien Fragen beantwortet – das wird technisch begrenzt, plus SMS/E-Mail als Notfallkanal. (2) Ein Angebot ist bindend (HWK-Merkblatt); KI-Messfehler träfen den Maler. Standard wird deshalb „Angebot mit Abrechnung nach Aufmaß“ bzw. Kostenvoranschlag mit Hinweis auf § 649 BGB. (3) Angebote per WhatsApp an Verbraucher sind Fernabsatz: Widerrufsbelehrung nach § 312g/Art. 246a EGBGB wird als Baustein eingefügt. Impressum, Datenschutz, AGB, 8 Risiken, 4 Prüfpunkte.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 600 Malerbetriebe in Monat 36, Umsatz ca. 23400 €/Monat; Break-even inkl. Gehalt Monat 12; Finanzierungsbedarf ca. 4900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss ich dafür eine neue App lernen?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Wettbewerb ist da, setzt aber eine Handwerkersoftware voraus. Unsere Lücke: kleine Malerbetriebe ohne Software, nur WhatsApp. Positionierung „ohne neue Software“ schärfen.",
@@ -706,6 +702,90 @@
       }
     },
     {
+      "id": "f06",
+      "founder": "Karim",
+      "background": "Logistiker aus dem Onlinehandel",
+      "field": "E-Commerce & Logistik",
+      "name": "RetourRadar",
+      "one_liner": "Retouren-Ursachenanalyse und Größenhinweise für Shopify-Modehändler mit 0,5–5 Mio. € Umsatz – zeigt, welche Artikel wegen Passform zurückkommen, und senkt die Quote.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
+      "progress_pct": 100,
+      "current_activity": "Ich baue die Pflicht-Webhooks und die Datenminimierung in den CSV-Pilot ein und streiche das Vernichtungsverbot aus Pitch und Landingpage.",
+      "score": 804,
+      "scores": {
+        "problem": 80,
+        "markt": 72,
+        "umsetzbarkeit": 85,
+        "geschaeftsmodell": 74,
+        "qualitaet": 91
+      },
+      "rank": 9,
+      "directive": "In den nächsten Händlergesprächen prüfen, wie Retourengründe heute erfasst werden (Feld, Freitext, gar nicht), und Pitch und Landingpage ohne Vernichtungsverbot aktualisieren.",
+      "feedback": "Sauber: Shopify-Pflicht-Webhooks mit Fristen, Datenminimierung als Designprinzip, Mindestdaten für Fit-Hinweise gegen Irreführung. Starke ehrliche Korrektur beim Vernichtungsverbot (kleine Shops ausgenommen). Offen bleibt das größere Geschäftsrisiko: ob kleine Shops Retourengründe strukturiert erfassen.",
+      "pivots": 0,
+      "landing_page": "startups/f06/",
+      "history": [
+        {
+          "round": 36,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 43,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 52,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 59,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 66,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 73,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 80,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 87,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 94,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 101,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Größenberatung wirkt – Großhändler investieren massiv (Zalando 3D-Avatare, Bonprix KI-Größenempfehlung 2026, Deloitte-Briefing 2026 zu weniger Fashion-Retouren dank KI); Anbieter nennen Retourensenkungen im ein- bis niedrigen zweistelligen Prozentbereich (Herstellerangaben, nicht unabhängig). Für RetourRadar bleiben 3 Prozentpunkte eine Hypothese für den Pilot. Shopify-Modeshops DACH: Schätzung 8–15 Tsd., davon 2–4 Tsd. im Zielumsatz. Wettbewerber: Fit Finder, Easysize, Kiwisizing, ReturnGo/Loop/parcelLab und Shopify-Apps; Preise 20–500+ €/Monat.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Preisstaffel nach Retouren/Monat (Starter 79 € bis 300, Pro 149 € bis 1.000, Scale 299 €). Pilot mit 3 Shops: A/B-Test auf Artikelebene (Hälfte der Problemartikel mit Fit-Hinweis, Hälfte ohne, 8 Wochen), Retourenquote je Artikel als Messgröße, Saisoneffekte durch Kontrollgruppe neutralisiert. Variable Kosten ca. 5–10 €/Shop/Monat. CAC über Shopify App Store ca. 150–250 €, über Shopify-Agenturen ca. 200 €. Break-even 4.000 €/Monat bei ca. 35–40 Shops.",
+        "Pitch": "Pitch: Beispielrechnung 1-Mio.-Shop – Ø Warenkorb 70 €, ca. 14.300 Bestellungen/Jahr, Retourenquote 40 % → 5.700 Retouren à ca. 15 € Prozesskosten ≈ 86 T€/Jahr; 30 % Passformretouren auf Problemartikeln, Fit-Hinweis senkt diese um 20 % (Annahme) → ca. 340 Retouren weniger, ≈ 5 T€ Kosten plus gerettete Marge ≈ 9–10 T€/Jahr gegenüber 1,8 T€ Abo (Pro 149 €). Pilotdesign: 3 Shops, Problemartikel zufällig halbiert, 8 Wochen, Retourenquote je Artikel, Kontrollgruppe gegen Saison. Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Retouren-Rechner (Umsatz, Warenkorb, Quote → Retouren/Jahr und Einsparung; Beispiel 1 Mio. € → 5.714 Retouren, ca. 9.600 € Einsparung; Annahmen gekennzeichnet), 3-Schritte-Erklärung und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Analyse per CSV-Export aus Shopify statt App, Fit-Hinweise per Theme-Snippet manuell eingebaut.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 Kontakt zu 10 Shopify-Agenturen mit Modefokus (Shopify-Partnerverzeichnis) → 3 Agenturpartner mit 15 % Provision; Woche 3–5 3 Pilotshops, Woche 5–13 A/B-Pilot 8 Wochen; parallel Shopify-App-Review vorbereiten. Erste 100 Kunden nach App-Store-Start (Monat 6–12). Kennzahlen: ≥ 15 % weniger Passformretouren, Conversion stabil, Agentur-Empfehlungen. Abbruch: Pilot < 10 % Reduktion → Produkt auf reine Analyse umstellen oder einstellen. Menschen-Checkliste inkl. Shopify-Partnerkonto.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Shopify App Store, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit konkreten Plattform- und Rechtspflichten. Shopify verlangt drei Pflicht-Webhooks (customers/data_request, customers/redact, shop/redact), Erledigung binnen 30 Tagen und Löschung der Händlerdaten nach Deinstallation; RetourRadar fragt deshalb keine Namen oder Adressen ab, nur Artikel, Größe, Retourengrund. Ehrliche Korrektur: Das Vernichtungsverbot der Ökodesign-VO gilt für große Unternehmen seit 19.07.2026, für mittlere ab 2030 – unsere kleinen Zielshops sind ausgenommen, also kein Verkaufsargument. Fit-Hinweise auf Produktseiten werden aus echten Daten formuliert und vom Händler freigegeben (UWG § 5). Impressum, Datenschutz (AV-Vertrag), AGB, 8 Risiken, Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 Shops in Monat 36, Umsatz ca. 33000 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 600 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Studie vor dem Verkaufsgespräch nachlesen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 10 zahlende Shops in 90 Tagen über Shopify App Store; Budget ca. 650 €."
+      }
+    },
+    {
       "id": "f09",
       "founder": "Nina",
       "background": "Immobilienmaklerin",
@@ -726,7 +806,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 90
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
       "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
@@ -798,28 +878,24 @@
       "one_liner": "Der 9-Tage-Basisbericht nach dem freiwilligen EU-Standard (VS, ehem. VSME) für Zulieferer mit 20–250 Mitarbeitern – fertig für Bank- und Kundenanfragen, ab 1.490 €.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
-      "score": 800,
+      "current_activity": "Ich schreibe die einseitige Formulierungshilfe „Was Sie mit Ihrem Bericht werben dürfen“ und prüfe den aktuellen Stand der delegierten VS-Fassung.",
+      "score": 802,
       "scores": {
         "problem": 78,
         "markt": 72,
         "umsetzbarkeit": 84,
         "geschaeftsmodell": 76,
-        "qualitaet": 90
+        "qualitaet": 91
       },
-      "rank": 10,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "rank": 11,
+      "directive": "Aktuellen Stand der delegierten Verordnung zum freiwilligen Standard und den genauen Wortlaut der Wertschöpfungsketten-Regel belegen; Formulierungshilfe als einseitige Beilage fertigstellen.",
+      "feedback": "Gut: Omnibus I mit Amtsblattdatum, UWG-Schwarze-Liste Nr. 2a/4a–4c seit 27.09.2026 und daraus abgeleitete Produktregeln (kein Siegel, Vermerk 'nicht geprüft', Formulierungshilfe). Ehrlich, dass der Wertschöpfungsketten-Wortlaut noch nicht geprüft ist. Der Stand der delegierten VS-Verordnung im Dezember 2026 hätte recherchiert werden können, statt ihn offen zu lassen.",
       "pivots": 0,
       "landing_page": "startups/f05/",
       "history": [
-        {
-          "round": 29,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 36,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -855,6 +931,10 @@
         {
           "round": 94,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 101,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -866,95 +946,11 @@
         "MVP & Landingpage": "MVP: Landingpage mit Musterbericht-Vorschau (B3 Energie/THG, fiktiv), 9-Tage-Ablauf, Festpreis 1.490 €/Folgejahr 690 €/Fragebogen-Service 190 € und Erstgespräch-Formular (Unternehmen, Anlass). Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: erster Bericht als Dienstleistung mit Tabellenvorlage und Emissionsfaktoren (UBA/BAFA), Zeit je Bericht messen (Ziel 10–12 h).",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfragen an 10 Firmenkundenberater (Sparkassen/Volksbanken der Region, LinkedIn + Filialtelefon) → 5 Interviews in Woche 3–5 (Leitfaden); Ziel 2 Pilotkunden über Empfehlung bis Woche 8, Berichte bis Woche 10; parallel 2 IHK-Veranstaltungen. Erste 100 Kunden: realistisch 20 Berichte im 1. Jahr (Kapazität 12/Monat). Kennzahlen: Interviews mit Zustimmung ≥ 3/5, Lieferzeit 9 Tage, Stunden je Bericht ≤ 12. Abbruch: < 3 von 5 Bankern sehen Nutzen → Fokus Fragebogen-Service. Rechtliches inkl. Berufshaftpflicht, keine Prüfungsleistung. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Einkaufsabteilungen großer Kunden (Zulieferer-Programm), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Unternehmensdaten (Energie, Personal-Kennzahlen aggregiert), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung für Kennzahlen (BGB § 634 ff., § 280); Greenwashing (UWG § 5, RL (EU) 2024/825); Personaldaten (DSGVO Art. 5). Anwältin prüft: Vertragsmuster mit Haftungsbegrenzung, Abgrenzung zu Prüfungsleistungen.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 auf aktuellem Stand: Omnibus I ist seit 26.02.2026 im Amtsblatt, der freiwillige Standard (VS, ehem. VSME) gilt künftig als Bezugspunkt bis 1.000 Mitarbeitende; die delegierte Fassung muss vor jedem Bericht geprüft werden. Neues Hauptrisiko: Seit 27.09.2026 verbietet das UWG (Anhang Nr. 4a–4c) allgemeine Umweltaussagen ohne Nachweis und Klimaneutral-Aussagen über Kompensation. Kunden könnten unseren Bericht so in Werbung nutzen. Deshalb: Nutzungsklausel im Vertrag, Formulierungshilfe „zulässig/unzulässig“, Bericht trägt den Vermerk „nicht geprüft“. Dazu Impressum, Datenschutz, AGB als Werkvertrag, 8 Risiken, Prüfpunkte, Vermögensschadenhaftpflicht.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 90 Berichtskunden (Folgejahr 690 €) in Monat 36, Umsatz ca. 11043 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 2900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist der VS-Standard für uns Pflicht?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Kostenlose Leitfäden erklären, nehmen aber keine Arbeit ab. Unser Festpreis-Bericht in 9 Tagen bleibt das Angebot; Begriff „VS“ überall konsequent verwenden.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 5 zahlende Berichtskunden in 90 Tagen über Einkaufsabteilungen großer Kunden (Zulieferer-Programm); Budget ca. 500 €."
-      }
-    },
-    {
-      "id": "f06",
-      "founder": "Karim",
-      "background": "Logistiker aus dem Onlinehandel",
-      "field": "E-Commerce & Logistik",
-      "name": "RetourRadar",
-      "one_liner": "Retouren-Ursachenanalyse und Größenhinweise für Shopify-Modehändler mit 0,5–5 Mio. € Umsatz – zeigt, welche Artikel wegen Passform zurückkommen, und senkt die Quote.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
-      "progress_pct": 100,
-      "current_activity": "denkt: Vernichtungsverbot gilt erst für große Händler (ab 19.07.2026), mittlere ab 2030; meine Zielshops sind klein und ausgenommen. Kein Verkaufsargument",
-      "score": 800,
-      "scores": {
-        "problem": 80,
-        "markt": 74,
-        "umsetzbarkeit": 84,
-        "geschaeftsmodell": 74,
-        "qualitaet": 88
-      },
-      "rank": 11,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
-      "pivots": 0,
-      "landing_page": "startups/f06/",
-      "history": [
-        {
-          "round": 29,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 36,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 43,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 52,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 59,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 66,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 73,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 80,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        },
-        {
-          "round": 87,
-          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
-        },
-        {
-          "round": 94,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Größenberatung wirkt – Großhändler investieren massiv (Zalando 3D-Avatare, Bonprix KI-Größenempfehlung 2026, Deloitte-Briefing 2026 zu weniger Fashion-Retouren dank KI); Anbieter nennen Retourensenkungen im ein- bis niedrigen zweistelligen Prozentbereich (Herstellerangaben, nicht unabhängig). Für RetourRadar bleiben 3 Prozentpunkte eine Hypothese für den Pilot. Shopify-Modeshops DACH: Schätzung 8–15 Tsd., davon 2–4 Tsd. im Zielumsatz. Wettbewerber: Fit Finder, Easysize, Kiwisizing, ReturnGo/Loop/parcelLab und Shopify-Apps; Preise 20–500+ €/Monat.",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Preisstaffel nach Retouren/Monat (Starter 79 € bis 300, Pro 149 € bis 1.000, Scale 299 €). Pilot mit 3 Shops: A/B-Test auf Artikelebene (Hälfte der Problemartikel mit Fit-Hinweis, Hälfte ohne, 8 Wochen), Retourenquote je Artikel als Messgröße, Saisoneffekte durch Kontrollgruppe neutralisiert. Variable Kosten ca. 5–10 €/Shop/Monat. CAC über Shopify App Store ca. 150–250 €, über Shopify-Agenturen ca. 200 €. Break-even 4.000 €/Monat bei ca. 35–40 Shops.",
-        "Pitch": "Pitch: Beispielrechnung 1-Mio.-Shop – Ø Warenkorb 70 €, ca. 14.300 Bestellungen/Jahr, Retourenquote 40 % → 5.700 Retouren à ca. 15 € Prozesskosten ≈ 86 T€/Jahr; 30 % Passformretouren auf Problemartikeln, Fit-Hinweis senkt diese um 20 % (Annahme) → ca. 340 Retouren weniger, ≈ 5 T€ Kosten plus gerettete Marge ≈ 9–10 T€/Jahr gegenüber 1,8 T€ Abo (Pro 149 €). Pilotdesign: 3 Shops, Problemartikel zufällig halbiert, 8 Wochen, Retourenquote je Artikel, Kontrollgruppe gegen Saison. Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Retouren-Rechner (Umsatz, Warenkorb, Quote → Retouren/Jahr und Einsparung; Beispiel 1 Mio. € → 5.714 Retouren, ca. 9.600 € Einsparung; Annahmen gekennzeichnet), 3-Schritte-Erklärung und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Analyse per CSV-Export aus Shopify statt App, Fit-Hinweise per Theme-Snippet manuell eingebaut.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 Kontakt zu 10 Shopify-Agenturen mit Modefokus (Shopify-Partnerverzeichnis) → 3 Agenturpartner mit 15 % Provision; Woche 3–5 3 Pilotshops, Woche 5–13 A/B-Pilot 8 Wochen; parallel Shopify-App-Review vorbereiten. Erste 100 Kunden nach App-Store-Start (Monat 6–12). Kennzahlen: ≥ 15 % weniger Passformretouren, Conversion stabil, Agentur-Empfehlungen. Abbruch: Pilot < 10 % Reduktion → Produkt auf reine Analyse umstellen oder einstellen. Menschen-Checkliste inkl. Shopify-Partnerkonto.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Shopify App Store, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bestell- und Retourendaten mit Kundendaten der Shops (Auftragsverarbeitung), AGB-Kernpunkte. Top-Risiken: Auftragsverarbeitung (Art. 28 DSGVO); Shopify-Bedingungen (Shopify Partner Terms); Irreführende Größenhinweise (UWG § 5). Anwältin prüft: AV-Vertrag, AGB auf Shopify-Bedingungen abstimmen.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 Shops in Monat 36, Umsatz ca. 33000 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 600 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Studie vor dem Verkaufsgespräch nachlesen.",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 10 zahlende Shops in 90 Tagen über Shopify App Store; Budget ca. 650 €."
       }
     },
     {
@@ -1800,10 +1796,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:52:54+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:52:57+00:00",
       "text": "Lauf 87 startet mit Tobias, Lea, Karim"
     },
@@ -1918,39 +1910,13 @@
     {
       "time": "2026-12-17T22:44:08+00:00",
       "text": "Lauf 101 startet mit Tobias, Lea, Karim"
+    },
+    {
+      "time": "2026-12-17T22:47:23+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:54:50+00:00",
-      "who": "f11",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:50+00:00",
-      "who": "f12",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:54:50+00:00",
-      "who": "f12",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:54:51+00:00",
-      "who": "f12",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
     {
       "time": "2026-12-17T19:54:51+00:00",
       "who": "superagent",
@@ -2406,6 +2372,36 @@
       "who": "f06",
       "kind": "denkt",
       "text": "Vernichtungsverbot gilt erst für große Händler (ab 19.07.2026), mittlere ab 2030; meine Zielshops sind klein und ausgenommen. Kein Verkaufsargument"
+    },
+    {
+      "time": "2026-12-17T22:47:07+00:00",
+      "who": "f06",
+      "kind": "entscheidet",
+      "text": "Nur Artikel, Größe, Grund und gehashte IDs; Vernichtungsverbot raus aus dem Pitch"
+    },
+    {
+      "time": "2026-12-17T22:47:07+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:47:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "MeisterZeit: Aufmaß statt Festpreis und Widerrufsbaustein sind echter Mehrwert für Betriebe"
+    },
+    {
+      "time": "2026-12-17T22:47:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "GrünAntwort: UWG-Schwarze-Liste sauber umgesetzt, Stand der VS-Verordnung noch offen"
+    },
+    {
+      "time": "2026-12-17T22:47:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "RetourRadar: Datenminimierung gut, Vernichtungsverbot ehrlich gestrichen"
     }
   ]
 }
