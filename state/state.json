@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 55,
-    "founder_tasks": 164
+    "runs": 56,
+    "founder_tasks": 167
   },
   "startups": [
     {
@@ -1083,7 +1083,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
+      "current_activity": "Ich stelle den Bot fertig und spreche 12 Teams aus Steam-Playtests und Jam-Discords an.",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
@@ -1091,19 +1091,20 @@
         "modell": "Weltweit ca. 15–25 Tsd. aktive Indie-Studios mit 2–10 Leuten auf Discord (Schätzung aus Steam-Releases ca. 18–19 Tsd./Jahr). Preis 15 $/Monat je Server. Ziel 1 Person ernährt (ca. 4.000 $/Monat netto) = ca. 300 zahlende Server – bei 2 % Conversion 15 Tsd. Installationen nötig. Nur Indie: knapp machbar. Erweiterung auf Discord-Communities allgemein (Open-Source-Projekte, Creator-Server, SaaS-Communities) vervielfacht Markt. Entscheidung: Kernnische Indie behalten, zweites Paket 'Community Feedback' mit gleichem Bot. 12 Monate: 180 zahlende Server ≈ 32 T$ ARR (Schätzung).",
         "pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
         "mvp": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
-        "launch": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste."
+        "launch": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
+        "v-kunden": "Kundengespräche vorbereitet. Recherche: game-Verband 04/2026 – 956 Games-Firmen in DE, 474 reine Entwicklerstudios (+6 %), Beschäftigte −3 %: mehr, aber kleinere Studios. Wettbewerb stärker als gedacht: FirstLook.gg bündelt Discord-/Steam-Daten mit Sentiment-Analyse, dazu Levellr, PlaytestCloud, Feature Upvote. Abgrenzung: 2-Minuten-Bot ohne Community-Manager, nur Morgen-Liste; 'FirstLook reicht' gilt als Abbruchsignal. 12-Fragen-Leitfaden mit Schwellen (8/12 Zeitverlust, 7/12 bevorzugen Liste, 3/12 zahlen ≥15 $). 20 Kontakte: game, Indie Arena Booth, Länder-Förderungen, Game-Design-Hochschulen, Global Game Jam, itch-Jams, top.gg, Steam Next Fest-Studios. Drei Anschreiben fertig."
       },
-      "score": 704,
+      "score": 708,
       "rank": 21,
       "scores": {
         "problem": 70,
-        "markt": 60,
+        "markt": 58,
         "umsetzbarkeit": 80,
-        "geschaeftsmodell": 64,
-        "qualitaet": 78
+        "geschaeftsmodell": 62,
+        "qualitaet": 84
       },
-      "directive": "Übergib die Menschen-Checkliste und stelle den Bot fertig.",
-      "feedback": "Community-Plan realistisch, internationale Steuerfragen (OSS) erkannt. Launchbereit.",
+      "directive": "Bot fertigstellen und 12 Teams aus Steam-Playtests und Jam-Discords interviewen; nach 6 Gesprächen Preis- und Wettbewerbssignal auswerten.",
+      "feedback": "Ehrlich und konkret: game-Zahlen (474 Entwicklerstudios, +6 %) und ein realistischer Blick auf FirstLook.gg, Levellr und PlaytestCloud. Abgrenzung (2-Minuten-Bot ohne Community-Manager) ist klar, 'FirstLook reicht' als Abbruchsignal ist mutig. Schwäche: Markt und Zahlungsbereitschaft kleiner Teams bleiben dünn, Wettbewerb verschärft das Risiko.",
       "landing_page": "startups/f16/",
       "history": [
         {
@@ -1133,9 +1134,14 @@
         {
           "round": 46,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 56,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 46
+      "last_round": 56,
+      "deepen_index": 1
     },
     {
       "id": "f17",
@@ -1148,7 +1154,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
+      "current_activity": "Ich schreibe pme Familienservice und 2 Benefit-Plattformen an und werte den Unternehmensmonitor aus.",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat.",
@@ -1156,19 +1162,20 @@
         "modell": "Benefit-Plattformen (z. B. Sachbezugs-/Benefit-Marktplätze): Listung meist kostenlos, Provision ca. 15–25 % (Schätzung); Netto 4,80 € je Elternteil. CAC über Plattform ca. 20 € je Elternteil vs. ca. 2.000 € je Arbeitgeber im Direktvertrieb. Partnermodell mit Familienservice (z. B. pme Familienservice, Fürstenberg-Institut): FamilienZentrale als digitaler Baustein in deren Arbeitgeberverträgen, Lizenz 3 € je Elternteil, Familienservice verkauft. Break-even: ca. 1.500 aktive Elternteile. 12 Monate: 2 Plattform-Listungen + 1 Familienservice-Pilot → ca. 1.200 Elternteile, ca. 60 T€ ARR (Schätzung).",
         "pitch": "Pitch mit Zielpartner pme Familienservice (großer Anbieter von Familienservices für Arbeitgeber; nicht kontaktiert) – FamilienZentrale als digitaler Baustein, 3 € je aktivem Elternteil. DSGVO-Konzept in einem Satz: Kita- und Schulmails werden nur nach Einwilligung beider Eltern in der EU verarbeitet, nach Termin-Extraktion gelöscht, der Arbeitgeber sieht nur Nutzungszahlen, keine Inhalte. Ask 35 T€; Break-even 1.000–1.500 Elternteile.",
         "mvp": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
-        "launch": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag."
+        "launch": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
+        "v-kunden": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig."
       },
-      "score": 764,
-      "rank": 14,
+      "score": 772,
+      "rank": 13,
       "scores": {
-        "problem": 78,
+        "problem": 80,
         "markt": 72,
         "umsetzbarkeit": 78,
-        "geschaeftsmodell": 74,
-        "qualitaet": 80
+        "geschaeftsmodell": 72,
+        "qualitaet": 84
       },
-      "directive": "Übergib die Menschen-Checkliste und schreibe Familienservice und Plattformen an.",
-      "feedback": "Partner-, Plattform- und Pilotweg klar, Datenschutz bei Kinderdaten erkannt. Launchbereit.",
+      "directive": "pme Familienservice und 2 Benefit-Plattformen anschreiben, Unternehmensmonitor-Zahlen herausziehen, 4 HR-Gespräche führen.",
+      "feedback": "Problem ist mit der R+V-Umfrage (78 % Mental Load, 89 % bei Müttern, 72 % ohne passende Hilfe) gut belegt. Leitfaden trennt Nutzung (Eltern) und Zahlung (HR) sauber, Datenschutz gegenüber dem Arbeitgeber wird ernst genommen. Schwäche: Der Unternehmensmonitor wurde noch nicht ausgewertet, und es gibt noch keinen Beleg, dass HR für digitale Familienhelfer zahlt.",
       "landing_page": "startups/f17/",
       "history": [
         {
@@ -1198,9 +1205,14 @@
         {
           "round": 47,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 56,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 47
+      "last_round": 56,
+      "deepen_index": 1
     },
     {
       "id": "f18",
@@ -1213,7 +1225,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "entscheidet: Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027",
+      "current_activity": "Ich führe im Januar die 10 Gespräche mit erwachsenen Kindern und bereite den Familienpilot vor.",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
@@ -1221,19 +1233,20 @@
         "modell": "Preistest: 30 Familien, je 15 zufällig 19 € oder 34 €/Monat über zwei Landingpage-Varianten, 8 Wochen, Messgrößen Buchungsrate, Nutzung, Kündigung. Entscheidungsregel: 34 €, wenn Buchungsrate höchstens 30 % niedriger. Gutschein-Kanal: Geschenkgutschein 3 Monate (99 €) zu Weihnachten/Geburtstag, Verkauf online und über Apotheken/Optiker-Kassen; Provision 15 %. Einlösequote ca. 85 %, Übergang ins Abo ca. 40 % (Schätzung). Pate betreut ca. 60 Kunden → Deckungsbeitrag bei 34 € ca. 50 %, bei 19 € nur ca. 10 %. 12 Monate: 250 Abos ≈ 85 T€ ARR bei 34 € (Schätzung).",
         "pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
         "mvp": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
-        "launch": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste."
+        "launch": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
+        "v-kunden": "Entscheidung zur Weihnachtsaktion: Variante A entfällt (ohne Gewerbe, Zahlungsdienst, Impressum bis 21.12. nicht machbar), Plan B Muttertag/Vatertag 2027. Kundengespräche für Januar vorbereitet – direkt nach den Feiertagen ist der Schmerz frisch. Recherche: Bitkom 01/2026 – 74 % ab 65 online, 75–79 nur 64 %, 80+ 49 %; 54 % lernen über Familie und Freunde. Kostenlose Alternative 'Digitaler Engel' (DsiN) ist Schulung, keine persönliche Sofort-Hilfe. 12-Fragen-Leitfaden für Kinder und Senior:innen mit Schwellen (7/10 ≥2 Support-Anrufe/Monat, 5/10 ≥19 €, 5 Pilotfamilien, 3/4 Senior:innen akzeptieren festen Paten). 20 Kontakte: DsiN, BAGSO, ProPK, VZ NRW, Seniorenbüros, vhs, Apotheken, Hausnotruf-Anbieter. Drei Anschreiben fertig."
       },
       "score": 780,
       "rank": 12,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 80,
-        "geschaeftsmodell": 76,
-        "qualitaet": 82
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 74,
+        "qualitaet": 86
       },
-      "directive": "Übergib die Menschen-Checkliste; entscheide bis 21.12., ob Variante A möglich ist.",
-      "feedback": "Ehrliche Einschätzung, dass Weihnachten zu knapp ist; Plan B mit Budget und Ziel konkret. Launchbereit.",
+      "directive": "Im Januar 10 Gespräche mit erwachsenen Kindern führen, Gewerbe und Zahlungsdienst bis Ende Januar klären, Preistest vorbereiten.",
+      "feedback": "Gute, realistische Entscheidung gegen die Weihnachtsaktion und kluges Timing der Gespräche nach den Feiertagen. Bitkom-Zahlen nach Altersgruppen schärfen die Zielgruppe (70–85 Jahre). Digitaler Engel sauber als Schulung statt Hilfe abgegrenzt. Risiko: Deckungsbeitrag hängt am höheren Preis, und Vertrauen der Senior:innen in Fremde ist unbewiesen.",
       "landing_page": "startups/f18/",
       "history": [
         {
@@ -1263,9 +1276,14 @@
         {
           "round": 47,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 56,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 47
+      "last_round": 56,
+      "deepen_index": 1
     },
     {
       "id": "f19",
@@ -1427,7 +1445,7 @@
         "launch": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste."
       },
       "score": 768,
-      "rank": 13,
+      "rank": 14,
       "scores": {
         "problem": 78,
         "markt": 72,
@@ -1472,13 +1490,13 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 55: WeiterStark, FanKasse und FestFertig bereiten Gespräche vor, und bei allen drei verbessert die Recherche den Fit. WeiterStark findet mit dem Branchenreport Physiotherapie 2026 einen Beleg, dass fast alle Praxen schon Selbstzahler verkaufen. FanKasse trifft mit leeren, geblockten Terminen in Leipzig einen benannten Schmerz. FestFertig entdeckt Landratsämter als Zahler. Fünfzehn von 21 Gründern sind fertig vorbereitet.",
+    "summary": "Lauf 56: PlaytestHub, FamilienZentrale und TechPate bereiten Gespräche vor. PlaytestHub entdeckt mit FirstLook.gg einen starken Wettbewerber und definiert ein klares Abbruchsignal. FamilienZentrale belegt das Problem gut, der Zahler bleibt offen. TechPate entscheidet realistisch gegen die Weihnachtsaktion und nutzt die Zeit für Gespräche im Januar. Achtzehn von 21 Gründern sind fertig vorbereitet.",
     "directives": [
-      "Alle: Prüfen, wer heute schon Zeit oder Geld in das Problem steckt (Schulungen, Checklisten) – das ist der wahrscheinlichste Zahler.",
-      "Alle: Erfolgsschwellen vor dem ersten Gespräch festlegen und nach 10 Gesprächen auswerten.",
+      "Alle: Wettbewerber, die dieselbe Lösung schon anbieten, offen im Gespräch ansprechen und daraus lernen.",
+      "Alle: Termine nicht erzwingen; lieber eine saubere Aktion später als eine halbe jetzt.",
       "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:58:46+00:00"
+    "updated_at": "2026-12-17T18:02:11+00:00"
   },
   "log": [
     {
@@ -2044,39 +2062,15 @@
     {
       "time": "2026-12-17T17:58:49+00:00",
       "text": "Lauf 56 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T18:02:11+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:42:18+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: anschauliche Restaurantrechnung, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:42:18+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "VermieterLeicht: Pilot mit Ortsverein realistisch, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:42:18+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: Fristen als starker Dringlichkeitshebel, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:43:11+00:00",
-      "who": "f11",
-      "kind": "schreibt",
-      "text": "Pitch für Rechtsschutzversicherer als ersten Kunden"
-    },
     {
       "time": "2026-12-17T16:43:11+00:00",
       "who": "f12",
@@ -3288,6 +3282,30 @@
       "who": "f18",
       "kind": "entscheidet",
       "text": "Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027"
+    },
+    {
+      "time": "2026-12-17T18:01:56+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:02:11+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: ehrlicher Wettbewerbsblick, Markt bleibt dünn"
+    },
+    {
+      "time": "2026-12-17T18:02:11+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Problem belegt, Zahler noch offen"
+    },
+    {
+      "time": "2026-12-17T18:02:11+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: realistische Entscheidung gegen Weihnachten, gutes Timing"
     }
   ]
 }
