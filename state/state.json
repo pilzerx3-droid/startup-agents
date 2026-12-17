@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 61,
-    "founder_tasks": 182
+    "runs": 62,
+    "founder_tasks": 185
   },
   "startups": [
     {
@@ -107,7 +107,7 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag."
       },
       "score": 804,
-      "rank": 5,
+      "rank": 6,
       "scores": {
         "problem": 82,
         "markt": 74,
@@ -930,7 +930,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -939,19 +939,20 @@
         "pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
         "mvp": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
         "launch": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig."
+        "v-kunden": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG."
       },
-      "score": 804,
-      "rank": 6,
+      "score": 808,
+      "rank": 5,
       "scores": {
         "problem": 80,
         "markt": 76,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 78,
-        "qualitaet": 86
+        "qualitaet": 87
       },
-      "directive": "Videoproduktion starten und 5 Praxisgespräche führen; MDR-Abgrenzung vor Pilotstart klären.",
-      "feedback": "Sehr gute Recherche: Branchenreport 2026 (500 Praxen) belegt 86,8 % Selbstzahler-Angebot und 54,82 € Trainingsbeitrag; das entschärft das größte Modellrisiko. Abgrenzung zu Physitrack ist klar. Leitfaden prüft Wegfall nach Rezept und Modellvorliebe sinnvoll, Plan B (Brücke ins Training) ist klug. Offene Punkte: MDR/HWG-Prüfung und echte Kaufquote erst im Pilot.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Medizinprodukt (MDR) ist richtig erkannt und mit VO (EU) 2017/745 Art. 2 belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f13/",
       "history": [
         {
@@ -985,10 +986,14 @@
         {
           "round": 55,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 55,
-      "deepen_index": 1
+      "last_round": 62,
+      "deepen_index": 2
     },
     {
       "id": "f14",
@@ -1001,7 +1006,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
@@ -1010,19 +1015,20 @@
         "pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€.",
         "mvp": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot.",
         "launch": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig."
+        "v-kunden": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung."
       },
-      "score": 752,
+      "score": 756,
       "rank": 16,
       "scores": {
         "problem": 78,
         "markt": 64,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 70,
-        "qualitaet": 84
+        "qualitaet": 85
       },
-      "directive": "5 Clubbesuche terminieren und pretix-Testinstanz mit Schwelle aufsetzen; nach 5 Besuchen Abbruchkriterium prüfen.",
-      "feedback": "Lokale, aktuelle Quelle (Stadt nach Acht, Nov. 2026) belegt den Schmerz der leeren geblockten Termine; LiveKomm-Zahlen zeigen den Kostendruck. Kollektive als zweite Zielgruppe ist ein guter Fund. Leitfaden fragt Clubs und Bands getrennt. Schwäche: Geschäftsmodell bleibt klein (1 € je Ticket), Skalierung über Leipzig hinaus unklar; zwei der Zielclubs stammen aus dem Plan, nicht aus neuer Quelle.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f14/",
       "history": [
         {
@@ -1056,10 +1062,14 @@
         {
           "round": 55,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 55,
-      "deepen_index": 1
+      "last_round": 62,
+      "deepen_index": 2
     },
     {
       "id": "f15",
@@ -1072,7 +1082,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
@@ -1081,19 +1091,20 @@
         "pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
         "mvp": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
         "launch": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig."
+        "v-kunden": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO."
       },
-      "score": 732,
+      "score": 736,
       "rank": 18,
       "scores": {
         "problem": 74,
         "markt": 64,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 66,
-        "qualitaet": 84
+        "qualitaet": 85
       },
-      "directive": "10 Versicherungsagenturen und das Landratsamt Donau-Ries anschreiben; nach 4 Wochen auf den Kanal mit der besten Resonanz fokussieren.",
-      "feedback": "Wertvoller Fund: Landratsämter schulen Vereine bereits (Donau-Ries 04/2026) und sind ein plausibler Zahler; Fristen und Kosten aus dem Foliensatz machen das Produkt konkret. Ehrlich: kostenlose Checklisten von Versicherern existieren. Leitfaden deckt drei Gruppen ab. Schwäche: Drei Zahlergruppen gleichzeitig verdünnen den Fokus; Markt und Zahlungsbereitschaft bleiben unbewiesen.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f15/",
       "history": [
         {
@@ -1127,10 +1138,14 @@
         {
           "round": 55,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 55,
-      "deepen_index": 1
+      "last_round": 62,
+      "deepen_index": 2
     },
     {
       "id": "f16",
@@ -1572,7 +1587,7 @@
     "directives": [
       "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T19:44:06+00:00"
+    "updated_at": "2026-12-17T19:44:14+00:00"
   },
   "log": [
     {
@@ -2186,123 +2201,15 @@
     {
       "time": "2026-12-17T19:44:08+00:00",
       "text": "Lauf 62 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:44:14+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "session_start_round": 57,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:57:56+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Winterplan bodenständig, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:57:57+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Messung der Kaufquote sauber, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:58:31+00:00",
-      "who": "f14",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 5 Clubbesuche Leipzig, 15 Bands"
-    },
-    {
-      "time": "2026-12-17T16:58:32+00:00",
-      "who": "f15",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 3 Versicherungsbüros, Abbruch Monat 4"
-    },
-    {
-      "time": "2026-12-17T16:58:32+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "Go-to-Market: r/gamedev, Jam-Discords, 30 Beta-Studios"
-    },
-    {
-      "time": "2026-12-17T16:58:32+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: Leipzig-Plan konkret, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:58:33+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: harter Abbruch Monat 4, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:58:33+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Community-Plan realistisch, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:59:18+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Go-to-Market: Familienservice, Benefit-Plattformen, 1 Pilotarbeitgeber"
-    },
-    {
-      "time": "2026-12-17T16:59:18+00:00",
-      "who": "f18",
-      "kind": "schreibt",
-      "text": "Go-to-Market: Weihnachtsaktion ist sehr knapp – Last-Minute-PDF-Gutschein plus Plan B Muttertag"
-    },
-    {
-      "time": "2026-12-17T16:59:18+00:00",
-      "who": "f19",
-      "kind": "schreibt",
-      "text": "Pitch: Partnerangebot an Dienstplananbieter mit Interview-Regel"
-    },
-    {
-      "time": "2026-12-17T16:59:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Plan mit Partner und Pilot, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:59:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: ehrlich zur zu späten Weihnachtsaktion, Plan B gut, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:59:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: klares Partnerangebot, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:59:46+00:00",
-      "who": "f20",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 10 Pilotbetriebe, Großhändler-Gespräch"
-    },
-    {
-      "time": "2026-12-17T16:59:46+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "Go-to-Market: DStV-Webinar, 5 Pilotkanzleien"
-    },
-    {
-      "time": "2026-12-17T16:59:46+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Pilot und Großhändler parallel, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:59:47+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Webinar und Pilot sauber, launchbereit"
-    },
     {
       "time": "2026-12-17T17:00:17+00:00",
       "who": "f19",
@@ -3436,6 +3343,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Saubere Risikoliste; das Hauptrisiko Keine amtliche Bestätigung ist richtig erkannt und mit BGB belegt. Texte "
+    },
+    {
+      "time": "2026-12-17T19:44:10+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Übungsprogramm-App, verkauft über Physio-Praxen geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2)"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "entscheidet",
+      "text": "Umgang: Software mit medizinischer Zweckbestimmung (Diagnose/Therapieentscheidung) wäre Medizinpro"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Reservierungs- und Ticketmodul mit Schwelle für Konzerte geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB)"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Umgang: Klar: Reservierung ist kein Kauf; Kaufvertrag erst bei Bestätigung; Widerrufsrecht entfäll"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Fest-Checkliste für Vereine (B2B über Versicherungsbüros/Kom geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Versicherungsvermittlung (§ 34d GewO)"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Umgang: FestFertig darf keine Versicherungen vermitteln/empfehlen, sonst Erlaubnis nach § 34d GewO"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Saubere Risikoliste; das Hauptrisiko Medizinprodukt (MDR) ist richtig erkannt und mit VO (EU) 2017/745 Art. 2 "
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB bele"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. T"
     }
   ]
 }

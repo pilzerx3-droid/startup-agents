@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:44:08+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:44:14+00:00",
+  "running": false,
   "round": 62,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 61,
-    "founder_tasks": 182,
+    "runs": 62,
+    "founder_tasks": 185,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
       "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T19:44:06+00:00"
+    "updated_at": "2026-12-17T19:44:14+00:00"
   },
   "startups": [
     {
@@ -331,6 +327,82 @@
       }
     },
     {
+      "id": "f13",
+      "founder": "Hannah",
+      "background": "Physiotherapeutin und Läuferin",
+      "field": "Sport & Fitness",
+      "name": "WeiterStark",
+      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 808,
+      "scores": {
+        "problem": 80,
+        "markt": 76,
+        "umsetzbarkeit": 83,
+        "geschaeftsmodell": 78,
+        "qualitaet": 87
+      },
+      "rank": 5,
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Medizinprodukt (MDR) ist richtig erkannt und mit VO (EU) 2017/745 Art. 2 belegt. Texte sind Entwürfe, keine Prüfung.",
+      "pivots": 0,
+      "landing_page": "startups/f13/",
+      "history": [
+        {
+          "round": 3,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 10,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 38,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 45,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 55,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
+        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
+        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG."
+      }
+    },
+    {
       "id": "f02",
       "founder": "Jonas",
       "background": "Steuerberater mit Faible für Automatisierung",
@@ -351,7 +423,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 85
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
       "feedback": "Saubere Risikoliste; das Hauptrisiko Patientendaten auf Belegen ist richtig erkannt und mit § 203 StGB, Art. 9 DSGVO belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
@@ -404,77 +476,6 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag."
-      }
-    },
-    {
-      "id": "f13",
-      "founder": "Hannah",
-      "background": "Physiotherapeutin und Läuferin",
-      "field": "Sport & Fitness",
-      "name": "WeiterStark",
-      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 804,
-      "scores": {
-        "problem": 80,
-        "markt": 76,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 78,
-        "qualitaet": 86
-      },
-      "rank": 6,
-      "directive": "Videoproduktion starten und 5 Praxisgespräche führen; MDR-Abgrenzung vor Pilotstart klären.",
-      "feedback": "Sehr gute Recherche: Branchenreport 2026 (500 Praxen) belegt 86,8 % Selbstzahler-Angebot und 54,82 € Trainingsbeitrag; das entschärft das größte Modellrisiko. Abgrenzung zu Physitrack ist klar. Leitfaden prüft Wegfall nach Rezept und Modellvorliebe sinnvoll, Plan B (Brücke ins Training) ist klug. Offene Punkte: MDR/HWG-Prüfung und echte Kaufquote erst im Pilot.",
-      "pivots": 0,
-      "landing_page": "startups/f13/",
-      "history": [
-        {
-          "round": 3,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 31,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 38,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 45,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 55,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
-        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
-        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig."
       }
     },
     {
@@ -1155,21 +1156,21 @@
       "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 752,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 756,
       "scores": {
         "problem": 78,
         "markt": 64,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 70,
-        "qualitaet": 84
+        "qualitaet": 85
       },
       "rank": 16,
-      "directive": "5 Clubbesuche terminieren und pretix-Testinstanz mit Schwelle aufsetzen; nach 5 Besuchen Abbruchkriterium prüfen.",
-      "feedback": "Lokale, aktuelle Quelle (Stadt nach Acht, Nov. 2026) belegt den Schmerz der leeren geblockten Termine; LiveKomm-Zahlen zeigen den Kostendruck. Kollektive als zweite Zielgruppe ist ein guter Fund. Leitfaden fragt Clubs und Bands getrennt. Schwäche: Geschäftsmodell bleibt klein (1 € je Ticket), Skalierung über Leipzig hinaus unklar; zwei der Zielclubs stammen aus dem Plan, nicht aus neuer Quelle.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f14/",
       "history": [
@@ -1204,6 +1205,10 @@
         {
           "round": 55,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1214,7 +1219,8 @@
         "Pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung."
       }
     },
     {
@@ -1305,21 +1311,21 @@
       "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 732,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 736,
       "scores": {
         "problem": 74,
         "markt": 64,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 66,
-        "qualitaet": 84
+        "qualitaet": 85
       },
       "rank": 18,
-      "directive": "10 Versicherungsagenturen und das Landratsamt Donau-Ries anschreiben; nach 4 Wochen auf den Kanal mit der besten Resonanz fokussieren.",
-      "feedback": "Wertvoller Fund: Landratsämter schulen Vereine bereits (Donau-Ries 04/2026) und sind ein plausibler Zahler; Fristen und Kosten aus dem Foliensatz machen das Produkt konkret. Ehrlich: kostenlose Checklisten von Versicherern existieren. Leitfaden deckt drei Gruppen ab. Schwäche: Drei Zahlergruppen gleichzeitig verdünnen den Fokus; Markt und Zahlungsbereitschaft bleiben unbewiesen.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f15/",
       "history": [
@@ -1354,6 +1360,10 @@
         {
           "round": 55,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1364,7 +1374,8 @@
         "Pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO."
       }
     },
     {
@@ -1594,10 +1605,6 @@
   "log": [
     {
       "time": "2026-12-17T16:59:47+00:00",
-      "text": "KanzleiKompass ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:59:47+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
     {
@@ -1711,119 +1718,13 @@
     {
       "time": "2026-12-17T19:44:08+00:00",
       "text": "Lauf 62 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:44:14+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T18:04:37+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:24:59+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "DATEV Copilot seit Mai 2026 in MyDATEV, kostenlose Lizenz: entwirft Mails, fasst Dokumente zusammen – kein Posteingangs-Sortieren genannt",
-      "source": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/themen-im-fokus/ki-intelligent-nutzen/datev-copilot-das-kann-der-ki-assistent-heute"
-    },
-    {
-      "time": "2026-12-17T18:24:59+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "DStV-Muster-KI-Anwendungsrichtlinie 04/2026: Mandatsdaten = Risikostufe 3, Tool-Verzeichnis, AVV und § 62a StBerG Pflicht",
-      "source": "https://www.dstv.de/download-pool/muster-ki-anwendungsrichtlinie-04-26"
-    },
-    {
-      "time": "2026-12-17T18:24:59+00:00",
-      "who": "f21",
-      "kind": "entscheidet",
-      "text": "Wir liefern den fertigen Eintrag fürs KI-Tool-Verzeichnis nach DStV-Muster mit – Antwortentwürfe allein kann DATEV gratis"
-    },
-    {
-      "time": "2026-12-17T18:25:38+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:25:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "f19 geprüft und freigegeben"
-    },
-    {
-      "time": "2026-12-17T18:25:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "f20 geprüft und freigegeben"
-    },
-    {
-      "time": "2026-12-17T18:25:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "f21 geprüft und freigegeben"
-    },
-    {
-      "time": "2026-12-17T19:43:41+00:00",
-      "who": "f01",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Vermittlungsplattform mit Leistungs-Check für pflegende Ange geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:41+00:00",
-      "who": "f01",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35)"
-    },
-    {
-      "time": "2026-12-17T19:43:41+00:00",
-      "who": "f01",
-      "kind": "entscheidet",
-      "text": "Umgang: ausdrückliche Einwilligung, Datenschutz-Folgenabschätzung prüfen (Art. 35 DSGVO)"
-    },
-    {
-      "time": "2026-12-17T19:43:41+00:00",
-      "who": "f01",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:41+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:41+00:00",
-      "who": "f02",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Belegsammel-Software für Heilberufe mit Übergabe an die Steu geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:42+00:00",
-      "who": "f02",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO)"
-    },
-    {
-      "time": "2026-12-17T19:43:42+00:00",
-      "who": "f02",
-      "kind": "entscheidet",
-      "text": "Umgang: Ausgangsrechnungen von Heilberufen enthalten Patientennamen und ggf. Diagnosen → Art. 9 DS"
-    },
-    {
-      "time": "2026-12-17T19:43:42+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:42+00:00",
-      "who": "f02",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
     {
       "time": "2026-12-17T19:43:42+00:00",
       "who": "f03",
@@ -2195,6 +2096,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Saubere Risikoliste; das Hauptrisiko Keine amtliche Bestätigung ist richtig erkannt und mit BGB belegt. Texte "
+    },
+    {
+      "time": "2026-12-17T19:44:10+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Übungsprogramm-App, verkauft über Physio-Praxen geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2)"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "entscheidet",
+      "text": "Umgang: Software mit medizinischer Zweckbestimmung (Diagnose/Therapieentscheidung) wäre Medizinpro"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Reservierungs- und Ticketmodul mit Schwelle für Konzerte geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:11+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB)"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Umgang: Klar: Reservierung ist kein Kauf; Kaufvertrag erst bei Bestätigung; Widerrufsrecht entfäll"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Fest-Checkliste für Vereine (B2B über Versicherungsbüros/Kom geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Versicherungsvermittlung (§ 34d GewO)"
+    },
+    {
+      "time": "2026-12-17T19:44:12+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Umgang: FestFertig darf keine Versicherungen vermitteln/empfehlen, sonst Erlaubnis nach § 34d GewO"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Saubere Risikoliste; das Hauptrisiko Medizinprodukt (MDR) ist richtig erkannt und mit VO (EU) 2017/745 Art. 2 "
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB bele"
+    },
+    {
+      "time": "2026-12-17T19:44:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. T"
     }
   ]
 }
