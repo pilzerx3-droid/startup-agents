@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:52:49+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:52:54+00:00",
+  "running": false,
   "round": 86,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 85,
-    "founder_tasks": 254,
+    "runs": 86,
+    "founder_tasks": 257,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
+    "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
-      "Neue Wettbewerber beobachten und Positionierung schärfen."
+      "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:52:03+00:00"
+    "updated_at": "2026-12-17T19:52:54+00:00"
   },
   "startups": [
     {
@@ -40,28 +36,24 @@
       "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 880,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 884,
       "scores": {
         "problem": 90,
         "markt": 84,
-        "umsetzbarkeit": 91,
+        "umsetzbarkeit": 92,
         "geschaeftsmodell": 82,
-        "qualitaet": 93
+        "qualitaet": 94
       },
       "rank": 1,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Do) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f01/",
       "history": [
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 20,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -97,6 +89,10 @@
         {
           "round": 79,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -111,7 +107,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pflegegrad und Pflegesituation (Gesundheitsdaten, Art. 9 DSGVO), Kontaktdaten vo, AGB-Kernpunkte. Top-Risiken: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35); Anerkennung nach Landesrecht (AnFöVO NRW) (AnFöVO NRW, § 45a SGB XI); Pflegeberatung (§ 7a SGB XI). Anwältin prüft: Einwilligungstext Gesundheitsdaten, Anbieter-AGB (Vereinbarkeit mit § 45a SGB XI), Abgrenzung zur Pflegeberatung.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 zahlende Anbieter in Monat 36, Umsatz ca. 12100 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 16300 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 11 zahlende zahlende Anbieter in 90 Tagen über Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund; Budget ca. 500 €."
       }
     },
     {
@@ -364,6 +361,90 @@
       }
     },
     {
+      "id": "f02",
+      "founder": "Jonas",
+      "background": "Steuerberater mit Faible für Automatisierung",
+      "field": "Finanzen für Selbstständige",
+      "name": "KlarBeleg Praxis",
+      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 816,
+      "scores": {
+        "problem": 82,
+        "markt": 74,
+        "umsetzbarkeit": 86,
+        "geschaeftsmodell": 78,
+        "qualitaet": 88
+      },
+      "rank": 5,
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "pivots": 0,
+      "landing_page": "startups/f02/",
+      "history": [
+        {
+          "round": 21,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 28,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 35,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 42,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 51,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 58,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 65,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 72,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 79,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Zielgruppe nach Berufsgruppen geschätzt (Physio-Praxisinhaber ca. 35–45 Tsd., freiberufliche Hebammen ca. 15–20 Tsd., Heilpraktiker ca. 45–50 Tsd. – Schätzungen, Belegquellen BFB-Statistik 2025 und Verbände verlinkt, Werte noch nicht verifiziert). Steuerberater mit Heilberufe-Fokus: Fachberater für das Gesundheitswesen und Spezialkanzleien (z. B. ETL ADVISION) als Kanal. Wettbewerber: sevDesk, lexoffice/Lexware Office, DATEV Unternehmen online, Candis, Abrechnungssoftware (Theorg, Starke Software) mit Preisen 10–60 €/Monat.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Mandant zahlt 24 €/Monat (Jahresabo 19 €), Kanzleien erhalten kostenlosen Kanzlei-Zugang und 20 % wiederkehrende Empfehlungsprovision oder Rabatt für Mandanten. CAC über Kanzlei ca. 60 €, direkt ca. 120–180 €. Break-even (4.000 € Monatsumsatz) bei ca. 190 zahlenden Praxen, erreichbar über 10–15 Partnerkanzleien mit je 15–20 Heilberufe-Mandanten. Quellen-Verifikation: frei lesbare Primärquellen (GKV-Spitzenverband Hebammen-Daten, opta-data-Jahrbuch Heilmittel 2026, bifg-Factsheet) identifiziert; Zugriff aus dieser Umgebung blockiert, Werte bleiben vorerst Schätzungen.",
+        "Pitch": "Pitch um das Kanzlei-Partnerprogramm: Kanzlei mit 20 Heilberufe-Mandanten spart ca. 2 Stunden Belegnachforderung je Mandant und Monat; bei 60 €/Stunde intern ca. 2.400 €/Monat Kapazität, plus 20 % Provision (ca. 96 €/Monat). Mandant zahlt 24 €/Monat. Kanzlei-Folie zeigt diese Rechnung. Ask 40 T€ für 12 Monate, Ziel 15 Partnerkanzleien und 190 Praxen bis Break-even. Alle Mengen Schätzungen.",
+        "MVP & Landingpage": "MVP: Kanzlei-Landingpage mit funktionierendem Rechner (Mandanten × Stunden × Stundensatz, Annahme 75 % Ersparnis; Beispiel 20 Mandanten → 30 h, 1.800 €/Monat, 96 € Provision) und Partneranmeldung. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Concierge – Belege der ersten 10 Praxen per Mail-Weiterleitung und Foto sammeln, Paket für Kanzlei halb manuell mit Dokumenten-KI erstellen.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 48 zahlende Praxen in 90 Tagen über Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache); Budget ca. 850 €."
+      }
+    },
+    {
       "id": "f13",
       "founder": "Hannah",
       "background": "Physiotherapeutin und Läuferin",
@@ -384,7 +465,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 89
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
       "feedback": "Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal.",
       "pivots": 0,
@@ -444,89 +525,6 @@
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal."
-      }
-    },
-    {
-      "id": "f02",
-      "founder": "Jonas",
-      "background": "Steuerberater mit Faible für Automatisierung",
-      "field": "Finanzen für Selbstständige",
-      "name": "KlarBeleg Praxis",
-      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 812,
-      "scores": {
-        "problem": 82,
-        "markt": 74,
-        "umsetzbarkeit": 85,
-        "geschaeftsmodell": 78,
-        "qualitaet": 87
-      },
-      "rank": 6,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
-      "pivots": 0,
-      "landing_page": "startups/f02/",
-      "history": [
-        {
-          "round": 14,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 21,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 28,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 35,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 42,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 51,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 58,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 65,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 72,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 79,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Zielgruppe nach Berufsgruppen geschätzt (Physio-Praxisinhaber ca. 35–45 Tsd., freiberufliche Hebammen ca. 15–20 Tsd., Heilpraktiker ca. 45–50 Tsd. – Schätzungen, Belegquellen BFB-Statistik 2025 und Verbände verlinkt, Werte noch nicht verifiziert). Steuerberater mit Heilberufe-Fokus: Fachberater für das Gesundheitswesen und Spezialkanzleien (z. B. ETL ADVISION) als Kanal. Wettbewerber: sevDesk, lexoffice/Lexware Office, DATEV Unternehmen online, Candis, Abrechnungssoftware (Theorg, Starke Software) mit Preisen 10–60 €/Monat.",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Mandant zahlt 24 €/Monat (Jahresabo 19 €), Kanzleien erhalten kostenlosen Kanzlei-Zugang und 20 % wiederkehrende Empfehlungsprovision oder Rabatt für Mandanten. CAC über Kanzlei ca. 60 €, direkt ca. 120–180 €. Break-even (4.000 € Monatsumsatz) bei ca. 190 zahlenden Praxen, erreichbar über 10–15 Partnerkanzleien mit je 15–20 Heilberufe-Mandanten. Quellen-Verifikation: frei lesbare Primärquellen (GKV-Spitzenverband Hebammen-Daten, opta-data-Jahrbuch Heilmittel 2026, bifg-Factsheet) identifiziert; Zugriff aus dieser Umgebung blockiert, Werte bleiben vorerst Schätzungen.",
-        "Pitch": "Pitch um das Kanzlei-Partnerprogramm: Kanzlei mit 20 Heilberufe-Mandanten spart ca. 2 Stunden Belegnachforderung je Mandant und Monat; bei 60 €/Stunde intern ca. 2.400 €/Monat Kapazität, plus 20 % Provision (ca. 96 €/Monat). Mandant zahlt 24 €/Monat. Kanzlei-Folie zeigt diese Rechnung. Ask 40 T€ für 12 Monate, Ziel 15 Partnerkanzleien und 190 Praxen bis Break-even. Alle Mengen Schätzungen.",
-        "MVP & Landingpage": "MVP: Kanzlei-Landingpage mit funktionierendem Rechner (Mandanten × Stunden × Stundensatz, Annahme 75 % Ersparnis; Beispiel 20 Mandanten → 30 h, 1.800 €/Monat, 96 € Provision) und Partneranmeldung. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Concierge – Belege der ersten 10 Praxen per Mail-Weiterleitung und Foto sammeln, Paket für Kanzlei halb manuell mit Dokumenten-KI erstellen.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer."
       }
     },
     {
@@ -1202,28 +1200,24 @@
       "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 768,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 772,
       "scores": {
         "problem": 78,
         "markt": 68,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 70,
-        "qualitaet": 87
+        "qualitaet": 88
       },
       "rank": 15,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Fachgruppen Deutsch und Fortbildungen) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f03/",
       "history": [
-        {
-          "round": 14,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 21,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -1259,6 +1253,10 @@
         {
           "round": 79,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -1273,7 +1271,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Schülertexte (pseudonymisiert), Kontaktdaten der Lehrkräfte, Schulname, AGB-Kernpunkte. Top-Risiken: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder); KI-Verordnung (VO (EU) 2024/1689 Anhang III); Urheberrecht an Schülertexten (UrhG). Anwältin prüft: Einordnung nach KI-VO Anhang III, AV-Vertrag-Muster für Schulen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1500 Lehrkräfte-Lizenzen (Mix Einzel/Schule) in Monat 36, Umsatz ca. 7500 €/Monat; Break-even inkl. Gehalt Monat 28; Finanzierungsbedarf ca. 38000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
       }
     },
     {
@@ -1777,10 +1776,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:47:00+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:48:58+00:00",
       "text": "Lauf 72 startet mit Mara, Jonas, Aylin"
     },
@@ -1895,81 +1890,13 @@
     {
       "time": "2026-12-17T19:52:49+00:00",
       "text": "Lauf 86 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:51:21+00:00",
-      "who": "f02",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:22+00:00",
-      "who": "f02",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:22+00:00",
-      "who": "f03",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:22+00:00",
-      "who": "f03",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:22+00:00",
-      "who": "f03",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:22+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten p"
-    },
-    {
-      "time": "2026-12-17T19:51:23+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wi"
-    },
-    {
-      "time": "2026-12-17T19:51:23+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der"
-    },
-    {
-      "time": "2026-12-17T19:51:28+00:00",
-      "who": "f04",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:28+00:00",
-      "who": "f04",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:28+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:28+00:00",
-      "who": "f05",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
     {
       "time": "2026-12-17T19:51:28+00:00",
       "who": "f05",
@@ -2377,6 +2304,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Poste"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f02",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f02",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f03",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: Klarer Hauptkanal (Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Do) und messbare Zielzahl; realis"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: Klarer Hauptkanal (Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache)) und messbare Zielzahl; realisti"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Klarer Hauptkanal (Fachgruppen Deutsch und Fortbildungen) und messbare Zielzahl; realistisch, wenn der Formula"
     }
   ]
 }

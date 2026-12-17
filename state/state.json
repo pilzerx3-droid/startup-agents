@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 85,
-    "founder_tasks": 254
+    "runs": 86,
+    "founder_tasks": 257
   },
   "startups": [
     {
@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -31,19 +31,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pflegegrad und Pflegesituation (Gesundheitsdaten, Art. 9 DSGVO), Kontaktdaten vo, AGB-Kernpunkte. Top-Risiken: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35); Anerkennung nach Landesrecht (AnFöVO NRW) (AnFöVO NRW, § 45a SGB XI); Pflegeberatung (§ 7a SGB XI). Anwältin prüft: Einwilligungstext Gesundheitsdaten, Anbieter-AGB (Vereinbarkeit mit § 45a SGB XI), Abgrenzung zur Pflegeberatung.",
         "v-finanzen": "Finanzplan 36 Monate: 220 zahlende Anbieter in Monat 36, Umsatz ca. 12100 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 16300 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen."
+        "v-markt": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
+        "v-marketing": "Marketing-Plan: 11 zahlende zahlende Anbieter in 90 Tagen über Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund; Budget ca. 500 €."
       },
-      "score": 880,
+      "score": 884,
       "rank": 1,
       "scores": {
         "problem": 90,
         "markt": 84,
-        "umsetzbarkeit": 91,
+        "umsetzbarkeit": 92,
         "geschaeftsmodell": 82,
-        "qualitaet": 93
+        "qualitaet": 94
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Do) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f01/",
       "history": [
         {
@@ -93,10 +94,14 @@
         {
           "round": 79,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 79,
-      "deepen_index": 5
+      "last_round": 86,
+      "deepen_index": 6
     },
     {
       "id": "f02",
@@ -109,7 +114,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
         "idee": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
@@ -122,19 +127,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
         "v-finanzen": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer."
+        "v-markt": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
+        "v-marketing": "Marketing-Plan: 48 zahlende Praxen in 90 Tagen über Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache); Budget ca. 850 €."
       },
-      "score": 812,
-      "rank": 6,
+      "score": 816,
+      "rank": 5,
       "scores": {
         "problem": 82,
         "markt": 74,
-        "umsetzbarkeit": 85,
+        "umsetzbarkeit": 86,
         "geschaeftsmodell": 78,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f02/",
       "history": [
         {
@@ -184,10 +190,14 @@
         {
           "round": 79,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 79,
-      "deepen_index": 5
+      "last_round": 86,
+      "deepen_index": 6
     },
     {
       "id": "f03",
@@ -200,7 +210,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -213,19 +223,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Schülertexte (pseudonymisiert), Kontaktdaten der Lehrkräfte, Schulname, AGB-Kernpunkte. Top-Risiken: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder); KI-Verordnung (VO (EU) 2024/1689 Anhang III); Urheberrecht an Schülertexten (UrhG). Anwältin prüft: Einordnung nach KI-VO Anhang III, AV-Vertrag-Muster für Schulen.",
         "v-finanzen": "Finanzplan 36 Monate: 1500 Lehrkräfte-Lizenzen (Mix Einzel/Schule) in Monat 36, Umsatz ca. 7500 €/Monat; Break-even inkl. Gehalt Monat 28; Finanzierungsbedarf ca. 38000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden."
+        "v-markt": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
+        "v-marketing": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
       },
-      "score": 768,
+      "score": 772,
       "rank": 15,
       "scores": {
         "problem": 78,
         "markt": 68,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 70,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Fachgruppen Deutsch und Fortbildungen) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f03/",
       "history": [
         {
@@ -275,10 +286,14 @@
         {
           "round": 79,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 79,
-      "deepen_index": 5
+      "last_round": 86,
+      "deepen_index": 6
     },
     {
       "id": "f04",
@@ -1126,7 +1141,7 @@
         "v-markt": "Markt-Update: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal."
       },
       "score": 816,
-      "rank": 5,
+      "rank": 6,
       "scores": {
         "problem": 80,
         "markt": 76,
@@ -1928,17 +1943,13 @@
     }
   ],
   "superagent": {
-    "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
+    "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
-      "Neue Wettbewerber beobachten und Positionierung schärfen."
+      "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:52:03+00:00"
+    "updated_at": "2026-12-17T19:52:54+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T13:21:13+00:00",
-      "text": "Mara: Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade"
-    },
     {
       "time": "2026-12-17T13:21:45+00:00",
       "text": "Jonas: Recherchiert Finanzen für Selbstständige: Buchhaltung, Steuern, E-Rechnung"
@@ -2734,87 +2745,15 @@
     {
       "time": "2026-12-17T19:52:49+00:00",
       "text": "Lauf 86 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "session_start_round": 85,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:46:49+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:50+00:00",
-      "who": "f17",
-      "kind": "denkt",
-      "text": "Annahmen: 4.5 € je aktive, 2.5 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:50+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:50+00:00",
-      "who": "f17",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 17"
-    },
-    {
-      "time": "2026-12-17T19:46:50+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:50+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:50+00:00",
-      "who": "f18",
-      "kind": "denkt",
-      "text": "Annahmen: 34 € je Abos, 4 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:51+00:00",
-      "who": "f18",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:51+00:00",
-      "who": "f18",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 14"
-    },
-    {
-      "time": "2026-12-17T19:46:51+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:51+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:52+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Nachvollziehbarer Plan mit Break-even in Monat 18 und Finanzierungsbedarf von ca. 14100 €. Annahmen sauber gek"
-    },
     {
       "time": "2026-12-17T19:46:52+00:00",
       "who": "superagent",
@@ -3942,6 +3881,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Poste"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:52+00:00",
+      "who": "f02",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f02",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f03",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:52:53+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: Klarer Hauptkanal (Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Do) und messbare Zielzahl; realis"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: Klarer Hauptkanal (Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache)) und messbare Zielzahl; realisti"
+    },
+    {
+      "time": "2026-12-17T19:52:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Klarer Hauptkanal (Fachgruppen Deutsch und Fortbildungen) und messbare Zielzahl; realistisch, wenn der Formula"
     }
   ]
 }
