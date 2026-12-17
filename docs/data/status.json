@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:55:00+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:55:04+00:00",
+  "running": false,
   "round": 98,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 97,
-    "founder_tasks": 290,
+    "runs": 98,
+    "founder_tasks": 293,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Runde 2 Kundengespräche: alle 21 haben eine versandfertige Erstnachricht und klare Bestätigungskriterien. Der nächste echte Fortschritt hängt an menschlichen Gesprächen.",
     "directives": [
       "Echte Gespräche vor weiterer Dokumentenarbeit."
     ],
-    "updated_at": "2026-12-17T19:54:58+00:00"
+    "updated_at": "2026-12-17T19:55:04+00:00"
   },
   "startups": [
     {
@@ -1048,10 +1044,10 @@
       "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 6,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "score": 796,
       "scores": {
         "problem": 80,
@@ -1061,15 +1057,11 @@
         "qualitaet": 90
       },
       "rank": 13,
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
       "landing_page": "startups/f18/",
       "history": [
-        {
-          "round": 26,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
         {
           "round": 33,
           "event": "Phase freigegeben: Pitch"
@@ -1105,6 +1097,10 @@
         {
           "round": 91,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 98,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -1115,7 +1111,7 @@
         "Pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
         "Go-to-Market & Launch-Plan": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Entscheidung zur Weihnachtsaktion: Variante A entfällt (ohne Gewerbe, Zahlungsdienst, Impressum bis 21.12. nicht machbar), Plan B Muttertag/Vatertag 2027. Kundengespräche für Januar vorbereitet – direkt nach den Feiertagen ist der Schmerz frisch. Recherche: Bitkom 01/2026 – 74 % ab 65 online, 75–79 nur 64 %, 80+ 49 %; 54 % lernen über Familie und Freunde. Kostenlose Alternative 'Digitaler Engel' (DsiN) ist Schulung, keine persönliche Sofort-Hilfe. 12-Fragen-Leitfaden für Kinder und Senior:innen mit Schwellen (7/10 ≥2 Support-Anrufe/Monat, 5/10 ≥19 €, 5 Pilotfamilien, 3/4 Senior:innen akzeptieren festen Paten). 20 Kontakte: DsiN, BAGSO, ProPK, VZ NRW, Seniorenbüros, vhs, Apotheken, Hausnotruf-Anbieter. Drei Anschreiben fertig.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss mein Vater dafür etwas installieren?“) und Passt-zu-mir-Check ergänzt.",
@@ -1132,10 +1128,10 @@
       "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: macht aus Kita- und Schulmails Termine und Aufgaben für beide Eltern.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 6,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1145,15 +1141,11 @@
         "qualitaet": 88
       },
       "rank": 14,
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (HR/Benefit-Verantwortliche (LinkedIn)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
       "landing_page": "startups/f17/",
       "history": [
-        {
-          "round": 26,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
         {
           "round": 33,
           "event": "Phase freigegeben: Pitch"
@@ -1189,6 +1181,10 @@
         {
           "round": 91,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 98,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -1199,7 +1195,7 @@
         "Pitch": "Pitch mit Zielpartner pme Familienservice (großer Anbieter von Familienservices für Arbeitgeber; nicht kontaktiert) – FamilienZentrale als digitaler Baustein, 3 € je aktivem Elternteil. DSGVO-Konzept in einem Satz: Kita- und Schulmails werden nur nach Einwilligung beider Eltern in der EU verarbeitet, nach Termin-Extraktion gelöscht, der Arbeitgeber sieht nur Nutzungszahlen, keine Inhalte. Ask 35 T€; Break-even 1.000–1.500 Elternteile.",
         "MVP & Landingpage": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für HR/Benefit-Verantwortliche (LinkedIn), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 6000 aktive Elternteile in Monat 36, Umsatz ca. 27000 €/Monat; Break-even inkl. Gehalt Monat 17; Finanzierungsbedarf ca. 25100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Sieht mein Arbeitgeber meine Familientermine?“) und Passt-zu-mir-Check ergänzt.",
@@ -1720,10 +1716,10 @@
       "one_liner": "Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 6,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "score": 724,
       "scores": {
         "problem": 70,
@@ -1733,15 +1729,11 @@
         "qualitaet": 88
       },
       "rank": 21,
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Discord-Communities für Gamedev) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
       "landing_page": "startups/f16/",
       "history": [
-        {
-          "round": 25,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
         {
           "round": 32,
           "event": "Phase freigegeben: Pitch"
@@ -1777,6 +1769,10 @@
         {
           "round": 91,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 98,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -1787,7 +1783,7 @@
         "Pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
         "MVP & Landingpage": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: game-Verband 04/2026 – 956 Games-Firmen in DE, 474 reine Entwicklerstudios (+6 %), Beschäftigte −3 %: mehr, aber kleinere Studios. Wettbewerb stärker als gedacht: FirstLook.gg bündelt Discord-/Steam-Daten mit Sentiment-Analyse, dazu Levellr, PlaytestCloud, Feature Upvote. Abgrenzung: 2-Minuten-Bot ohne Community-Manager, nur Morgen-Liste; 'FirstLook reicht' gilt als Abbruchsignal. 12-Fragen-Leitfaden mit Schwellen (8/12 Zeitverlust, 7/12 bevorzugen Liste, 3/12 zahlen ≥15 $). 20 Kontakte: game, Indie Arena Booth, Länder-Förderungen, Game-Design-Hochschulen, Global Game Jam, itch-Jams, top.gg, Steam Next Fest-Studios. Drei Anschreiben fertig.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Discord-Communities für Gamedev, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Liest der Bot alle Nachrichten?“) und Passt-zu-mir-Check ergänzt.",
@@ -1797,10 +1793,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:51:50+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T19:51:52+00:00",
       "text": "Lauf 84 startet mit Luca, Sarah, Emil"
@@ -1916,81 +1908,13 @@
     {
       "time": "2026-12-17T19:55:00+00:00",
       "text": "Lauf 98 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T19:55:04+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f18",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f18",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Klarer Hauptkanal (Discord-Communities für Gamedev) und messbare Zielzahl; realistisch, wenn der Formulardiens"
-    },
-    {
-      "time": "2026-12-17T19:53:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Klarer Hauptkanal (HR/Benefit-Verantwortliche (LinkedIn)) und messbare Zielzahl; realistisch, wenn der Formula"
-    },
-    {
-      "time": "2026-12-17T19:53:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Klarer Hauptkanal (Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen) und messbare Zielzahl; realistisc"
-    },
-    {
-      "time": "2026-12-17T19:53:33+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:33+00:00",
-      "who": "f19",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:33+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:33+00:00",
-      "who": "f20",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
     {
       "time": "2026-12-17T19:53:33+00:00",
       "who": "f20",
@@ -2398,6 +2322,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:55:02+00:00",
+      "who": "f16",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:55:02+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:55:02+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:55:02+00:00",
+      "who": "f17",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:55:03+00:00",
+      "who": "f17",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:55:03+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:55:03+00:00",
+      "who": "f18",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:55:03+00:00",
+      "who": "f18",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:55:03+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:55:03+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:55:04+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:55:04+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
     }
   ]
 }
