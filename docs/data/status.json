@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:44:08+00:00",
-  "running": false,
-  "round": 32,
+  "updated_at": "2026-12-17T16:44:11+00:00",
+  "running": true,
+  "round": 33,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "superagent": {
     "summary": "Lauf 32: Ben, Clara und Luca schließen den Pitch ab. Alle drei sind solide, haben aber kleinere Märkte als die Spitzengruppe.",
     "directives": [
@@ -688,7 +692,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch mit Preistest-Design und Gutschein-Weihnachtsaktion vorbereiten; 2 Apotheken als Gutschein-Partner ansprechen.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 732,
       "scores": {
         "problem": 76,
@@ -848,7 +852,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch an einen Familienservice-Anbieter vorbereiten; Listung auf zwei Benefit-Plattformen beantragen.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 716,
       "scores": {
         "problem": 72,
@@ -1118,7 +1122,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Anteil verkehrsbedingter Ausfälle messen, Wettbewerber im Ausfallmanagement (Dienstplan-Apps mit Einspringer-Börse) prüfen.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 676,
       "scores": {
         "problem": 70,
@@ -1157,10 +1161,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:24:47+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:24:50+00:00",
       "text": "Lauf 19 startet mit Sarah, Emil, Yasmin"
@@ -1276,6 +1276,10 @@
     {
       "time": "2026-12-17T16:44:08+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:44:11+00:00",
+      "text": "Lauf 33 startet mit Sarah, Emil, Yasmin"
     }
   ],
   "thoughts": [
