@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:53:17+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:53:22+00:00",
+  "running": false,
   "round": 90,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 89,
-    "founder_tasks": 266,
+    "runs": 90,
+    "founder_tasks": 269,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
       "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:53:15+00:00"
+    "updated_at": "2026-12-17T19:53:22+00:00"
   },
   "startups": [
     {
@@ -367,6 +363,90 @@
       }
     },
     {
+      "id": "f13",
+      "founder": "Hannah",
+      "background": "Physiotherapeutin und Läuferin",
+      "field": "Sport & Fitness",
+      "name": "WeiterStark",
+      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 820,
+      "scores": {
+        "problem": 80,
+        "markt": 76,
+        "umsetzbarkeit": 86,
+        "geschaeftsmodell": 78,
+        "qualitaet": 90
+      },
+      "rank": 5,
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Persönliche Demo in Physio-Praxen (eigene Region)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "pivots": 0,
+      "landing_page": "startups/f13/",
+      "history": [
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 38,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 45,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 55,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 69,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 76,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 83,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 90,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
+        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
+        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 15 zahlende aktive Praxen in 90 Tagen über Persönliche Demo in Physio-Praxen (eigene Region); Budget ca. 1100 €."
+      }
+    },
+    {
       "id": "f02",
       "founder": "Jonas",
       "background": "Steuerberater mit Faible für Automatisierung",
@@ -387,7 +467,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 88
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
       "feedback": "Klarer Hauptkanal (Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
@@ -448,89 +528,6 @@
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 48 zahlende Praxen in 90 Tagen über Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache); Budget ca. 850 €."
-      }
-    },
-    {
-      "id": "f13",
-      "founder": "Hannah",
-      "background": "Physiotherapeutin und Läuferin",
-      "field": "Sport & Fitness",
-      "name": "WeiterStark",
-      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 816,
-      "scores": {
-        "problem": 80,
-        "markt": 76,
-        "umsetzbarkeit": 85,
-        "geschaeftsmodell": 78,
-        "qualitaet": 89
-      },
-      "rank": 6,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal.",
-      "pivots": 0,
-      "landing_page": "startups/f13/",
-      "history": [
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 31,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 38,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 45,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 55,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 62,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 69,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 76,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 83,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
-        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
-        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal."
       }
     },
     {
@@ -1295,28 +1292,24 @@
       "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 768,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 772,
       "scores": {
         "problem": 78,
         "markt": 64,
-        "umsetzbarkeit": 84,
+        "umsetzbarkeit": 85,
         "geschaeftsmodell": 70,
-        "qualitaet": 88
+        "qualitaet": 89
       },
       "rank": 16,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro als Partnerweg prüfen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Clubs und Booker in Leipzig/Dresden) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f14/",
       "history": [
-        {
-          "round": 18,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 25,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -1352,6 +1345,10 @@
         {
           "round": 83,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 90,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -1366,7 +1363,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert, wenn das Konzert nicht stattfindet?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro als Partnerweg prüfen."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro als Partnerweg prüfen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 5 zahlende Clubs in 90 Tagen über Clubs und Booker in Leipzig/Dresden; Budget ca. 900 €."
       }
     },
     {
@@ -1461,28 +1459,24 @@
       "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Marketing-Inhalte",
-      "deepen_count": 5,
+      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
+      "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
-      "score": 740,
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "score": 744,
       "scores": {
         "problem": 74,
         "markt": 64,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 66,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 18,
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderregeln in FestFertig einbauen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Gemeinden und Ehrenamtsbüros) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "pivots": 0,
       "landing_page": "startups/f15/",
       "history": [
-        {
-          "round": 18,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
         {
           "round": 25,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
@@ -1518,6 +1512,10 @@
         {
           "round": 83,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 90,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
       "summaries": {
@@ -1532,7 +1530,8 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Genehmigung durch das Amt?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderregeln in FestFertig einbauen."
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderregeln in FestFertig einbauen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 4 zahlende Büros/Kommunen in 90 Tagen über Gemeinden und Ehrenamtsbüros; Budget ca. 600 €."
       }
     },
     {
@@ -1789,10 +1788,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:49:22+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:49:24+00:00",
       "text": "Lauf 76 startet mit Hannah, Ben, Clara"
     },
@@ -1907,81 +1902,13 @@
     {
       "time": "2026-12-17T19:53:17+00:00",
       "text": "Lauf 90 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:53:22+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:51:48+00:00",
-      "who": "f14",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:48+00:00",
-      "who": "f14",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:49+00:00",
-      "who": "f15",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:49+00:00",
-      "who": "f15",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:49+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Um"
-    },
-    {
-      "time": "2026-12-17T19:51:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro"
-    },
-    {
-      "time": "2026-12-17T19:51:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderr"
-    },
-    {
-      "time": "2026-12-17T19:51:54+00:00",
-      "who": "f16",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:51:54+00:00",
-      "who": "f16",
-      "kind": "denkt",
-      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
-    },
-    {
-      "time": "2026-12-17T19:51:55+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:55+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
     {
       "time": "2026-12-17T19:51:55+00:00",
       "who": "f17",
@@ -2389,6 +2316,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Klarer Hauptkanal (Erzeugerringe und Molkerei-Rundbriefe in Bayern) und messbare Zielzahl; realistisch, wenn d"
+    },
+    {
+      "time": "2026-12-17T19:53:19+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:20+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:21+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:21+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Klarer Hauptkanal (Persönliche Demo in Physio-Praxen (eigene Region)) und messbare Zielzahl; realistisch, wenn"
+    },
+    {
+      "time": "2026-12-17T19:53:21+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Klarer Hauptkanal (Clubs und Booker in Leipzig/Dresden) und messbare Zielzahl; realistisch, wenn der Formulard"
+    },
+    {
+      "time": "2026-12-17T19:53:21+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Klarer Hauptkanal (Gemeinden und Ehrenamtsbüros) und messbare Zielzahl; realistisch, wenn der Formulardienst v"
     }
   ]
 }
