@@ -113,7 +113,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "denkt: Was kostet eine Aufsatzkorrektur an KI-Tokens? Schullizenz als Hauptprodukt ab Jahr 2.",
+      "current_activity": "fertig: 2–3 Cent pro Aufsatz, Schullizenz ab Jahr 2; telli ist das große Risiko.",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -1166,19 +1166,6 @@
   ],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:57:35+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Experten-Dossier Events abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:57:35+00:00",
-      "who": "f16",
-      "kind": "liest",
-      "text": "game-Verband und Studie zur Games-Branche 2026",
-      "source": "https://background.tagesspiegel.de/digitalisierung-und-ki/monitoring/mehr-unternehmen-weniger-beschaeftigte-deutsche-games-branche-erholt-sich-nur-langsam"
-    },
     {
       "time": "2026-12-17T15:58:09+00:00",
       "who": "f16",
@@ -2400,6 +2387,19 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Break-even bei ca. 190 Praxen über 10–15 Partnerkanzleien."
+    },
+    {
+      "time": "2026-12-17T16:29:58+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "telli wird 2026 in vielen Ländern kostenlos ausgerollt. Ich muss Spezialist für Aufsätze sein, nicht Allzweck-KI.",
+      "source": "https://fwu.de/wp-content/uploads/2026/04/xFWU_Pressemitteilung-telli-Rollout-NRW-Saarland-und-Bayern_final.pdf"
+    },
+    {
+      "time": "2026-12-17T16:29:59+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "2–3 Cent pro Aufsatz, Schullizenz ab Jahr 2; telli ist das große Risiko."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:29:28+00:00",
+  "updated_at": "2026-12-17T16:29:59+00:00",
   "running": true,
   "round": 21,
   "phases": [
@@ -677,7 +677,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "denkt: Was kostet eine Aufsatzkorrektur an KI-Tokens? Schullizenz als Hauptprodukt ab Jahr 2.",
+      "current_activity": "fertig: 2–3 Cent pro Aufsatz, Schullizenz ab Jahr 2; telli ist das große Risiko.",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -1097,18 +1097,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:15:50+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "KanzleiKompass: KI-Posteingang für kleine Steuerkanzleien, 39 €/Platz."
-    },
-    {
-      "time": "2026-12-17T16:15:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Mara: NRW-Zahlen geliefert, Anbieterzahl fehlt noch – freigegeben, Phase 3 erreicht."
-    },
     {
       "time": "2026-12-17T16:15:51+00:00",
       "who": "superagent",
@@ -1585,6 +1573,19 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Break-even bei ca. 190 Praxen über 10–15 Partnerkanzleien."
+    },
+    {
+      "time": "2026-12-17T16:29:58+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "telli wird 2026 in vielen Ländern kostenlos ausgerollt. Ich muss Spezialist für Aufsätze sein, nicht Allzweck-KI.",
+      "source": "https://fwu.de/wp-content/uploads/2026/04/xFWU_Pressemitteilung-telli-Rollout-NRW-Saarland-und-Bayern_final.pdf"
+    },
+    {
+      "time": "2026-12-17T16:29:59+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "2–3 Cent pro Aufsatz, Schullizenz ab Jahr 2; telli ist das große Risiko."
     }
   ]
 }
