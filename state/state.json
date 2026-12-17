@@ -1,5 +1,5 @@
 {
-  "round": 33,
+  "round": 34,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Landingpage mit Leistungs-Check und Anbieter-Anmeldung für das Ruhrgebiet bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -1061,7 +1061,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Pitch mit Großhändler-Partner und Beispiel-Anfrage vorbereiten.",
+      "current_activity": "Arbeitet an: Pitch",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -1111,7 +1111,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Pitch mit DStV-Landesverband als Kanal und DATEV-Abgrenzung vorbereiten.",
+      "current_activity": "Arbeitet an: Pitch",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -1458,9 +1458,17 @@
     {
       "time": "2026-12-17T16:45:09+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:45:11+00:00",
+      "text": "Lauf 34 startet mit Mara, Max, Ida"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f01",
+    "f20",
+    "f21"
+  ],
   "session_start_round": 29,
   "thoughts": [
     {

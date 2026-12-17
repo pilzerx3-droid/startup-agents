@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:45:09+00:00",
-  "running": false,
-  "round": 33,
+  "updated_at": "2026-12-17T16:45:11+00:00",
+  "running": true,
+  "round": 34,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Lauf 33: Sarah und Emil schließen den Pitch ab, Yasmin liefert eine ehrliche Marktanalyse für SchichtStart – Wettbewerb geprüft, Interviews noch offen.",
     "directives": [
@@ -38,7 +42,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Leistungs-Check und Anbieter-Anmeldung für das Ruhrgebiet bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 820,
       "scores": {
         "problem": 86,
@@ -313,7 +317,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch mit Großhändler-Partner und Beispiel-Anfrage vorbereiten.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 780,
       "scores": {
         "problem": 78,
@@ -693,7 +697,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch mit DStV-Landesverband als Kanal und DATEV-Abgrenzung vorbereiten.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 736,
       "scores": {
         "problem": 76,
@@ -1174,10 +1178,6 @@
   "log": [
     {
       "time": "2026-12-17T16:26:26+00:00",
-      "text": "Yasmin: Pivot, 'TicketPilot' wird verworfen"
-    },
-    {
-      "time": "2026-12-17T16:26:26+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
     {
@@ -1291,6 +1291,10 @@
     {
       "time": "2026-12-17T16:45:09+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:45:11+00:00",
+      "text": "Lauf 34 startet mit Mara, Max, Ida"
     }
   ],
   "thoughts": [
