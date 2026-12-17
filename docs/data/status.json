@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T15:56:29+00:00",
-  "running": false,
-  "round": 3,
+  "updated_at": "2026-12-17T15:56:32+00:00",
+  "running": true,
+  "round": 4,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f14",
+    "f15",
+    "f16"
+  ],
   "superagent": {
     "summary": "Paket 3: Elif, Paul und Hannah haben ihre Einarbeitung abgeschlossen. Paul trifft mit Bürokratie in der Landwirtschaft den nachweislich größten Schmerz der Branche, muss aber den laufenden Bürokratieabbau im Blick behalten. Hannahs Idee, die Physiopraxis als Vertriebskanal zu nutzen, ist clever. Elif hat eine echte Informationslücke gefunden, das Erlösmodell ist noch offen.",
     "directives": [
@@ -495,7 +499,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 14,
@@ -517,7 +521,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 15,
@@ -539,7 +543,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 16,
@@ -717,6 +721,10 @@
     {
       "time": "2026-12-17T15:56:29+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T15:56:32+00:00",
+      "text": "Lauf 4 startet mit Ben, Clara, Luca"
     }
   ],
   "thoughts": [
