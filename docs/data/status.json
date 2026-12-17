@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:04:39+00:00",
-  "running": false,
-  "round": 50,
+  "updated_at": "2026-12-17T17:40:00+00:00",
+  "running": true,
+  "round": 51,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Lauf 50: Yasmin schließt den Launch-Plan ab. Alle 21 Startups haben jetzt alle 7 Phasen durchlaufen.",
     "directives": [
@@ -39,7 +43,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 860,
       "scores": {
         "problem": 90,
@@ -303,7 +307,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1029,7 +1033,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 744,
       "scores": {
         "problem": 76,
@@ -1425,10 +1429,6 @@
   "log": [
     {
       "time": "2026-12-17T16:56:38+00:00",
-      "text": "SchnellZusage ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:56:38+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
     {
@@ -1542,6 +1542,10 @@
     {
       "time": "2026-12-17T17:00:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:40:00+00:00",
+      "text": "Lauf 51 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
