@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:24:59+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T18:25:50+00:00",
+  "running": false,
   "round": 57,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,21 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 56,
-    "founder_tasks": 167,
+    "runs": 57,
+    "founder_tasks": 170,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f20",
-    "f21",
-    "f19"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 56: PlaytestHub, FamilienZentrale und TechPate bereiten Gespräche vor. PlaytestHub entdeckt mit FirstLook.gg einen starken Wettbewerber und definiert ein klares Abbruchsignal. FamilienZentrale belegt das Problem gut, der Zahler bleibt offen. TechPate entscheidet realistisch gegen die Weihnachtsaktion und nutzt die Zeit für Gespräche im Januar. Achtzehn von 21 Gründern sind fertig vorbereitet.",
+    "summary": "Lauf 57 schließt die Vertiefung 'Kundengespräche vorbereiten' für alle 21 Startups ab. AnfrageProfi und KanzleiKompass liefern präzise Hypothesen mit Schwellen und sauber belegte Zielkontakte; SchichtStart hat einen klaren Leitfaden, muss aber den Zugang zu Schichtbetrieben über Verbände noch beweisen. Nächster Schritt für alle: echte Gespräche führen und Ergebnisse gegen die Schwellen auswerten.",
     "directives": [
-      "Alle: Wettbewerber, die dieselbe Lösung schon anbieten, offen im Gespräch ansprechen und daraus lernen.",
-      "Alle: Termine nicht erzwingen; lieber eine saubere Aktion später als eine halbe jetzt.",
-      "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
+      "Jetzt raus ins Feld: mindestens 5 echte Gespräche pro Startup terminieren, bevor neue Dokumente entstehen.",
+      "Ergebnisse immer gegen die vorab festgelegten Schwellenwerte auswerten, nicht nach Gefühl.",
+      "Kontakte nur über Organisationen und öffentliche Rollen, keine Privatpersonen anschreiben.",
+      "Kostenlose Konkurrenzangebote (z. B. DATEV Copilot) aktiv im Gespräch abfragen."
     ],
-    "updated_at": "2026-12-17T18:02:11+00:00"
+    "updated_at": "2026-12-17T18:25:50+00:00"
   },
   "startups": [
     {
@@ -255,21 +252,21 @@
       "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
-      "score": 816,
+      "current_activity": "Ich spreche die ersten 20 von 40 Installateuren an und frage Krannich nach einem Gespräch.",
+      "score": 820,
       "scores": {
         "problem": 84,
-        "markt": 78,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 84,
-        "qualitaet": 80
+        "markt": 76,
+        "umsetzbarkeit": 84,
+        "geschaeftsmodell": 80,
+        "qualitaet": 86
       },
       "rank": 4,
-      "directive": "Übergib die Menschen-Checkliste und sprich 40 Installateure an.",
-      "feedback": "Pilot und Großhändler parallel geplant, klare Kennzahlen. Launchbereit.",
+      "directive": "Die ersten 5 Gespräche führen und Zahlungsbereitschaft direkt abfragen.",
+      "feedback": "Sehr gut fokussiert: Hypothesen mit harten Schwellen, Zielkontakte sauber mit Quellen, Anschreiben sofort einsetzbar.",
       "pivots": 0,
       "landing_page": "startups/f20/",
       "history": [
@@ -300,6 +297,10 @@
         {
           "round": 48,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 57,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -309,7 +310,8 @@
         "Geschäftsmodell & Preise": "KI-Kosten je Anfrage: ca. 3–6 Cent (2–4 Modellaufrufe à ca. 3.000 Token mit kleinem/mittlerem Modell, Schätzung); auch bei 300 Anfragen/Monat unter 20 €. Preis 149 €/Monat (bis 150 Anfragen), 249 € (unbegrenzt). Großhändler-Deal (z. B. PV-Großhändler mit Installateur-Netzwerk): Großhändler bietet AnfrageProfi seinen Installateuren 3 Monate gratis an und erhält 20 % Umsatzbeteiligung; CAC ca. 120 € statt ca. 600 € direkt. Bruttomarge ca. 90 %. 12 Monate: 120 Betriebe ≈ 230 T€ ARR (Schätzung).",
         "Pitch": "Pitch mit Zielpartner PV-Großhändler (Zielliste: Krannich Solar, BayWa r.e. Solar Trade, Memodo – nicht kontaktiert); Deal 3 Monate gratis für Installateure, 20 % Umsatzbeteiligung. Beispiel-Anfrage: Hausbesitzer 'PV mit Speicher, Einfamilienhaus' → Antwort in 4 Minuten mit 4 Rückfragen (Dachausrichtung/Fotos, Jahresverbrauch, Wallbox, Zeitfenster) und 3 Terminvorschlägen. Preis 149/249 €. Ask 40 T€; 120 Betriebe in 12 Monaten.",
         "MVP & Landingpage": "MVP: Landingpage mit Beispiel-Anfrage (19:42) und Antwort (19:46, 4 Rückfragen + 3 Terminvorschläge, ohne Preiszusagen) plus Postfach-Zusammenfassung, Preis 149 €, Pilot 3 Monate gratis, Pilotanmeldung mit Großhändler-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Mail-Weiterleitung an AnfrageProfi, KI-Entwurf, in den ersten 2 Wochen Freigabe durch den Betrieb vor Versand.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste."
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig."
       }
     },
     {
@@ -526,6 +528,77 @@
       }
     },
     {
+      "id": "f21",
+      "founder": "Ida",
+      "background": "Data Scientist",
+      "field": "KI-Werkzeuge für Nischen",
+      "name": "KanzleiKompass",
+      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich frage den DStV-Landesverband Westfalen-Lippe an und bereite die Vorlage für den KI-Tool-Verzeichnis-Eintrag vor.",
+      "score": 792,
+      "scores": {
+        "problem": 82,
+        "markt": 72,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 76,
+        "qualitaet": 86
+      },
+      "rank": 8,
+      "directive": "Landesverband Westfalen-Lippe anfragen und die Tool-Verzeichnis-Vorlage als Gesprächsgeschenk nutzen.",
+      "feedback": "Starke Recherche: DATEV Copilot kostenlos, aber ohne Posteingang-Sortierung, schärft die Positionierung. Die DStV-Muster-KI-Richtlinie als Türöffner ist klug. Dokument leicht über der Wortgrenze.",
+      "pivots": 0,
+      "landing_page": "startups/f21/",
+      "history": [
+        {
+          "round": 6,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 20,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 27,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 34,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 41,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 48,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 57,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
+        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben."
+      }
+    },
+    {
       "id": "f09",
       "founder": "Nina",
       "background": "Immobilienmaklerin",
@@ -546,7 +619,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 86
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "3 Ortsvereine mit dem Vortragsangebot anschreiben und die Vorlagen von einer Fachanwältin prüfen lassen.",
       "feedback": "Sehr gut: Vermieterbefragung 2026 liefert harte Zahlen (58 % mit 1–5 Einheiten, 29,5 % Betriebskosten-Konflikte, 59 % über 60), und die Gründerin zieht die richtige Folgerung für Kanal und Ansprache. Fristen Ende 2026 und 30.09.2027 sind echte Vortragsaufhänger. Kleine Schwäche: Die genauen Ortsvereine in Bochum/Dortmund/Essen sind noch nicht verifiziert.",
       "pivots": 0,
@@ -617,7 +690,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 86
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "Landingpage auf VS umstellen und die 10 Bankberater-Anfragen verschicken; nach 5 Gesprächen auswerten.",
       "feedback": "Sehr gut recherchiert: VS statt VSME, Value-Chain-Cap ab 2027 und KfW-Panel-Zahlen (37 % ab 50 Beschäftigten) sind belegt und werden ehrlich in ihre Folgen übersetzt. Leitfaden trennt Banken und Zulieferer, Schwellen und Plan B sind klar. Risiko: Der Cap kann die Nachfrage aus Kundenanfragen senken; das Geschäft hängt stärker an Bankempfehlungen, die noch unbewiesen sind.",
       "pivots": 0,
@@ -688,7 +761,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 84
       },
-      "rank": 10,
+      "rank": 11,
       "directive": "Shopify-Partnerkonto anlegen, Pitch-Rechnung mit 8-€-Szenario neu rechnen und 4 Agenturen anschreiben.",
       "feedback": "Ehrliche Korrektur: EHI 2026 zeigt Kosten je Retoure meist unter 10 €, die 15-€-Annahme wird zum oberen Szenario. Leitfaden prüft gut, ob Händler den Grund ihrer Retouren kennen. Agenturliste ist konkret, aber keine Agentur ist nachweislich modespezialisiert. Plan B (Audit 490 €) ist sinnvoll. Geschäftsmodell wird durch niedrigere Kosten je Retoure schwächer.",
       "pivots": 0,
@@ -759,7 +832,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 86
       },
-      "rank": 11,
+      "rank": 12,
       "directive": "KBM anschreiben, bei LKV/LKP nach Ackerchef-Export fragen und Pitch-Zahlen aktualisieren.",
       "feedback": "Wichtiger Fortschritt: Marktgröße jetzt mit LKV-Primärquelle (14.618 MLP-Betriebe, Ø 59,8 Kühe). Ehrlich benannt: LKV/LKP-Ackerchef besetzt einen Teil des Nutzens; die Antwort (Kontroll-Ordner über alles, Andocken statt Konkurrenz) ist schlüssig, aber noch unbewiesen. Leitfaden ist hofnah und praktisch. Stopp-Kriterium ist klug.",
       "pivots": 0,
@@ -830,7 +903,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 86
       },
-      "rank": 12,
+      "rank": 13,
       "directive": "Im Januar 10 Gespräche mit erwachsenen Kindern führen, Gewerbe und Zahlungsdienst bis Ende Januar klären, Preistest vorbereiten.",
       "feedback": "Gute, realistische Entscheidung gegen die Weihnachtsaktion und kluges Timing der Gespräche nach den Feiertagen. Bitkom-Zahlen nach Altersgruppen schärfen die Zielgruppe (70–85 Jahre). Digitaler Engel sauber als Schulung statt Hilfe abgegrenzt. Risiko: Deckungsbeitrag hängt am höheren Preis, und Vertrauen der Senior:innen in Fremde ist unbewiesen.",
       "pivots": 0,
@@ -901,7 +974,7 @@
         "geschaeftsmodell": 72,
         "qualitaet": 84
       },
-      "rank": 13,
+      "rank": 14,
       "directive": "pme Familienservice und 2 Benefit-Plattformen anschreiben, Unternehmensmonitor-Zahlen herausziehen, 4 HR-Gespräche führen.",
       "feedback": "Problem ist mit der R+V-Umfrage (78 % Mental Load, 89 % bei Müttern, 72 % ohne passende Hilfe) gut belegt. Leitfaden trennt Nutzung (Eltern) und Zahlung (HR) sauber, Datenschutz gegenüber dem Arbeitgeber wird ernst genommen. Schwäche: Der Unternehmensmonitor wurde noch nicht ausgewertet, und es gibt noch keinen Beleg, dass HR für digitale Familienhelfer zahlt.",
       "pivots": 0,
@@ -949,72 +1022,6 @@
         "MVP & Landingpage": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig."
-      }
-    },
-    {
-      "id": "f21",
-      "founder": "Ida",
-      "background": "Data Scientist",
-      "field": "KI-Werkzeuge für Nischen",
-      "name": "KanzleiKompass",
-      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "entscheidet: Wir liefern den fertigen Eintrag fürs KI-Tool-Verzeichnis nach DStV-Muster mit – Antwortentwürfe allein kann DATEV gratis",
-      "score": 768,
-      "scores": {
-        "problem": 78,
-        "markt": 72,
-        "umsetzbarkeit": 78,
-        "geschaeftsmodell": 76,
-        "qualitaet": 80
-      },
-      "rank": 14,
-      "directive": "Übergib die Menschen-Checkliste und frage den DStV-Landesverband an.",
-      "feedback": "Webinar-Kanal und Pilot sauber, Berufsrecht vollständig. Launchbereit.",
-      "pivots": 0,
-      "landing_page": "startups/f21/",
-      "history": [
-        {
-          "round": 6,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 20,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 27,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 34,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 41,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 48,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
-        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
-        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste."
       }
     },
     {
@@ -1160,6 +1167,85 @@
       }
     },
     {
+      "id": "f19",
+      "founder": "Yasmin",
+      "background": "Reisebloggerin",
+      "field": "Reisen & Mobilität",
+      "name": "SchichtStart",
+      "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und löst am Vorabend Ersatz oder Fahrgemeinschaften aus – als Add-on für Dienstplan-Software.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich terminiere die 10 Interviews und wende danach die Entscheidungsregel an.",
+      "score": 752,
+      "scores": {
+        "problem": 76,
+        "markt": 68,
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 70,
+        "qualitaet": 84
+      },
+      "rank": 17,
+      "directive": "Zwei Verbandskontakte bis zum nächsten Lauf mit konkreter Gesprächszusage belegen.",
+      "feedback": "Leitfaden und Hypothesen sind klar, die Anschreiben passen zur Zielgruppe. Schwachstelle bleibt der Zugang zu Schichtleitern: Verbands- und Kammerwege brauchen eine konkrete Zusage.",
+      "pivots": 1,
+      "landing_page": "startups/f19/",
+      "history": [
+        {
+          "round": 5,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 12,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 19,
+          "event": "Pivot: 'TicketPilot' verworfen"
+        },
+        {
+          "round": 26,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 33,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 40,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 47,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 49,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 50,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 57,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
+        "Marktanalyse & Wettbewerb": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
+        "Geschäftsmodell & Preise": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
+        "Pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage.",
+        "Vertiefung: Kundengespräche vorbereiten": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig."
+      }
+    },
+    {
       "id": "f15",
       "founder": "Clara",
       "background": "Eventplanerin",
@@ -1180,7 +1266,7 @@
         "geschaeftsmodell": 66,
         "qualitaet": 84
       },
-      "rank": 17,
+      "rank": 18,
       "directive": "10 Versicherungsagenturen und das Landratsamt Donau-Ries anschreiben; nach 4 Wochen auf den Kanal mit der besten Resonanz fokussieren.",
       "feedback": "Wertvoller Fund: Landratsämter schulen Vereine bereits (Donau-Ries 04/2026) und sind ein plausibler Zahler; Fristen und Kosten aus dem Foliensatz machen das Produkt konkret. Ehrlich: kostenlose Checklisten von Versicherern existieren. Leitfaden deckt drei Gruppen ab. Schwäche: Drei Zahlergruppen gleichzeitig verdünnen den Fokus; Markt und Zahlungsbereitschaft bleiben unbewiesen.",
       "pivots": 0,
@@ -1228,80 +1314,6 @@
         "MVP & Landingpage": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig."
-      }
-    },
-    {
-      "id": "f19",
-      "founder": "Yasmin",
-      "background": "Reisebloggerin",
-      "field": "Reisen & Mobilität",
-      "name": "SchichtStart",
-      "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften – als Add-on für Dienstplan-Software.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "fertig: Interviewunterlagen abgegeben",
-      "score": 732,
-      "scores": {
-        "problem": 74,
-        "markt": 66,
-        "umsetzbarkeit": 78,
-        "geschaeftsmodell": 68,
-        "qualitaet": 80
-      },
-      "rank": 18,
-      "directive": "Übergib die Menschen-Checkliste und terminiere die Interviews.",
-      "feedback": "Konsequenter Plan: erst Interviews, dann Pilot, dann Partner. Betriebsverfassungsrecht richtig erkannt. Launchbereit mit Vorbehalt.",
-      "pivots": 1,
-      "landing_page": "startups/f19/",
-      "history": [
-        {
-          "round": 5,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 12,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 19,
-          "event": "Pivot: 'TicketPilot' verworfen"
-        },
-        {
-          "round": 26,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 33,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 40,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 47,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 49,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 50,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
-        "Marktanalyse & Wettbewerb": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
-        "Geschäftsmodell & Preise": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
-        "Pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage."
       }
     },
     {
@@ -1521,10 +1533,6 @@
   "log": [
     {
       "time": "2026-12-17T16:58:33+00:00",
-      "text": "FanKasse ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:58:33+00:00",
       "text": "FestFertig ist launchbereit!"
     },
     {
@@ -1638,35 +1646,13 @@
     {
       "time": "2026-12-17T18:02:14+00:00",
       "text": "Lauf 57 startet mit Max, Ida, Yasmin"
+    },
+    {
+      "time": "2026-12-17T18:25:50+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T17:46:39+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "DIHK (Okt. 2026): Freiwilliger Standard VS bis 1.000 Mitarbeiter, Value-Chain-Cap ab 2027",
-      "source": "https://www.dihk.de/de/newsroom/nachhaltigkeitsberichterstattung-leicht-er-gemacht-ein-freiwilliger-standard-fuer-kmu-186166"
-    },
-    {
-      "time": "2026-12-17T17:46:39+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Ab 2027 dürfen Großkunden weniger fragen – Bankgespräch wird wichtigster Auslöser, Fragebogen-Druck sinkt"
-    },
-    {
-      "time": "2026-12-17T17:46:49+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Leitfaden, Kontakte und Anschreiben abgegeben"
-    },
-    {
-      "time": "2026-12-17T17:47:40+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "EHI Retourenmanagement 2026: 67,8 % der Modehändler über 20 % Quote, über ein Viertel kennt Kosten je Retoure nicht",
-      "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
-    },
     {
       "time": "2026-12-17T17:47:40+00:00",
       "who": "f06",
@@ -2153,6 +2139,30 @@
       "who": "f21",
       "kind": "entscheidet",
       "text": "Wir liefern den fertigen Eintrag fürs KI-Tool-Verzeichnis nach DStV-Muster mit – Antwortentwürfe allein kann DATEV gratis"
+    },
+    {
+      "time": "2026-12-17T18:25:38+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:25:50+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "f19 geprüft und freigegeben"
+    },
+    {
+      "time": "2026-12-17T18:25:50+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "f20 geprüft und freigegeben"
+    },
+    {
+      "time": "2026-12-17T18:25:50+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "f21 geprüft und freigegeben"
     }
   ]
 }
