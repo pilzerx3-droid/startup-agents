@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:24:50+00:00",
+  "updated_at": "2026-12-17T16:24:58+00:00",
   "running": true,
   "round": 19,
   "phases": [
@@ -662,7 +662,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Fällt ein digitaler Familien-Assistent unter § 3 Nr. 34a EStG? Und was kosten pme & Benefit-Plattformen?",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -702,7 +702,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Wer bietet schon Technikhilfe für Senioren an, und zu welchen Preisen?",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -922,7 +922,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Welche Verkehrsunternehmen haben DT-Job-Programme, und wer verwaltet Mobilitätsbudgets?",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -1075,25 +1075,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:11:02+00:00",
-      "who": "f16",
-      "kind": "entscheidet",
-      "text": "Kleinster Nutzen: Playtest-Feedback aus Discord automatisch in eine sortierte Bug- und Wunschliste.",
-      "source": "https://www.pcgames.de/Medieval-Frontiers-Spiel-75308/News/Steam-Playtest-Games-Forged-in-Germany-1478222/"
-    },
-    {
-      "time": "2026-12-17T16:11:35+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "PlaytestHub: täglicher Feedback-Digest aus Discord, 5 Gesprächskandidaten."
-    },
-    {
-      "time": "2026-12-17T16:11:36+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Ben: Vorgänger ehrlich analysiert, neue Mechanik plausibel – freigegeben."
-    },
     {
       "time": "2026-12-17T16:11:36+00:00",
       "who": "superagent",
@@ -1567,6 +1548,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Luca: Lücke da, Markt klein – freigegeben mit Warnsignal."
+    },
+    {
+      "time": "2026-12-17T16:24:58+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "Fällt ein digitaler Familien-Assistent unter § 3 Nr. 34a EStG? Und was kosten pme & Benefit-Plattformen?"
+    },
+    {
+      "time": "2026-12-17T16:24:58+00:00",
+      "who": "f18",
+      "kind": "recherchiert",
+      "text": "Wer bietet schon Technikhilfe für Senioren an, und zu welchen Preisen?"
+    },
+    {
+      "time": "2026-12-17T16:24:58+00:00",
+      "who": "f19",
+      "kind": "recherchiert",
+      "text": "Welche Verkehrsunternehmen haben DT-Job-Programme, und wer verwaltet Mobilitätsbudgets?"
     }
   ]
 }
