@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:50:02+00:00",
+  "updated_at": "2026-12-17T17:50:14+00:00",
   "running": true,
   "round": 53,
   "phases": [
@@ -532,7 +532,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "recherchiert: IHK Köln: Anlaufstellen Gastronomie – Stadt Köln, KölnBusiness, DEHOGA Nordrhein, IG Gastro",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -1582,18 +1582,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:55:57+00:00",
-      "who": "f04",
-      "kind": "schreibt",
-      "text": "Go-to-Market: Großhändler-Theken-Aktion, 20 Betriebe"
-    },
-    {
-      "time": "2026-12-17T16:55:57+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Plan mit klarem Abbruch, launchbereit"
-    },
-    {
       "time": "2026-12-17T16:55:58+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2076,6 +2064,18 @@
       "kind": "recherchiert",
       "text": "IHK Köln: Anlaufstellen Gastronomie – Stadt Köln, KölnBusiness, DEHOGA Nordrhein, IG Gastro",
       "source": "https://www.ihk.de/koeln/hauptnavigation/wirtschaftsstandort/gaststaette-eroeffnung-oder-uebernahme/eroeffnung-einer-gaststaette-hilfreiche-kontakte-und-netzwerke-6667230"
+    },
+    {
+      "time": "2026-12-17T17:50:14+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Alarm zeigt auch Gerichte, die gerade günstiger wurden – Aktion statt nur Preiserhöhung"
+    },
+    {
+      "time": "2026-12-17T17:50:14+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
