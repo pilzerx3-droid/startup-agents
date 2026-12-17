@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:00:51+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:01:36+00:00",
+  "running": false,
   "round": 6,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,26 +13,62 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 5,
-    "founder_tasks": 19,
+    "runs": 6,
+    "founder_tasks": 22,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f20",
-    "f21",
-    "f01"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Paket 5: Sarah, Emil und Yasmin haben ihre Einarbeitung abgeschlossen. Emils TechPate-Ansatz ist bemerkenswert, weil er ohne Softwareentwicklung startbar ist und die zahlungsbereiten erwachsenen Kinder adressiert. Sarah trifft einen großen Schmerz, braucht aber Arbeitgeber als Zahler. Yasmins Pendler-Idee hat Datenvorteile, die Entschädigungshöhe beim Deutschlandticket könnte aber zu klein für ein Geschäft sein.",
+    "summary": "Paket 6: Max und Ida haben ihre Einarbeitung abgeschlossen; damit haben alle 21 Gründer ein Experten-Dossier. Mara hat als erste die Ideenphase bestanden: PflegeKompass verbindet einen belegten Geldwert für Familien mit zahlenden Anbietern und klaren RDG-Leitplanken. Max hat einen direkten Umsatzhebel und Vertriebserfahrung. Idas Schulungsidee trifft eine echte Pflicht, steht aber in starkem Wettbewerb.",
     "directives": [
       "Wählt in der Ideenphase ein Problem mit messbarem Geld- oder Zeitwert.",
       "Nennt, wer zahlt und über welchen Kanal ihr die ersten 10 Kunden erreicht.",
-      "Rechnet früh, ob der Erlös pro Kunde die Akquisekosten deckt."
+      "Wer die Idee gewählt hat: Marktgröße in der nächsten Phase mit nachvollziehbarer Rechnung belegen."
     ],
-    "updated_at": "2026-12-17T15:59:46+00:00"
+    "updated_at": "2026-12-17T16:01:36+00:00"
   },
   "startups": [
+    {
+      "id": "f01",
+      "founder": "Mara",
+      "background": "Ex-Pflegekraft, kennt den Klinikalltag",
+      "field": "Gesundheit & Pflege",
+      "name": "PflegeKompass",
+      "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
+      "status": "aktiv",
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Rechnet Marktgröße: Pflegehaushalte, ungenutzte Entlastungsbeträge, Anbieterdichte",
+      "score": 74,
+      "scores": {
+        "problem": 8,
+        "markt": 7,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 7,
+        "qualitaet": 8
+      },
+      "rank": 1,
+      "directive": "Rechne in der Marktanalyse Pflegehaushalte, ungenutzte Entlastungsbeträge und Anbieterzahl für NRW konkret durch und nenne echte Wettbewerber (z. B. Kassen-Apps, pflege.de, Pflegebox-Anbieter).",
+      "feedback": "Überzeugende Wahl mit Primärquellen, klarer Zahlerseite und sauberen RDG-Leitplanken. Schwachstelle: Anbieterdichte.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 6,
+          "event": "Phase freigegeben: Idee & Problem"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
+        "Idee & Problem": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK."
+      }
+    },
     {
       "id": "f06",
       "founder": "Karim",
@@ -53,7 +89,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 1,
+      "rank": 2,
       "directive": "Konzentriere dich auf Shopify-Modehändler als erste Zielgruppe und rechne vor, wie viel ein typischer Shop mit 1 Mio. € Umsatz durch weniger Retouren spart.",
       "feedback": "Starke Datenbasis zu Retourenkosten und klarer Geldwert. App-Store-Vertrieb ist ein realistischer Kanal.",
       "pivots": 0,
@@ -88,7 +124,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 2,
+      "rank": 3,
       "directive": "Präzisiere, welche Produktklassen unter den CRA fallen, und finde 3 echte Beispielfirmen als Zielkunden. Rechne früh mit Kanzlei-Partnerschaft.",
       "feedback": "Stark: konkrete Fristen, klare Zielgruppe, ehrliche Einschätzung des KI-Assistenten-Markts.",
       "pivots": 0,
@@ -101,6 +137,41 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt."
+      }
+    },
+    {
+      "id": "f20",
+      "founder": "Max",
+      "background": "Vertriebler im B2B-SaaS",
+      "field": "Vertrieb & Marketing für KMU",
+      "name": "Arbeitstitel: AnfrageProfi",
+      "one_liner": "Fokus: kleine B2B- und Handwerksdienstleister, die Anfragen zu spät beantworten und Aufträge verlieren",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Prüft Zielbranchen mit hohem Auftragswert pro Anfrage",
+      "score": 74,
+      "scores": {
+        "problem": 8,
+        "markt": 7,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 7,
+        "qualitaet": 7
+      },
+      "rank": 4,
+      "directive": "Wähle in der Ideenphase eine Startbranche mit hohem Auftragswert (z. B. Solar, Sanierung, IT-Dienstleister) und zeige, wie der Assistent ohne CRM-Umstellung funktioniert.",
+      "feedback": "Klarer Schmerz mit hohem Geldwert pro Anfrage und ein Gründer, der verkaufen kann.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 6,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt."
       }
     },
     {
@@ -123,7 +194,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 3,
+      "rank": 5,
       "directive": "Grenze dich in der Ideenphase klar von Vermietet.de, Objego und Immocloud ab und zeige, warum Kleinvermieter bei dir bleiben.",
       "feedback": "Gute Quellenlage und klarer Pflichtschmerz. Achtung: Gesetzesänderungen 2026 an der Primärquelle prüfen, nicht an Ratgeberportalen.",
       "pivots": 0,
@@ -158,7 +229,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 6
       },
-      "rank": 4,
+      "rank": 6,
       "directive": "Rechne in der Ideenphase ein Abo vor (Preis, Paten-Stunden, Marge) und teste es gedanklich mit 10 Familien.",
       "feedback": "Kluger Zahler-Ansatz und sofort startbar. Achte auf Datenschutz und Vertrauen bei Fernzugriff.",
       "pivots": 0,
@@ -193,7 +264,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 5,
+      "rank": 7,
       "directive": "Wähle ein Gewerk als Startnische (z. B. Maler oder SHK) und mach die Idee dort konkret: welche Angebotspositionen, welche Preise.",
       "feedback": "Sehr nah an echten Schmerzen im Handwerk, gute Quellen. Der Angebotsassistent hat klaren Nutzen, Wettbewerber bauen aber ähnliche KI-Funktionen.",
       "pivots": 0,
@@ -209,38 +280,38 @@
       }
     },
     {
-      "id": "f01",
-      "founder": "Mara",
-      "background": "Ex-Pflegekraft, kennt den Klinikalltag",
-      "field": "Gesundheit & Pflege",
-      "name": "Arbeitstitel: PflegeKompass",
-      "one_liner": "Fokus: pflegende Angehörige und ambulante Pflege, die im Leistungs- und Bürokratiedschungel Geld und Zeit verlieren",
+      "id": "f21",
+      "founder": "Ida",
+      "background": "Data Scientist",
+      "field": "KI-Werkzeuge für Nischen",
+      "name": "Arbeitstitel: KI-Führerschein",
+      "one_liner": "Fokus: kleine Unternehmen, die KI nutzen wollen oder müssen, aber weder Kompetenz noch passende Nischenwerkzeuge haben",
       "status": "aktiv",
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "liest: WIdO-Monitor häusliche Pflege und AOK-Magazin zum Entlastungsbetrag",
-      "score": 68,
+      "current_activity": "Wählt zwischen Kompetenz-Schulung und Nischen-Werkzeug",
+      "score": 70,
       "scores": {
-        "problem": 8,
+        "problem": 7,
         "markt": 7,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 5,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 6,
-      "directive": "Wähle eine Idee und belege den Schmerz mit einer Primärquelle (z. B. Pflegereport einer Kasse) zur Nichtinanspruchnahme. Prüfe Rechtsdienstleistungsgesetz-Grenzen bei Antragshilfe.",
-      "feedback": "Solides Dossier mit echten Quellen und klarem Geldwert beim Favoriten. Zahlen zu ungenutzten Leistungen stammen teils aus Verbraucherportalen, nicht aus Primärquellen.",
+      "rank": 8,
+      "directive": "Prüfe in der Ideenphase, ob die Nischen-Workflows (Feld 2) differenzierter sind als Schulungen, und wähle eine Branche.",
+      "feedback": "Aktuelle, belastbare Zahlen und gute Einordnung der KI-Verordnung. Schulungen sind ein umkämpfter Markt mit kostenlosen Angeboten.",
       "pivots": 0,
       "landing_page": null,
       "history": [
         {
-          "round": 1,
+          "round": 6,
           "event": "Phase freigegeben: Einarbeitung & Expertise"
         }
       ],
       "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind."
+        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt."
       }
     },
     {
@@ -263,7 +334,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 7,
+      "rank": 9,
       "directive": "Wähle zwischen Tempo-Assistent und Integrationslotse und begründe mit Zahlungsbereitschaft. Halte die Idee ausdrücklich außerhalb von KI-Bewerberranking.",
       "feedback": "Gute Mischung aus Arbeitsmarktdaten und praktischem Problem. Den EU-KI-Verordnungs-Hinweis weiter beachten.",
       "pivots": 0,
@@ -298,7 +369,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 8,
+      "rank": 10,
       "directive": "Rechne in der Ideenphase vor, was ein Patient und was eine Praxis zahlen würde, und kläre die MDR-Frage.",
       "feedback": "Gute Praxiskenntnis, kluger Vertriebsweg über Physiopraxen. Prüfe, ob die App ein Medizinprodukt wäre.",
       "pivots": 0,
@@ -333,7 +404,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 9,
+      "rank": 11,
       "directive": "Definiere in der Ideenphase den kleinsten Nutzen, der Studios sofort Zeit spart, und finde 5 Studios für Gespräche.",
       "feedback": "Gute Branchenkenntnis und internationaler Markt. Discord kann Funktionen selbst nachbauen.",
       "pivots": 0,
@@ -368,7 +439,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 6
       },
-      "rank": 10,
+      "rank": 12,
       "directive": "Wähle ein Bundesland und einen Betriebstyp (z. B. Milchvieh in Bayern) als Start und liste die konkreten Pflichtdokumente auf.",
       "feedback": "Klarer, belegter Schmerz. Risiko: Der Gesetzgeber baut gerade Pflichten ab, das Produkt muss flexibel bleiben.",
       "pivots": 0,
@@ -403,7 +474,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 11,
+      "rank": 13,
       "directive": "Wähle die Idee so, dass sie sich in Wochen selbst bezahlt (z. B. Margenalarm), und denke über Vertrieb über Großhändler oder Kassenanbieter nach.",
       "feedback": "Solides Dossier mit aktueller Lage (7 % MwSt. seit 2026). Schwäche: Gastronomen sind zahlungsschwach und skeptisch gegenüber neuer Software.",
       "pivots": 0,
@@ -438,7 +509,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 6
       },
-      "rank": 12,
+      "rank": 14,
       "directive": "Wähle eine Nische, in der die großen Apps schwach sind (z. B. Heilberufe oder Steuerberater-Übergabe), und begründe, warum sevDesk und lexoffice das nicht einfach nachbauen.",
       "feedback": "Gute Lageanalyse zur E-Rechnung, aber der Markt ist sehr voll. Favorit 1 riskiert, von bestehenden Apps als Gratisfunktion abgedeckt zu werden.",
       "pivots": 0,
@@ -473,7 +544,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 13,
+      "rank": 15,
       "directive": "Prüfe in der Ideenphase, wer konkret zahlt, wenn die Pflicht weggefallen ist: Zulieferer mit Kundenanfragen? Banken? Belege das mit Beispielen.",
       "feedback": "Aktuell und regulatorisch präzise (Omnibus, VSME). Risiko: Ohne Pflicht sinkt die Zahlungsbereitschaft.",
       "pivots": 0,
@@ -508,7 +579,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 6
       },
-      "rank": 14,
+      "rank": 16,
       "directive": "Finde in der Ideenphase heraus, welche Benefit-Budgets Arbeitgeber haben und wie lange ein HR-Kaufprozess dauert.",
       "feedback": "Echter, gut belegter Schmerz. Familien-Apps scheitern oft an Zahlungsbereitschaft; der Arbeitgeber-Ansatz ist richtig, braucht aber Belege.",
       "pivots": 0,
@@ -543,7 +614,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 7
       },
-      "rank": 15,
+      "rank": 17,
       "directive": "Kläre in der Ideenphase das Erlösmodell (Verbände, Kanzleien, Provision?) und bleib sicher innerhalb des RDG.",
       "feedback": "Fundiertes Rechtswissen und aktuelle Regulierungslage. Schwäche: Verbraucher zahlen selten für Informationen.",
       "pivots": 0,
@@ -578,7 +649,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 16,
+      "rank": 18,
       "directive": "Recherchiere in der Ideenphase gescheiterte Vorgänger und begründe, warum es diesmal klappt. Starte in einer Stadt mit 5 Clubs.",
       "feedback": "Originell und ehrlich zu Lücken. Ähnliche Konzert-Crowdfunding-Modelle sind früher gescheitert; das musst du erklären.",
       "pivots": 0,
@@ -613,7 +684,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 6
       },
-      "rank": 17,
+      "rank": 19,
       "directive": "Prüfe Kommunen, Landessportbünde oder Versicherer als zahlende Partner statt einzelner Vereine.",
       "feedback": "Sauberer Bürokratiebefund mit Quellen. Schwäche: Vereine zahlen ungern für Software.",
       "pivots": 0,
@@ -648,7 +719,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 6
       },
-      "rank": 18,
+      "rank": 20,
       "directive": "Wenn du Schulen als Kunden wählst, nenne den konkreten Einkaufsweg (Startchancen-Budget, Schulträger). Sonst bevorzuge Lehrkräfte als direkte Zahler.",
       "feedback": "Breiter Überblick mit Quellen. Schulvertrieb ist langsam; das musst du in der Ideenwahl ehrlich berücksichtigen.",
       "pivots": 0,
@@ -683,7 +754,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 6
       },
-      "rank": 19,
+      "rank": 21,
       "directive": "Kläre zuerst die genaue Entschädigungshöhe für Deutschlandticket-Inhaber. Ist sie zu klein, wechsle zu Problemfeld 2 oder 3.",
       "feedback": "Gute Branchenübersicht. Kritisch: Beim Deutschlandticket sind die Entschädigungen stark eingeschränkt, das kann das Modell zerstören.",
       "pivots": 0,
@@ -697,50 +768,6 @@
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt."
       }
-    },
-    {
-      "id": "f20",
-      "founder": "Max",
-      "background": "Vertriebler im B2B-SaaS",
-      "field": "Vertrieb & Marketing für KMU",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier Vertrieb abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 20,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
-    },
-    {
-      "id": "f21",
-      "founder": "Ida",
-      "background": "Data Scientist",
-      "field": "KI-Werkzeuge für Nischen",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier KI abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 21,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
     }
   ],
   "log": [
@@ -819,6 +846,10 @@
     {
       "time": "2026-12-17T15:59:49+00:00",
       "text": "Lauf 6 startet mit Max, Ida, Mara"
+    },
+    {
+      "time": "2026-12-17T16:01:36+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
@@ -1262,6 +1293,42 @@
       "kind": "liest",
       "text": "WIdO-Monitor häusliche Pflege und AOK-Magazin zum Entlastungsbetrag",
       "source": "https://www.wido.de/fileadmin/Dateien/Dokumente/News/Pressemitteilungen/2024/wido_mon_pm_haeusliche_pflege_0524.pdf"
+    },
+    {
+      "time": "2026-12-17T16:01:35+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Geld ist da, aber es fehlen anerkannte Anbieter und der Überblick. Familien zahlen nicht, Anbieter schon"
+    },
+    {
+      "time": "2026-12-17T16:01:35+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Idee: Leistungs-Kompass plus Vermittlung anerkannter Entlastungsanbieter, kostenlos für Familien"
+    },
+    {
+      "time": "2026-12-17T16:01:35+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Idee PflegeKompass abgegeben"
+    },
+    {
+      "time": "2026-12-17T16:01:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi (Max): direkter Umsatzhebel, Max kann selbst verkaufen"
+    },
+    {
+      "time": "2026-12-17T16:01:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KI-Führerschein (Ida): Pflicht nach KI-Verordnung erzeugt Nachfrage, aber viel Wettbewerb"
+    },
+    {
+      "time": "2026-12-17T16:01:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass (Mara): zweiseitiger Markt mit klarer Zahlerseite, Idee freigegeben"
     }
   ]
 }
