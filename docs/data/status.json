@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:28:39+00:00",
-  "running": false,
-  "round": 20,
+  "updated_at": "2026-12-17T16:28:42+00:00",
+  "running": true,
+  "round": 21,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f02",
+    "f03",
+    "f04"
+  ],
   "superagent": {
     "summary": "Lauf 20: Mara schließt als Erste das Geschäftsmodell ab und führt das Portfolio an. Max und Ida liefern überzeugende Marktanalysen. Alle freigegeben.",
     "directives": [
@@ -268,7 +272,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: 39 €/Monat, KI-Kosten pro Angebot, CAC über Malerinnungen und Farbengroßhändler (z. B. MEGA, Brillux-Niederlassungen) rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -628,7 +632,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Preis 19–29 €/Monat, Kanzlei-Partnerprogramm, CAC über Steuerberater-Empfehlung rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -673,7 +677,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Einzelpreis 7 €/Monat, Schullizenz, Kosten je Korrektur (Tokens) und CAC über Lehrer-Communities rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -972,10 +976,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:01:36+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:01:39+00:00",
       "text": "Lauf 7 startet mit Jonas, Aylin, Tobias"
     },
@@ -1090,6 +1090,10 @@
     {
       "time": "2026-12-17T16:28:39+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:28:42+00:00",
+      "text": "Lauf 21 startet mit Jonas, Aylin, Tobias"
     }
   ],
   "thoughts": [
