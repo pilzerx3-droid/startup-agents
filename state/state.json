@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 57,
-    "founder_tasks": 170
+    "runs": 58,
+    "founder_tasks": 173
   },
   "startups": [
     {
@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -27,19 +27,20 @@
         "pitch": "Pitch: 60-Sekunden-Elevator-Pitch und 10 Folien. Kern ist der Ruhrgebiet-Pilot: Essen, Bochum, Dortmund, 20 anerkannte Anbieter, 200 Familien in 6 Monaten; Erfolgskriterien 70 % der Familien nutzen den Entlastungsbetrag innerhalb von 8 Wochen, 15 zahlende Anbieter nach Monat 6. Familienweg in 3 Bildern: Check (5 Minuten, Ansprüche in Euro) → Helfer finden (Anbieter mit freien Kapazitäten, Abtretung) → Erinnerung (Fristen 30.6., Restbetrag). Ask: 60 T€ Pre-Seed/Förderung (z. B. Gründungsstipendium NRW) für 12 Monate.",
         "mvp": "MVP: Landingpage mit funktionierendem Leistungs-Check (Pflegegrad, Pflegeform, bereits genutzter Entlastungsbetrag → Ansprüche in Euro: Entlastungsbetrag 1.572 €/Jahr, Pflegegeld, Entlastungsbudget 3.539 €, Pflegehilfsmittel 504 €, Wohnraumanpassung 4.180 €; Stand 2025, ohne Gewähr) und Vormerk-Formular für Anbieter in Essen, Bochum, Dortmund. Im Browser getestet. Formular zeigt Bestätigung; echter Versand braucht einen Formulardienst (Konto nötig). MVP-Plan: Concierge-Vermittlung per Hand für die ersten 200 Familien.",
         "launch": "90-Tage-Launchplan Bochum: Woche 1–4 Anbieter-Telefonakquise (Liste anerkannter Angebote, 40 Anrufe/Woche, Ziel 10 Anbieter), Woche 3–12 Familien über 3 Pflegestützpunkte, 15 Hausarztpraxen (Flyer + Wartezimmer-Plakat mit QR zum Check), lokale SEO 'Entlastungsbetrag Bochum'. Ziel 50 Familien in Bochum bis Tag 60, 100 Kunden (Familien mit Termin) bis Tag 90 inkl. Essen/Dortmund. Kennzahlen: Check→Kontakt 15 %, Kontakt→Termin 50 %, Nutzung Entlastungsbetrag binnen 8 Wochen 70 %. Rechtliches: Gewerbeanmeldung, Impressum, DSGVO (Gesundheitsdaten Art. 9!), AGB Anbieter, Klärung Vermittlungsgebühr mit Anerkennungsstelle. Menschen-Checkliste mit 10 Punkten für Lukas/Gründerin.",
-        "v-kunden": "Kundengespräche Bochum vorbereitet: 12-Fragen-Leitfaden in zwei Teilen (7 für Angehörige zu Problemstärke, 5 für Anbieter zu Zahlungsbereitschaft 49 €/Monat + 19 €/Neukunde), klare Erfolgsschwellen (7/12 Familien mit gescheitertem Versuch, 4/8 Anbieter-LOIs). 20 Zielkontakte als Organisationen/Rollen mit Quelle, u. a. Fachdienst Altenhilfe, Seniorenbüros, Alzheimer Gesellschaft Bochum, KKB-Sozialdienst, AOK-Pflegeberatung, wir pflegen NRW. Basis: Pflegeplanung Bochum 2024/25 (12.015 reine Pflegegeld-Bezieher, 88 anerkannte Anbieter). Drei fertige Anschreiben: E-Mail, LinkedIn, Telefon-Leitfaden mit Einwandbehandlung."
+        "v-kunden": "Kundengespräche Bochum vorbereitet: 12-Fragen-Leitfaden in zwei Teilen (7 für Angehörige zu Problemstärke, 5 für Anbieter zu Zahlungsbereitschaft 49 €/Monat + 19 €/Neukunde), klare Erfolgsschwellen (7/12 Familien mit gescheitertem Versuch, 4/8 Anbieter-LOIs). 20 Zielkontakte als Organisationen/Rollen mit Quelle, u. a. Fachdienst Altenhilfe, Seniorenbüros, Alzheimer Gesellschaft Bochum, KKB-Sozialdienst, AOK-Pflegeberatung, wir pflegen NRW. Basis: Pflegeplanung Bochum 2024/25 (12.015 reine Pflegegeld-Bezieher, 88 anerkannte Anbieter). Drei fertige Anschreiben: E-Mail, LinkedIn, Telefon-Leitfaden mit Einwandbehandlung.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pflegegrad und Pflegesituation (Gesundheitsdaten, Art. 9 DSGVO), Kontaktdaten vo, AGB-Kernpunkte. Top-Risiken: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35); Anerkennung nach Landesrecht (AnFöVO NRW) (AnFöVO NRW, § 45a SGB XI); Pflegeberatung (§ 7a SGB XI). Anwältin prüft: Einwilligungstext Gesundheitsdaten, Anbieter-AGB (Vereinbarkeit mit § 45a SGB XI), Abgrenzung zur Pflegeberatung."
       },
-      "score": 868,
+      "score": 872,
       "rank": 1,
       "scores": {
         "problem": 90,
         "markt": 84,
-        "umsetzbarkeit": 88,
+        "umsetzbarkeit": 89,
         "geschaeftsmodell": 82,
-        "qualitaet": 90
+        "qualitaet": 91
       },
-      "directive": "Anbieterliste bei der Stadt Bochum anfragen, 10 Anbieter anrufen und Ergebnisse (Kapazität, Akquiseweg, Interesse) als Tabelle festhalten.",
-      "feedback": "Sehr gut: echte lokale Datenbasis (12.015 reine Pflegegeld-Bezieher, 88 anerkannte Anbieter in Bochum), Leitfaden trennt Problemstärke (Familien) und Zahlungsbereitschaft (Anbieter) und fragt nach vergangenem Verhalten. Schwellen sind messbar. Schwächen: Zeilen 6–9 der Kontaktliste fassen vier Seniorenbüros zusammen, und VdK sowie Hausarztpraxen sind nur als Rollen ohne direkte Quelle belegt.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Gesundheitsdaten (Art. 9 DSGVO) ist richtig erkannt und mit DSGVO Art. 9, 35 belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f01/",
       "history": [
         {
@@ -73,10 +74,14 @@
         {
           "round": 51,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 58,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 51,
-      "deepen_index": 1
+      "last_round": 58,
+      "deepen_index": 2
     },
     {
       "id": "f02",
@@ -89,7 +94,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
         "idee": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
@@ -98,19 +103,20 @@
         "pitch": "Pitch um das Kanzlei-Partnerprogramm: Kanzlei mit 20 Heilberufe-Mandanten spart ca. 2 Stunden Belegnachforderung je Mandant und Monat; bei 60 €/Stunde intern ca. 2.400 €/Monat Kapazität, plus 20 % Provision (ca. 96 €/Monat). Mandant zahlt 24 €/Monat. Kanzlei-Folie zeigt diese Rechnung. Ask 40 T€ für 12 Monate, Ziel 15 Partnerkanzleien und 190 Praxen bis Break-even. Alle Mengen Schätzungen.",
         "mvp": "MVP: Kanzlei-Landingpage mit funktionierendem Rechner (Mandanten × Stunden × Stundensatz, Annahme 75 % Ersparnis; Beispiel 20 Mandanten → 30 h, 1.800 €/Monat, 96 € Provision) und Partneranmeldung. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Concierge – Belege der ersten 10 Praxen per Mail-Weiterleitung und Foto sammeln, Paket für Kanzlei halb manuell mit Dokumenten-KI erstellen.",
         "launch": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig."
+        "v-kunden": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag."
       },
-      "score": 800,
-      "rank": 6,
+      "score": 804,
+      "rank": 5,
       "scores": {
         "problem": 82,
         "markt": 74,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 78,
-        "qualitaet": 84
+        "qualitaet": 85
       },
-      "directive": "30 Kanzleien mit Fachberater Gesundheitswesen aus den Kammer-Suchdiensten listen, die ersten 10 E-Mails senden und die Nachforderungszeit je Mandant erfragen.",
-      "feedback": "Gute Vorbereitung mit klarer Kanzlei-zuerst-Logik und einem neuen, belegten Argument (Verordnung als Voraussetzung der Umsatzsteuerbefreiung, BFH XI R 13/14). Schwellen inklusive Plan B (Kanzlei-Lizenz) sind vorbildlich. Schwäche: Die Zielgruppengrößen sind weiterhin unbestätigte Schätzungen, und mehrere Kontakte (Rödl, KPMG-Niveau) passen nicht zu kleinen Praxen.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Patientendaten auf Belegen ist richtig erkannt und mit § 203 StGB, Art. 9 DSGVO belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f02/",
       "history": [
         {
@@ -144,10 +150,14 @@
         {
           "round": 51,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 58,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 51,
-      "deepen_index": 1
+      "last_round": 58,
+      "deepen_index": 2
     },
     {
       "id": "f03",
@@ -160,7 +170,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -169,19 +179,20 @@
         "pitch": "Pitch: Positionierung neben telli – telli ist der allgemeine KI-Chat der Länder, FeedbackFuchs das Spezialwerkzeug für Aufsatzkorrektur (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen, keine Noten). Ziel: als Baustein/Integration neben telli. Schulpilot: 3 Schulen (Gymnasium, Gesamtschule, Realschule) in einem Bundesland, je 5 Deutschlehrkräfte, 8 Wochen, Messung Korrekturzeit je Aufsatz (Ziel −30 %), Zufriedenheit, Schülerverständnis. Kostenlos im Pilot, danach Schullizenz 290 €/Jahr. Ask 30 T€.",
         "mvp": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert.",
         "launch": "90-Tage-Plan: 3 Pilotschulen in einem Bundesland über Fachschaftsleitungen Deutsch, Medienberatung und Lehrkräfte-Netzwerke; Datenschutzfreigabe: Datenschutzkonzept + AV-Vertrag an Schulleitung, behördlichen Datenschutzbeauftragten und Schulträger (4–8 Wochen einplanen), pseudonymisierte Texte. Zeitplan: Woche 1–4 Gespräche (Ziel 6 Schulen), Woche 5–10 Freigaben, Woche 11–13 Pilotstart mit 15 Lehrkräften; parallel Einzelnutzer-Abo 6,90 € über Lehrkräfte-Communities (Ziel 100 Einzelnutzer). Abbruch: keine Freigabe bis Woche 12 → nur Einzelnutzer-Modell. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet. Neu aus der Recherche: telli heißt seit 18.05.2026 AIS.chat, laut SchulMail NRW ohne Korrekturfunktion; Positionierung als Spezialwerkzeug daneben bleibt. 12-Fragen-Leitfaden zu Korrekturzeit, KI-Erfahrung, Noten-Haltung und Zahlungsbereitschaft mit Schwellen (9/12 >8 h je Klassensatz, 4/12 zahlen ≥6,90 €, 8/12 lehnen KI-Noten ab). 20 Zielkontakte: Fachverband Deutsch NW, QUA-LiS, Medienberatung NRW, FWU, GEW/VBE/PhV NRW, ZfsL-Fachleitungen, Uni Duisburg-Essen, eduki, Datenschutzbeauftragte der Bezirksregierungen, Startchancen-Schulen. E-Mail, LinkedIn und Telefon-Leitfaden fertig."
+        "v-kunden": "Kundengespräche vorbereitet. Neu aus der Recherche: telli heißt seit 18.05.2026 AIS.chat, laut SchulMail NRW ohne Korrekturfunktion; Positionierung als Spezialwerkzeug daneben bleibt. 12-Fragen-Leitfaden zu Korrekturzeit, KI-Erfahrung, Noten-Haltung und Zahlungsbereitschaft mit Schwellen (9/12 >8 h je Klassensatz, 4/12 zahlen ≥6,90 €, 8/12 lehnen KI-Noten ab). 20 Zielkontakte: Fachverband Deutsch NW, QUA-LiS, Medienberatung NRW, FWU, GEW/VBE/PhV NRW, ZfsL-Fachleitungen, Uni Duisburg-Essen, eduki, Datenschutzbeauftragte der Bezirksregierungen, Startchancen-Schulen. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Schülertexte (pseudonymisiert), Kontaktdaten der Lehrkräfte, Schulname, AGB-Kernpunkte. Top-Risiken: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder); KI-Verordnung (VO (EU) 2024/1689 Anhang III); Urheberrecht an Schülertexten (UrhG). Anwältin prüft: Einordnung nach KI-VO Anhang III, AV-Vertrag-Muster für Schulen."
       },
-      "score": 756,
+      "score": 760,
       "rank": 15,
       "scores": {
         "problem": 78,
         "markt": 68,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 70,
-        "qualitaet": 84
+        "qualitaet": 85
       },
-      "directive": "Landingpage auf AIS.chat umstellen, Datenschutzkonzept fertigstellen und 6 Fachschaften anschreiben.",
-      "feedback": "Wichtiger Fund: telli heißt jetzt AIS.chat und hat laut Ministerium keine Korrekturfunktion. Leitfaden prüft Korrekturzeit, KI-Haltung und private Zahlungsbereitschaft mit klaren Schwellen. Schwächen: Die private Zahlungsbereitschaft bleibt das Kernrisiko, und die Schullizenz hängt an langen Datenschutzfreigaben; der Markt bleibt eng.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Schülerdaten ist richtig erkannt und mit Art. 28 DSGVO, Schulgesetze der Länder belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f03/",
       "history": [
         {
@@ -215,10 +226,14 @@
         {
           "round": 51,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 58,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 51,
-      "deepen_index": 1
+      "last_round": 58,
+      "deepen_index": 2
     },
     {
       "id": "f04",
@@ -882,7 +897,7 @@
         "v-kunden": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig."
       },
       "score": 804,
-      "rank": 5,
+      "rank": 6,
       "scores": {
         "problem": 80,
         "markt": 76,
@@ -1508,14 +1523,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 57 schließt die Vertiefung 'Kundengespräche vorbereiten' für alle 21 Startups ab. AnfrageProfi und KanzleiKompass liefern präzise Hypothesen mit Schwellen und sauber belegte Zielkontakte; SchichtStart hat einen klaren Leitfaden, muss aber den Zugang zu Schichtbetrieben über Verbände noch beweisen. Nächster Schritt für alle: echte Gespräche führen und Ergebnisse gegen die Schwellen auswerten.",
+    "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
-      "Jetzt raus ins Feld: mindestens 5 echte Gespräche pro Startup terminieren, bevor neue Dokumente entstehen.",
-      "Ergebnisse immer gegen die vorab festgelegten Schwellenwerte auswerten, nicht nach Gefühl.",
-      "Kontakte nur über Organisationen und öffentliche Rollen, keine Privatpersonen anschreiben.",
-      "Kostenlose Konkurrenzangebote (z. B. DATEV Copilot) aktiv im Gespräch abfragen."
+      "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T18:25:50+00:00"
+    "updated_at": "2026-12-17T19:43:44+00:00"
   },
   "log": [
     {
@@ -2097,123 +2109,15 @@
     {
       "time": "2026-12-17T19:43:38+00:00",
       "text": "Lauf 58 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T19:43:44+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "session_start_round": 57,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:45:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Deckungsbeitrag und Weihnachtstest konkret, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:45:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: Wettbewerb gut geprüft, Interviews fehlen noch – freigegeben mit Auflage"
-    },
-    {
-      "time": "2026-12-17T16:46:33+00:00",
-      "who": "f01",
-      "kind": "schreibt",
-      "text": "Landingpage mit Leistungs-Check und Anbieter-Formular gebaut und im Browser getestet"
-    },
-    {
-      "time": "2026-12-17T16:46:33+00:00",
-      "who": "f20",
-      "kind": "schreibt",
-      "text": "Pitch mit Großhändler-Zielpartner und Beispiel-Anfrage"
-    },
-    {
-      "time": "2026-12-17T16:46:33+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "Pitch mit DATEV-Abgrenzungsfolie und Anfrage an DATEV-Marktplatz"
-    },
-    {
-      "time": "2026-12-17T16:46:42+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: Leistungs-Check funktioniert, Concierge-MVP sinnvoll, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:46:42+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Beispiel-Anfrage überzeugt, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:46:42+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: DATEV-Abgrenzung klar, Anfrage vorbereitet, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:48:49+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "Landingpage mit Kanzlei-Rechner und Partneranmeldung gebaut und getestet"
-    },
-    {
-      "time": "2026-12-17T16:48:49+00:00",
-      "who": "f03",
-      "kind": "schreibt",
-      "text": "Landingpage mit Demo-Aufsatz vorher/nachher und Pilotschul-Anmeldung"
-    },
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "f04",
-      "kind": "schreibt",
-      "text": "Landingpage mit Demo-Bildstrecke und Pilotanmeldung"
-    },
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Kanzlei-Rechner funktioniert, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Demo-Aufsatz anschaulich, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Bildstrecke und Wizard-of-Oz-MVP stark, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:49:52+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Landingpage mit Musterbericht-Vorschau, Festpreis und Erstgespräch-Formular"
-    },
-    {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Landingpage mit Retouren-Rechner und Pilotanmeldung"
-    },
-    {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Landingpage mit SLA-Ampel-Demo, Warteliste und Anfrage an JOIN"
-    },
-    {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Musterbericht und Festpreis klar, freigegeben"
-    },
     {
       "time": "2026-12-17T16:49:53+00:00",
       "who": "superagent",
@@ -3347,6 +3251,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "f21 geprüft und freigegeben"
+    },
+    {
+      "time": "2026-12-17T19:43:41+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Vermittlungsplattform mit Leistungs-Check für pflegende Ange geprüft"
+    },
+    {
+      "time": "2026-12-17T19:43:41+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35)"
+    },
+    {
+      "time": "2026-12-17T19:43:41+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Umgang: ausdrückliche Einwilligung, Datenschutz-Folgenabschätzung prüfen (Art. 35 DSGVO)"
+    },
+    {
+      "time": "2026-12-17T19:43:41+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:43:41+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:43:41+00:00",
+      "who": "f02",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Belegsammel-Software für Heilberufe mit Übergabe an die Steu geprüft"
+    },
+    {
+      "time": "2026-12-17T19:43:42+00:00",
+      "who": "f02",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO)"
+    },
+    {
+      "time": "2026-12-17T19:43:42+00:00",
+      "who": "f02",
+      "kind": "entscheidet",
+      "text": "Umgang: Ausgangsrechnungen von Heilberufen enthalten Patientennamen und ggf. Diagnosen → Art. 9 DS"
+    },
+    {
+      "time": "2026-12-17T19:43:42+00:00",
+      "who": "f02",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:43:42+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:43:42+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für KI-Feedback-Werkzeug für Deutschlehrkräfte geprüft"
+    },
+    {
+      "time": "2026-12-17T19:43:42+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder)"
+    },
+    {
+      "time": "2026-12-17T19:43:43+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "Umgang: Schulen brauchen AV-Vertrag und oft Freigabe durch Schulträger/Landesdatenschutz; Minderjä"
+    },
+    {
+      "time": "2026-12-17T19:43:43+00:00",
+      "who": "f03",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:43:43+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:43:43+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: Saubere Risikoliste; das Hauptrisiko Gesundheitsdaten (Art. 9 DSGVO) ist richtig erkannt und mit DSGVO Art. 9,"
+    },
+    {
+      "time": "2026-12-17T19:43:43+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: Saubere Risikoliste; das Hauptrisiko Patientendaten auf Belegen ist richtig erkannt und mit § 203 StGB, Art. 9"
+    },
+    {
+      "time": "2026-12-17T19:43:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Saubere Risikoliste; das Hauptrisiko Schülerdaten ist richtig erkannt und mit Art. 28 DSGVO, Schulgesetze der "
     }
   ]
 }
