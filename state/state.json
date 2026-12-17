@@ -693,7 +693,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "denkt: Rechne ein Paten-Abo: Preis, Stunden, Marge – und spiele es mit 10 Familien durch.",
+      "current_activity": "fertig: TechPate: 34 €/Monat, ca. 34 % Deckungsbeitrag, 6 von 10 Testfamilien passen.",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt."
       },
@@ -1869,6 +1869,12 @@
       "kind": "entscheidet",
       "text": "Nur 1,50 € pro Verspätung ab 60 Min., Auszahlung erst ab 4 € – zu klein. Ich wechsle zu Jobticket für Arbeitgeber.",
       "source": "https://www.bahn.de/faq/deutschlandticket-verspaetung-erstattung"
+    },
+    {
+      "time": "2026-12-17T16:13:05+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "TechPate: 34 €/Monat, ca. 34 % Deckungsbeitrag, 6 von 10 Testfamilien passen."
     }
   ]
 }
