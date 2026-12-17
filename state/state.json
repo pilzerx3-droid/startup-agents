@@ -842,7 +842,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
@@ -2959,30 +2959,6 @@
   "session_start_round": 99,
   "thoughts": [
     {
-      "time": "2026-12-17T19:53:01+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Klarer Hauptkanal (Einkaufsabteilungen großer Kunden (Zulieferer-Programm)) und messbare Zielzahl; realistisch"
-    },
-    {
-      "time": "2026-12-17T19:53:01+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Klarer Hauptkanal (Shopify App Store) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht"
-    },
-    {
-      "time": "2026-12-17T19:53:06+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:06+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
       "time": "2026-12-17T19:53:06+00:00",
       "who": "f07",
       "kind": "fertig",
@@ -4165,6 +4141,31 @@
       "who": "f08",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:49:32+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Eigene Risiko-Tabelle v1: RDG mit Smartlaw-Urteil, Nebenkosten-Check als Grauzone"
+    },
+    {
+      "time": "2026-12-17T22:49:32+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Was hat der BGH im Smartlaw-Urteil genau erlaubt, und was gilt 2026 im Mietrecht neu?"
+    },
+    {
+      "time": "2026-12-17T22:50:29+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Bundestag hat die Mietrechtsreform heute (17.12.2026) beschlossen: Indexmiete, Möblierungszuschlag, Kurzzeitvermietung, Schonfrist",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-pa-recht-mieten-1221718"
+    },
+    {
+      "time": "2026-12-17T22:50:29+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft"
     }
   ]
 }

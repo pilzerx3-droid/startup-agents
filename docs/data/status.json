@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:49:23+00:00",
+  "updated_at": "2026-12-17T22:50:29+00:00",
   "running": true,
   "round": 102,
   "phases": [
@@ -801,7 +801,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft",
       "score": 804,
       "scores": {
         "problem": 80,
@@ -1922,30 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T19:54:57+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:57+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:55:02+00:00",
-      "who": "f16",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:55:02+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
       "time": "2026-12-17T19:55:02+00:00",
       "who": "f16",
       "kind": "fertig",
@@ -2408,6 +2384,31 @@
       "who": "f08",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:49:32+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Eigene Risiko-Tabelle v1: RDG mit Smartlaw-Urteil, Nebenkosten-Check als Grauzone"
+    },
+    {
+      "time": "2026-12-17T22:49:32+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Was hat der BGH im Smartlaw-Urteil genau erlaubt, und was gilt 2026 im Mietrecht neu?"
+    },
+    {
+      "time": "2026-12-17T22:50:29+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Bundestag hat die Mietrechtsreform heute (17.12.2026) beschlossen: Indexmiete, Möblierungszuschlag, Kurzzeitvermietung, Schonfrist",
+      "source": "https://www.bundestag.de/dokumente/textarchiv/2026/kw42-pa-recht-mieten-1221718"
+    },
+    {
+      "time": "2026-12-17T22:50:29+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft"
     }
   ]
 }
