@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:22:11+00:00",
+  "updated_at": "2026-12-17T16:22:38+00:00",
   "running": true,
   "round": 17,
   "phases": [
@@ -357,7 +357,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Wie viele Milchviehbetriebe hat Bayern, und wie verteilen sie sich nach Herdengröße?",
+      "current_activity": "fertig: Ca. 8–11 Tsd. Zielbetriebe in Bayern, Lücke zwischen amtlichen Einzelprogrammen.",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -527,7 +527,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Was kosten Physitrack und Medbridge, und was zahlen Selbstzahler in Physiopraxen?",
+      "current_activity": "schreibt: Physitrack kostet laut eigener Preisseite 18,99 $ pro Therapeut – mein Programmpreis muss sich davon abheben.",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -1046,19 +1046,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:08:43+00:00",
-      "who": "f11",
-      "kind": "entscheidet",
-      "text": "Klageregister-Lotse: Verbraucher finden passende Sammelklagen; Verbände zahlen für Reichweite, nicht der Verbraucher.",
-      "source": "https://www.vzbv.de/rechtsdurchsetzung"
-    },
-    {
-      "time": "2026-12-17T16:08:43+00:00",
-      "who": "f11",
-      "kind": "fertig",
-      "text": "AnspruchKlar: Lotse für Sammelklagen, kostenlos für Verbraucher."
-    },
-    {
       "time": "2026-12-17T16:08:44+00:00",
       "who": "f12",
       "kind": "entscheidet",
@@ -1540,6 +1527,19 @@
       "who": "f11",
       "kind": "fertig",
       "text": "Nutzen bestätigt, Erlösmodell schwach (10 %-Deckel). Pivot-Option B2B für Verbraucherzentralen."
+    },
+    {
+      "time": "2026-12-17T16:22:38+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Ca. 8–11 Tsd. Zielbetriebe in Bayern, Lücke zwischen amtlichen Einzelprogrammen."
+    },
+    {
+      "time": "2026-12-17T16:22:38+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Physitrack kostet laut eigener Preisseite 18,99 $ pro Therapeut – mein Programmpreis muss sich davon abheben.",
+      "source": "https://www.physitrack.com/de/physitrack-pricing"
     }
   ]
 }
