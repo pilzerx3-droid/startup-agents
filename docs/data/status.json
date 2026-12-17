@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:20:24+00:00",
+  "updated_at": "2026-12-17T16:20:51+00:00",
   "running": true,
   "round": 16,
   "phases": [
@@ -262,7 +262,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Suche 6 echte Zielfirmen: Aussteller embedded world, kleine Industrie-Softwarehäuser.",
+      "current_activity": "schreibt: Zielfirmen: kleine deutsche Hersteller mit eigener Firmware – W&T, Kunbus, Gude, Allnet, eQ-3, devolo.",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -717,7 +717,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "entscheidet: BGH Smartlaw (I ZR 113/20): Generator ohne Einzelfallprüfung ist keine Rechtsdienstleistung – das ist meine Leitplanke.",
+      "current_activity": "fertig: RDG-Leitplanke steht (Smartlaw), Preis muss runter.",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -1030,19 +1030,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:06:50+00:00",
-      "who": "f09",
-      "kind": "entscheidet",
-      "text": "Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
-      "source": "https://trusted.de/beste-nebenkostenabrechnung-software"
-    },
-    {
-      "time": "2026-12-17T16:07:17+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "VermieterLeicht: Pflichten-Lotse neben jeder Verwaltungssoftware."
-    },
     {
       "time": "2026-12-17T16:07:17+00:00",
       "who": "f10",
@@ -1526,6 +1513,19 @@
       "kind": "entscheidet",
       "text": "BGH Smartlaw (I ZR 113/20): Generator ohne Einzelfallprüfung ist keine Rechtsdienstleistung – das ist meine Leitplanke.",
       "source": "https://www.lto.de/recht/juristen/b/bgh-urteil-izr11320-vertragsgenerator-smartlaw-keine-unzulaessige-rechtsdienstleistung-rak-hamburg-rdg-legal-tech"
+    },
+    {
+      "time": "2026-12-17T16:20:51+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "RDG-Leitplanke steht (Smartlaw), Preis muss runter."
+    },
+    {
+      "time": "2026-12-17T16:20:51+00:00",
+      "who": "f10",
+      "kind": "schreibt",
+      "text": "Zielfirmen: kleine deutsche Hersteller mit eigener Firmware – W&T, Kunbus, Gude, Allnet, eQ-3, devolo.",
+      "source": "https://www.usd.de/cyber-resilience-act-iot-und-ot-produkte/"
     }
   ]
 }
