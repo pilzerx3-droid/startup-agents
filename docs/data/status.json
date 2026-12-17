@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:51:53+00:00",
+  "updated_at": "2026-12-17T22:51:55+00:00",
   "running": true,
   "round": 103,
   "phases": [
@@ -129,7 +129,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "denkt: Kanzleien schicken mir Kunden und ich schicke ihnen Prüfmandate; jede kundenbezogene Zahlung in diesem Kreis ist angreifbar",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "score": 872,
       "scores": {
         "problem": 90,
@@ -1922,18 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T19:55:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:55:08+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
       "time": "2026-12-17T19:55:09+00:00",
       "who": "f19",
       "kind": "schreibt",
@@ -2410,6 +2398,18 @@
       "who": "f10",
       "kind": "denkt",
       "text": "Kanzleien schicken mir Kunden und ich schicke ihnen Prüfmandate; jede kundenbezogene Zahlung in diesem Kreis ist angreifbar"
+    },
+    {
+      "time": "2026-12-17T22:51:55+00:00",
+      "who": "f10",
+      "kind": "entscheidet",
+      "text": "Keine kundenbezogene Zahlung an Kanzleien; Meldefristen als Countdown, Melder bleibt der Hersteller"
+    },
+    {
+      "time": "2026-12-17T22:51:55+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
