@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:23:10+00:00",
-  "running": false,
-  "round": 17,
+  "updated_at": "2026-12-17T16:23:12+00:00",
+  "running": true,
+  "round": 18,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f14",
+    "f15",
+    "f16"
+  ],
   "superagent": {
     "summary": "Lauf 17: Elif, Paul und Hannah schließen die Marktanalyse ab. Elif stößt auf eine harte Grenze (10-%-Deckel für Finanzierer) – ihr Erlösmodell muss neu gedacht werden.",
     "directives": [
@@ -613,7 +617,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Anzahl kleiner Studios DACH (game-Verband), Wettbewerber (PlaytestCloud, Discord-Bots, Steam-Feedback-Tools) und Zahlungsbereitschaft.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -823,7 +827,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Gespräche mit 2 LSB-Versicherungsbüros und 1 Kommune vorbereiten, Vereinszahlen je Bundesland, Wettbewerber-Preise (easyVerein, ClubDesk, Helferplaner).",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -903,7 +907,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Clubs in Leipzig (LiveKomm, Clubkataster), Ticketing-Wettbewerber (Eventim Light, Pretix, tixly) mit Gebühren.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 64,
       "scores": {
         "problem": 6,
@@ -934,10 +938,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T15:54:50+00:00",
-      "text": "Lauf 3 startet mit Elif, Paul, Hannah"
-    },
     {
       "time": "2026-12-17T15:56:29+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1053,6 +1053,10 @@
     {
       "time": "2026-12-17T16:23:10+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:23:12+00:00",
+      "text": "Lauf 18 startet mit Ben, Clara, Luca"
     }
   ],
   "thoughts": [
