@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:57:07+00:00",
+  "updated_at": "2026-12-17T17:57:17+00:00",
   "running": true,
   "round": 55,
   "phases": [
@@ -1085,7 +1085,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "denkt: Leere geblockte Termine sind genau der Schmerz, den Schwellen-Konzerte lösen könnten",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "score": 748,
       "scores": {
         "problem": 76,
@@ -1615,12 +1615,6 @@
       "time": "2026-12-17T16:59:19+00:00",
       "who": "superagent",
       "kind": "bewertet",
-      "text": "FamilienZentrale: Plan mit Partner und Pilot, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:59:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
       "text": "TechPate: ehrlich zur zu späten Weihnachtsaktion, Plan B gut, launchbereit"
     },
     {
@@ -2118,6 +2112,12 @@
       "who": "f14",
       "kind": "denkt",
       "text": "Leere geblockte Termine sind genau der Schmerz, den Schwellen-Konzerte lösen könnten"
+    },
+    {
+      "time": "2026-12-17T17:57:17+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }

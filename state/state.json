@@ -935,7 +935,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Leere geblockte Termine sind genau der Schmerz, den Schwellen-Konzerte lösen könnten",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
@@ -2027,12 +2027,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:39:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: überzeugender Pitch mit messbarem Pilot, freigegeben"
-    },
     {
       "time": "2026-12-17T16:39:20+00:00",
       "who": "superagent",
@@ -3254,6 +3248,12 @@
       "who": "f14",
       "kind": "denkt",
       "text": "Leere geblockte Termine sind genau der Schmerz, den Schwellen-Konzerte lösen könnten"
+    },
+    {
+      "time": "2026-12-17T17:57:17+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
