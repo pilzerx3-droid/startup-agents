@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:49:31+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:49:35+00:00",
+  "running": false,
   "round": 77,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 76,
-    "founder_tasks": 227,
+    "runs": 77,
+    "founder_tasks": 230,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
     "directives": [
       "Vor Livegang: Formulardienst und Impressum anbinden."
     ],
-    "updated_at": "2026-12-17T19:49:29+00:00"
+    "updated_at": "2026-12-17T19:49:35+00:00"
   },
   "startups": [
     {
@@ -1022,28 +1018,24 @@
       "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Landingpage verbessern",
-      "deepen_count": 3,
+      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
+      "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
-      "score": 788,
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "score": 792,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 74,
-        "qualitaet": 88
+        "qualitaet": 89
       },
       "rank": 13,
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 14 und Finanzierungsbedarf von ca. 8000 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "pivots": 0,
       "landing_page": "startups/f18/",
       "history": [
-        {
-          "round": 5,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
         {
           "round": 12,
           "event": "Phase freigegeben: Idee & Problem"
@@ -1079,6 +1071,10 @@
         {
           "round": 70,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 77,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
       "summaries": {
@@ -1091,7 +1087,8 @@
         "Go-to-Market & Launch-Plan": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Entscheidung zur Weihnachtsaktion: Variante A entfällt (ohne Gewerbe, Zahlungsdienst, Impressum bis 21.12. nicht machbar), Plan B Muttertag/Vatertag 2027. Kundengespräche für Januar vorbereitet – direkt nach den Feiertagen ist der Schmerz frisch. Recherche: Bitkom 01/2026 – 74 % ab 65 online, 75–79 nur 64 %, 80+ 49 %; 54 % lernen über Familie und Freunde. Kostenlose Alternative 'Digitaler Engel' (DsiN) ist Schulung, keine persönliche Sofort-Hilfe. 12-Fragen-Leitfaden für Kinder und Senior:innen mit Schwellen (7/10 ≥2 Support-Anrufe/Monat, 5/10 ≥19 €, 5 Pilotfamilien, 3/4 Senior:innen akzeptieren festen Paten). 20 Kontakte: DsiN, BAGSO, ProPK, VZ NRW, Seniorenbüros, vhs, Apotheken, Hausnotruf-Anbieter. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss mein Vater dafür etwas installieren?“) und Passt-zu-mir-Check ergänzt."
       }
     },
     {
@@ -1103,28 +1100,24 @@
       "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: macht aus Kita- und Schulmails Termine und Aufgaben für beide Eltern.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Landingpage verbessern",
-      "deepen_count": 3,
+      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
+      "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
-      "score": 780,
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "score": 784,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 72,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 14,
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 17 und Finanzierungsbedarf von ca. 25100 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "pivots": 0,
       "landing_page": "startups/f17/",
       "history": [
-        {
-          "round": 5,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
         {
           "round": 12,
           "event": "Phase freigegeben: Idee & Problem"
@@ -1160,6 +1153,10 @@
         {
           "round": 70,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 77,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
       "summaries": {
@@ -1172,7 +1169,8 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 6000 aktive Elternteile in Monat 36, Umsatz ca. 27000 €/Monat; Break-even inkl. Gehalt Monat 17; Finanzierungsbedarf ca. 25100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 6000 aktive Elternteile in Monat 36, Umsatz ca. 27000 €/Monat; Break-even inkl. Gehalt Monat 17; Finanzierungsbedarf ca. 25100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Sieht mein Arbeitgeber meine Familientermine?“) und Passt-zu-mir-Check ergänzt."
       }
     },
     {
@@ -1675,28 +1673,24 @@
       "one_liner": "Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Landingpage verbessern",
-      "deepen_count": 3,
+      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
+      "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
-      "score": 716,
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "score": 720,
       "scores": {
         "problem": 70,
         "markt": 58,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 62,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 21,
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 18 und Finanzierungsbedarf von ca. 14100 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "pivots": 0,
       "landing_page": "startups/f16/",
       "history": [
-        {
-          "round": 4,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
         {
           "round": 11,
           "event": "Phase freigegeben: Idee & Problem"
@@ -1732,6 +1726,10 @@
         {
           "round": 70,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 77,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
       "summaries": {
@@ -1744,15 +1742,12 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: game-Verband 04/2026 – 956 Games-Firmen in DE, 474 reine Entwicklerstudios (+6 %), Beschäftigte −3 %: mehr, aber kleinere Studios. Wettbewerb stärker als gedacht: FirstLook.gg bündelt Discord-/Steam-Daten mit Sentiment-Analyse, dazu Levellr, PlaytestCloud, Feature Upvote. Abgrenzung: 2-Minuten-Bot ohne Community-Manager, nur Morgen-Liste; 'FirstLook reicht' gilt als Abbruchsignal. 12-Fragen-Leitfaden mit Schwellen (8/12 Zeitverlust, 7/12 bevorzugen Liste, 3/12 zahlen ≥15 $). 20 Kontakte: game, Indie Arena Booth, Länder-Förderungen, Game-Design-Hochschulen, Global Game Jam, itch-Jams, top.gg, Steam Next Fest-Studios. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule."
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Liest der Bot alle Nachrichten?“) und Passt-zu-mir-Check ergänzt."
       }
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:44:14+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T19:44:16+00:00",
       "text": "Lauf 63 startet mit Luca, Sarah, Emil"
@@ -1868,81 +1863,13 @@
     {
       "time": "2026-12-17T19:49:31+00:00",
       "text": "Lauf 77 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T19:49:35+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:46:52+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Nachvollziehbarer Plan mit Break-even in Monat 17 und Finanzierungsbedarf von ca. 25100 €. Annahmen sauber gek"
-    },
-    {
-      "time": "2026-12-17T19:46:52+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Nachvollziehbarer Plan mit Break-even in Monat 14 und Finanzierungsbedarf von ca. 8000 €. Annahmen sauber geke"
-    },
-    {
-      "time": "2026-12-17T19:46:57+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Annahmen: 25 € je Standorte, 1.5 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:57+00:00",
-      "who": "f19",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:57+00:00",
-      "who": "f19",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 22"
-    },
-    {
-      "time": "2026-12-17T19:46:57+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, NRW"
-    },
-    {
-      "time": "2026-12-17T19:46:57+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:57+00:00",
-      "who": "f20",
-      "kind": "denkt",
-      "text": "Annahmen: 180 € je Betriebe, 2 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f20",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f20",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 7"
-    },
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f20",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
     {
       "time": "2026-12-17T19:46:58+00:00",
       "who": "f21",
@@ -2350,6 +2277,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:33+00:00",
+      "who": "f16",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:33+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:33+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:33+00:00",
+      "who": "f17",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:33+00:00",
+      "who": "f17",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:33+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:34+00:00",
+      "who": "f18",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:34+00:00",
+      "who": "f18",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:34+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
     }
   ]
 }
