@@ -298,7 +298,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Suche Belege zu Wareneinsatzquoten und Preissteigerungen im Großhandel für Restaurants.",
+      "current_activity": "fertig: TellerMarge: Margenalarm aus Großhandelsrechnungen, 49–89 €/Monat.",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt."
       },
@@ -333,7 +333,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Vergleiche Vermietet.de, Objego und Immocloud: Preise, Funktionen, Lücken.",
+      "current_activity": "entscheidet: Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt."
       },
@@ -1556,6 +1556,26 @@
       "who": "f10",
       "kind": "recherchiert",
       "text": "Prüfe CRA-Produktklassen und suche kleine deutsche Softwarehersteller als Beispielkunden."
+    },
+    {
+      "time": "2026-12-17T16:06:49+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Margenalarm: Großhandelsrechnung rein, Alarm raus, wenn ein Gericht unter Zielmarge rutscht.",
+      "source": "https://www.hogapage.de/nachrichten/politik/branchenpolitik/steigende-lebensmittelpreise-belasten-das-gastgewerbe-politik-pr%C3%BCft-entlastungen/"
+    },
+    {
+      "time": "2026-12-17T16:06:50+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "TellerMarge: Margenalarm aus Großhandelsrechnungen, 49–89 €/Monat."
+    },
+    {
+      "time": "2026-12-17T16:06:50+00:00",
+      "who": "f09",
+      "kind": "entscheidet",
+      "text": "Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
+      "source": "https://trusted.de/beste-nebenkostenabrechnung-software"
     }
   ]
 }

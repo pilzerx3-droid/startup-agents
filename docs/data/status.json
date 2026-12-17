@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:06:16+00:00",
+  "updated_at": "2026-12-17T16:06:50+00:00",
   "running": true,
   "round": 9,
   "phases": [
@@ -353,7 +353,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "recherchiert: Vergleiche Vermietet.de, Objego und Immocloud: Preise, Funktionen, Lücken.",
+      "current_activity": "entscheidet: Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -603,7 +603,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "recherchiert: Suche Belege zu Wareneinsatzquoten und Preissteigerungen im Großhandel für Restaurants.",
+      "current_activity": "fertig: TellerMarge: Margenalarm aus Großhandelsrechnungen, 49–89 €/Monat.",
       "score": 64,
       "scores": {
         "problem": 7,
@@ -906,24 +906,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:56:28+00:00",
-      "who": "f13",
-      "kind": "entscheidet",
-      "text": "Favorit: Nachsorge nach der Physiotherapie, Übergang in eigenständiges Training"
-    },
-    {
-      "time": "2026-12-17T15:56:28+00:00",
-      "who": "f13",
-      "kind": "fertig",
-      "text": "Experten-Dossier Sport & Fitness abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:56:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar (Elif): echte Informationslücke, aber Monetarisierung unklar"
-    },
     {
       "time": "2026-12-17T15:56:29+00:00",
       "who": "superagent",
@@ -1399,6 +1381,26 @@
       "who": "f10",
       "kind": "recherchiert",
       "text": "Prüfe CRA-Produktklassen und suche kleine deutsche Softwarehersteller als Beispielkunden."
+    },
+    {
+      "time": "2026-12-17T16:06:49+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Margenalarm: Großhandelsrechnung rein, Alarm raus, wenn ein Gericht unter Zielmarge rutscht.",
+      "source": "https://www.hogapage.de/nachrichten/politik/branchenpolitik/steigende-lebensmittelpreise-belasten-das-gastgewerbe-politik-pr%C3%BCft-entlastungen/"
+    },
+    {
+      "time": "2026-12-17T16:06:50+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "TellerMarge: Margenalarm aus Großhandelsrechnungen, 49–89 €/Monat."
+    },
+    {
+      "time": "2026-12-17T16:06:50+00:00",
+      "who": "f09",
+      "kind": "entscheidet",
+      "text": "Nicht noch eine Verwaltungssoftware: Lotse für Pflichten und Fristen mit Nebenkosten-Check.",
+      "source": "https://trusted.de/beste-nebenkostenabrechnung-software"
     }
   ]
 }
