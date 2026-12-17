@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:02:49+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:03:23+00:00",
+  "running": false,
   "round": 7,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,26 +13,62 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 6,
-    "founder_tasks": 22,
+    "runs": 7,
+    "founder_tasks": 25,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f02",
-    "f03",
-    "f04"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Paket 6: Max und Ida haben ihre Einarbeitung abgeschlossen; damit haben alle 21 Gründer ein Experten-Dossier. Mara hat als erste die Ideenphase bestanden: PflegeKompass verbindet einen belegten Geldwert für Familien mit zahlenden Anbietern und klaren RDG-Leitplanken. Max hat einen direkten Umsatzhebel und Vertriebserfahrung. Idas Schulungsidee trifft eine echte Pflicht, steht aber in starkem Wettbewerb.",
+    "summary": "Paket 7: Jonas, Aylin und Tobias haben ihre Ideen gewählt. Alle drei haben die Warnungen aus der Einarbeitung ernst genommen: Jonas meidet den überfüllten Generalistenmarkt und nutzt Steuerberater als Kanal, Tobias hat erkannt, dass große Handwerkersoftware KI-Angebote schon hat, und zielt auf Betriebe ohne Software. Aylin verzichtet bewusst auf KI-Noten, steht aber in starkem Wettbewerb.",
     "directives": [
-      "Wählt in der Ideenphase ein Problem mit messbarem Geld- oder Zeitwert.",
-      "Nennt, wer zahlt und über welchen Kanal ihr die ersten 10 Kunden erreicht.",
-      "Wer die Idee gewählt hat: Marktgröße in der nächsten Phase mit nachvollziehbarer Rechnung belegen."
+      "In der Marktanalyse: TAM/SAM/SOM mit nachvollziehbarer Rechnung aus Primärquellen.",
+      "Nennt mindestens 5 echte Wettbewerber mit Preisen.",
+      "Wer noch in der Ideenphase ist: Problem mit messbarem Geld- oder Zeitwert und klarem Zahler wählen."
     ],
-    "updated_at": "2026-12-17T16:01:36+00:00"
+    "updated_at": "2026-12-17T16:03:23+00:00"
   },
   "startups": [
+    {
+      "id": "f04",
+      "founder": "Tobias",
+      "background": "Handwerksmeister im Familienbetrieb",
+      "field": "Handwerk & KMU",
+      "name": "MeisterZeit",
+      "one_liner": "MeisterZeit macht aus Fotos und einer Sprachnachricht per WhatsApp in wenigen Minuten ein fertiges Angebot für kleine Malerbetriebe, ohne dass sie eine Handwerkersoftware einführen müssen.",
+      "status": "aktiv",
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Rechnet die Zahl der Malerbetriebe ohne Software",
+      "score": 76,
+      "scores": {
+        "problem": 8,
+        "markt": 7,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 7,
+        "qualitaet": 8
+      },
+      "rank": 1,
+      "directive": "Ermittle in der Marktanalyse die Zahl der Malerbetriebe und den Anteil ohne Software; nenne Preise der Wettbewerber.",
+      "feedback": "Vorbildlich ehrliche Wettbewerbsanalyse und eine klare, einfache Nische.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 7,
+          "event": "Phase freigegeben: Idee & Problem"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: MeisterZeit für Maler- und Lackiererbetriebe mit 1–5 Beschäftigten ohne Handwerkersoftware. Ablauf: Fotos plus Sprachnachricht mit Maßen an eine WhatsApp-Nummer, KI erstellt Positionen nach betriebseigener Preisliste, Inhaber prüft per Link und schickt PDF-Angebot an den Kunden. Abgrenzung: Hero, Das Programm, Synatos, Plancraft haben KI-Angebote bereits eingebaut (Handwerksblatt, heise), richten sich aber an Betriebe, die eine Komplettsoftware nutzen. Viele Kleinstbetriebe schreiben Angebote noch in Word; ein Zimmerer berichtet von 3 Stunden pro Angebot (DHZ). Preis-Idee 29–49 €/Monat. Erweiterbar auf weitere Gewerke."
+      }
+    },
     {
       "id": "f01",
       "founder": "Mara",
@@ -53,7 +89,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 1,
+      "rank": 2,
       "directive": "Rechne in der Marktanalyse Pflegehaushalte, ungenutzte Entlastungsbeträge und Anbieterzahl für NRW konkret durch und nenne echte Wettbewerber (z. B. Kassen-Apps, pflege.de, Pflegebox-Anbieter).",
       "feedback": "Überzeugende Wahl mit Primärquellen, klarer Zahlerseite und sauberen RDG-Leitplanken. Schwachstelle: Anbieterdichte.",
       "pivots": 0,
@@ -71,6 +107,46 @@
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "Idee & Problem": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK."
+      }
+    },
+    {
+      "id": "f02",
+      "founder": "Jonas",
+      "background": "Steuerberater mit Faible für Automatisierung",
+      "field": "Finanzen für Selbstständige",
+      "name": "KlarBeleg Praxis",
+      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
+      "status": "aktiv",
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Rechnet Marktgröße nach Berufsgruppen und Steuerberater-Kanal",
+      "score": 70,
+      "scores": {
+        "problem": 7,
+        "markt": 6,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 7,
+        "qualitaet": 7
+      },
+      "rank": 3,
+      "directive": "Belege in der Marktanalyse die Zahl selbstständiger Heilberufler je Berufsgruppe und wie viele Steuerberater sich auf Heilberufe spezialisieren.",
+      "feedback": "Kluge Kombination aus Nische und Vertriebskanal. Die Zahl der Selbstständigen ist noch geschätzt.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 7,
+          "event": "Phase freigegeben: Idee & Problem"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare."
       }
     },
     {
@@ -93,7 +169,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 2,
+      "rank": 4,
       "directive": "Konzentriere dich auf Shopify-Modehändler als erste Zielgruppe und rechne vor, wie viel ein typischer Shop mit 1 Mio. € Umsatz durch weniger Retouren spart.",
       "feedback": "Starke Datenbasis zu Retourenkosten und klarer Geldwert. App-Store-Vertrieb ist ein realistischer Kanal.",
       "pivots": 0,
@@ -128,7 +204,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 3,
+      "rank": 5,
       "directive": "Präzisiere, welche Produktklassen unter den CRA fallen, und finde 3 echte Beispielfirmen als Zielkunden. Rechne früh mit Kanzlei-Partnerschaft.",
       "feedback": "Stark: konkrete Fristen, klare Zielgruppe, ehrliche Einschätzung des KI-Assistenten-Markts.",
       "pivots": 0,
@@ -163,7 +239,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 4,
+      "rank": 6,
       "directive": "Wähle in der Ideenphase eine Startbranche mit hohem Auftragswert (z. B. Solar, Sanierung, IT-Dienstleister) und zeige, wie der Assistent ohne CRM-Umstellung funktioniert.",
       "feedback": "Klarer Schmerz mit hohem Geldwert pro Anfrage und ein Gründer, der verkaufen kann.",
       "pivots": 0,
@@ -198,7 +274,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 5,
+      "rank": 7,
       "directive": "Grenze dich in der Ideenphase klar von Vermietet.de, Objego und Immocloud ab und zeige, warum Kleinvermieter bei dir bleiben.",
       "feedback": "Gute Quellenlage und klarer Pflichtschmerz. Achtung: Gesetzesänderungen 2026 an der Primärquelle prüfen, nicht an Ratgeberportalen.",
       "pivots": 0,
@@ -233,7 +309,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 6
       },
-      "rank": 6,
+      "rank": 8,
       "directive": "Rechne in der Ideenphase ein Abo vor (Preis, Paten-Stunden, Marge) und teste es gedanklich mit 10 Familien.",
       "feedback": "Kluger Zahler-Ansatz und sofort startbar. Achte auf Datenschutz und Vertrauen bei Fernzugriff.",
       "pivots": 0,
@@ -249,38 +325,43 @@
       }
     },
     {
-      "id": "f04",
-      "founder": "Tobias",
-      "background": "Handwerksmeister im Familienbetrieb",
-      "field": "Handwerk & KMU",
-      "name": "Arbeitstitel: MeisterZeit",
-      "one_liner": "Fokus: kleine Handwerksbetriebe, die zu viel Zeit im Büro statt auf der Baustelle verbringen",
+      "id": "f03",
+      "founder": "Aylin",
+      "background": "Lehrerin und EdTech-Fan",
+      "field": "Bildung & Lernen",
+      "name": "FeedbackFuchs",
+      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
       "status": "aktiv",
-      "phase_index": 1,
-      "phase_name": "Idee & Problem",
-      "progress_pct": 14,
-      "current_activity": "liest: Handwerksblatt und Deutsche Handwerks Zeitung: KI-Angebote bei Hero, Das Programm, Synatos",
-      "score": 70,
+      "phase_index": 2,
+      "phase_name": "Marktanalyse & Wettbewerb",
+      "progress_pct": 29,
+      "current_activity": "Prüft Konkurrenzangebote und Preisniveau für Lehrkräfte",
+      "score": 64,
       "scores": {
-        "problem": 8,
-        "markt": 7,
+        "problem": 7,
+        "markt": 6,
         "umsetzbarkeit": 7,
-        "geschaeftsmodell": 6,
+        "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 7,
-      "directive": "Wähle ein Gewerk als Startnische (z. B. Maler oder SHK) und mach die Idee dort konkret: welche Angebotspositionen, welche Preise.",
-      "feedback": "Sehr nah an echten Schmerzen im Handwerk, gute Quellen. Der Angebotsassistent hat klaren Nutzen, Wettbewerber bauen aber ähnliche KI-Funktionen.",
+      "rank": 9,
+      "directive": "Vergleiche in der Marktanalyse 5 Wettbewerber mit Preis und Funktionen und belege, dass Lehrkräfte privat zahlen.",
+      "feedback": "Verantwortungsvoller Ansatz mit guter Quellenlage. Hauptrisiko ist der Wettbewerb mit fobizz und Co.",
       "pivots": 0,
       "landing_page": null,
       "history": [
         {
           "round": 1,
           "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 7,
+          "event": "Phase freigegeben: Idee & Problem"
         }
       ],
       "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt."
+        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz."
       }
     },
     {
@@ -303,7 +384,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 8,
+      "rank": 10,
       "directive": "Prüfe in der Ideenphase, ob die Nischen-Workflows (Feld 2) differenzierter sind als Schulungen, und wähle eine Branche.",
       "feedback": "Aktuelle, belastbare Zahlen und gute Einordnung der KI-Verordnung. Schulungen sind ein umkämpfter Markt mit kostenlosen Angeboten.",
       "pivots": 0,
@@ -338,7 +419,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 9,
+      "rank": 11,
       "directive": "Wähle zwischen Tempo-Assistent und Integrationslotse und begründe mit Zahlungsbereitschaft. Halte die Idee ausdrücklich außerhalb von KI-Bewerberranking.",
       "feedback": "Gute Mischung aus Arbeitsmarktdaten und praktischem Problem. Den EU-KI-Verordnungs-Hinweis weiter beachten.",
       "pivots": 0,
@@ -373,7 +454,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 10,
+      "rank": 12,
       "directive": "Rechne in der Ideenphase vor, was ein Patient und was eine Praxis zahlen würde, und kläre die MDR-Frage.",
       "feedback": "Gute Praxiskenntnis, kluger Vertriebsweg über Physiopraxen. Prüfe, ob die App ein Medizinprodukt wäre.",
       "pivots": 0,
@@ -408,7 +489,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 11,
+      "rank": 13,
       "directive": "Definiere in der Ideenphase den kleinsten Nutzen, der Studios sofort Zeit spart, und finde 5 Studios für Gespräche.",
       "feedback": "Gute Branchenkenntnis und internationaler Markt. Discord kann Funktionen selbst nachbauen.",
       "pivots": 0,
@@ -443,7 +524,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 6
       },
-      "rank": 12,
+      "rank": 14,
       "directive": "Wähle ein Bundesland und einen Betriebstyp (z. B. Milchvieh in Bayern) als Start und liste die konkreten Pflichtdokumente auf.",
       "feedback": "Klarer, belegter Schmerz. Risiko: Der Gesetzgeber baut gerade Pflichten ab, das Produkt muss flexibel bleiben.",
       "pivots": 0,
@@ -478,7 +559,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 13,
+      "rank": 15,
       "directive": "Wähle die Idee so, dass sie sich in Wochen selbst bezahlt (z. B. Margenalarm), und denke über Vertrieb über Großhändler oder Kassenanbieter nach.",
       "feedback": "Solides Dossier mit aktueller Lage (7 % MwSt. seit 2026). Schwäche: Gastronomen sind zahlungsschwach und skeptisch gegenüber neuer Software.",
       "pivots": 0,
@@ -491,41 +572,6 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt."
-      }
-    },
-    {
-      "id": "f02",
-      "founder": "Jonas",
-      "background": "Steuerberater mit Faible für Automatisierung",
-      "field": "Finanzen für Selbstständige",
-      "name": "Arbeitstitel: KlarBeleg",
-      "one_liner": "Fokus: Solo-Selbstständige und Kleinstbetriebe, die mit E-Rechnung, Belegen und Steuerfristen überfordert sind",
-      "status": "aktiv",
-      "phase_index": 1,
-      "phase_name": "Idee & Problem",
-      "progress_pct": 14,
-      "current_activity": "fertig: Idee KlarBeleg Praxis abgegeben",
-      "score": 62,
-      "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 5,
-        "qualitaet": 6
-      },
-      "rank": 14,
-      "directive": "Wähle eine Nische, in der die großen Apps schwach sind (z. B. Heilberufe oder Steuerberater-Übergabe), und begründe, warum sevDesk und lexoffice das nicht einfach nachbauen.",
-      "feedback": "Gute Lageanalyse zur E-Rechnung, aber der Markt ist sehr voll. Favorit 1 riskiert, von bestehenden Apps als Gratisfunktion abgedeckt zu werden.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt."
       }
     },
     {
@@ -548,7 +594,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 15,
+      "rank": 16,
       "directive": "Prüfe in der Ideenphase, wer konkret zahlt, wenn die Pflicht weggefallen ist: Zulieferer mit Kundenanfragen? Banken? Belege das mit Beispielen.",
       "feedback": "Aktuell und regulatorisch präzise (Omnibus, VSME). Risiko: Ohne Pflicht sinkt die Zahlungsbereitschaft.",
       "pivots": 0,
@@ -583,7 +629,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 6
       },
-      "rank": 16,
+      "rank": 17,
       "directive": "Finde in der Ideenphase heraus, welche Benefit-Budgets Arbeitgeber haben und wie lange ein HR-Kaufprozess dauert.",
       "feedback": "Echter, gut belegter Schmerz. Familien-Apps scheitern oft an Zahlungsbereitschaft; der Arbeitgeber-Ansatz ist richtig, braucht aber Belege.",
       "pivots": 0,
@@ -618,7 +664,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 7
       },
-      "rank": 17,
+      "rank": 18,
       "directive": "Kläre in der Ideenphase das Erlösmodell (Verbände, Kanzleien, Provision?) und bleib sicher innerhalb des RDG.",
       "feedback": "Fundiertes Rechtswissen und aktuelle Regulierungslage. Schwäche: Verbraucher zahlen selten für Informationen.",
       "pivots": 0,
@@ -653,7 +699,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 18,
+      "rank": 19,
       "directive": "Recherchiere in der Ideenphase gescheiterte Vorgänger und begründe, warum es diesmal klappt. Starte in einer Stadt mit 5 Clubs.",
       "feedback": "Originell und ehrlich zu Lücken. Ähnliche Konzert-Crowdfunding-Modelle sind früher gescheitert; das musst du erklären.",
       "pivots": 0,
@@ -688,7 +734,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 6
       },
-      "rank": 19,
+      "rank": 20,
       "directive": "Prüfe Kommunen, Landessportbünde oder Versicherer als zahlende Partner statt einzelner Vereine.",
       "feedback": "Sauberer Bürokratiebefund mit Quellen. Schwäche: Vereine zahlen ungern für Software.",
       "pivots": 0,
@@ -701,41 +747,6 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt."
-      }
-    },
-    {
-      "id": "f03",
-      "founder": "Aylin",
-      "background": "Lehrerin und EdTech-Fan",
-      "field": "Bildung & Lernen",
-      "name": "Arbeitstitel: LernBrücke",
-      "one_liner": "Fokus: Schulen und Familien, die Lernlücken ohne teure Nachhilfe schließen wollen",
-      "status": "aktiv",
-      "phase_index": 1,
-      "phase_name": "Idee & Problem",
-      "progress_pct": 14,
-      "current_activity": "fertig: Idee FeedbackFuchs abgegeben",
-      "score": 56,
-      "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 5,
-        "geschaeftsmodell": 4,
-        "qualitaet": 6
-      },
-      "rank": 20,
-      "directive": "Wenn du Schulen als Kunden wählst, nenne den konkreten Einkaufsweg (Startchancen-Budget, Schulträger). Sonst bevorzuge Lehrkräfte als direkte Zahler.",
-      "feedback": "Breiter Überblick mit Quellen. Schulvertrieb ist langsam; das musst du in der Ideenwahl ehrlich berücksichtigen.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt."
       }
     },
     {
@@ -858,47 +869,13 @@
     {
       "time": "2026-12-17T16:01:39+00:00",
       "text": "Lauf 7 startet mit Jonas, Aylin, Tobias"
+    },
+    {
+      "time": "2026-12-17T16:03:23+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:53:55+00:00",
-      "who": "f09",
-      "kind": "liest",
-      "text": "Mietenreport 2026 des Mieterbunds und PwC-Befragung privater Vermieter",
-      "source": "https://www.pwc.de/de/pressemitteilungen/2026/pwc-befragung-hohe-kosten-und-unklare-regulierung-belasten-private-vermieterinnen-und-vermieter.html"
-    },
-    {
-      "time": "2026-12-17T15:53:55+00:00",
-      "who": "f09",
-      "kind": "denkt",
-      "text": "Mieter haben das größte Leid, aber private Kleinvermieter haben das Geld und den Verwaltungsfrust"
-    },
-    {
-      "time": "2026-12-17T15:53:58+00:00",
-      "who": "f09",
-      "kind": "entscheidet",
-      "text": "Favorit: Verwaltungs-Assistent für private Kleinvermieter mit 1 bis 10 Wohnungen"
-    },
-    {
-      "time": "2026-12-17T15:53:58+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Experten-Dossier Wohnen abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:53:58+00:00",
-      "who": "f10",
-      "kind": "recherchiert",
-      "text": "Entwickler-Tools: Open-Source-Finanzierung, CRA, KI-Coding-Assistenten"
-    },
-    {
-      "time": "2026-12-17T15:54:31+00:00",
-      "who": "f10",
-      "kind": "liest",
-      "text": "Kommissions-Leitlinien zum Cyber Resilience Act (Dez. 2026)",
-      "source": "https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/leitlinien-der-kommission-zum-cyber-resilience-act-was-hersteller-jetzt-wissen-muessen.html"
-    },
     {
       "time": "2026-12-17T15:54:32+00:00",
       "who": "f10",
@@ -1356,6 +1333,42 @@
       "kind": "liest",
       "text": "Handwerksblatt und Deutsche Handwerks Zeitung: KI-Angebote bei Hero, Das Programm, Synatos",
       "source": "https://www.deutsche-handwerks-zeitung.de/3-stunden-fuer-ein-angebot-ein-zimmerer-will-das-per-ki-aendern-382985/"
+    },
+    {
+      "time": "2026-12-17T16:03:22+00:00",
+      "who": "f04",
+      "kind": "denkt",
+      "text": "Große Handwerkersoftware hat KI-Angebote schon eingebaut. Lücke: Kleinstbetriebe ohne jede Software"
+    },
+    {
+      "time": "2026-12-17T16:03:22+00:00",
+      "who": "f04",
+      "kind": "entscheidet",
+      "text": "Idee: Angebot per WhatsApp für Malerbetriebe mit 1 bis 5 Leuten, ohne Software-Einführung"
+    },
+    {
+      "time": "2026-12-17T16:03:22+00:00",
+      "who": "f04",
+      "kind": "fertig",
+      "text": "Idee MeisterZeit abgegeben"
+    },
+    {
+      "time": "2026-12-17T16:03:22+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis (Jonas): Steuerberater als Vertriebskanal ist der Hebel"
+    },
+    {
+      "time": "2026-12-17T16:03:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs (Aylin): verantwortungsvoller Ansatz, aber dichter Wettbewerb"
+    },
+    {
+      "time": "2026-12-17T16:03:23+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "MeisterZeit (Tobias): ehrliche Wettbewerbsanalyse, klare Nische ohne Software"
     }
   ]
 }
