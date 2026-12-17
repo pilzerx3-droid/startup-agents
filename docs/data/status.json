@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:51:16+00:00",
-  "running": false,
-  "round": 37,
+  "updated_at": "2026-12-17T16:51:19+00:00",
+  "running": true,
+  "round": 38,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Lauf 37: Felix, Nina und David liefern Landingpages mit funktionierenden Checks. CRA-Ready verbindet Betroffenheitscheck und gesetzliche Fristen am überzeugendsten.",
     "directives": [
@@ -573,7 +577,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Praxis-Rechner und Pilotanmeldung bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 768,
       "scores": {
         "problem": 78,
@@ -628,7 +632,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit interaktiver Kontroll-Checkliste und Anmeldung für Maschinenringe bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 760,
       "scores": {
         "problem": 76,
@@ -1133,7 +1137,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage 'Bin ich betroffen?' mit Verfahrensliste und Kontaktformular für Versicherer bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 672,
       "scores": {
         "problem": 66,
@@ -1232,10 +1236,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:32:07+00:00",
-      "text": "Lauf 23 startet mit Felix, Nina, David"
-    },
     {
       "time": "2026-12-17T16:34:49+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1351,6 +1351,10 @@
     {
       "time": "2026-12-17T16:51:16+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:51:19+00:00",
+      "text": "Lauf 38 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
