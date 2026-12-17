@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:49:41+00:00",
-  "running": false,
-  "round": 78,
+  "updated_at": "2026-12-17T19:51:18+00:00",
+  "running": true,
+  "round": 79,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
     "directives": [
@@ -39,7 +43,7 @@
       "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
       "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
       "score": 880,
       "scores": {
         "problem": 90,
@@ -449,7 +453,7 @@
       "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
       "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
       "score": 812,
       "scores": {
         "problem": 82,
@@ -1187,7 +1191,7 @@
       "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
       "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
       "score": 764,
       "scores": {
         "problem": 78,
@@ -1752,10 +1756,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:44:23+00:00",
-      "text": "Lauf 64 startet mit Yasmin, Max, Ida"
-    },
-    {
       "time": "2026-12-17T19:44:28+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1870,6 +1870,10 @@
     {
       "time": "2026-12-17T19:49:41+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:51:18+00:00",
+      "text": "Lauf 79 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
