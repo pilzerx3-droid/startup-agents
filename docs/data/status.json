@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:55:50+00:00",
+  "updated_at": "2026-12-17T15:55:53+00:00",
   "running": true,
   "round": 3,
   "phases": [
@@ -416,7 +416,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "recherchiert: Landwirtschaft: Bürokratie, Direktvermarktung, Hofnachfolge",
+      "current_activity": "fertig: Experten-Dossier Landwirtschaft abgegeben",
       "score": null,
       "scores": {},
       "rank": 12,
@@ -438,7 +438,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "liest: DSSV-Eckdaten 2026 und Deloitte-Fitnessmarktstudie",
       "score": null,
       "scores": {},
       "rank": 13,
@@ -816,6 +816,32 @@
       "who": "f11",
       "kind": "fertig",
       "text": "Experten-Dossier Recht abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:55:52+00:00",
+      "who": "f12",
+      "kind": "liest",
+      "text": "Bayerische Umfrage zu Bürokratie: Dokumentationspflichten und Termine belasten am meisten",
+      "source": "https://www.topagrar.com/betriebsleitung/news/dokumentationspflichten-und-terminvorgaben-belasten-bauern-am-meisten-20002988.html"
+    },
+    {
+      "time": "2026-12-17T15:55:52+00:00",
+      "who": "f12",
+      "kind": "entscheidet",
+      "text": "Favorit: Dokumentations- und Fristen-Assistent für Familienbetriebe"
+    },
+    {
+      "time": "2026-12-17T15:55:53+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Experten-Dossier Landwirtschaft abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:55:53+00:00",
+      "who": "f13",
+      "kind": "liest",
+      "text": "DSSV-Eckdaten 2026 und Deloitte-Fitnessmarktstudie",
+      "source": "https://www.deloitte.com/de/de/about/press-room/deutscher-fitnessmarkt-waechst-trotz-schwaechelnder-wirtschaft.html"
     }
   ]
 }
