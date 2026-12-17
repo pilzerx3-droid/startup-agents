@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:44:16+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:44:21+00:00",
+  "running": false,
   "round": 63,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 62,
-    "founder_tasks": 185,
+    "runs": 63,
+    "founder_tasks": 188,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
       "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T19:44:14+00:00"
+    "updated_at": "2026-12-17T19:44:21+00:00"
   },
   "startups": [
     {
@@ -942,21 +938,21 @@
       "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 780,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 784,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 74,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 13,
-      "directive": "Im Januar 10 Gespräche mit erwachsenen Kindern führen, Gewerbe und Zahlungsdienst bis Ende Januar klären, Preistest vorbereiten.",
-      "feedback": "Gute, realistische Entscheidung gegen die Weihnachtsaktion und kluges Timing der Gespräche nach den Feiertagen. Bitkom-Zahlen nach Altersgruppen schärfen die Zielgruppe (70–85 Jahre). Digitaler Engel sauber als Schulung statt Hilfe abgegrenzt. Risiko: Deckungsbeitrag hängt am höheren Preis, und Vertrauen der Senior:innen in Fremde ist unbewiesen.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Fernzugriff ist richtig erkannt und mit DSGVO, § 202a StGB belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f18/",
       "history": [
@@ -991,6 +987,10 @@
         {
           "round": 56,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 63,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1001,7 +1001,8 @@
         "Pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
         "Go-to-Market & Launch-Plan": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Entscheidung zur Weihnachtsaktion: Variante A entfällt (ohne Gewerbe, Zahlungsdienst, Impressum bis 21.12. nicht machbar), Plan B Muttertag/Vatertag 2027. Kundengespräche für Januar vorbereitet – direkt nach den Feiertagen ist der Schmerz frisch. Recherche: Bitkom 01/2026 – 74 % ab 65 online, 75–79 nur 64 %, 80+ 49 %; 54 % lernen über Familie und Freunde. Kostenlose Alternative 'Digitaler Engel' (DsiN) ist Schulung, keine persönliche Sofort-Hilfe. 12-Fragen-Leitfaden für Kinder und Senior:innen mit Schwellen (7/10 ≥2 Support-Anrufe/Monat, 5/10 ≥19 €, 5 Pilotfamilien, 3/4 Senior:innen akzeptieren festen Paten). 20 Kontakte: DsiN, BAGSO, ProPK, VZ NRW, Seniorenbüros, vhs, Apotheken, Hausnotruf-Anbieter. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Entscheidung zur Weihnachtsaktion: Variante A entfällt (ohne Gewerbe, Zahlungsdienst, Impressum bis 21.12. nicht machbar), Plan B Muttertag/Vatertag 2027. Kundengespräche für Januar vorbereitet – direkt nach den Feiertagen ist der Schmerz frisch. Recherche: Bitkom 01/2026 – 74 % ab 65 online, 75–79 nur 64 %, 80+ 49 %; 54 % lernen über Familie und Freunde. Kostenlose Alternative 'Digitaler Engel' (DsiN) ist Schulung, keine persönliche Sofort-Hilfe. 12-Fragen-Leitfaden für Kinder und Senior:innen mit Schwellen (7/10 ≥2 Support-Anrufe/Monat, 5/10 ≥19 €, 5 Pilotfamilien, 3/4 Senior:innen akzeptieren festen Paten). 20 Kontakte: DsiN, BAGSO, ProPK, VZ NRW, Seniorenbüros, vhs, Apotheken, Hausnotruf-Anbieter. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät."
       }
     },
     {
@@ -1013,21 +1014,21 @@
       "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: macht aus Kita- und Schulmails Termine und Aufgaben für beide Eltern.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 772,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 776,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 72,
-        "qualitaet": 84
+        "qualitaet": 85
       },
       "rank": 14,
-      "directive": "pme Familienservice und 2 Benefit-Plattformen anschreiben, Unternehmensmonitor-Zahlen herausziehen, 4 HR-Gespräche führen.",
-      "feedback": "Problem ist mit der R+V-Umfrage (78 % Mental Load, 89 % bei Müttern, 72 % ohne passende Hilfe) gut belegt. Leitfaden trennt Nutzung (Eltern) und Zahlung (HR) sauber, Datenschutz gegenüber dem Arbeitgeber wird ernst genommen. Schwäche: Der Unternehmensmonitor wurde noch nicht ausgewertet, und es gibt noch keinen Beleg, dass HR für digitale Familienhelfer zahlt.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Daten Dritter in Mails ist richtig erkannt und mit Art. 5, 6 DSGVO belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f17/",
       "history": [
@@ -1062,6 +1063,10 @@
         {
           "round": 56,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 63,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1072,7 +1077,8 @@
         "Pitch": "Pitch mit Zielpartner pme Familienservice (großer Anbieter von Familienservices für Arbeitgeber; nicht kontaktiert) – FamilienZentrale als digitaler Baustein, 3 € je aktivem Elternteil. DSGVO-Konzept in einem Satz: Kita- und Schulmails werden nur nach Einwilligung beider Eltern in der EU verarbeitet, nach Termin-Extraktion gelöscht, der Arbeitgeber sieht nur Nutzungszahlen, keine Inhalte. Ask 35 T€; Break-even 1.000–1.500 Elternteile.",
         "MVP & Landingpage": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: R+V-Familienumfrage 2026 (1.000 Familien) – 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %, 72 % fehlt passende Hilfe; Unternehmensmonitor Familienfreundlichkeit 2026 als HR-Quelle. Problem unstrittig, offen ist, ob HR zahlt. 12-Fragen-Leitfaden getrennt nach Eltern (Nutzung, Datenschutz) und HR/Familienservice (Budget, Pilot) mit Schwellen (6/8 fast verpasste Info, 5/8 würden weiterleiten, 1/4 HR-Pilot, 1 Partner-Folgegespräch). 20 Kontakte: pme Familienservice, Fürstenberg Institut, voiio, Erfolgsfaktor Familie, IW, DIHK, vbw, berufundfamilie, hkk, Väter gGmbH, Elternbeiräte. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung."
       }
     },
     {
@@ -1543,21 +1549,21 @@
       "one_liner": "Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 708,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 712,
       "scores": {
         "problem": 70,
         "markt": 58,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 62,
-        "qualitaet": 84
+        "qualitaet": 85
       },
       "rank": 21,
-      "directive": "Bot fertigstellen und 12 Teams aus Steam-Playtests und Jam-Discords interviewen; nach 6 Gesprächen Preis- und Wettbewerbssignal auswerten.",
-      "feedback": "Ehrlich und konkret: game-Zahlen (474 Entwicklerstudios, +6 %) und ein realistischer Blick auf FirstLook.gg, Levellr und PlaytestCloud. Abgrenzung (2-Minuten-Bot ohne Community-Manager) ist klar, 'FirstLook reicht' als Abbruchsignal ist mutig. Schwäche: Markt und Zahlungsbereitschaft kleiner Teams bleiben dünn, Wettbewerb verschärft das Risiko.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Discord-Bedingungen ist richtig erkannt und mit Discord Developer Policy belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f16/",
       "history": [
@@ -1592,6 +1598,10 @@
         {
           "round": 56,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 63,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1602,15 +1612,12 @@
         "Pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
         "MVP & Landingpage": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: game-Verband 04/2026 – 956 Games-Firmen in DE, 474 reine Entwicklerstudios (+6 %), Beschäftigte −3 %: mehr, aber kleinere Studios. Wettbewerb stärker als gedacht: FirstLook.gg bündelt Discord-/Steam-Daten mit Sentiment-Analyse, dazu Levellr, PlaytestCloud, Feature Upvote. Abgrenzung: 2-Minuten-Bot ohne Community-Manager, nur Morgen-Liste; 'FirstLook reicht' gilt als Abbruchsignal. 12-Fragen-Leitfaden mit Schwellen (8/12 Zeitverlust, 7/12 bevorzugen Liste, 3/12 zahlen ≥15 $). 20 Kontakte: game, Indie Arena Booth, Länder-Förderungen, Game-Design-Hochschulen, Global Game Jam, itch-Jams, top.gg, Steam Next Fest-Studios. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: game-Verband 04/2026 – 956 Games-Firmen in DE, 474 reine Entwicklerstudios (+6 %), Beschäftigte −3 %: mehr, aber kleinere Studios. Wettbewerb stärker als gedacht: FirstLook.gg bündelt Discord-/Steam-Daten mit Sentiment-Analyse, dazu Levellr, PlaytestCloud, Feature Upvote. Abgrenzung: 2-Minuten-Bot ohne Community-Manager, nur Morgen-Liste; 'FirstLook reicht' gilt als Abbruchsignal. 12-Fragen-Leitfaden mit Schwellen (8/12 Zeitverlust, 7/12 bevorzugen Liste, 3/12 zahlen ≥15 $). 20 Kontakte: game, Indie Arena Booth, Länder-Förderungen, Game-Design-Hochschulen, Global Game Jam, itch-Jams, top.gg, Steam Next Fest-Studios. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS."
       }
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T17:00:03+00:00",
-      "text": "Lauf 49 startet mit Yasmin"
-    },
     {
       "time": "2026-12-17T17:00:18+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1726,117 +1733,13 @@
     {
       "time": "2026-12-17T19:44:16+00:00",
       "text": "Lauf 63 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T19:44:21+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:43:42+00:00",
-      "who": "f03",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für KI-Feedback-Werkzeug für Deutschlehrkräfte geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:42+00:00",
-      "who": "f03",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder)"
-    },
-    {
-      "time": "2026-12-17T19:43:43+00:00",
-      "who": "f03",
-      "kind": "entscheidet",
-      "text": "Umgang: Schulen brauchen AV-Vertrag und oft Freigabe durch Schulträger/Landesdatenschutz; Minderjä"
-    },
-    {
-      "time": "2026-12-17T19:43:43+00:00",
-      "who": "f03",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:43+00:00",
-      "who": "f03",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:43+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: Saubere Risikoliste; das Hauptrisiko Gesundheitsdaten (Art. 9 DSGVO) ist richtig erkannt und mit DSGVO Art. 9,"
-    },
-    {
-      "time": "2026-12-17T19:43:43+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Saubere Risikoliste; das Hauptrisiko Patientendaten auf Belegen ist richtig erkannt und mit § 203 StGB, Art. 9"
-    },
-    {
-      "time": "2026-12-17T19:43:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Saubere Risikoliste; das Hauptrisiko Schülerdaten ist richtig erkannt und mit Art. 28 DSGVO, Schulgesetze der "
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für WhatsApp-Angebotsassistent für Malerbetriebe geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Fotos aus Wohnungen (DSGVO Art. 5, 6)"
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "entscheidet",
-      "text": "Umgang: können Personen/Privates zeigen – Hinweis an Betriebe, Löschung nach Angebotserstellung"
-    },
-    {
-      "time": "2026-12-17T19:43:48+00:00",
-      "who": "f04",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Dienstleistung VSME-Nachhaltigkeitsbericht für KMU geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Haftung für Kennzahlen (BGB § 634 ff., § 280)"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "entscheidet",
-      "text": "Umgang: Bericht beruht auf Kundendaten; keine Prüfung/Testierung – klar im Vertrag"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:49+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
     {
       "time": "2026-12-17T19:43:50+00:00",
       "who": "f06",
@@ -2208,6 +2111,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. T"
+    },
+    {
+      "time": "2026-12-17T19:44:18+00:00",
+      "who": "f16",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Discord-Bot für Playtest-Feedback (international) geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:18+00:00",
+      "who": "f16",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Discord-Bedingungen (Discord Developer Policy)"
+    },
+    {
+      "time": "2026-12-17T19:44:18+00:00",
+      "who": "f16",
+      "kind": "entscheidet",
+      "text": "Umgang: Developer Terms und Policy, Datennutzung nur für Bot-Zweck, keine Weitergabe"
+    },
+    {
+      "time": "2026-12-17T19:44:18+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:18+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:18+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Familienorganisations-App als Arbeitgeber-Benefit geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:19+00:00",
+      "who": "f17",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Daten Dritter in Mails (Art. 5, 6 DSGVO)"
+    },
+    {
+      "time": "2026-12-17T19:44:19+00:00",
+      "who": "f17",
+      "kind": "entscheidet",
+      "text": "Umgang: Kinder und andere Eltern sind betroffen → strenge Minimierung, sofortige Löschung nach Erk"
+    },
+    {
+      "time": "2026-12-17T19:44:19+00:00",
+      "who": "f17",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:19+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:19+00:00",
+      "who": "f18",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Telefon- und Fernhilfe für Senioren geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:19+00:00",
+      "who": "f18",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Fernzugriff (DSGVO, § 202a StGB)"
+    },
+    {
+      "time": "2026-12-17T19:44:20+00:00",
+      "who": "f18",
+      "kind": "entscheidet",
+      "text": "Umgang: nur mit Zustimmung in jeder Sitzung, nie Online-Banking/Passwörter, Protokoll"
+    },
+    {
+      "time": "2026-12-17T19:44:20+00:00",
+      "who": "f18",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:20+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:20+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Saubere Risikoliste; das Hauptrisiko Discord-Bedingungen ist richtig erkannt und mit Discord Developer Policy "
+    },
+    {
+      "time": "2026-12-17T19:44:20+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Saubere Risikoliste; das Hauptrisiko Daten Dritter in Mails ist richtig erkannt und mit Art. 5, 6 DSGVO belegt"
+    },
+    {
+      "time": "2026-12-17T19:44:21+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: Saubere Risikoliste; das Hauptrisiko Fernzugriff ist richtig erkannt und mit DSGVO, § 202a StGB belegt. Texte "
     }
   ]
 }
