@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:08:00+00:00",
+  "updated_at": "2026-12-17T16:08:12+00:00",
   "running": true,
   "round": 10,
   "phases": [
@@ -547,7 +547,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Ab wann ist eine Übungs-App ein Medizinprodukt nach MDR? Und was zahlen Selbstzahler?",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -617,7 +617,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Welche Dokumente muss ein Milchviehbetrieb in Bayern führen? Düngebedarf, Stoffstrom, HIT, QM-Milch.",
       "score": 66,
       "scores": {
         "problem": 8,
@@ -687,7 +687,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Wie verdienen Legal-Tech-Anbieter heute: Provision, Kanzleikooperation, Verbände?",
       "score": 60,
       "scores": {
         "problem": 7,
@@ -928,25 +928,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:57:32+00:00",
-      "who": "f14",
-      "kind": "fertig",
-      "text": "Experten-Dossier Creator Economy abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:57:34+00:00",
-      "who": "f15",
-      "kind": "liest",
-      "text": "Abschlussbericht Hessen: Entbürokratisierung im Ehrenamt",
-      "source": "https://miteinander-in-hessen.de/wp-content/uploads/2026/04/Abschlussbericht_Modellprojekt-%E2%80%9EGemeinsam-Verein.fachen-%E2%80%93-Entbuerokratisierung-im-Ehrenamt.pdf"
-    },
-    {
-      "time": "2026-12-17T15:57:34+00:00",
-      "who": "f15",
-      "kind": "entscheidet",
-      "text": "Favorit: Vereinsfeste ohne Papierkrieg, Genehmigungen und Helferplanung in einem"
-    },
     {
       "time": "2026-12-17T15:57:35+00:00",
       "who": "f15",
@@ -1423,6 +1404,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "David: Produktklassen sauber, Beispielfirmen fehlen noch, ehrlich begründet – freigegeben mit Auflage."
+    },
+    {
+      "time": "2026-12-17T16:08:11+00:00",
+      "who": "f11",
+      "kind": "recherchiert",
+      "text": "Wie verdienen Legal-Tech-Anbieter heute: Provision, Kanzleikooperation, Verbände?"
+    },
+    {
+      "time": "2026-12-17T16:08:11+00:00",
+      "who": "f12",
+      "kind": "recherchiert",
+      "text": "Welche Dokumente muss ein Milchviehbetrieb in Bayern führen? Düngebedarf, Stoffstrom, HIT, QM-Milch."
+    },
+    {
+      "time": "2026-12-17T16:08:12+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Ab wann ist eine Übungs-App ein Medizinprodukt nach MDR? Und was zahlen Selbstzahler?"
     }
   ]
 }
