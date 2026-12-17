@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:36:05+00:00",
-  "running": false,
-  "round": 24,
+  "updated_at": "2026-12-17T16:36:08+00:00",
+  "running": true,
+  "round": 25,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f14",
+    "f15",
+    "f16"
+  ],
   "superagent": {
     "summary": "Lauf 24: Elif entscheidet sich für B2B-Lizenzen statt Werbung, Paul rechnet das LKV/Maschinenring-Modell mit LTV/CAC ca. 8, Hannah stellt auf reine Erfolgsbeteiligung um.",
     "directives": [
@@ -868,7 +872,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Hauptumsatz über Versicherungs-Partner und Kommunen, Vereine via LSB-Förderprogramm; Break-even mit 2 Kommunen + 1 Versicherungsbüro rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -913,7 +917,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Gebühr neu ansetzen (0,50–1 € je Ticket statt 5 % Club), Kosten Zahlungsdienst, CAC über Clubs; Pilotkalkulation 5 Clubs.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 64,
       "scores": {
         "problem": 6,
@@ -958,7 +962,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: 19/49 € international, Saisonalität (Abo pausierbar), CAC über Discord-Communities, Game-Dev-Events (gamescom, Clash of Realities) rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 64,
       "scores": {
         "problem": 6,
@@ -1031,10 +1035,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:09:50+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:09:53+00:00",
       "text": "Lauf 11 startet mit Ben, Clara, Luca"
@@ -1150,6 +1150,10 @@
     {
       "time": "2026-12-17T16:36:05+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:36:08+00:00",
+      "text": "Lauf 25 startet mit Ben, Clara, Luca"
     }
   ],
   "thoughts": [
