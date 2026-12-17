@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:53:22+00:00",
-  "running": false,
-  "round": 90,
+  "updated_at": "2026-12-17T19:53:24+00:00",
+  "running": true,
+  "round": 91,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
@@ -1045,7 +1049,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 792,
       "scores": {
         "problem": 80,
@@ -1128,7 +1132,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -1714,7 +1718,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 720,
       "scores": {
         "problem": 70,
@@ -1787,10 +1791,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:49:24+00:00",
-      "text": "Lauf 76 startet mit Hannah, Ben, Clara"
-    },
     {
       "time": "2026-12-17T19:49:29+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1906,6 +1906,10 @@
     {
       "time": "2026-12-17T19:53:22+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:53:24+00:00",
+      "text": "Lauf 91 startet mit Luca, Sarah, Emil"
     }
   ],
   "thoughts": [
