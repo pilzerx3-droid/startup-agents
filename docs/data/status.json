@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:21:29+00:00",
+  "updated_at": "2026-12-17T16:21:38+00:00",
   "running": true,
   "round": 17,
   "phases": [
@@ -357,7 +357,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Wie viele Milchviehbetriebe hat Bayern, und wie verteilen sie sich nach Herdengröße?",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -527,7 +527,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Was kosten Physitrack und Medbridge, und was zahlen Selbstzahler in Physiopraxen?",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -852,7 +852,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Wie viele Abhilfeklagen laufen, und welche Prozessfinanzierer stehen dahinter?",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -1045,24 +1045,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:07:57+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "David: Produktklassen sauber, Beispielfirmen fehlen noch, ehrlich begründet – freigegeben mit Auflage."
-    },
-    {
-      "time": "2026-12-17T16:08:11+00:00",
-      "who": "f11",
-      "kind": "recherchiert",
-      "text": "Wie verdienen Legal-Tech-Anbieter heute: Provision, Kanzleikooperation, Verbände?"
-    },
-    {
-      "time": "2026-12-17T16:08:11+00:00",
-      "who": "f12",
-      "kind": "recherchiert",
-      "text": "Welche Dokumente muss ein Milchviehbetrieb in Bayern führen? Düngebedarf, Stoffstrom, HIT, QM-Milch."
-    },
     {
       "time": "2026-12-17T16:08:12+00:00",
       "who": "f13",
@@ -1540,6 +1522,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "David: 6 Firmen, 2 eher zu groß – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:21:38+00:00",
+      "who": "f11",
+      "kind": "recherchiert",
+      "text": "Wie viele Abhilfeklagen laufen, und welche Prozessfinanzierer stehen dahinter?"
+    },
+    {
+      "time": "2026-12-17T16:21:38+00:00",
+      "who": "f12",
+      "kind": "recherchiert",
+      "text": "Wie viele Milchviehbetriebe hat Bayern, und wie verteilen sie sich nach Herdengröße?"
+    },
+    {
+      "time": "2026-12-17T16:21:38+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Was kosten Physitrack und Medbridge, und was zahlen Selbstzahler in Physiopraxen?"
     }
   ]
 }
