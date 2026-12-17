@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:48:04+00:00",
-  "running": false,
-  "round": 52,
+  "updated_at": "2026-12-17T17:48:06+00:00",
+  "running": true,
+  "round": 53,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Lauf 52: Drei weitere Gründer bereiten Kundengespräche vor, und die Recherche verändert Annahmen. GrünAntwort muss auf den neuen freiwilligen Standard (VS) und den Value-Chain-Cap ab 2027 reagieren; das stärkt den Bank-Auslöser und schwächt den Kunden-Fragebogen. RetourRadar korrigiert seine Kostenannahme nach der EHI-Studie nach unten. MeisterZeit hat mit MEGA eG und VFG zwei konkrete Vertriebswege. Spitze bleiben PflegeKompass, CRA-Ready und MeisterZeit.",
     "directives": [
@@ -528,7 +532,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -792,7 +796,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 768,
       "scores": {
         "problem": 78,
@@ -1267,7 +1271,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 704,
       "scores": {
         "problem": 72,
@@ -1457,10 +1461,6 @@
   "log": [
     {
       "time": "2026-12-17T16:57:21+00:00",
-      "text": "VermieterLeicht ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:57:21+00:00",
       "text": "CRA-Ready ist launchbereit!"
     },
     {
@@ -1574,6 +1574,10 @@
     {
       "time": "2026-12-17T17:48:04+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:48:06+00:00",
+      "text": "Lauf 53 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
