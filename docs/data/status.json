@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:58:33+00:00",
-  "running": false,
-  "round": 46,
+  "updated_at": "2026-12-17T16:58:35+00:00",
+  "running": true,
+  "round": 47,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "superagent": {
     "summary": "Lauf 46: Ben, Clara und Luca schließen den Launch-Plan ab. Alle drei sind launchbereit, aber mit kleineren Märkten.",
     "directives": [
@@ -683,7 +687,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: Weihnachts-Gutscheinaktion über Facebook-Gruppen und 2 Apotheken, Ziel 40 Gutscheine.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 776,
       "scores": {
         "problem": 80,
@@ -808,7 +812,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: pme Familienservice und 2 Benefit-Plattformen anfragen, 1 Pilotarbeitgeber mit 20 Eltern.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 764,
       "scores": {
         "problem": 78,
@@ -1253,7 +1257,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Partnerangebot an einen Dienstplananbieter, Interviews als Beweis.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 712,
       "scores": {
         "problem": 72,
@@ -1367,10 +1371,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:53:19+00:00",
-      "text": "Lauf 40 startet mit Sarah, Emil, Yasmin"
-    },
     {
       "time": "2026-12-17T16:54:11+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1486,6 +1486,10 @@
     {
       "time": "2026-12-17T16:58:33+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:58:35+00:00",
+      "text": "Lauf 47 startet mit Sarah, Emil, Yasmin"
     }
   ],
   "thoughts": [
