@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:00:48+00:00",
+  "updated_at": "2026-12-17T16:00:51+00:00",
   "running": true,
   "round": 6,
   "phases": [
@@ -219,7 +219,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "liest: WIdO-Monitor häusliche Pflege und AOK-Magazin zum Entlastungsbetrag",
       "score": 68,
       "scores": {
         "problem": 8,
@@ -731,7 +731,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "recherchiert: KI-Werkzeuge für Nischen: Einsatz in KMU, EU-KI-Verordnung, Branchen ohne Lösungen",
+      "current_activity": "fertig: Experten-Dossier KI abgegeben",
       "score": null,
       "scores": {},
       "rank": 21,
@@ -1236,6 +1236,32 @@
       "who": "f20",
       "kind": "fertig",
       "text": "Experten-Dossier Vertrieb abgegeben"
+    },
+    {
+      "time": "2026-12-17T16:00:50+00:00",
+      "who": "f21",
+      "kind": "liest",
+      "text": "Destatis Nov. 2026: mehr als jedes dritte Unternehmen nutzt KI",
+      "source": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_408_52911.html"
+    },
+    {
+      "time": "2026-12-17T16:00:51+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "Kluft zwischen Groß und Klein wächst, und nur wenige schulen ihre Leute trotz KI-Kompetenzpflicht"
+    },
+    {
+      "time": "2026-12-17T16:00:51+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Experten-Dossier KI abgegeben"
+    },
+    {
+      "time": "2026-12-17T16:00:51+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "WIdO-Monitor häusliche Pflege und AOK-Magazin zum Entlastungsbetrag",
+      "source": "https://www.wido.de/fileadmin/Dateien/Dokumente/News/Pressemitteilungen/2024/wido_mon_pm_haeusliche_pflege_0524.pdf"
     }
   ]
 }
