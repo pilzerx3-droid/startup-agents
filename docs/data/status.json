@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:53:08+00:00",
-  "running": false,
-  "round": 88,
+  "updated_at": "2026-12-17T19:53:10+00:00",
+  "running": true,
+  "round": 89,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
@@ -123,7 +127,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 868,
       "scores": {
         "problem": 90,
@@ -959,7 +963,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 792,
       "scores": {
         "problem": 80,
@@ -1625,7 +1629,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 720,
       "scores": {
         "problem": 70,
@@ -1782,10 +1786,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:49:11+00:00",
-      "text": "Lauf 74 startet mit Sophie, Felix, Nina"
-    },
-    {
       "time": "2026-12-17T19:49:16+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1900,6 +1900,10 @@
     {
       "time": "2026-12-17T19:53:08+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:53:10+00:00",
+      "text": "Lauf 89 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
