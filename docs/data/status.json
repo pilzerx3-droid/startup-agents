@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:53:35+00:00",
-  "running": false,
-  "round": 92,
+  "updated_at": "2026-12-17T19:54:27+00:00",
+  "running": true,
+  "round": 93,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
@@ -39,7 +43,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 884,
       "scores": {
         "problem": 90,
@@ -459,7 +463,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 816,
       "scores": {
         "problem": 82,
@@ -1215,7 +1219,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 772,
       "scores": {
         "problem": 78,
@@ -1794,10 +1798,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:49:37+00:00",
-      "text": "Lauf 78 startet mit Yasmin, Max, Ida"
-    },
-    {
       "time": "2026-12-17T19:49:41+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1912,6 +1912,10 @@
     {
       "time": "2026-12-17T19:53:35+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:54:27+00:00",
+      "text": "Lauf 93 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
