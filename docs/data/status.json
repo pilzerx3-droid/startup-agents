@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:56:32+00:00",
+  "updated_at": "2026-12-17T15:56:39+00:00",
   "running": true,
   "round": 4,
   "phases": [
@@ -499,7 +499,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Creator Economy: Einnahmen, Plattformabhängigkeit, Musik-Streaming-Auszahlungen",
       "score": null,
       "scores": {},
       "rank": 14,
@@ -521,7 +521,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Eventbranche: Firmenevents, Vereinsfeste, Ticketing, Planung",
       "score": null,
       "scores": {},
       "rank": 15,
@@ -925,6 +925,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "WeiterStark (Hannah): kluger Vertriebsweg über Praxen"
+    },
+    {
+      "time": "2026-12-17T15:56:39+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Creator Economy: Einnahmen, Plattformabhängigkeit, Musik-Streaming-Auszahlungen"
+    },
+    {
+      "time": "2026-12-17T15:56:39+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Eventbranche: Firmenevents, Vereinsfeste, Ticketing, Planung"
     }
   ]
 }
