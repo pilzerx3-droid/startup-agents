@@ -3,200 +3,466 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Startup-Agenten · Live-Dashboard</title>
+<title>Gründerhaus · Startup-Agenten live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f6f3;--panel:#fff;--fg:#1d1d1b;--muted:#6b6a66;--line:#e4e2dc;--accent:#2f6fde;--ok:#1f8a4c;--warn:#b7791f;--bad:#c0392b;--grid:#ecebe6;--r:10px}
-@media (prefers-color-scheme:dark){:root{--bg:#191917;--panel:#232321;--fg:#ecebe6;--muted:#a3a29c;--line:#383835;--accent:#6b9cf0;--ok:#4cc27e;--warn:#e0a84a;--bad:#e5655a;--grid:#33332f}}
+:root{
+  --paper:#e9efec; --sheet:#f7faf8; --ink:#17262b; --soft:#5f716c; --rule:#cfdad5;
+  --signal:#e8a317; --signal-soft:#fbecc6; --done:#2a7f72; --done-soft:#d3ebe6; --alarm:#c8553d;
+  --sa:#3b4fa8; --sa-soft:#dfe3f6;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{--paper:#121b1e;--sheet:#1a2629;--ink:#e6eeeb;--soft:#93a6a0;--rule:#2b3a3e;--signal-soft:#3d3218;--done:#4fb3a3;--done-soft:#183631;--sa:#8c9cf0;--sa-soft:#232b4d;--alarm:#e5775f}}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:1200px;margin:0 auto;padding:24px 16px 48px;display:flex;flex-direction:column;gap:24px}
-h1{font:400 30px/1.2 Georgia,serif;margin:0}
-h2{font-size:17px;font-weight:600;margin:0 0 10px}
-.muted,.sub{color:var(--muted)}.sub{font-size:13px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-width:0}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.kpi-val{font:400 30px/1.2 Georgia,serif;font-variant-numeric:tabular-nums;margin-top:4px}
-.bar{height:6px;border-radius:3px;background:var(--grid);margin-top:6px;overflow:hidden;min-width:60px}
-.bar>span{display:block;height:100%;border-radius:3px;background:var(--accent)}
-.super{border-left:3px solid var(--ok)}
-.super ul{margin:8px 0 0;padding-left:20px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:12px}
+html{background:var(--paper)}
+body{margin:0;color:var(--ink);font:16px/1.5 var(--body)}
+.page{max-width:1280px;margin:0 auto;padding:28px 20px 64px;display:grid;gap:28px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:2px;border-radius:6px}
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(30px,4.4vw,52px);font-weight:800;line-height:1}
+h2{font-size:22px;font-weight:600}
+.soft{color:var(--soft)}
+.small{font-size:14px}
+
+/* header */
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.top p{margin:8px 0 0;max-width:62ch}
+.pulse{display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);font-weight:700}
+.pulse i{width:10px;height:10px;border-radius:50%;background:var(--soft)}
+.pulse.on{border-color:var(--signal)}
+.pulse.on i{background:var(--signal);box-shadow:0 0 0 0 var(--signal)}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:10px;font-size:14px;color:var(--soft)}
+.stats b{color:var(--ink);font-family:var(--display);font-size:18px}
+
+/* stage */
+.stage{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,1fr);gap:20px}
+@media (max-width:860px){.stage{grid-template-columns:1fr}}
+.focus{display:flex;flex-direction:column;background:var(--sheet);border-radius:22px;padding:24px;border:1px solid var(--rule);position:relative;overflow:hidden;min-height:340px}
+.focus-head{display:flex;gap:18px;align-items:center}
+.focus-ava{width:104px;height:104px;flex:none}
+.focus-ava svg{width:100%;height:100%}
+.focus.live .focus-ava{animation:breathe 3.2s ease-in-out infinite}
+.focus h3{font-size:28px;font-weight:800}
+.focus .meta{font-size:14px;color:var(--soft)}
+.bubble{margin-top:20px;background:var(--paper);border-radius:18px;padding:18px 20px;font-size:20px;line-height:1.45;position:relative;min-height:96px;font-family:var(--display);font-weight:400}
+.bubble:before{content:"";position:absolute;left:38px;top:-12px;border:12px solid transparent;border-top:0;border-bottom-color:var(--paper)}
+.bubble .kind{display:block;font:700 13px/1 var(--body);color:var(--soft);margin-bottom:8px}
+.caret{display:inline-block;width:2px;height:1.05em;background:var(--signal);vertical-align:-3px;margin-left:2px}
+.focus.live .caret{animation:blink 1s steps(1) infinite}
+.trail{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:6px}
+.trail li{display:grid;grid-template-columns:26px 1fr auto;gap:10px;align-items:start;font-size:15px;color:var(--soft)}
+.trail li:last-child{color:var(--ink)}
+.trail .ico{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--paper);font-size:14px}
+.trail time{font-size:12px}
+.road{margin-top:auto;padding-top:56px!important;position:relative;padding:34px 6px 0}
+.road .line{height:6px;border-radius:3px;background:var(--rule);position:relative}
+.road .fill{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--done);transition:width 1.2s var(--ease)}
+.road .stops{display:flex;justify-content:space-between;margin-top:-10px}
+.road .stop{width:14px;height:14px;border-radius:50%;background:var(--sheet);border:3px solid var(--rule)}
+.road .stop.on{border-color:var(--done);background:var(--done)}
+.road .stop.cur{border-color:var(--signal);background:var(--sheet)}
+.road .me{position:absolute;top:0;width:34px;height:34px;margin-left:-17px;transition:left 1.2s var(--ease)}
+.road .me svg{width:34px;height:34px}
+.road .names{display:flex;justify-content:space-between;gap:4px;margin-top:8px;font-size:12px;color:var(--soft)}
+.road .names span{flex:1;text-align:center}.road .names span:first-child{text-align:left}.road .names span:last-child{text-align:right}
+@media (max-width:600px){.focus-ava{width:72px;height:72px}.focus h3{font-size:22px}.road .names span:not(.cur){visibility:hidden}}
+.focus-nav{position:absolute;top:18px;right:18px;display:flex;gap:6px}
+.focus-nav button{border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:999px;padding:4px 12px;font:inherit;font-size:14px;cursor:pointer}
+
+.sa{background:var(--sa-soft);border-radius:22px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.sa-head{display:flex;gap:16px;align-items:center}
+.orb{width:72px;height:72px;flex:none;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,#fff 0 6%,var(--sa) 45%,#1f2a66 100%)}
+.orb:after{content:"";position:absolute;inset:-7px;border-radius:50%;border:2px dashed var(--sa);opacity:.55}
+.sa.live .orb:after{animation:spin 9s linear infinite}
+.sa p{margin:0}
+.sa ul{margin:0;padding-left:20px;font-size:15px}
+.sa li+li{margin-top:4px}
+.sa-thought{font-size:15px;border-left:3px solid var(--sa);padding-left:12px}
+
+/* floor */
+.floor-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.floor{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.desk{background:var(--sheet);border:1px solid var(--rule);border-radius:16px;padding:14px;display:grid;grid-template-columns:56px 1fr;gap:4px 12px;text-align:left;font:inherit;color:inherit;cursor:pointer;position:relative}
+.desk:hover{border-color:var(--soft)}
+.desk .ava{grid-row:span 3;width:56px;height:56px;position:relative}
+.desk .ava svg{width:56px;height:56px}
+.ring{position:absolute;inset:-4px;width:64px;height:64px;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:3}
+.desk .nm{font-family:var(--display);font-weight:600;font-size:17px;line-height:1.2}
+.desk .idea{font-size:13px;color:var(--soft);line-height:1.3;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.desk .ph{font-size:12px;color:var(--soft)}
+.desk .rank{position:absolute;top:10px;right:12px;font-family:var(--display);font-weight:800;font-size:15px;color:var(--soft)}
+.desk .now{grid-column:1/-1;margin-top:8px;font-size:13px;background:var(--signal-soft);border-radius:10px;padding:6px 10px;line-height:1.35}
+.desk.working{border-color:var(--signal);box-shadow:0 0 0 1px var(--signal)}
+.desk.working .ava{animation:breathe 3.2s ease-in-out infinite}
+.desk.ready{border-color:var(--done)}
+.desk.focused{outline:3px solid var(--ink);outline-offset:2px}
+
+/* lower */
+.lower{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px}
+@media (max-width:860px){.lower{grid-template-columns:1fr}}
+.panel{background:var(--sheet);border:1px solid var(--rule);border-radius:22px;padding:22px;min-width:0}
+.panel h2{margin-bottom:12px}
 .tw{overflow-x:auto}
-table{width:100%;border-collapse:collapse}
-th{text-align:left;font-weight:600;color:var(--muted);font-size:12px;padding:6px 8px;border-bottom:1px solid var(--line);white-space:nowrap}
-td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
-.num{text-align:right;font-variant-numeric:tabular-nums}
-tr.row{cursor:pointer}tr.row:hover td{background:var(--grid)}
-tr.det td{background:var(--bg);font-size:14px}
-.pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid currentColor;white-space:nowrap}
-.st-aktiv{color:var(--ok)}.st-jetzt{color:var(--fg);background:var(--grid)}.agent.now{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok)}tr.now td:first-child{box-shadow:inset 3px 0 0 var(--ok)}.st-launchbereit{color:var(--accent)}
-.live{display:inline-flex;align-items:center;gap:6px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
-.dot.on{background:var(--ok);animation:p 1.6s infinite}
-@keyframes p{50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.dot.on{animation:none}}
-.phases{display:flex;flex-direction:column;gap:8px}
-.ph{display:grid;grid-template-columns:minmax(120px,190px) 1fr 28px;gap:10px;align-items:center;font-size:14px}
-.ph .bar{height:16px;margin:0}
-.feed{list-style:none;margin:0;padding:0;max-height:360px;overflow:auto}
-.feed li{display:grid;grid-template-columns:48px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
-.feed time{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;padding-top:2px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-.agent{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:12px;display:flex;flex-direction:column;gap:6px}
-.agent-top{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-.steps{display:flex;gap:3px}.steps i{flex:1;height:4px;border-radius:2px;background:var(--grid)}.steps i.on{background:var(--ok)}
-.scores{display:flex;flex-wrap:wrap;gap:6px 14px;margin:6px 0}
-a{color:var(--accent)}
-.err{color:var(--bad)}
-details{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:700;color:var(--soft);font-size:13px;padding:6px 8px;border-bottom:1px solid var(--rule)}
+td{padding:9px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--paper)}
+.who{display:flex;gap:10px;align-items:center}
+.who svg{width:32px;height:32px;flex:none}
+.track{display:flex;gap:3px;min-width:110px}
+.track i{flex:1;height:8px;border-radius:4px;background:var(--rule)}
+.track i.on{background:var(--done)}
+.track i.cur{background:var(--signal)}
+.stream{list-style:none;margin:0;padding:0;max-height:560px;overflow:auto}
+.stream li{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.stream li svg{width:34px;height:34px}
+.stream .line{font-size:15px}
+.stream .line b{font-family:var(--display);font-weight:600}
+.stream .tag{font-size:12px;color:var(--soft)}
+.stream li.fresh{animation:arrive .9s var(--ease) both}
+.empty{color:var(--soft);font-size:15px;padding:12px 0}
+
+/* drawer */
+dialog{border:none;border-radius:22px;padding:0;max-width:min(760px,94vw);width:100%;background:var(--sheet);color:var(--ink)}
+dialog::backdrop{background:rgba(10,20,22,.45)}
+.dl{padding:26px;display:grid;gap:16px}
+.dl-head{display:flex;gap:16px;align-items:center}
+.dl-head svg{width:84px;height:84px}
+.close{position:absolute;top:14px;right:16px;border:none;background:var(--paper);color:var(--ink);border-radius:999px;width:36px;height:36px;font-size:20px;cursor:pointer}
+.scores{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.sc{font-size:14px}.sc .bar{height:8px;border-radius:4px;background:var(--rule);margin-top:4px;overflow:hidden}.sc .bar span{display:block;height:100%;background:var(--done)}
+.preview{border:1px solid var(--rule);border-radius:14px;overflow:hidden;height:260px;position:relative;background:#fff}
+.preview iframe{border:0;width:200%;height:520px;transform:scale(.5);transform-origin:0 0;pointer-events:none}
+.dl h3{font-size:18px}
+.dl p{margin:0}
+.hist{margin:0;padding-left:20px;font-size:14px;color:var(--soft)}
+a{color:var(--sa)}
+.err{color:var(--alarm)}
+
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+@keyframes breathe{50%{transform:translateY(-3px) scale(1.03)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes arrive{from{opacity:0;transform:translateY(-8px);background:var(--signal-soft)}to{opacity:1;transform:none;background:transparent}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(232,163,23,.6)}100%{box-shadow:0 0 0 12px rgba(232,163,23,0)}}
+.pulse.on i{animation:ping 1.6s infinite}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Startup-Agenten · Live-Dashboard</h1>
-    <p class="muted" id="lead" style="margin:6px 0 0">Lädt…</p>
-    <p class="sub" style="margin:4px 0 0"><span class="live"><span class="dot" id="dot"></span><span id="live-text"></span></span> <span id="meta"></span></p>
+<main class="page">
+  <header class="top">
+    <div>
+      <h1>Gründerhaus</h1>
+      <p id="lead" class="soft">21 Agenten bauen eigenständig Startups. Der Superagent prüft jede Phase und führt das Ranking.</p>
+      <div class="stats">
+        <span><b id="s-round">–</b> Lauf</span>
+        <span><b id="s-avg">–</b> Ø bis Launch</span>
+        <span><b id="s-ready">–</b> launchbereit</span>
+        <span><b id="s-tasks">–</b> Aufgaben diesen Monat</span>
+      </div>
+    </div>
+    <div style="text-align:right">
+      <div class="pulse" id="pulse"><i></i><span id="pulse-text">Verbinde…</span></div>
+      <div class="small soft" id="updated" style="margin-top:8px"></div>
+    </div>
   </header>
 
-  <section class="kpis">
-    <div class="card"><div class="sub">Gerade im Lauf</div><div class="kpi-val" id="k-batch">—</div><div class="sub" id="k-batch-sub"></div></div>
-    <div class="card"><div class="sub">Ø % bis Launch</div><div class="kpi-val" id="k-avg">—</div><div class="sub">Durchschnitt aller Ideen</div></div>
-    <div class="card"><div class="sub">Launchbereit</div><div class="kpi-val" id="k-launch">—</div><div class="sub">alle Phasen abgeschlossen</div></div>
-    <div class="card"><div class="sub">Läufe diesen Monat</div><div class="kpi-val" id="k-runs">—</div><div class="sub" id="k-runs-sub"></div></div>
+  <section class="stage" aria-label="Wer gerade denkt">
+    <article class="focus" id="focus" aria-live="polite">
+      <div class="focus-nav"><button id="prev" aria-label="Vorheriger Agent">‹</button><button id="next" aria-label="Nächster Agent">›</button></div>
+      <div class="focus-head">
+        <div class="focus-ava" id="f-ava"></div>
+        <div><h3 id="f-name">–</h3><div class="meta" id="f-meta"></div></div>
+      </div>
+      <div class="bubble"><span class="kind" id="f-kind"></span><span id="f-text"></span><span class="caret"></span></div>
+      <ol class="trail" id="f-trail"></ol>
+      <div class="road" id="road" aria-hidden="true"><div class="me" id="road-me"></div><div class="line"><div class="fill" id="road-fill"></div></div><div class="stops" id="road-stops"></div><div class="names" id="road-names"></div></div>
+    </article>
+    <aside class="sa" id="sa">
+      <div class="sa-head"><div class="orb" aria-hidden="true"></div><div><h2>Superagent</h2><div class="small soft">bewertet, gibt Anweisungen, rankt</div></div></div>
+      <p id="sa-summary">–</p>
+      <div id="sa-thought" class="sa-thought" hidden></div>
+      <div><div class="small soft" style="margin-bottom:4px">Anweisungen an alle</div><ul id="sa-dir"></ul></div>
+    </aside>
   </section>
 
-  <section class="card super">
-    <h2>Superagent</h2>
-    <p id="sa-summary" style="margin:0">—</p>
-    <ul id="sa-dir"></ul>
+  <section aria-labelledby="floor-title">
+    <div class="floor-head">
+      <h2 id="floor-title">Die Werkhalle</h2>
+      <div class="legend"><span style="--c:var(--signal)">arbeitet gerade</span><span style="--c:var(--done)">launchbereit</span><span style="--c:var(--rule)">wartet auf den nächsten Lauf</span></div>
+    </div>
+    <div class="floor" id="floor"></div>
   </section>
 
-  <section class="card">
-    <h2>Ranking des Superagenten</h2>
-    <p class="sub" style="margin:0 0 8px">Sortiert nach Rang. Ein Klick auf eine Zeile zeigt Bewertung, Feedback und Verlauf.</p>
-    <div class="tw"><table>
-      <thead><tr><th class="num">#</th><th>Startup</th><th>Gründer</th><th>Phase</th><th class="num">% bis Launch</th><th class="num">Score</th><th>Status</th><th>Arbeitet gerade an</th></tr></thead>
-      <tbody id="rows"></tbody>
-    </table></div>
+  <section class="lower">
+    <div class="panel">
+      <h2>Ranking</h2>
+      <div class="tw"><table>
+        <thead><tr><th class="n">Platz</th><th>Gründer und Idee</th><th>Phasen</th><th class="n">bis Launch</th><th class="n">Score</th></tr></thead>
+        <tbody id="rank"></tbody>
+      </table></div>
+    </div>
+    <div class="panel">
+      <h2>Gedankenstrom</h2>
+      <ul class="stream" id="stream"></ul>
+    </div>
   </section>
+</main>
 
-  <div class="two">
-    <section class="card"><h2>Wie viele Ideen in welcher Phase sind</h2><div class="phases" id="phases"></div></section>
-    <section class="card"><h2>Live-Aktivität</h2><ul class="feed" id="feed"></ul></section>
-  </div>
-
-  <section>
-    <h2>Alle Agenten: woran sie gerade arbeiten</h2>
-    <div class="grid" id="grid"></div>
-  </section>
-
-  <details>
-    <summary>Wie „% bis Launch“ berechnet wird</summary>
-    <p>Läufe starten dreimal täglich (8:39, 13:39 und 20:39 Uhr), in jedem arbeiten bis zu sieben Gründer. Jede Idee durchläuft alle Phasen, beginnend mit der Einarbeitung. Der Superagent prüft das Ergebnis jeder Phase, erst nach Freigabe geht es weiter. Der Prozentwert ergibt sich aus den abgeschlossenen Phasen. Der Score (0–100) ist die Gesamtbewertung des Superagenten aus Problem, Markt, Umsetzbarkeit, Geschäftsmodell und Qualität.</p>
-  </details>
-</div>
+<dialog id="dlg"><button class="close" id="dlg-close" aria-label="Schließen">×</button><div class="dl" id="dlg-body"></div></dialog>
 
 <script>
+(() => {
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
-const fmt = (v, d = 0) => (+v || 0).toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
+const fmt = (v) => (+v || 0).toLocaleString('de-DE');
 const hhmm = (iso) => { const t = new Date(iso); return isNaN(t) ? '' : t.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'}); };
-const safeLink = (p) => (typeof p === 'string' && !/^[a-z][a-z0-9+.-]*:/i.test(p) && !p.startsWith('//')) ? p : null;
-const SCORE_LABELS = {problem: 'Problem', markt: 'Markt', umsetzbarkeit: 'Umsetzbarkeit', geschaeftsmodell: 'Geschäftsmodell', qualitaet: 'Qualität'};
-const openRows = new Set();
+const safeRel = (p) => (typeof p === 'string' && !/^[a-z][a-z0-9+.-]*:/i.test(p) && !p.startsWith('//')) ? p : null;
+const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//i.test(u)) ? u : null;
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const RUNS = [[8, 39], [13, 39], [20, 39]];
+const KIND = {liest: ['📖', 'liest'], recherchiert: ['🔎', 'recherchiert'], denkt: ['💭', 'denkt'], entscheidet: ['🎯', 'entscheidet'], schreibt: ['✍️', 'schreibt'], bewertet: ['⚖️', 'bewertet'], fertig: ['✅', 'fertig'], status: ['•', 'Stand']};
+const SCORE = {problem: 'Problem', markt: 'Markt', umsetzbarkeit: 'Umsetzbarkeit', geschaeftsmodell: 'Geschäftsmodell', qualitaet: 'Qualität'};
 
-function render(d) {
-  const S = d.startups || [], n = S.length, phases = d.phases || [];
-  const aktiv = S.filter((s) => s.status === 'aktiv').length;
-  const launch = S.filter((s) => s.status === 'launchbereit').length;
-  const avg = n ? Math.round(S.reduce((a, s) => a + (+s.progress_pct || 0), 0) / n) : 0;
-  const top = S.filter((s) => s.rank != null).sort((a, b) => a.rank - b.rank)[0];
-  const u = d.usage || {}, batch = new Set(d.running ? (d.batch || []) : []);
-
-  $('lead').textContent = (top ? `${top.name || top.founder} führt das Ranking an. ` : 'Noch kein Ranking. ') +
-    (batch.size ? `${batch.size} Gründer arbeiten gerade, ` : `${aktiv} von ${n} Ideen sind in Arbeit, `) + `im Schnitt sind sie zu ${avg} % bis zum Launch fertig.`;
-  $('dot').className = 'dot' + (d.running ? ' on' : '');
-  $('live-text').textContent = d.running ? 'Runde läuft' : 'wartet auf die nächste Runde';
-  $('meta').textContent = ` · Runde ${d.round ?? 0} · zuletzt aktualisiert ${d.updated_at ? new Date(d.updated_at).toLocaleString('de-DE') : '—'}`;
-
-  $('k-batch').textContent = fmt(batch.size);
-  $('k-batch-sub').textContent = batch.size ? S.filter((s) => batch.has(s.id)).map((s) => s.founder).join(', ') : `kein Lauf aktiv · ${aktiv} von ${n} Ideen in Arbeit`;
-  $('k-avg').textContent = fmt(avg) + ' %';
-  $('k-launch').textContent = fmt(launch);
-  $('k-runs').textContent = fmt(u.runs);
-  $('k-runs-sub').textContent = `${fmt(u.founder_tasks)} Gründer-Aufgaben · ${u.mode || 'Claude-Abo'}, ${fmt(u.batch_size || 7)} Gründer pro Lauf`;
-
-  const sa = d.superagent || {};
-  $('sa-summary').textContent = sa.summary || 'Der Superagent hat noch nicht bewertet.';
-  $('sa-dir').replaceChildren(...(sa.directives || []).map((t) => el('li', null, t)));
-
-  const rows = [];
-  for (const s of S) {
-    const now = batch.has(s.id);
-    const tr = el('tr', 'row' + (now ? ' now' : ''));
-    const name = el('td'); name.append(el('div', null, s.name || '(Idee folgt)'), el('div', 'sub', s.one_liner || s.field || ''));
-    const pct = el('td', 'num'); const bar = el('div', 'bar'); const f = el('span');
-    f.style.width = (+s.progress_pct || 0) + '%'; bar.append(f); pct.append(el('div', null, fmt(s.progress_pct)), bar);
-    const st = el('td'); st.append(el('span', 'pill st-' + (now ? 'jetzt' : s.status), now ? 'arbeitet jetzt' : s.status));
-    tr.append(el('td', 'num', s.rank ?? '–'), name, el('td', null, s.founder), el('td', null, s.phase_name), pct, el('td', 'num', s.score ?? '–'), st, el('td', null, s.current_activity || ''));
-    const det = el('tr', 'det'); det.hidden = !openRows.has(s.id);
-    const dt = el('td'); dt.colSpan = 8;
-    const sc = el('div', 'scores');
-    for (const [k, label] of Object.entries(SCORE_LABELS)) if (s.scores && s.scores[k] != null) sc.append(el('span', null, `${label}: ${s.scores[k]}/10`));
-    if (sc.childElementCount) dt.append(sc);
-    if (s.directive) dt.append(el('p', null, 'Anweisung: ' + s.directive));
-    if (s.feedback) dt.append(el('p', 'muted', 'Feedback: ' + s.feedback));
-    if (s.pivots) dt.append(el('p', 'sub', `Pivots bisher: ${s.pivots}`));
-    const lp = safeLink(s.landing_page);
-    if (lp) { const p = el('p'); const a = el('a', null, 'Landingpage öffnen'); a.href = lp; a.target = '_blank'; a.rel = 'noopener'; p.append(a); dt.append(p); }
-    if (s.history && s.history.length) { const ul = el('ul'); s.history.slice().reverse().forEach((h) => ul.append(el('li', 'sub', `Runde ${h.round}: ${h.event}`))); dt.append(ul); }
-    if (!dt.childElementCount) dt.append(el('p', 'sub', 'Noch keine Bewertung.'));
-    det.append(dt);
-    tr.onclick = () => { det.hidden = !det.hidden; det.hidden ? openRows.delete(s.id) : openRows.add(s.id); };
-    rows.push(tr, det);
+/* ---------- Avatare: aus der Gründer-ID erzeugt ---------- */
+const SKIN = ['#f3d2b3', '#e8b98f', '#c98d62', '#a86b45', '#7a4b2e', '#f0c8a0'];
+const HAIR = ['#2b1d14', '#5a3a22', '#a0662d', '#d9b35b', '#8c8c8c', '#1d1d1d', '#b4432f'];
+const SHIRT = ['#3b4fa8', '#2a7f72', '#c8553d', '#7c5ab8', '#d08a1a', '#3d7fb5', '#5c8a3a'];
+function hash(s) { let h = 2166136261; for (const c of String(s)) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+const NS = 'http://www.w3.org/2000/svg';
+function svgEl(tag, attrs, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.append(e); return e; }
+function avatar(seed, opts = {}) {
+  const h = hash(seed), pick = (a, s) => a[(h >>> s) % a.length];
+  const skin = pick(SKIN, 1), hair = pick(HAIR, 5), shirt = pick(SHIRT, 9), style = (h >>> 13) % 4, glasses = ((h >>> 17) % 5) === 0;
+  const s = svgEl('svg', {viewBox: '0 0 100 100', role: 'img', 'aria-hidden': 'true'});
+  if (opts.superagent) {
+    svgEl('circle', {cx: 50, cy: 50, r: 48, fill: 'var(--sa)'}, s);
+    svgEl('circle', {cx: 50, cy: 50, r: 22, fill: 'none', stroke: '#fff', 'stroke-width': 4}, s);
+    svgEl('circle', {cx: 50, cy: 50, r: 8, fill: '#fff'}, s);
+    return s;
   }
-  $('rows').replaceChildren(...rows);
-
-  const names = [...phases, 'Launchbereit'];
-  const counts = names.map((p, i) => i === phases.length ? launch : S.filter((s) => s.status !== 'launchbereit' && s.phase_index === i).length);
-  const max = Math.max(1, ...counts);
-  $('phases').replaceChildren(...names.map((p, i) => {
-    const row = el('div', 'ph'); const bar = el('div', 'bar'); const f = el('span');
-    f.style.width = (counts[i] / max * 100) + '%'; if (i === phases.length) f.style.background = 'var(--ok)';
-    bar.append(f); row.append(el('span', null, p), bar, el('span', 'num', counts[i]));
-    return row;
-  }));
-
-  const log = (d.log || []).slice().reverse();
-  $('feed').replaceChildren(...(log.length ? log.map((l) => { const li = el('li'); li.append(el('time', null, hhmm(l.time)), el('span', null, l.text)); return li; }) : [el('li', 'sub', 'Noch keine Aktivität.')]));
-
-  const order = S.slice().sort((a, b) => batch.has(b.id) - batch.has(a.id));
-  $('grid').replaceChildren(...order.map((s) => {
-    const now = batch.has(s.id);
-    const c = el('div', 'agent' + (now ? ' now' : '')), t = el('div', 'agent-top');
-    t.append(el('strong', null, `${s.founder} · ${s.name || '(Idee folgt)'}`), el('span', 'pill st-' + (now ? 'jetzt' : s.status), now ? 'arbeitet jetzt' : s.status));
-    const steps = el('div', 'steps'); steps.setAttribute('aria-label', `Phase ${Math.min(s.phase_index + 1, phases.length)} von ${phases.length}`);
-    for (let i = 0; i < phases.length; i++) steps.append(el('i', (s.status === 'launchbereit' || i < s.phase_index) ? 'on' : ''));
-    c.append(t, steps, el('div', 'sub', `${s.phase_name} · ${fmt(s.progress_pct)} % bis Launch`), el('div', null, s.current_activity || ''));
-    return c;
-  }));
+  svgEl('circle', {cx: 50, cy: 50, r: 48, fill: 'var(--paper)'}, s);
+  const clip = svgEl('clipPath', {id: 'c' + h}, svgEl('defs', {}, s)); svgEl('circle', {cx: 50, cy: 50, r: 48}, clip);
+  const g = svgEl('g', {'clip-path': `url(#c${h})`}, s);
+  svgEl('path', {d: 'M14 104 C16 78 32 70 50 70 C68 70 84 78 86 104 Z', fill: shirt}, g);
+  svgEl('rect', {x: 43, y: 58, width: 14, height: 14, rx: 5, fill: skin}, g);
+  if (style === 3) svgEl('path', {d: 'M28 44 C26 70 34 78 30 86 L70 86 C66 78 74 70 72 44 Z', fill: hair}, g);
+  svgEl('ellipse', {cx: 50, cy: 44, rx: 19, ry: 22, fill: skin}, g);
+  const hairPaths = ['M31 40 C31 22 69 22 69 40 C62 33 40 33 31 40 Z', 'M30 44 C26 18 74 18 70 44 C68 32 58 28 50 28 C42 28 32 32 30 44 Z', 'M33 34 C38 22 62 22 67 34 C60 30 40 30 33 34 Z', 'M29 46 C24 16 76 16 71 46 C66 30 34 30 29 46 Z'];
+  svgEl('path', {d: hairPaths[style], fill: hair}, g);
+  svgEl('circle', {cx: 43, cy: 46, r: 2.2, fill: '#1c1c1c'}, g); svgEl('circle', {cx: 57, cy: 46, r: 2.2, fill: '#1c1c1c'}, g);
+  if (glasses) { svgEl('circle', {cx: 43, cy: 46, r: 5.5, fill: 'none', stroke: '#1c1c1c', 'stroke-width': 1.6}, g); svgEl('circle', {cx: 57, cy: 46, r: 5.5, fill: 'none', stroke: '#1c1c1c', 'stroke-width': 1.6}, g); svgEl('path', {d: 'M48.5 46 L51.5 46', stroke: '#1c1c1c', 'stroke-width': 1.6}, g); }
+  svgEl('path', {d: 'M44 55 Q50 59 56 55', fill: 'none', stroke: '#7a3b2e', 'stroke-width': 1.8, 'stroke-linecap': 'round'}, g);
+  return s;
 }
 
+/* ---------- Zustand ---------- */
+let D = null, byId = {}, byName = {}, focusId = null, manualFocus = 0, seen = new Set(), firstLoad = true, typer = null, lastFocusKey = '';
+
+function thoughtsOf(d) {
+  if (Array.isArray(d.thoughts) && d.thoughts.length) return d.thoughts.map((t) => ({...t, kind: KIND[t.kind] ? t.kind : 'denkt'}));
+  // Ersatz, solange die Engine keine Gedanken liefert: das Protokoll
+  return (d.log || []).map((l) => {
+    const m = /^([^:]{2,20}):\s*(.+)$/.exec(l.text || '');
+    const s = m && byName[m[1]];
+    let kind = 'status';
+    if (s) { const t = m[2].toLowerCase(); kind = /recherch/.test(t) ? 'recherchiert' : /liest|lese/.test(t) ? 'liest' : /schreib/.test(t) ? 'schreibt' : /entscheid|wählt/.test(t) ? 'entscheidet' : /wartet/.test(t) ? 'status' : 'denkt'; }
+    else if (/superagent/i.test(l.text)) return {time: l.time, who: 'superagent', kind: 'bewertet', text: l.text};
+    return {time: l.time, who: s ? s.id : null, kind, text: s ? m[2] : l.text};
+  });
+}
+const clean = (t) => String(t || '').replace(/^(liest|recherchiert|denkt|entscheidet|schreibt|bewertet|fertig):\s*/i, '');
+const keyOf = (t) => `${t.time}|${t.who}|${t.text}`;
+const nameOf = (who) => who === 'superagent' ? 'Superagent' : (byId[who] ? byId[who].founder : 'System');
+
+function nextRun() {
+  const now = new Date();
+  for (let add = 0; add < 2; add++) for (const [h, m] of RUNS) { const t = new Date(now); t.setDate(t.getDate() + add); t.setHours(h, m, 0, 0); if (t > now) return t; }
+}
+
+/* ---------- Bühne ---------- */
+function pickFocus(d, thoughts) {
+  if (manualFocus > Date.now() && focusId) return focusId;
+  const batch = new Set(d.running ? (d.batch || []) : []);
+  for (let i = thoughts.length - 1; i >= 0; i--) { const t = thoughts[i]; if (t.who && t.who !== 'superagent' && (!batch.size || batch.has(t.who))) return t.who; }
+  const top = (d.startups || []).find((s) => s.rank === 1) || (d.startups || [])[0];
+  return top ? top.id : null;
+}
+function typeInto(node, text) {
+  clearInterval(typer);
+  if (reduce) { node.textContent = text; return; }
+  node.textContent = ''; let i = 0;
+  typer = setInterval(() => { i += Math.max(1, Math.round(text.length / 90)); node.textContent = text.slice(0, i); if (i >= text.length) clearInterval(typer); }, 28);
+}
+function renderFocus(d, thoughts) {
+  const s = byId[focusId]; if (!s) return;
+  const live = !!(d.running && (d.batch || []).includes(s.id));
+  $('focus').classList.toggle('live', live);
+  $('f-ava').replaceChildren(avatar(s.id));
+  $('f-name').textContent = `${s.founder}${s.name ? ' · ' + s.name.replace(/^Arbeitstitel:\s*/, '') : ''}`;
+  $('f-meta').textContent = `${s.field} · ${s.phase_name} · ${fmt(s.progress_pct)} % bis Launch${s.rank ? ' · Platz ' + s.rank : ''}`;
+  const mine = thoughts.filter((t) => t.who === s.id);
+  const last = mine[mine.length - 1];
+  const text = last ? last.text : clean(s.current_activity);
+  const kind = live ? (last ? last.kind : 'denkt') : 'status';
+  const k = KIND[kind] || KIND.denkt;
+  $('f-kind').textContent = live ? `${k[0]} ${s.founder} ${k[1]} gerade` : `Letzter Stand von ${s.founder}`;
+  const key = s.id + '|' + text;
+  if (key !== lastFocusKey) { lastFocusKey = key; typeInto($('f-text'), text); }
+  $('f-trail').replaceChildren(...mine.slice(-5, -1).concat(s.directive ? [] : []).map((t) => {
+    const li = el('li'); const ic = el('span', 'ico', (KIND[t.kind] || KIND.denkt)[0]); ic.title = (KIND[t.kind] || KIND.denkt)[1];
+    li.append(ic, el('span', null, t.text), el('time', null, hhmm(t.time))); return li;
+  }));
+  if (s.directive) { const li = el('li'); li.append(el('span', 'ico', '🧭'), el('span', null, 'Auftrag vom Superagenten: ' + s.directive), el('span')); $('f-trail').append(li); }
+  const P = (d.phases || []).length, steps = P + 1;
+  const at = s.status === 'launchbereit' ? P : Math.min(s.phase_index, P);
+  const pos = (at / (steps - 1)) * 100;
+  $('road-fill').style.width = pos + '%';
+  const me = $('road-me'); me.replaceChildren(avatar(s.id)); me.style.left = `calc(6px + (100% - 12px) * ${at / (steps - 1)})`;
+  $('road-stops').replaceChildren(...Array.from({length: steps}, (_, i) => el('i', 'stop' + (i < at || s.status === 'launchbereit' ? ' on' : i === at ? ' cur' : ''))));
+  $('road-names').replaceChildren(...[...(d.phases || []), 'Launch'].map((n, i) => el('span', i === at ? 'cur' : '', n.split(' ')[0])));
+  document.querySelectorAll('.desk').forEach((n) => n.classList.toggle('focused', n.dataset.id === s.id));
+}
+
+/* ---------- Rendern ---------- */
+function render(d) {
+  D = d; const S = d.startups || []; byId = {}; byName = {};
+  S.forEach((s) => { byId[s.id] = s; byName[s.founder] = s; });
+  const phases = d.phases || [], P = phases.length;
+  const batch = new Set(d.running ? (d.batch || []) : []);
+  const thoughts = thoughtsOf(d);
+
+  // Kopf
+  $('pulse').classList.toggle('on', !!d.running);
+  const nr = nextRun();
+  $('pulse-text').textContent = d.running ? `Lauf ${d.round} läuft · ${batch.size} Gründer bei der Arbeit` : `Nächster Lauf um ${nr ? nr.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'}) : '–'} Uhr`;
+  $('updated').textContent = d.updated_at ? `Stand ${new Date(d.updated_at).toLocaleString('de-DE', {dateStyle: 'short', timeStyle: 'short'})} · aktualisiert sich selbst` : '';
+  const avg = S.length ? Math.round(S.reduce((a, s) => a + (+s.progress_pct || 0), 0) / S.length) : 0;
+  $('s-round').textContent = fmt(d.round); $('s-avg').textContent = avg + ' %';
+  $('s-ready').textContent = fmt(S.filter((s) => s.status === 'launchbereit').length);
+  $('s-tasks').textContent = fmt((d.usage || {}).founder_tasks);
+
+  // Superagent
+  const sa = d.superagent || {};
+  $('sa').classList.toggle('live', !!d.running);
+  $('sa-summary').textContent = sa.summary || 'Hat noch nicht bewertet.';
+  $('sa-dir').replaceChildren(...(sa.directives || []).map((t) => el('li', null, t)));
+  const saT = thoughts.filter((t) => t.who === 'superagent').pop();
+  $('sa-thought').hidden = !(saT && Array.isArray(d.thoughts));
+  if (saT) $('sa-thought').textContent = `${hhmm(saT.time)} · ${saT.text}`;
+
+  // Werkhalle: wer arbeitet zuerst, dann nach Platz
+  const order = S.slice().sort((a, b) => (batch.has(b.id) - batch.has(a.id)) || ((a.rank || 99) - (b.rank || 99)));
+  $('floor').replaceChildren(...order.map((s) => {
+    const working = batch.has(s.id);
+    const b = el('button', 'desk' + (working ? ' working' : '') + (s.status === 'launchbereit' ? ' ready' : ''));
+    b.type = 'button'; b.dataset.id = s.id;
+    b.setAttribute('aria-label', `${s.founder}, ${s.phase_name}, ${s.progress_pct} Prozent. Details öffnen`);
+    const ava = el('div', 'ava'); ava.append(avatar(s.id));
+    const ring = svgEl('svg', {class: 'ring', viewBox: '0 0 64 64', 'aria-hidden': 'true'});
+    svgEl('circle', {cx: 32, cy: 32, r: 30, stroke: 'var(--rule)'}, ring);
+    const C = 2 * Math.PI * 30, pct = Math.max(0, Math.min(100, +s.progress_pct || 0));
+    svgEl('circle', {cx: 32, cy: 32, r: 30, stroke: s.status === 'launchbereit' ? 'var(--done)' : 'var(--signal)', 'stroke-dasharray': `${C * pct / 100} ${C}`, 'stroke-linecap': 'round'}, ring);
+    ava.append(ring);
+    b.append(ava, el('div', 'nm', s.founder), el('div', 'idea', (s.name ? s.name.replace(/^Arbeitstitel:\s*/, '') : s.field)), el('div', 'ph', `${s.phase_name} · ${fmt(pct)} %`));
+    if (s.rank) b.append(el('span', 'rank', '#' + s.rank));
+    if (working) b.append(el('div', 'now', '💭 ' + (clean(s.current_activity) || 'denkt nach…')));
+    b.onclick = () => { focusId = s.id; manualFocus = Date.now() + 60000; renderFocus(D, thoughtsOf(D)); openDetail(s); };
+    return b;
+  }));
+
+  // Bühne
+  focusId = pickFocus(d, thoughts);
+  renderFocus(d, thoughts);
+
+  // Ranking
+  $('rank').replaceChildren(...S.slice().sort((a, b) => (a.rank || 99) - (b.rank || 99)).map((s) => {
+    const tr = el('tr', 'click'); tr.tabIndex = 0;
+    const who = el('div', 'who'); const txt = el('div');
+    txt.append(el('div', null, `${s.founder} · ${s.name ? s.name.replace(/^Arbeitstitel:\s*/, '') : 'Idee folgt'}`), el('div', 'small soft', s.field));
+    who.append(avatar(s.id), txt);
+    const tw = el('div', 'track'); tw.setAttribute('aria-label', `Phase ${Math.min(s.phase_index + 1, P)} von ${P}`);
+    for (let i = 0; i < P; i++) tw.append(el('i', s.status === 'launchbereit' || i < s.phase_index ? 'on' : i === s.phase_index ? 'cur' : ''));
+    const c = (x, cls) => { const td = el('td', cls); td.append(x); return td; };
+    tr.append(el('td', 'n', s.rank ?? '–'), c(who), c(tw), el('td', 'n', fmt(s.progress_pct) + ' %'), el('td', 'n', s.score ?? '–'));
+    const open = () => openDetail(s); tr.onclick = open; tr.onkeydown = (e) => { if (e.key === 'Enter') open(); };
+    return tr;
+  }));
+
+  // Gedankenstrom: neueste oben, neue Einträge kommen animiert dazu
+  const list = thoughts.slice().reverse();
+  const fresh = firstLoad ? new Set() : new Set(list.filter((t) => !seen.has(keyOf(t))).map(keyOf));
+  list.forEach((t) => seen.add(keyOf(t)));
+  $('stream').replaceChildren(...(list.length ? list.map((t, i) => {
+    const li = el('li', fresh.has(keyOf(t)) ? 'fresh' : '');
+    if (fresh.has(keyOf(t))) li.style.animationDelay = (i * 0.25) + 's';
+    li.append(t.who === 'superagent' ? avatar('sa', {superagent: true}) : t.who ? avatar(t.who) : avatar('system'));
+    const body = el('div'); const line = el('div', 'line');
+    line.append(el('b', null, nameOf(t.who) + ' '), document.createTextNode(t.text));
+    const k = KIND[t.kind] || KIND.denkt;
+    const tag = el('div', 'tag', `${k[0]} ${k[1]} · ${hhmm(t.time)}`);
+    const src = safeUrl(t.source);
+    if (src) { const a = el('a', null, ' Quelle'); a.href = src; a.target = '_blank'; a.rel = 'noopener'; tag.append(a); }
+    body.append(line, tag); li.append(body); return li;
+  }) : [el('li', 'empty', 'Sobald ein Lauf startet, erscheinen hier die Gedanken der Agenten.')]));
+  firstLoad = false;
+}
+
+/* ---------- Detailansicht ---------- */
+function openDetail(s) {
+  const b = $('dlg-body'); b.replaceChildren();
+  const head = el('div', 'dl-head'); const t = el('div');
+  t.append(el('h2', null, `${s.founder} · ${s.name ? s.name.replace(/^Arbeitstitel:\s*/, '') : 'Idee folgt'}`), el('div', 'soft small', `${s.background} · ${s.field}`), el('div', 'small', `${s.phase_name} · ${fmt(s.progress_pct)} % bis Launch · Score ${s.score ?? '–'}${s.rank ? ' · Platz ' + s.rank : ''}`));
+  head.append(avatar(s.id), t); b.append(head);
+  if (s.one_liner) b.append(el('p', null, s.one_liner));
+  const sc = el('div', 'scores');
+  for (const [k, label] of Object.entries(SCORE)) if (s.scores && s.scores[k] != null) { const d = el('div', 'sc', `${label} ${s.scores[k]}/10`); const bar = el('div', 'bar'); const f = el('span'); f.style.width = s.scores[k] * 10 + '%'; bar.append(f); d.append(bar); sc.append(d); }
+  if (sc.childElementCount) b.append(sc);
+  if (s.directive) { b.append(el('h3', null, 'Auftrag vom Superagenten'), el('p', null, s.directive)); }
+  if (s.feedback) { b.append(el('h3', null, 'Bewertung'), el('p', 'soft', s.feedback)); }
+  if (s.summaries && typeof s.summaries === 'object') { const ks = Object.keys(s.summaries); if (ks.length) { b.append(el('h3', null, 'Was schon erarbeitet ist')); ks.forEach((k) => b.append(el('p', 'small', `${k}: ${s.summaries[k]}`))); } }
+  const lp = safeRel(s.landing_page);
+  if (lp) { b.append(el('h3', null, 'Landingpage')); const p = el('div', 'preview'); const f = el('iframe'); f.src = lp; f.title = 'Vorschau der Landingpage'; f.loading = 'lazy'; f.setAttribute('sandbox', ''); p.append(f); const a = el('a', null, 'Landingpage öffnen'); a.href = lp; a.target = '_blank'; a.rel = 'noopener'; b.append(p, a); }
+  const mine = thoughtsOf(D).filter((x) => x.who === s.id).slice(-8).reverse();
+  if (mine.length) { b.append(el('h3', null, 'Letzte Gedanken')); const ul = el('ul', 'hist'); mine.forEach((x) => ul.append(el('li', null, `${hhmm(x.time)} ${(KIND[x.kind] || KIND.denkt)[0]} ${x.text}`))); b.append(ul); }
+  if (s.history && s.history.length) { b.append(el('h3', null, 'Verlauf')); const ul = el('ul', 'hist'); s.history.slice().reverse().forEach((h) => ul.append(el('li', null, `Lauf ${h.round}: ${h.event}`))); b.append(ul); }
+  $('dlg').showModal();
+}
+$('dlg-close').onclick = () => $('dlg').close();
+$('dlg').addEventListener('click', (e) => { if (e.target === $('dlg')) $('dlg').close(); });
+
+function step(dir) {
+  if (!D) return; const S = (D.startups || []).slice().sort((a, b) => (a.rank || 99) - (b.rank || 99));
+  const i = S.findIndex((s) => s.id === focusId); const n = S[(i + dir + S.length) % S.length];
+  focusId = n.id; manualFocus = Date.now() + 60000; renderFocus(D, thoughtsOf(D));
+}
+$('prev').onclick = () => step(-1); $('next').onclick = () => step(1);
+
+/* ---------- Laden ---------- */
+let timer;
 async function load() {
   try {
     const r = await fetch('data/status.json?t=' + Date.now(), {cache: 'no-store'});
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    const d = await r.json();
-    render(d);
-    return !!d.running;
+    const d = await r.json(); render(d); return !!d.running;
   } catch (e) {
-    $('lead').replaceChildren(el('span', 'err', 'Noch keine Daten: data/status.json fehlt oder ist fehlerhaft. Sie entsteht nach der ersten Runde.'));
+    $('pulse-text').textContent = 'Keine Verbindung zu den Daten';
+    $('lead').replaceChildren(el('span', 'err', 'Die Statusdatei fehlt oder ist fehlerhaft. Sie entsteht beim ersten Lauf.'));
+    return false;
   }
 }
-let timer;
-async function tick() { const running = await load(); clearTimeout(timer); timer = setTimeout(tick, running ? 10000 : 60000); }
+async function tick() { const running = await load(); clearTimeout(timer); timer = setTimeout(tick, running ? 8000 : 45000); }
 tick();
+// Außerhalb eines Laufs wandert der Blick langsam durch die Top 5
+setInterval(() => { if (D && !D.running && manualFocus < Date.now()) { const top = (D.startups || []).filter((s) => s.rank && s.rank <= 5).sort((a, b) => a.rank - b.rank); if (top.length) { const i = top.findIndex((s) => s.id === focusId); focusId = top[(i + 1) % top.length].id; manualFocus = Date.now() + 9000; renderFocus(D, thoughtsOf(D)); } } }, 10000);
+})();
 </script>
 </body>
 </html>
