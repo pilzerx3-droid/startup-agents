@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T22:44:06+00:00",
-  "running": false,
-  "round": 100,
+  "updated_at": "2026-12-17T22:44:08+00:00",
+  "running": true,
+  "round": 101,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f04",
+    "f05",
+    "f06"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit und in der zweiten Vertiefungsrunde. Die Rechtstexte-Runde v2 liefert erstmals echte Primärquellen statt Vorlagen und deckt bei mehreren Teams Modellrisiken auf: KlarBeleg muss die Kanzlei-Provision wegen § 9 StBerG streichen, PflegeKompass muss die Anbietergebühr gegen die Preisregel der AnFöVO NRW absichern, FeedbackFuchs muss Schülernamen vor dem Upload entfernen. Das Ranking bleibt eng; den Ausschlag geben jetzt echte Gespräche und Behördenauskünfte, nicht weitere Dokumente.",
     "directives": [
@@ -209,7 +213,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 856,
       "scores": {
         "problem": 86,
@@ -797,7 +801,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 800,
       "scores": {
         "problem": 78,
@@ -881,7 +885,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 800,
       "scores": {
         "problem": 80,
@@ -1796,10 +1800,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:52:49+00:00",
-      "text": "Lauf 86 startet mit Mara, Jonas, Aylin"
-    },
-    {
       "time": "2026-12-17T19:52:54+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T22:44:06+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T22:44:08+00:00",
+      "text": "Lauf 101 startet mit Tobias, Lea, Karim"
     }
   ],
   "thoughts": [
