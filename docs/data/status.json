@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:21:45+00:00",
+  "updated_at": "2026-12-17T13:22:21+00:00",
   "running": true,
   "round": 1,
   "phases": [
@@ -86,7 +86,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert Bildung & Lernen: Lehrkräftemangel, Nachhilfe, KI im Unterricht",
       "score": null,
       "scores": {},
       "rank": null,
@@ -487,6 +487,10 @@
     {
       "time": "2026-12-17T13:21:45+00:00",
       "text": "Jonas: Recherchiert Finanzen für Selbstständige: Buchhaltung, Steuern, E-Rechnung"
+    },
+    {
+      "time": "2026-12-17T13:22:21+00:00",
+      "text": "Aylin: Recherchiert Bildung & Lernen: Lehrkräftemangel, Nachhilfe, KI im Unterricht"
     }
   ]
 }
