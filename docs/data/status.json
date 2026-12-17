@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:46:28+00:00",
-  "running": false,
-  "round": 67,
+  "updated_at": "2026-12-17T19:46:30+00:00",
+  "running": true,
+  "round": 68,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Vertiefung Finanzplan: Die B2B-Modelle mit hohem Kundenwert (CRA-Ready, AnfrageProfi, MeisterZeit) erreichen den Break-even am schnellsten; Modelle mit sehr kleinen Preisen brauchen viele Kunden.",
     "directives": [
@@ -120,7 +124,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 856,
       "scores": {
         "problem": 90,
@@ -910,7 +914,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -1532,7 +1536,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 712,
       "scores": {
         "problem": 70,
@@ -1675,10 +1679,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T17:48:06+00:00",
-      "text": "Lauf 53 startet mit Sophie, Felix, Nina"
-    },
-    {
       "time": "2026-12-17T17:51:35+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1793,6 +1793,10 @@
     {
       "time": "2026-12-17T19:46:28+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:46:30+00:00",
+      "text": "Lauf 68 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
