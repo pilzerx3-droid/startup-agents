@@ -5,7 +5,7 @@
 Ziel: die 5 Pilotgespräche aus dem Marketing-Plan führen, mit dem Wissen aus Markt-Update und Landingpage v2.
 
 ## Erstnachricht (für die ersten 30 Kontakte über: Erzeugerringe und Molkerei-Rundbriefe in Bayern)
-> Guten Tag [Name], ich baue gerade HofAkte. Kurz gesagt: HofAkte Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
+> Guten Tag [Name], ich baue gerade HofAkte. Kurz gesagt: Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
 
 ## Gesprächsleitfaden v2
 1. Erzählen Sie vom letzten Mal, als [Problem] passiert ist. Was haben Sie getan?
