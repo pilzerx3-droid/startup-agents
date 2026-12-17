@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 24,
-    "founder_tasks": 76
+    "runs": 25,
+    "founder_tasks": 79
   },
   "startups": [
     {
@@ -26,7 +26,7 @@
         "modell": "Geschäftsmodell: Familien kostenlos. Anbieter zahlen statt Provision eine Festgebühr (Starter 49 €/Monat + 19 € je vermitteltem Neukunden), weil eine Provision aus dem Entlastungsbetrag rechtlich unsicher ist (AnFöVO NRW verlangt transparente, angemessene Preise; mit Anerkennungsstelle/Anwalt klären). Ruhrgebiet-Rechnung: CAC Familie ca. 25–40 € (SEO, Pflegeberatung, Hausärzte), Anbieter-CAC ca. 150 €. Break-even bei ca. 60 zahlenden Anbietern und 600 vermittelten Familien/Jahr – ca. 4.000 € Monatsumsatz für eine Person, erreichbar in 12–18 Monaten (Schätzung)."
       },
       "score": 80,
-      "rank": 7,
+      "rank": 10,
       "scores": {
         "problem": 8,
         "markt": 8,
@@ -76,7 +76,7 @@
         "modell": "Geschäftsmodell: Mandant zahlt 24 €/Monat (Jahresabo 19 €), Kanzleien erhalten kostenlosen Kanzlei-Zugang und 20 % wiederkehrende Empfehlungsprovision oder Rabatt für Mandanten. CAC über Kanzlei ca. 60 €, direkt ca. 120–180 €. Break-even (4.000 € Monatsumsatz) bei ca. 190 zahlenden Praxen, erreichbar über 10–15 Partnerkanzleien mit je 15–20 Heilberufe-Mandanten. Quellen-Verifikation: frei lesbare Primärquellen (GKV-Spitzenverband Hebammen-Daten, opta-data-Jahrbuch Heilmittel 2026, bifg-Factsheet) identifiziert; Zugriff aus dieser Umgebung blockiert, Werte bleiben vorerst Schätzungen."
       },
       "score": 68,
-      "rank": 12,
+      "rank": 15,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -126,7 +126,7 @@
         "modell": "Geschäftsmodell: KI-Kosten je Aufsatz ca. 1–3 Cent (Schätzung), Klassensatz unter 1 €. Einzelpreis 6,90 €/Monat (Schuljahr 59 €), Schullizenz ab Jahr 2: 4 € je Deutschlehrkraft/Monat, mind. 290 €/Jahr. Größtes Risiko: Länder rollen 2026 telli (FWU) kostenlos aus; FeedbackFuchs muss als Spezialwerkzeug (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen) neben telli bestehen oder als Baustein dort andocken. Break-even 4.000 €/Monat bei ca. 680 Einzelnutzern oder 120 Schulen."
       },
       "score": 68,
-      "rank": 13,
+      "rank": 16,
       "scores": {
         "problem": 7,
         "markt": 5,
@@ -176,7 +176,7 @@
         "modell": "Geschäftsmodell: 39 €/Monat (Jahr 349 €), variable KI-Kosten je Angebot ca. 5–15 Cent (Sprache-zu-Text, Bildanalyse, Textgenerierung), WhatsApp-Business-API-Kosten wenige Cent je Gespräch. Deckungsbeitrag >90 %. Vertrieb über Farbengroßhändler (MEGA eG, Brillux-Niederlassungen, regionale Händler) mit 20 % Provision im ersten Jahr: CAC ca. 90–120 €. Break-even 4.000 €/Monat bei ca. 115 Betrieben. ZDH-Betriebszahlen identifiziert (Zeitreihen ab 1998), Zugriff aus der Arbeitsumgebung gesperrt – Zahl bleibt Schätzung."
       },
       "score": 78,
-      "rank": 9,
+      "rank": 12,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -226,7 +226,7 @@
         "modell": "Geschäftsmodell: Festpreis 1.490 € (Folgejahr 690 €), Fragebogen-Service 190 €. Lieferaufwand Ziel 10–12 Stunden je Bericht (Software + Prüfung) → Deckungsbeitrag ca. 900 € bei 50 €/h interner Kosten. CAC über IHK-/Kammer-Veranstaltungen und Sparkassen-Firmenkundenberater ca. 250–400 €. Break-even (4.000 €/Monat) bei 4 Berichten pro Monat plus Folgejahre; Kapazität einer Person ca. 12 Berichte/Monat. Interviewleitfaden für 5 Bankberater erstellt (Datenbedarf, Branchenwerte, Konditionen, Formatwunsch)."
       },
       "score": 74,
-      "rank": 10,
+      "rank": 13,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -276,7 +276,7 @@
         "modell": "Geschäftsmodell: Preisstaffel nach Retouren/Monat (Starter 79 € bis 300, Pro 149 € bis 1.000, Scale 299 €). Pilot mit 3 Shops: A/B-Test auf Artikelebene (Hälfte der Problemartikel mit Fit-Hinweis, Hälfte ohne, 8 Wochen), Retourenquote je Artikel als Messgröße, Saisoneffekte durch Kontrollgruppe neutralisiert. Variable Kosten ca. 5–10 €/Shop/Monat. CAC über Shopify App Store ca. 150–250 €, über Shopify-Agenturen ca. 200 €. Break-even 4.000 €/Monat bei ca. 35–40 Shops."
       },
       "score": 80,
-      "rank": 8,
+      "rank": 11,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -326,7 +326,7 @@
         "modell": "Geschäftsmodell: Entscheidung für Erweiterung statt Konkurrenz. JOIN hat eine Integrationsseite, Partnerprogramm und Make-Anbindung; SchnellZusage wird Add-on (JOIN, später Personio-Marktplatz) plus Postfach-Modus für Betriebe ohne ATS. Preise 49 € (Postfach, bis 10 Stellen) / 79 € (ATS-Add-on). CAC ca. 200–300 €. Break-even bei ca. 65 Kunden; Zahlen tragen knapp – Gesamturteil: mittleres Potenzial, abhängig von JOIN-Partnerschaft."
       },
       "score": 66,
-      "rank": 14,
+      "rank": 17,
       "scores": {
         "problem": 6,
         "markt": 6,
@@ -526,7 +526,7 @@
         "modell": "Beide Varianten gerechnet. B2C mit Kanzleiwerbung trägt nicht: wenige Verfahren (niedrig zweistellig), Kanzleien dürfen bei Abhilfeklagen kaum verdienen, § 4 VDuG deckelt Finanzierer bei 10 %; Erlös ca. 1–2 € je Anmeldung, Konkurrenz durch Gratisseiten (verbraucherzentrale.de, cksaksens Action Center). Entscheidung: B2B-Lizenz. White-Label-Anmeldeassistent für 16 Verbraucherzentralen (je ca. 6–12 T€/Jahr) und für Rechtsschutzversicherer als Kundenservice (ca. 15–30 T€/Jahr). 12 Monate: 2 Verbraucherzentralen + 1 Versicherer → ca. 40 T€ ARR (Schätzung). Langer Vertriebszyklus öffentlicher Träger ist Hauptrisiko."
       },
       "score": 656,
-      "rank": 6,
+      "rank": 9,
       "scores": {
         "problem": 64,
         "markt": 58,
@@ -663,28 +663,29 @@
       "background": "Musiker und Content Creator",
       "field": "Creator Economy & Medien",
       "startup_name": "FanKasse",
-      "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren Tickets für ein Konzert in ihrer Stadt, der Club bestätigt ab 60 % Auslastung – Musiker bekommen planbare Gigs und direkte Fan-Daten.",
-      "phase_index": 3,
+      "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
+      "phase_index": 4,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
+      "current_activity": "Pitch mit Leipziger Pilotclub vorbereiten; Abbruchquote als Kernkennzahl im Pilot messen.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
-        "markt": "Marktanalyse: Ticketing für kleine Veranstalter ist günstig und umkämpft (pretix gebührenbasiert im niedrigen Prozentbereich, Eventim Light, tixly, Ticket Tailor, Ticket Fairy); FanKasse darf daher kein weiteres Ticketing sein, sondern ein Slot-/Schwellen-Modul, das an pretix andocken kann. Zahlung: Kartenvorautorisierungen verfallen meist nach ca. 7 Tagen – Lösung: Reservierung ohne Zahlung, Kaufaufforderung bei Schwellenerreichen mit 48-h-Frist, oder SEPA-Lastschrift-Mandat. Leipzig: Clubszene über LiveKomm/Clubkataster erfassbar."
+        "markt": "Marktanalyse: Ticketing für kleine Veranstalter ist günstig und umkämpft (pretix gebührenbasiert im niedrigen Prozentbereich, Eventim Light, tixly, Ticket Tailor, Ticket Fairy); FanKasse darf daher kein weiteres Ticketing sein, sondern ein Slot-/Schwellen-Modul, das an pretix andocken kann. Zahlung: Kartenvorautorisierungen verfallen meist nach ca. 7 Tagen – Lösung: Reservierung ohne Zahlung, Kaufaufforderung bei Schwellenerreichen mit 48-h-Frist, oder SEPA-Lastschrift-Mandat. Leipzig: Clubszene über LiveKomm/Clubkataster erfassbar.",
+        "modell": "Pilot 5 Leipziger Clubs (150–400 Plätze), je 4 Schwellen-Konzerte/Monat. Gebühr 1,00 € je bestätigtem Ticket (Fan) + 0 € für Club im Pilot. Annahme Abbruchquote: 35 % der Konzerte erreichen die 60 %-Schwelle nicht (Schätzung); bei Reservierung ohne Zahlung zusätzlich 20 % No-Show der Reservierer. Pilot ergibt ca. 13 bestätigte Konzerte/Monat × ca. 140 Tickets ≈ 1.800 € Monatsumsatz. Kosten pretix-Hosting ca. 50 €/Monat. Ab 30 Clubs trägt es eine Person (ca. 10 T€/Monat, Schätzung). LTV/CAC je Club ca. 10."
       },
-      "score": 64,
-      "rank": 19,
+      "score": 720,
+      "rank": 6,
       "scores": {
-        "problem": 6,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 6,
-        "qualitaet": 7
+        "problem": 72,
+        "markt": 66,
+        "umsetzbarkeit": 76,
+        "geschaeftsmodell": 72,
+        "qualitaet": 74
       },
-      "directive": "Rechne im Geschäftsmodell die Pilotökonomie für 5 Leipziger Clubs und die Schwellen-Abbruchquote.",
-      "feedback": "Zahlungsproblem pragmatisch gelöst, klare Rolle als Modul. Gebühren der Wettbewerber nur Größenordnungen.",
+      "directive": "Nenne im Pitch einen Leipziger Pilotclub und zeige die Rechnung für einen Monat.",
+      "feedback": "Klare Pilotrechnung, die Abbruchquote ist richtig als Kernkennzahl gesetzt. Umsatz je Club braucht viele Konzerte; ein Club-Abo stabilisiert.",
       "landing_page": null,
       "history": [
         {
@@ -698,9 +699,13 @@
         {
           "round": 18,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 25,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
         }
       ],
-      "last_round": 18
+      "last_round": 25
     },
     {
       "id": "f15",
@@ -708,28 +713,29 @@
       "background": "Eventplanerin",
       "field": "Events & Freizeit",
       "startup_name": "FestFertig",
-      "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Landessportbünden, Versicherern oder Kommunen als Service für ihre Vereine.",
-      "phase_index": 3,
+      "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Kommunen und Versicherungsbüros als Service.",
+      "phase_index": 4,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
+      "current_activity": "Pitch für Kämmerei/Ehrenamtsbeauftragte einer Mittelstadt vorbereiten; DSEE-Förderantrag skizzieren.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
-        "markt": "Marktanalyse: Landessportbünde sind digital aktiv, aber als Vermittler, nicht Käufer – LSB Niedersachsen, Hessen und ein weiterer LSB betreiben gemeinsam ein Vergleichsportal für Vereinssoftware (2025/2026), bieten KI-Workshops, Förderprogramme Digitalisierung und VIBSS-Vereinsberatung. Chance: FestFertig ins Vergleichsportal und in Förderprogramme bringen; Lizenzkauf durch LSB unwahrscheinlicher als gedacht. Brücke: Pilotkommune. Wettbewerb: Vereinssoftware (easyVerein, ClubDesk, SportMember, kostenlose Lösungen), DFB Digitales Vereinsheim."
+        "markt": "Marktanalyse: Landessportbünde sind digital aktiv, aber als Vermittler, nicht Käufer – LSB Niedersachsen, Hessen und ein weiterer LSB betreiben gemeinsam ein Vergleichsportal für Vereinssoftware (2025/2026), bieten KI-Workshops, Förderprogramme Digitalisierung und VIBSS-Vereinsberatung. Chance: FestFertig ins Vergleichsportal und in Förderprogramme bringen; Lizenzkauf durch LSB unwahrscheinlicher als gedacht. Brücke: Pilotkommune. Wettbewerb: Vereinssoftware (easyVerein, ClubDesk, SportMember, kostenlose Lösungen), DFB Digitales Vereinsheim.",
+        "modell": "Kommunen-Lizenz 1.200–3.000 €/Jahr je Gemeinde (nach Einwohnern), Versicherungsbüro-Lizenz 900 €/Jahr als Kundenbindungs-Tool. Break-even (Gründerin 2.500 €/Monat + 300 € Kosten): ca. 20 Kommunen oder Mix 12 Kommunen + 10 Büros. Förderprogramme: Deutsche Stiftung für Engagement und Ehrenamt (DSEE) und Landesförderung Ehrenamt-Digitalisierung als Anschubfinanzierung, nicht als Dauerzahlung. Freistaaten-Ehrenamtskarten-Partner möglich. 12 Monate: 8 Kommunen + 6 Büros ≈ 20 T€ ARR (Schätzung)."
       },
-      "score": 66,
-      "rank": 18,
+      "score": 664,
+      "rank": 7,
       "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 6,
-        "qualitaet": 7
+        "problem": 68,
+        "markt": 62,
+        "umsetzbarkeit": 70,
+        "geschaeftsmodell": 62,
+        "qualitaet": 70
       },
-      "directive": "Rechne im Geschäftsmodell Break-even mit Kommunen und einem Versicherungsbüro; prüfe Förderprogramme als Zahlungsweg.",
-      "feedback": "Wichtige Erkenntnis: LSB vermitteln statt kaufen. Gute Pilot-Kommune-Planung.",
+      "directive": "Konzentriere den Pitch auf Versicherungsbüros als schnellen Zahler und nenne ein konkretes DSEE-Programm.",
+      "feedback": "Zahlerlogik schlüssig, aber Break-even spät und abhängig von Kommunen-Vergabe. Förderung als Anschub realistisch eingeordnet.",
       "landing_page": null,
       "history": [
         {
@@ -743,9 +749,13 @@
         {
           "round": 18,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 25,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
         }
       ],
-      "last_round": 18
+      "last_round": 25
     },
     {
       "id": "f16",
@@ -753,28 +763,29 @@
       "background": "Gamer und Community-Manager",
       "field": "Gaming & Communities",
       "startup_name": "PlaytestHub",
-      "one_liner": "Ein Discord-Bot für Indie-Studios mit 2–10 Leuten: sammelt Playtest-Feedback aus Kanälen und Formularen, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Liste der Top-Bugs und Wünsche – spart 3–5 Stunden pro Playtest-Woche.",
-      "phase_index": 3,
+      "one_liner": "Ein Discord-Bot für kleine Spieleteams und Community-Server: sammelt Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
+      "phase_index": 4,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
+      "current_activity": "Pitch international auf Englisch vorbereiten; Listing auf top.gg und Steamworks-Foren planen.",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
-        "markt": "Marktanalyse: Laut game-Verband 2026 gibt es 956 Games-Unternehmen in Deutschland (mehr Firmen, weniger Beschäftigte); die meisten sind klein. DACH-Zielgruppe geschätzt 800–1.200 Studios, davon 300–500 mit aktiven Playtests pro Jahr – kleiner Markt, daher früh international (Englisch). Wettbewerber: PlaytestCloud (bezahlte Tester, Preise pro Session, eher Mobile/Publisher), Discord-eigene Features, Feedback-Bots und Formular-Tools, Steam Playtest (kostenlos). Lücke: Auswertung des Feedbacks, nicht Rekrutierung."
+        "markt": "Marktanalyse: Laut game-Verband 2026 gibt es 956 Games-Unternehmen in Deutschland (mehr Firmen, weniger Beschäftigte); die meisten sind klein. DACH-Zielgruppe geschätzt 800–1.200 Studios, davon 300–500 mit aktiven Playtests pro Jahr – kleiner Markt, daher früh international (Englisch). Wettbewerber: PlaytestCloud (bezahlte Tester, Preise pro Session, eher Mobile/Publisher), Discord-eigene Features, Feedback-Bots und Formular-Tools, Steam Playtest (kostenlos). Lücke: Auswertung des Feedbacks, nicht Rekrutierung.",
+        "modell": "Weltweit ca. 15–25 Tsd. aktive Indie-Studios mit 2–10 Leuten auf Discord (Schätzung aus Steam-Releases ca. 18–19 Tsd./Jahr). Preis 15 $/Monat je Server. Ziel 1 Person ernährt (ca. 4.000 $/Monat netto) = ca. 300 zahlende Server – bei 2 % Conversion 15 Tsd. Installationen nötig. Nur Indie: knapp machbar. Erweiterung auf Discord-Communities allgemein (Open-Source-Projekte, Creator-Server, SaaS-Communities) vervielfacht Markt. Entscheidung: Kernnische Indie behalten, zweites Paket 'Community Feedback' mit gleichem Bot. 12 Monate: 180 zahlende Server ≈ 32 T$ ARR (Schätzung)."
       },
-      "score": 64,
-      "rank": 20,
+      "score": 664,
+      "rank": 8,
       "scores": {
-        "problem": 6,
-        "markt": 5,
-        "umsetzbarkeit": 8,
-        "geschaeftsmodell": 5,
-        "qualitaet": 8
+        "problem": 64,
+        "markt": 56,
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 62,
+        "qualitaet": 72
       },
-      "directive": "Zeige im Geschäftsmodell, ob das Produkt international eine Person ernährt; sonst Erweiterung auf Discord-Communities allgemein prüfen.",
-      "feedback": "Lücke bestätigt, aber kleiner Markt ehrlich benannt. Internationalisierung nötig.",
+      "directive": "Zeige im Pitch Abgrenzung zu Featurebase und plane 30 Beta-Studios über r/gamedev.",
+      "feedback": "Ehrliche Rechnung: Indie-Nische allein ernährt kaum eine Person. Zweites Paket ist vernünftig, Wettbewerb Canny/Featurebase beachten.",
       "landing_page": null,
       "history": [
         {
@@ -788,9 +799,13 @@
         {
           "round": 18,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 25,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
         }
       ],
-      "last_round": 18
+      "last_round": 25
     },
     {
       "id": "f17",
@@ -810,7 +825,7 @@
         "markt": "Marktanalyse: § 3 Nr. 34a EStG begünstigt laut Familienportal und Lohnsteuer-Richtlinien die Beratung und Vermittlung von Betreuungspersonen durch Dienstleister sowie Notfallbetreuung (bis 600 €/Jahr) – eine reine Organisations-App fällt voraussichtlich nicht darunter; nur ein echtes Vermittlungsmodul (mit Partner) könnte es. Plan B steuerlich: Sachbezug innerhalb der 50-€-Freigrenze (mit Steuerberater zu prüfen). Wettbewerber: pme Familienservice und andere Familienservices (Rahmenverträge), Benefit-Plattformen (Probonio, Hrmony, Belonio), kostenlose Familienkalender (TimeTree, Cozi, FamCal)."
       },
       "score": 68,
-      "rank": 16,
+      "rank": 19,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -855,7 +870,7 @@
         "markt": "Marktanalyse: Kostenlose Angebote dominieren (Digitallotsen, Volkshochschulen, Schüler-helfen-Senioren-Aktionen, Verbraucherzentralen-Infos, Mobilfunker-Ratgeber). Bezahlte, laufende Abo-Hilfe mit festem Paten ist in Deutschland kaum vertreten – Indiz für Lücke oder für fehlende Zahlungsbereitschaft. Senioren online laut Bitkom drei Viertel; Zielgruppe Kinder auf Distanz geschätzt 1,5–2,5 Mio. Haushalte. Anlässe (TAN-Umstellung, Betrug) als Einstieg; Betrugs-Check als Kernnutzen, der kostenlos nicht in 15 Minuten verfügbar ist."
       },
       "score": 68,
-      "rank": 17,
+      "rank": 20,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -937,7 +952,7 @@
         "markt": "Marktanalyse: PV-Fachbetriebe in Deutschland geschätzt 10–15 Tsd. (E-Handwerk, SHK, reine Solarteure; ZVEH: Teil zieht sich zurück), Zielsegment 3–30 MA mit eigenem Lead-Einkauf ca. 4–6 Tsd. Lead-Preise: Portale (Leospardo, Aroundhome, solar.red u. a.) verkaufen PV-Anfragen; Marktberichte nennen Größenordnungen von ca. 30–150 € je geteiltem bzw. exklusivem Lead (Schätzung, Preise meist nur auf Anfrage). Bei 50 Leads/Monat à 80 € = 4.000 € Leadkosten – Verlust jeder dritten Anfrage durch langsame Antwort kostet mehr als AnfrageProfi. Wettbewerber: CRM (HubSpot, Pipedrive), Branchensoftware (Solarplanit, Reonic, Enerix-Partner-Tools), Chatbots; keiner arbeitet im bestehenden Postfach."
       },
       "score": 74,
-      "rank": 11,
+      "rank": 14,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -982,7 +997,7 @@
         "markt": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot."
       },
       "score": 72,
-      "rank": 15,
+      "rank": 18,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -1011,11 +1026,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 24: Elif entscheidet sich für B2B-Lizenzen statt Werbung, Paul rechnet das LKV/Maschinenring-Modell mit LTV/CAC ca. 8, Hannah stellt auf reine Erfolgsbeteiligung um.",
+    "summary": "Lauf 25: Ben rechnet die Leipziger Pilotökonomie mit 35 % Abbruchquote, Clara braucht Förderung bis zum Break-even, Luca erweitert PlaytestHub auf Community-Server.",
     "directives": [
-      "Vor dem Pitch alle Zahlen mit 'Schätzung' im Original prüfen, wo möglich."
+      "Pitch-Phase: jede Kennzahl mit Quelle oder Kennzeichnung als Schätzung."
     ],
-    "updated_at": "2026-12-17T16:36:05+00:00"
+    "updated_at": "2026-12-17T16:37:05+00:00"
   },
   "log": [
     {
@@ -1249,51 +1264,15 @@
     {
       "time": "2026-12-17T16:36:08+00:00",
       "text": "Lauf 25 startet mit Ben, Clara, Luca"
+    },
+    {
+      "time": "2026-12-17T16:37:05+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f14",
-    "f15",
-    "f16"
-  ],
+  "batch": [],
   "session_start_round": 22,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:01:35+00:00",
-      "who": "f01",
-      "kind": "denkt",
-      "text": "Geld ist da, aber es fehlen anerkannte Anbieter und der Überblick. Familien zahlen nicht, Anbieter schon"
-    },
-    {
-      "time": "2026-12-17T16:01:35+00:00",
-      "who": "f01",
-      "kind": "entscheidet",
-      "text": "Idee: Leistungs-Kompass plus Vermittlung anerkannter Entlastungsanbieter, kostenlos für Familien"
-    },
-    {
-      "time": "2026-12-17T16:01:35+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Idee PflegeKompass abgegeben"
-    },
-    {
-      "time": "2026-12-17T16:01:36+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi (Max): direkter Umsatzhebel, Max kann selbst verkaufen"
-    },
-    {
-      "time": "2026-12-17T16:01:36+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KI-Führerschein (Ida): Pflicht nach KI-Verordnung erzeugt Nachfrage, aber viel Wettbewerb"
-    },
-    {
-      "time": "2026-12-17T16:01:36+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass (Mara): zweiseitiger Markt mit klarer Zahlerseite, Idee freigegeben"
-    },
     {
       "time": "2026-12-17T16:01:49+00:00",
       "who": "f02",
@@ -2488,6 +2467,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "WeiterStark: Erfolgsmodell senkt Einstiegshürde, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:36:55+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Pilotökonomie 5 Leipziger Clubs und Abbruchquote bei 60 %-Schwelle gerechnet"
+    },
+    {
+      "time": "2026-12-17T16:36:55+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Break-even mit Kommunen und Versicherungsbüro, Förderprogramme Ehrenamt geprüft"
+    },
+    {
+      "time": "2026-12-17T16:36:55+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "Weltweiter Markt Indie-Studios auf Discord geschätzt, Erweiterung auf Communities geprüft"
+    },
+    {
+      "time": "2026-12-17T16:37:04+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Pilotökonomie klar, Abbruchquote als Kernkennzahl, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:37:04+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Break-even erst Monat 18–22, freigegeben mit Warnung"
+    },
+    {
+      "time": "2026-12-17T16:37:04+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: knapp tragfähig, Erweiterung sinnvoll, freigegeben"
     }
   ]
 }
