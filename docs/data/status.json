@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:40:22+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:41:18+00:00",
+  "running": false,
   "round": 29,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 28,
-    "founder_tasks": 88,
+    "runs": 29,
+    "founder_tasks": 91,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f05",
-    "f06",
-    "f07"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 28: Jonas, Aylin und Tobias schließen den Pitch ab. MeisterZeit hat die anschaulichste Demo, KlarBeleg die stärkste Partner-Rechnung, FeedbackFuchs bleibt durch telli riskant.",
+    "summary": "Lauf 29: Lea, Karim und Sophie schließen den Pitch ab. RetourRadar zeigt einen klaren ROI, GrünAntwort einen greifbaren Musterbericht, SchnellZusage legt vorbildliche Abbruchkriterien fest.",
     "directives": [
-      "MVP-Phase: Landingpage mit echtem Formular und klarer Handlungsaufforderung."
+      "MVP-Phase: jede Landingpage bekommt ein Formular mit genau einer Handlungsaufforderung."
     ],
-    "updated_at": "2026-12-17T16:40:20+00:00"
+    "updated_at": "2026-12-17T16:41:18+00:00"
   },
   "startups": [
     {
@@ -192,6 +188,116 @@
       }
     },
     {
+      "id": "f05",
+      "founder": "Lea",
+      "background": "Nachhaltigkeitsberaterin",
+      "field": "Klima & Nachhaltigkeit",
+      "name": "GrünAntwort",
+      "one_liner": "Der 9-Tage-VSME-Basisbericht für Zulieferer mit 20–250 Mitarbeitern – fertig für Bank- und Kundenanfragen, ab 1.490 €.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit Musterbericht-Vorschau und Erstgespräch-Formular bauen.",
+      "score": 776,
+      "scores": {
+        "problem": 78,
+        "markt": 74,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 76,
+        "qualitaet": 80
+      },
+      "rank": 4,
+      "directive": "Baue die Landingpage mit Musterbericht-Vorschau, Festpreis und Formular für ein Erstgespräch.",
+      "feedback": "Musterbericht macht das Produkt greifbar, Validierungsplan mit klarem Erfolgskriterium. Kapazität einer Person begrenzt Wachstum.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 8,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 15,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 22,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 29,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Klima & Nachhaltigkeit: Der EU-Omnibus (2025/26) hat die CSRD-Pflicht auf sehr große Unternehmen eingeschränkt; KMU sind meist nicht mehr direkt berichtspflichtig, bekommen aber weiterhin Datenanfragen von Großkunden und Banken. Der freiwillige Standard (VSME, künftig VS) soll diese Anfragen begrenzen (Value-Chain-Cap). Schmerz: Unsicherheit, Fragebögen in vielen Formaten, CO2-Bilanz ohne Know-how. Wettbewerber: Planetly-Nachfolger, Plan A, Sweep, Climatiq, Berater. Lücke: günstiger VSME-Basisbericht und CO2-Fußabdruck für Firmen unter 250 Mitarbeitern. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Lea wählt: Zahler ist der Zulieferer selbst, Auslöser sind Bankgespräche und Großkunden-Fragebögen. Produkt: geführter VSME-Basisbericht plus Scope-1/2-Bilanz und Antwortbibliothek für wiederkehrende Fragebögen. Festpreis statt Abo im Einstieg.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Keine Bank sagt öffentlich zu, dass ein VSME-Bericht den Zins senkt; belegt ist aber, dass Banken ESG-Daten erheben und ohne Daten Branchenwerte ansetzen (Frankfurt School ESG-Daten-Monitor 2026), Sparkassen und Genossenschaftsbanken empfehlen den VSME aktiv. Zielgruppe: ca. 30–40 Tsd. produzierende und handelnde Unternehmen mit 20–249 Beschäftigten (Schätzung auf Basis Destatis-Unternehmensregister, zu verifizieren). Wettbewerber: Software (Tanso, Planted, ecoplanet, Envoria, Plan A) ab ca. 3–15 Tsd. €/Jahr, Berater 5–15 Tsd. € je Bericht, kostenlose Tools (Sparkassen-ESG-Fragebogen, DIHK). GrünAntwort liegt mit 1.490 € darunter.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Festpreis 1.490 € (Folgejahr 690 €), Fragebogen-Service 190 €. Lieferaufwand Ziel 10–12 Stunden je Bericht (Software + Prüfung) → Deckungsbeitrag ca. 900 € bei 50 €/h interner Kosten. CAC über IHK-/Kammer-Veranstaltungen und Sparkassen-Firmenkundenberater ca. 250–400 €. Break-even (4.000 €/Monat) bei 4 Berichten pro Monat plus Folgejahre; Kapazität einer Person ca. 12 Berichte/Monat. Interviewleitfaden für 5 Bankberater erstellt (Datenbedarf, Branchenwerte, Konditionen, Formatwunsch).",
+        "Pitch": "Pitch mit Musterbericht-Ausschnitt (VSME Basismodul B3 Energie & Treibhausgase: Strom 410 MWh, davon 35 % erneuerbar, Scope 1 120 t CO2e, Scope 2 marktbasiert 95 t; B8 Belegschaft) und Validierungsplan: 5 Bankberater-Interviews (Sparkassen/Volksbanken, Firmenkunden) mit Leitfaden; Erfolg = mindestens 3 von 5 bestätigen, dass VSME-Basismodul ihren ESG-Fragebogen abdeckt, und 1 Berater empfiehlt Pilotkunden. Festpreis 1.490 €, Break-even 4 Berichte/Monat. Ask 25 T€."
+      }
+    },
+    {
+      "id": "f06",
+      "founder": "Karim",
+      "background": "Logistiker aus dem Onlinehandel",
+      "field": "E-Commerce & Logistik",
+      "name": "RetourRadar",
+      "one_liner": "Retouren-Ursachenanalyse und Größenhinweise für Shopify-Modehändler mit 0,5–5 Mio. € Umsatz – zeigt, welche Artikel wegen Passform zurückkommen, und senkt die Quote.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit Retouren-Rechner und Pilotanmeldung bauen.",
+      "score": 776,
+      "scores": {
+        "problem": 78,
+        "markt": 74,
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 78,
+        "qualitaet": 80
+      },
+      "rank": 5,
+      "directive": "Baue die Landingpage mit einem Retouren-Rechner (Umsatz, Quote) und Pilotanmeldung.",
+      "feedback": "ROI-Rechnung ca. 5× ist überzeugend, Pilotdesign methodisch sauber. Annahme 20 % Reduktion ist der kritische Wert.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 8,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 15,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 22,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 29,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Größenberatung wirkt – Großhändler investieren massiv (Zalando 3D-Avatare, Bonprix KI-Größenempfehlung 2026, Deloitte-Briefing 2026 zu weniger Fashion-Retouren dank KI); Anbieter nennen Retourensenkungen im ein- bis niedrigen zweistelligen Prozentbereich (Herstellerangaben, nicht unabhängig). Für RetourRadar bleiben 3 Prozentpunkte eine Hypothese für den Pilot. Shopify-Modeshops DACH: Schätzung 8–15 Tsd., davon 2–4 Tsd. im Zielumsatz. Wettbewerber: Fit Finder, Easysize, Kiwisizing, ReturnGo/Loop/parcelLab und Shopify-Apps; Preise 20–500+ €/Monat.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Preisstaffel nach Retouren/Monat (Starter 79 € bis 300, Pro 149 € bis 1.000, Scale 299 €). Pilot mit 3 Shops: A/B-Test auf Artikelebene (Hälfte der Problemartikel mit Fit-Hinweis, Hälfte ohne, 8 Wochen), Retourenquote je Artikel als Messgröße, Saisoneffekte durch Kontrollgruppe neutralisiert. Variable Kosten ca. 5–10 €/Shop/Monat. CAC über Shopify App Store ca. 150–250 €, über Shopify-Agenturen ca. 200 €. Break-even 4.000 €/Monat bei ca. 35–40 Shops.",
+        "Pitch": "Pitch: Beispielrechnung 1-Mio.-Shop – Ø Warenkorb 70 €, ca. 14.300 Bestellungen/Jahr, Retourenquote 40 % → 5.700 Retouren à ca. 15 € Prozesskosten ≈ 86 T€/Jahr; 30 % Passformretouren auf Problemartikeln, Fit-Hinweis senkt diese um 20 % (Annahme) → ca. 340 Retouren weniger, ≈ 5 T€ Kosten plus gerettete Marge ≈ 9–10 T€/Jahr gegenüber 1,8 T€ Abo (Pro 149 €). Pilotdesign: 3 Shops, Problemartikel zufällig halbiert, 8 Wochen, Retourenquote je Artikel, Kontrollgruppe gegen Saison. Ask 30 T€."
+      }
+    },
+    {
       "id": "f20",
       "founder": "Max",
       "background": "Vertriebler im B2B-SaaS",
@@ -211,7 +317,7 @@
         "geschaeftsmodell": 82,
         "qualitaet": 76
       },
-      "rank": 4,
+      "rank": 6,
       "directive": "Nenne im Pitch einen konkreten PV-Großhändler als Zielpartner und zeige eine Beispiel-Anfrage mit Antwort.",
       "feedback": "KI-Kosten sauber gerechnet und vernachlässigbar, Großhändlerdeal ist ein starker Kanal. Abhängigkeit von der PV-Konjunktur im Pitch ansprechen.",
       "pivots": 0,
@@ -261,7 +367,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 78
       },
-      "rank": 5,
+      "rank": 7,
       "directive": "Baue die Landingpage für Kanzleien mit einem Rechner (Mandanten × Ersparnis) und Anmeldeformular für das Partnerprogramm.",
       "feedback": "Kanzlei-Rechnung macht den Nutzen für den Partner greifbar. Zeitersparnis von 1,5 h je Mandant ist Annahme und muss im Pilot gemessen werden.",
       "pivots": 0,
@@ -316,7 +422,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 76
       },
-      "rank": 6,
+      "rank": 8,
       "directive": "Zeige im Pitch eine Beispielrechnung für ein Restaurant mit 40 Plätzen und nenne den Erstpartner.",
       "feedback": "Klares Partnermodell mit ready2order, Break-even bei 65–70 Restaurants nachvollziehbar. Der Cent-Betrag je Rechnung muss im Pitch an einem Beispielbetrieb gezeigt werden.",
       "pivots": 0,
@@ -366,7 +472,7 @@
         "geschaeftsmodell": 72,
         "qualitaet": 76
       },
-      "rank": 7,
+      "rank": 9,
       "directive": "Bereite den Pitch mit einem Haus & Grund-Ortsverein als Pilotpartner vor und plane ein Gespräch mit einem Landesverband.",
       "feedback": "Preisentscheidung sauber begründet, Haus & Grund-Kanal mit CAC durchgerechnet. Break-even ehrlich nach hinten verschoben. Risiko: Verband könnte eigene Lösung anbieten.",
       "pivots": 0,
@@ -416,7 +522,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 74
       },
-      "rank": 8,
+      "rank": 10,
       "directive": "Nenne im Pitch einen Pilot-Maschinenring in Bayern und zeige die Kontroll-Checkliste als Bild.",
       "feedback": "Partnermodell mit Maschinenringen sehr passend zur Zielgruppe, LTV/CAC ca. 8. Die LfL-Zahlen sind nur Schätzungen, weil der Download gesperrt war.",
       "pivots": 0,
@@ -466,7 +572,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 74
       },
-      "rank": 9,
+      "rank": 11,
       "directive": "Zeige im Pitch eine Beispielpraxis mit 4 Therapeuten und plane 5 Pilotpraxen mit Messung der Verkaufsquote.",
       "feedback": "Erfolgsbasiertes Modell senkt die Hürde gegen Physitrack deutlich. Annahme 8 Programme pro Monat ist der kritische Hebel und muss im Pilot gemessen werden.",
       "pivots": 0,
@@ -516,7 +622,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 74
       },
-      "rank": 10,
+      "rank": 12,
       "directive": "Stelle im Pitch die Abgrenzung zu DATEV in einer Folie dar und frage die Marktplatz-Bedingungen bei DATEV an.",
       "feedback": "DStV-Kanal plausibel; DATEV-Bedingungen ehrlich als offen markiert. Berufsrecht § 62a StBerG richtig adressiert.",
       "pivots": 0,
@@ -566,7 +672,7 @@
         "geschaeftsmodell": 72,
         "qualitaet": 74
       },
-      "rank": 11,
+      "rank": 13,
       "directive": "Zeige im Pitch den Deckungsbeitrag bei 34 € und die Weihnachts-Gutscheinaktion als ersten Test.",
       "feedback": "Gutes Testdesign mit Entscheidungsregel; die Rechnung zeigt ehrlich, dass 19 € mit festem Paten nicht trägt. Gutschein-Kanal kreativ.",
       "pivots": 0,
@@ -616,7 +722,7 @@
         "geschaeftsmodell": 68,
         "qualitaet": 78
       },
-      "rank": 12,
+      "rank": 14,
       "directive": "Baue die Landingpage mit Demo-Aufsatz (vorher/nachher) und Anmeldung für Pilotschulen.",
       "feedback": "Positionierung neben telli klar und ehrlich, Pilot messbar. Zahlungsbereitschaft von Schulen bleibt unsicher.",
       "pivots": 0,
@@ -671,7 +777,7 @@
         "geschaeftsmodell": 72,
         "qualitaet": 74
       },
-      "rank": 13,
+      "rank": 15,
       "directive": "Nenne im Pitch einen Leipziger Pilotclub und zeige die Rechnung für einen Monat.",
       "feedback": "Klare Pilotrechnung, die Abbruchquote ist richtig als Kernkennzahl gesetzt. Umsatz je Club braucht viele Konzerte; ein Club-Abo stabilisiert.",
       "pivots": 0,
@@ -721,7 +827,7 @@
         "geschaeftsmodell": 72,
         "qualitaet": 74
       },
-      "rank": 14,
+      "rank": 16,
       "directive": "Nenne im Pitch einen Familienservice als Zielpartner und zeige das DSGVO-Konzept in einem Satz.",
       "feedback": "Beide Kanäle nachvollziehbar gerechnet, Familienservice-Partner ist der stärkere Hebel. Datenschutz bei Kinderdaten muss in den Pitch.",
       "pivots": 0,
@@ -752,6 +858,61 @@
       }
     },
     {
+      "id": "f07",
+      "founder": "Sophie",
+      "background": "HR-Managerin in einem Mittelständler",
+      "field": "Personal & Recruiting",
+      "name": "SchnellZusage",
+      "one_liner": "Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit SLA-Ampel-Demo und Anmeldung für JOIN-Kunden bauen.",
+      "score": 692,
+      "scores": {
+        "problem": 70,
+        "markt": 62,
+        "umsetzbarkeit": 74,
+        "geschaeftsmodell": 64,
+        "qualitaet": 76
+      },
+      "rank": 17,
+      "directive": "Baue die Landingpage mit SLA-Ampel-Demo und Warteliste für JOIN-Kunden; frage JOIN nach Partnerschaft.",
+      "feedback": "Abbruchkriterien vorbildlich. Abhängigkeit von JOIN bleibt hoch, Potenzial mittel.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 8,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 15,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 22,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 29,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Ehrlicher Befund – JOIN (Gemeinsam einstellen, Interviewplanung), Personio Recruiting, softgarden und Recruitee haben Team-Feedback, Interviewplanung und Erinnerungen bereits; Terminbuchungstools (meetergo, Koalendar) decken Self-Scheduling ab. Verbleibende Lücke: Betriebe ohne ATS (Postfach-Recruiting) und Fachabteilungen ohne Login (Meister, Schichtleitung) mit SMS/Teams-Ein-Klick-Entscheidung plus SLA-Ampel. Lücke kleiner als gedacht; Fokus auf Betriebe ohne ATS oder mit JOIN-Free.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Entscheidung für Erweiterung statt Konkurrenz. JOIN hat eine Integrationsseite, Partnerprogramm und Make-Anbindung; SchnellZusage wird Add-on (JOIN, später Personio-Marktplatz) plus Postfach-Modus für Betriebe ohne ATS. Preise 49 € (Postfach, bis 10 Stellen) / 79 € (ATS-Add-on). CAC ca. 200–300 €. Break-even bei ca. 65 Kunden; Zahlen tragen knapp – Gesamturteil: mittleres Potenzial, abhängig von JOIN-Partnerschaft.",
+        "Pitch": "Pitch: JOIN-Partnerschaft als Hebel – Listung auf der JOIN-Integrationsseite, Co-Marketing an JOIN-Kunden, Umsetzung über Make/API; Ziel 40 Kunden über JOIN in 9 Monaten. Abbruchkriterien: (1) keine JOIN-Listung oder Co-Marketing-Zusage bis Monat 4, (2) weniger als 15 zahlende Kunden bis Monat 6, (3) Antwortzeit-Verbesserung im Pilot unter 30 %, (4) JOIN baut gleiche Funktion selbst. Dann Einstellung oder Wechsel zu Personio-Marktplatz. Preis 49/79 €, Break-even 65 Kunden. Ask 20 T€."
+      }
+    },
+    {
       "id": "f15",
       "founder": "Clara",
       "background": "Eventplanerin",
@@ -771,7 +932,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 70
       },
-      "rank": 15,
+      "rank": 18,
       "directive": "Konzentriere den Pitch auf Versicherungsbüros als schnellen Zahler und nenne ein konkretes DSEE-Programm.",
       "feedback": "Zahlerlogik schlüssig, aber Break-even spät und abhängig von Kommunen-Vergabe. Förderung als Anschub realistisch eingeordnet.",
       "pivots": 0,
@@ -821,7 +982,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 72
       },
-      "rank": 16,
+      "rank": 19,
       "directive": "Zeige im Pitch Abgrenzung zu Featurebase und plane 30 Beta-Studios über r/gamedev.",
       "feedback": "Ehrliche Rechnung: Indie-Nische allein ernährt kaum eine Person. Zweites Paket ist vernünftig, Wettbewerb Canny/Featurebase beachten.",
       "pivots": 0,
@@ -871,7 +1032,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 72
       },
-      "rank": 17,
+      "rank": 20,
       "directive": "Miss in der Marktanalyse den Anteil verkehrsbedingter Ausfälle über 10 Interviews mit Pflegedienstleitungen und prüfe Dienstplan-Apps mit Einspringer-Börse.",
       "feedback": "Neue Idee mit klarem Zahler und echtem Schmerz (Einspringen). Offen ist, wie groß der verkehrsbedingte Anteil ist; ohne diese Zahl bleibt das Potenzial unsicher.",
       "pivots": 1,
@@ -919,7 +1080,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 74
       },
-      "rank": 18,
+      "rank": 21,
       "directive": "Prüfe im Pitch zuerst den Rechtsschutzversicherer als Kunden (schnellere Entscheidung) und nenne zwei konkrete Versicherer.",
       "feedback": "Ehrliche Rechnung: B2C trägt nicht, B2B mit Verbraucherzentralen und Rechtsschutzversicherern ist plausibel, aber Vertriebszyklus lang und Kundenzahl klein. Potenzial begrenzt.",
       "pivots": 0,
@@ -948,163 +1109,9 @@
         "Marktanalyse & Wettbewerb": "Marktanalyse: Laufende Verfahren werden im Verbandsklageregister des Bundesamts für Justiz und auf verbraucherzentrale.de/verfahren gelistet; seit 2023 eine überschaubare Zahl von Abhilfe- und Musterverfahren (Schätzung niedrige zweistellige Zahl, Register zu zählen), aber mit teils Hunderttausenden Betroffenen. § 4 VDuG erlaubt Drittfinanzierung, begrenzt den Anteil des Finanzierers jedoch (max. 10 % der Leistung) – das schwächt das Prozessfinanzierer-Erlösmodell deutlich. Kandidaten: Foris, Legial, Omni Bridgeway, Nivalion (nicht bestätigt). Wettbewerber/Ersatz: Verbraucherzentralen-Seiten, test.de, Anwaltskanzleien mit Sammelklage-Landingpages, Ratgeberportale (advocado).",
         "Geschäftsmodell & Preise": "Beide Varianten gerechnet. B2C mit Kanzleiwerbung trägt nicht: wenige Verfahren (niedrig zweistellig), Kanzleien dürfen bei Abhilfeklagen kaum verdienen, § 4 VDuG deckelt Finanzierer bei 10 %; Erlös ca. 1–2 € je Anmeldung, Konkurrenz durch Gratisseiten (verbraucherzentrale.de, cksaksens Action Center). Entscheidung: B2B-Lizenz. White-Label-Anmeldeassistent für 16 Verbraucherzentralen (je ca. 6–12 T€/Jahr) und für Rechtsschutzversicherer als Kundenservice (ca. 15–30 T€/Jahr). 12 Monate: 2 Verbraucherzentralen + 1 Versicherer → ca. 40 T€ ARR (Schätzung). Langer Vertriebszyklus öffentlicher Träger ist Hauptrisiko."
       }
-    },
-    {
-      "id": "f06",
-      "founder": "Karim",
-      "background": "Logistiker aus dem Onlinehandel",
-      "field": "E-Commerce & Logistik",
-      "name": "RetourRadar",
-      "one_liner": "Retouren-Ursachenanalyse und Größenhinweise für Shopify-Modehändler mit 0,5–5 Mio. € Umsatz – zeigt, welche Artikel wegen Passform zurückkommen, und senkt die Quote.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 80,
-      "scores": {
-        "problem": 8,
-        "markt": 7,
-        "umsetzbarkeit": 8,
-        "geschaeftsmodell": 8,
-        "qualitaet": 9
-      },
-      "rank": 19,
-      "directive": "Zeige im Pitch die Beispielrechnung 1-Mio.-Shop und das Pilotdesign auf je einer Folie.",
-      "feedback": "Vorbildliches A/B-Pilotdesign mit Kontrollgruppe, klare Staffel, gute Unit Economics.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 8,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 15,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 22,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Größenberatung wirkt – Großhändler investieren massiv (Zalando 3D-Avatare, Bonprix KI-Größenempfehlung 2026, Deloitte-Briefing 2026 zu weniger Fashion-Retouren dank KI); Anbieter nennen Retourensenkungen im ein- bis niedrigen zweistelligen Prozentbereich (Herstellerangaben, nicht unabhängig). Für RetourRadar bleiben 3 Prozentpunkte eine Hypothese für den Pilot. Shopify-Modeshops DACH: Schätzung 8–15 Tsd., davon 2–4 Tsd. im Zielumsatz. Wettbewerber: Fit Finder, Easysize, Kiwisizing, ReturnGo/Loop/parcelLab und Shopify-Apps; Preise 20–500+ €/Monat.",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Preisstaffel nach Retouren/Monat (Starter 79 € bis 300, Pro 149 € bis 1.000, Scale 299 €). Pilot mit 3 Shops: A/B-Test auf Artikelebene (Hälfte der Problemartikel mit Fit-Hinweis, Hälfte ohne, 8 Wochen), Retourenquote je Artikel als Messgröße, Saisoneffekte durch Kontrollgruppe neutralisiert. Variable Kosten ca. 5–10 €/Shop/Monat. CAC über Shopify App Store ca. 150–250 €, über Shopify-Agenturen ca. 200 €. Break-even 4.000 €/Monat bei ca. 35–40 Shops."
-      }
-    },
-    {
-      "id": "f05",
-      "founder": "Lea",
-      "background": "Nachhaltigkeitsberaterin",
-      "field": "Klima & Nachhaltigkeit",
-      "name": "GrünAntwort",
-      "one_liner": "Der 9-Tage-VSME-Basisbericht für Zulieferer mit 20–250 Mitarbeitern – fertig für Bank- und Kundenanfragen, ab 1.490 €.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 74,
-      "scores": {
-        "problem": 7,
-        "markt": 7,
-        "umsetzbarkeit": 8,
-        "geschaeftsmodell": 7,
-        "qualitaet": 8
-      },
-      "rank": 20,
-      "directive": "Nutze im Pitch einen Musterbericht-Ausschnitt und den Bankberater-Leitfaden als Validierungsplan.",
-      "feedback": "Sehr guter Leitfaden, realistische Stundenrechnung inklusive Lernkurve.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 8,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 15,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 22,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Klima & Nachhaltigkeit: Der EU-Omnibus (2025/26) hat die CSRD-Pflicht auf sehr große Unternehmen eingeschränkt; KMU sind meist nicht mehr direkt berichtspflichtig, bekommen aber weiterhin Datenanfragen von Großkunden und Banken. Der freiwillige Standard (VSME, künftig VS) soll diese Anfragen begrenzen (Value-Chain-Cap). Schmerz: Unsicherheit, Fragebögen in vielen Formaten, CO2-Bilanz ohne Know-how. Wettbewerber: Planetly-Nachfolger, Plan A, Sweep, Climatiq, Berater. Lücke: günstiger VSME-Basisbericht und CO2-Fußabdruck für Firmen unter 250 Mitarbeitern. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Lea wählt: Zahler ist der Zulieferer selbst, Auslöser sind Bankgespräche und Großkunden-Fragebögen. Produkt: geführter VSME-Basisbericht plus Scope-1/2-Bilanz und Antwortbibliothek für wiederkehrende Fragebögen. Festpreis statt Abo im Einstieg.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Keine Bank sagt öffentlich zu, dass ein VSME-Bericht den Zins senkt; belegt ist aber, dass Banken ESG-Daten erheben und ohne Daten Branchenwerte ansetzen (Frankfurt School ESG-Daten-Monitor 2026), Sparkassen und Genossenschaftsbanken empfehlen den VSME aktiv. Zielgruppe: ca. 30–40 Tsd. produzierende und handelnde Unternehmen mit 20–249 Beschäftigten (Schätzung auf Basis Destatis-Unternehmensregister, zu verifizieren). Wettbewerber: Software (Tanso, Planted, ecoplanet, Envoria, Plan A) ab ca. 3–15 Tsd. €/Jahr, Berater 5–15 Tsd. € je Bericht, kostenlose Tools (Sparkassen-ESG-Fragebogen, DIHK). GrünAntwort liegt mit 1.490 € darunter.",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Festpreis 1.490 € (Folgejahr 690 €), Fragebogen-Service 190 €. Lieferaufwand Ziel 10–12 Stunden je Bericht (Software + Prüfung) → Deckungsbeitrag ca. 900 € bei 50 €/h interner Kosten. CAC über IHK-/Kammer-Veranstaltungen und Sparkassen-Firmenkundenberater ca. 250–400 €. Break-even (4.000 €/Monat) bei 4 Berichten pro Monat plus Folgejahre; Kapazität einer Person ca. 12 Berichte/Monat. Interviewleitfaden für 5 Bankberater erstellt (Datenbedarf, Branchenwerte, Konditionen, Formatwunsch)."
-      }
-    },
-    {
-      "id": "f07",
-      "founder": "Sophie",
-      "background": "HR-Managerin in einem Mittelständler",
-      "field": "Personal & Recruiting",
-      "name": "SchnellZusage",
-      "one_liner": "Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben – 49–79 € im Monat.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 66,
-      "scores": {
-        "problem": 6,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 6,
-        "qualitaet": 8
-      },
-      "rank": 21,
-      "directive": "Mache im Pitch die JOIN-Partnerschaft zum Hebel und nenne die Kriterien, bei denen du aufgibst.",
-      "feedback": "Klare Entscheidung mit Zahlen, ehrliche Einschätzung des mittleren Potenzials.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 8,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 15,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 22,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Ehrlicher Befund – JOIN (Gemeinsam einstellen, Interviewplanung), Personio Recruiting, softgarden und Recruitee haben Team-Feedback, Interviewplanung und Erinnerungen bereits; Terminbuchungstools (meetergo, Koalendar) decken Self-Scheduling ab. Verbleibende Lücke: Betriebe ohne ATS (Postfach-Recruiting) und Fachabteilungen ohne Login (Meister, Schichtleitung) mit SMS/Teams-Ein-Klick-Entscheidung plus SLA-Ampel. Lücke kleiner als gedacht; Fokus auf Betriebe ohne ATS oder mit JOIN-Free.",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Entscheidung für Erweiterung statt Konkurrenz. JOIN hat eine Integrationsseite, Partnerprogramm und Make-Anbindung; SchnellZusage wird Add-on (JOIN, später Personio-Marktplatz) plus Postfach-Modus für Betriebe ohne ATS. Preise 49 € (Postfach, bis 10 Stellen) / 79 € (ATS-Add-on). CAC ca. 200–300 €. Break-even bei ca. 65 Kunden; Zahlen tragen knapp – Gesamturteil: mittleres Potenzial, abhängig von JOIN-Partnerschaft."
-      }
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:17:57+00:00",
-      "text": "Lauf 15 startet mit Lea, Karim, Sophie"
-    },
     {
       "time": "2026-12-17T16:19:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1220,46 +1227,13 @@
     {
       "time": "2026-12-17T16:40:22+00:00",
       "text": "Lauf 29 startet mit Lea, Karim, Sophie"
+    },
+    {
+      "time": "2026-12-17T16:41:18+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:24:58+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Fällt ein digitaler Familien-Assistent unter § 3 Nr. 34a EStG? Und was kosten pme & Benefit-Plattformen?"
-    },
-    {
-      "time": "2026-12-17T16:24:58+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Wer bietet schon Technikhilfe für Senioren an, und zu welchen Preisen?"
-    },
-    {
-      "time": "2026-12-17T16:24:58+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Welche Verkehrsunternehmen haben DT-Job-Programme, und wer verwaltet Mobilitätsbudgets?"
-    },
-    {
-      "time": "2026-12-17T16:25:31+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Steuerhebel gilt wohl nur für Vermittlungsmodul – Kanal Benefit-Plattformen."
-    },
-    {
-      "time": "2026-12-17T16:25:55+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Kaum bezahlte Konkurrenz – Lücke oder fehlende Zahlungsbereitschaft. Preistest nötig."
-    },
-    {
-      "time": "2026-12-17T16:25:55+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "NAVIT vergleicht schon 9 Deutschlandticket-Anbieter für Firmen. Mein Markt ist voller als gedacht.",
-      "source": "https://www.navit.com/blog-de/beste-anbieter-deutschlandticket"
-    },
     {
       "time": "2026-12-17T16:26:25+00:00",
       "who": "f19",
@@ -1707,6 +1681,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "MeisterZeit: Demo-Folge sehr anschaulich, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:41:17+00:00",
+      "who": "f05",
+      "kind": "schreibt",
+      "text": "Pitch mit Musterbericht-Ausschnitt und Bankberater-Validierungsplan"
+    },
+    {
+      "time": "2026-12-17T16:41:17+00:00",
+      "who": "f06",
+      "kind": "schreibt",
+      "text": "Pitch mit Beispielrechnung 1-Mio.-Shop und A/B-Pilotdesign"
+    },
+    {
+      "time": "2026-12-17T16:41:17+00:00",
+      "who": "f07",
+      "kind": "schreibt",
+      "text": "Pitch: JOIN-Partnerschaft als Hebel, Abbruchkriterien festgelegt"
+    },
+    {
+      "time": "2026-12-17T16:41:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "GrünAntwort: Musterbericht und Validierungsplan überzeugend, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:41:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "RetourRadar: ROI-Rechnung und sauberes Pilotdesign, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:41:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: ehrliche Abbruchkriterien, Potenzial mittel, freigegeben"
     }
   ]
 }
