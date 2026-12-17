@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:44:06+00:00",
-  "running": false,
-  "round": 61,
+  "updated_at": "2026-12-17T19:44:08+00:00",
+  "running": true,
+  "round": 62,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f13",
+    "f14",
+    "f15"
+  ],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
@@ -414,7 +418,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich starte die Videoproduktion und vereinbare die ersten 5 Praxisgespräche.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 804,
       "scores": {
         "problem": 80,
@@ -1154,7 +1158,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich terminiere die 5 Clubbesuche und bereite die pretix-Testinstanz vor.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 752,
       "scores": {
         "problem": 78,
@@ -1304,7 +1308,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe 10 Versicherungsagenturen und das Landratsamt Donau-Ries an.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 732,
       "scores": {
         "problem": 74,
@@ -1590,10 +1594,6 @@
   "log": [
     {
       "time": "2026-12-17T16:59:47+00:00",
-      "text": "AnfrageProfi ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:59:47+00:00",
       "text": "KanzleiKompass ist launchbereit!"
     },
     {
@@ -1707,6 +1707,10 @@
     {
       "time": "2026-12-17T19:44:06+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:44:08+00:00",
+      "text": "Lauf 62 startet mit Hannah, Ben, Clara"
     }
   ],
   "thoughts": [
