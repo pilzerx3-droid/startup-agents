@@ -285,7 +285,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Wohnungsmarkt: Mieten, Neubau, Eigentümer, Makler-Provision",
+      "current_activity": "denkt: Mieter haben das größte Leid, aber private Kleinvermieter haben das Geld und den Verwaltungsfrust",
       "summaries": {},
       "score": null,
       "rank": 9,
@@ -660,6 +660,19 @@
       "who": "f09",
       "kind": "recherchiert",
       "text": "Wohnungsmarkt: Mieten, Neubau, Eigentümer, Makler-Provision"
+    },
+    {
+      "time": "2026-12-17T15:53:55+00:00",
+      "who": "f09",
+      "kind": "liest",
+      "text": "Mietenreport 2026 des Mieterbunds und PwC-Befragung privater Vermieter",
+      "source": "https://www.pwc.de/de/pressemitteilungen/2026/pwc-befragung-hohe-kosten-und-unklare-regulierung-belasten-private-vermieterinnen-und-vermieter.html"
+    },
+    {
+      "time": "2026-12-17T15:53:55+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Mieter haben das größte Leid, aber private Kleinvermieter haben das Geld und den Verwaltungsfrust"
     }
   ]
 }
