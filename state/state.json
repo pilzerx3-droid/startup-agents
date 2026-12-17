@@ -444,7 +444,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "recherchiert: JOIN-Neuheiten 2025/26: nur Job Studio, keine Freigabe- oder Erinnerungsfunktion für Fachabteilungen",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -1976,18 +1976,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:31:59+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Add-on für JOIN plus Postfach-Modus, Break-even ca. 65 Kunden."
-    },
-    {
-      "time": "2026-12-17T16:32:00+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Lea: Leitfaden und Stundenrechnung stark – freigegeben."
-    },
-    {
       "time": "2026-12-17T16:32:00+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -3189,6 +3177,18 @@
       "kind": "recherchiert",
       "text": "JOIN-Neuheiten 2025/26: nur Job Studio, keine Freigabe- oder Erinnerungsfunktion für Fachabteilungen",
       "source": "https://join.com/de/recruitment-hr-blog/was-ist-neu-bei-join-2025-2026"
+    },
+    {
+      "time": "2026-12-17T17:49:10+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Abbruchkriterium bleibt: ohne konkrete Verluste bei 4 von 10 Betrieben wird eingestellt"
+    },
+    {
+      "time": "2026-12-17T17:49:10+00:00",
+      "who": "f07",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:49:00+00:00",
+  "updated_at": "2026-12-17T17:49:10+00:00",
   "running": true,
   "round": 53,
   "phases": [
@@ -1271,7 +1271,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "recherchiert: JOIN-Neuheiten 2025/26: nur Job Studio, keine Freigabe- oder Erinnerungsfunktion für Fachabteilungen",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "score": 704,
       "scores": {
         "problem": 72,
@@ -1581,18 +1581,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:55:15+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Beispiel überzeugt, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:55:16+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Vorher/Nachher klar, freigegeben"
-    },
     {
       "time": "2026-12-17T16:55:57+00:00",
       "who": "f02",
@@ -2074,6 +2062,18 @@
       "kind": "recherchiert",
       "text": "JOIN-Neuheiten 2025/26: nur Job Studio, keine Freigabe- oder Erinnerungsfunktion für Fachabteilungen",
       "source": "https://join.com/de/recruitment-hr-blog/was-ist-neu-bei-join-2025-2026"
+    },
+    {
+      "time": "2026-12-17T17:49:10+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Abbruchkriterium bleibt: ohne konkrete Verluste bei 4 von 10 Betrieben wird eingestellt"
+    },
+    {
+      "time": "2026-12-17T17:49:10+00:00",
+      "who": "f07",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
