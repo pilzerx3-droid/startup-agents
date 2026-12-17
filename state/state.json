@@ -1,5 +1,5 @@
 {
-  "round": 42,
+  "round": 43,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -278,7 +278,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Go-to-Market: 5 Bankberater-Interviews führen und über sie 2 Pilotkunden gewinnen.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "summaries": {
         "expertise": "Experten-Dossier Klima & Nachhaltigkeit: Der EU-Omnibus (2025/26) hat die CSRD-Pflicht auf sehr große Unternehmen eingeschränkt; KMU sind meist nicht mehr direkt berichtspflichtig, bekommen aber weiterhin Datenanfragen von Großkunden und Banken. Der freiwillige Standard (VSME, künftig VS) soll diese Anfragen begrenzen (Value-Chain-Cap). Schmerz: Unsicherheit, Fragebögen in vielen Formaten, CO2-Bilanz ohne Know-how. Wettbewerber: Planetly-Nachfolger, Plan A, Sweep, Climatiq, Berater. Lücke: günstiger VSME-Basisbericht und CO2-Fußabdruck für Firmen unter 250 Mitarbeitern. Fünf Problemfelder benannt.",
         "idee": "Lea wählt: Zahler ist der Zulieferer selbst, Auslöser sind Bankgespräche und Großkunden-Fragebögen. Produkt: geführter VSME-Basisbericht plus Scope-1/2-Bilanz und Antwortbibliothek für wiederkehrende Fragebögen. Festpreis statt Abo im Einstieg.",
@@ -338,7 +338,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Go-to-Market: 3 Pilotshops über Shopify-Agenturen und Mode-Communities gewinnen, A/B-Pilot starten.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "summaries": {
         "expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
         "idee": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
@@ -398,7 +398,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Go-to-Market: JOIN-Anfrage versenden, sobald Absenderadresse besteht; 3 Pilotbetriebe aus der Warteliste; Abbruchkriterien aus dem Pitch anwenden.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -1681,9 +1681,17 @@
     {
       "time": "2026-12-17T16:55:58+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:56:01+00:00",
+      "text": "Lauf 43 startet mit Lea, Karim, Sophie"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f05",
+    "f06",
+    "f07"
+  ],
   "session_start_round": 36,
   "thoughts": [
     {
