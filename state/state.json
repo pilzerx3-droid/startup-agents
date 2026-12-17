@@ -1369,7 +1369,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Schrumpfender Markt: weniger Anfragen, aber jede zählt mehr – Problemstärke kann sinken, Wert pro Termin steigt",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -2079,12 +2079,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:44:07+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "Pitch: Abgrenzung zu Featurebase, 30 Beta-Studios über r/gamedev"
-    },
     {
       "time": "2026-12-17T16:44:08+00:00",
       "who": "superagent",
@@ -3318,6 +3312,12 @@
       "who": "f20",
       "kind": "denkt",
       "text": "Schrumpfender Markt: weniger Anfragen, aber jede zählt mehr – Problemstärke kann sinken, Wert pro Termin steigt"
+    },
+    {
+      "time": "2026-12-17T18:04:37+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
