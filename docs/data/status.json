@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:44:14+00:00",
-  "running": false,
-  "round": 62,
+  "updated_at": "2026-12-17T19:44:16+00:00",
+  "running": true,
+  "round": 63,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
@@ -941,7 +945,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich führe im Januar die 10 Gespräche mit erwachsenen Kindern und bereite den Familienpilot vor.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1012,7 +1016,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe pme Familienservice und 2 Benefit-Plattformen an und werte den Unternehmensmonitor aus.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 772,
       "scores": {
         "problem": 80,
@@ -1542,7 +1546,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich stelle den Bot fertig und spreche 12 Teams aus Steam-Playtests und Jam-Discords an.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 708,
       "scores": {
         "problem": 70,
@@ -1603,10 +1607,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:59:47+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T17:00:03+00:00",
       "text": "Lauf 49 startet mit Yasmin"
@@ -1722,6 +1722,10 @@
     {
       "time": "2026-12-17T19:44:14+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:44:16+00:00",
+      "text": "Lauf 63 startet mit Luca, Sarah, Emil"
     }
   ],
   "thoughts": [
