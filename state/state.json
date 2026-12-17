@@ -473,7 +473,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Creator Economy: Einnahmen, Plattformabhängigkeit, Musik-Streaming-Auszahlungen",
+      "current_activity": "fertig: Experten-Dossier Creator Economy abgegeben",
       "summaries": {},
       "score": null,
       "rank": 14,
@@ -926,6 +926,25 @@
       "who": "f15",
       "kind": "recherchiert",
       "text": "Eventbranche: Firmenevents, Vereinsfeste, Ticketing, Planung"
+    },
+    {
+      "time": "2026-12-17T15:57:31+00:00",
+      "who": "f14",
+      "kind": "liest",
+      "text": "Streaming-Studie der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming",
+      "source": "https://www.tagesspiegel.de/gesellschaft/streaming-paradox-studie-musiker-verdienen-kaum-was-mit-streaming-15461905.html"
+    },
+    {
+      "time": "2026-12-17T15:57:32+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Favorit: Direkt-Einnahmen für kleine Musiker und Creator unabhängig vom Algorithmus"
+    },
+    {
+      "time": "2026-12-17T15:57:32+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Experten-Dossier Creator Economy abgegeben"
     }
   ]
 }
