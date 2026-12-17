@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:51:45+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:51:50+00:00",
+  "running": false,
   "round": 83,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 82,
-    "founder_tasks": 245,
+    "runs": 83,
+    "founder_tasks": 248,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
     "directives": [
       "Neue Wettbewerber beobachten und Positionierung schärfen."
     ],
-    "updated_at": "2026-12-17T19:51:43+00:00"
+    "updated_at": "2026-12-17T19:51:50+00:00"
   },
   "startups": [
     {
@@ -371,10 +367,10 @@
       "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 816,
       "scores": {
         "problem": 80,
@@ -384,15 +380,11 @@
         "qualitaet": 89
       },
       "rank": 5,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal.",
       "pivots": 0,
       "landing_page": "startups/f13/",
       "history": [
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 17,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -428,6 +420,10 @@
         {
           "round": 76,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 83,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -441,7 +437,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal."
       }
     },
     {
@@ -1280,28 +1277,24 @@
       "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
-      "score": 764,
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "score": 768,
       "scores": {
         "problem": 78,
         "markt": 64,
-        "umsetzbarkeit": 83,
+        "umsetzbarkeit": 84,
         "geschaeftsmodell": 70,
-        "qualitaet": 87
+        "qualitaet": 88
       },
       "rank": 16,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro als Partnerweg prüfen.",
       "pivots": 0,
       "landing_page": "startups/f14/",
       "history": [
-        {
-          "round": 11,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 18,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -1337,6 +1330,10 @@
         {
           "round": 76,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 83,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -1350,7 +1347,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert, wenn das Konzert nicht stattfindet?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert, wenn das Konzert nicht stattfindet?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro als Partnerweg prüfen."
       }
     },
     {
@@ -1444,10 +1442,10 @@
       "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 740,
       "scores": {
         "problem": 74,
@@ -1457,15 +1455,11 @@
         "qualitaet": 86
       },
       "rank": 18,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderregeln in FestFertig einbauen.",
       "pivots": 0,
       "landing_page": "startups/f15/",
       "history": [
-        {
-          "round": 11,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 18,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -1501,6 +1495,10 @@
         {
           "round": 76,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 83,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -1514,7 +1512,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Genehmigung durch das Amt?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Genehmigung durch das Amt?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderregeln in FestFertig einbauen."
       }
     },
     {
@@ -1768,10 +1767,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:46:36+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:46:38+00:00",
       "text": "Lauf 69 startet mit Hannah, Ben, Clara"
     },
@@ -1886,81 +1881,13 @@
     {
       "time": "2026-12-17T19:51:45+00:00",
       "text": "Lauf 83 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:51:50+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:49:27+00:00",
-      "who": "f14",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:27+00:00",
-      "who": "f14",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:27+00:00",
-      "who": "f15",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:28+00:00",
-      "who": "f15",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:28+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:33+00:00",
-      "who": "f16",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:33+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:33+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:33+00:00",
-      "who": "f17",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:33+00:00",
       "who": "f17",
@@ -2368,6 +2295,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-"
+    },
+    {
+      "time": "2026-12-17T19:51:48+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:48+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:48+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:48+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:48+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:48+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:49+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:49+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:49+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:49+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Um"
+    },
+    {
+      "time": "2026-12-17T19:51:50+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro"
+    },
+    {
+      "time": "2026-12-17T19:51:50+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderr"
     }
   ]
 }
