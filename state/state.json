@@ -84,7 +84,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert Handwerk & KMU: Fachkräftemangel, Angebote, Nachfolge",
       "summaries": {},
       "score": null,
       "rank": null,
@@ -491,6 +491,10 @@
     {
       "time": "2026-12-17T13:22:21+00:00",
       "text": "Aylin: Recherchiert Bildung & Lernen: Lehrkräftemangel, Nachhilfe, KI im Unterricht"
+    },
+    {
+      "time": "2026-12-17T13:22:45+00:00",
+      "text": "Tobias: Recherchiert Handwerk & KMU: Fachkräftemangel, Angebote, Nachfolge"
     }
   ],
   "batch": [
