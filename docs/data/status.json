@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:13:57+00:00",
+  "updated_at": "2026-12-17T16:14:46+00:00",
   "running": true,
   "round": 13,
   "phases": [
@@ -122,7 +122,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Wie viele Pflegebedürftige in NRW werden zu Hause versorgt, und wie viele anerkannte Alltagshelfer gibt es?",
+      "current_activity": "fertig: Markt NRW: ca. 0,9 Mrd. € ungenutzter Entlastungsbetrag (Schätzung), Wettbewerber gelistet.",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -989,18 +989,6 @@
       "time": "2026-12-17T16:01:36+00:00",
       "who": "superagent",
       "kind": "bewertet",
-      "text": "AnfrageProfi (Max): direkter Umsatzhebel, Max kann selbst verkaufen"
-    },
-    {
-      "time": "2026-12-17T16:01:36+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KI-Führerschein (Ida): Pflicht nach KI-Verordnung erzeugt Nachfrage, aber viel Wettbewerb"
-    },
-    {
-      "time": "2026-12-17T16:01:36+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
       "text": "PflegeKompass (Mara): zweiseitiger Markt mit klarer Zahlerseite, Idee freigegeben"
     },
     {
@@ -1480,6 +1468,19 @@
       "who": "f21",
       "kind": "denkt",
       "text": "Schulung oder Nischen-Workflow? Prüfe Steuerkanzleien als Branche."
+    },
+    {
+      "time": "2026-12-17T16:14:46+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "NRW: rund 981.000 Pflegebedürftige werden allein von Angehörigen versorgt. Potenzial Entlastungsbetrag grob 1,5 Mrd. €/Jahr.",
+      "source": "https://www.buerger-geld.org/news/pflege/pflegegeld-statt-pflegedienst-in-nrw-versorgen-angehoerige-981-000-pflegebeduerftige-allein/"
+    },
+    {
+      "time": "2026-12-17T16:14:46+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Markt NRW: ca. 0,9 Mrd. € ungenutzter Entlastungsbetrag (Schätzung), Wettbewerber gelistet."
     }
   ]
 }
