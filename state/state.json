@@ -150,7 +150,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert Personal & Recruiting: Fachkräftemangel, Bewerbungsprozesse, Onboarding",
       "summaries": {},
       "score": null,
       "rank": null,
@@ -503,6 +503,10 @@
     {
       "time": "2026-12-17T13:23:31+00:00",
       "text": "Karim: Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager"
+    },
+    {
+      "time": "2026-12-17T13:23:54+00:00",
+      "text": "Sophie: Recherchiert Personal & Recruiting: Fachkräftemangel, Bewerbungsprozesse, Onboarding"
     }
   ],
   "batch": [

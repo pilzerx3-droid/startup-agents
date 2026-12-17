@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:23:31+00:00",
+  "updated_at": "2026-12-17T13:23:54+00:00",
   "running": true,
   "round": 1,
   "phases": [
@@ -170,7 +170,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert Personal & Recruiting: Fachkräftemangel, Bewerbungsprozesse, Onboarding",
       "score": null,
       "scores": {},
       "rank": null,
@@ -503,6 +503,10 @@
     {
       "time": "2026-12-17T13:23:31+00:00",
       "text": "Karim: Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager"
+    },
+    {
+      "time": "2026-12-17T13:23:54+00:00",
+      "text": "Sophie: Recherchiert Personal & Recruiting: Fachkräftemangel, Bewerbungsprozesse, Onboarding"
     }
   ]
 }
