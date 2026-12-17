@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:52:40+00:00",
+  "updated_at": "2026-12-17T17:53:36+00:00",
   "running": true,
   "round": 54,
   "phases": [
@@ -1418,7 +1418,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Lücke bei Versicherern bestätigt; Volumen pro Verfahren ist groß, die Zahl der Verfahren klein",
       "score": 692,
       "scores": {
         "problem": 68,
@@ -1596,24 +1596,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:57:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Pilot in Köln konkret, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:57:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "VermieterLeicht: Vortragsplan realistisch, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:57:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: Terminplan stark, launchbereit"
-    },
     {
       "time": "2026-12-17T16:57:55+00:00",
       "who": "f11",
@@ -2095,6 +2077,26 @@
       "who": "f10",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:53:35+00:00",
+      "who": "f11",
+      "kind": "liest",
+      "text": "Verbraucherzentrale: 856.000 Beteiligte seit 2018, laufend u. a. Amazon 199.333 und Vodafone 114.291 Anmeldungen",
+      "source": "https://www.verbraucherzentrale.de/verfahren/erfolge"
+    },
+    {
+      "time": "2026-12-17T17:53:36+00:00",
+      "who": "f11",
+      "kind": "liest",
+      "text": "ARAG bietet zu Sammelklagen nur Beratung und JuraTel – keine Anmeldehilfe im Klageregister",
+      "source": "https://www.arag.de/musterfeststellungsklage"
+    },
+    {
+      "time": "2026-12-17T17:53:36+00:00",
+      "who": "f11",
+      "kind": "denkt",
+      "text": "Lücke bei Versicherern bestätigt; Volumen pro Verfahren ist groß, die Zahl der Verfahren klein"
     }
   ]
 }

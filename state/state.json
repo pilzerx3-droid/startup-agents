@@ -722,7 +722,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Lücke bei Versicherern bestätigt; Volumen pro Verfahren ist groß, die Zahl der Verfahren klein",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
@@ -2002,24 +2002,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:36:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar: B2B-Entscheidung nachvollziehbar, freigegeben mit Vorbehalt"
-    },
-    {
-      "time": "2026-12-17T16:36:05+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Partnermodell stark, LfL-Zahlen noch zu verifizieren, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:36:05+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Erfolgsmodell senkt Einstiegshürde, freigegeben"
-    },
-    {
       "time": "2026-12-17T16:36:55+00:00",
       "who": "f14",
       "kind": "schreibt",
@@ -3220,6 +3202,26 @@
       "who": "f10",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:53:35+00:00",
+      "who": "f11",
+      "kind": "liest",
+      "text": "Verbraucherzentrale: 856.000 Beteiligte seit 2018, laufend u. a. Amazon 199.333 und Vodafone 114.291 Anmeldungen",
+      "source": "https://www.verbraucherzentrale.de/verfahren/erfolge"
+    },
+    {
+      "time": "2026-12-17T17:53:36+00:00",
+      "who": "f11",
+      "kind": "liest",
+      "text": "ARAG bietet zu Sammelklagen nur Beratung und JuraTel – keine Anmeldehilfe im Klageregister",
+      "source": "https://www.arag.de/musterfeststellungsklage"
+    },
+    {
+      "time": "2026-12-17T17:53:36+00:00",
+      "who": "f11",
+      "kind": "denkt",
+      "text": "Lücke bei Versicherern bestätigt; Volumen pro Verfahren ist groß, die Zahl der Verfahren klein"
     }
   ]
 }
