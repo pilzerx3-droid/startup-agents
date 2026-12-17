@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:57:27+00:00",
+  "updated_at": "2026-12-17T22:58:24+00:00",
   "running": true,
   "round": 105,
   "phases": [
@@ -1725,7 +1725,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Mit Slash-Befehl und Feedback-Formular brauche ich den Message Content Intent gar nicht; das senkt Plattform- und Datenschutzrisiko zugleich",
       "score": 724,
       "scores": {
         "problem": 70,
@@ -1921,30 +1921,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T22:45:14+00:00",
-      "who": "f04",
-      "kind": "entscheidet",
-      "text": "Standard wird 'Angebot nach Aufmaß', Widerrufsbelehrung wird automatisch eingefügt"
-    },
-    {
-      "time": "2026-12-17T22:45:14+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:45:24+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "Eigene Risiko-Tabelle v1: Greenwashing nur allgemein, Omnibus-Stand fehlt"
-    },
-    {
-      "time": "2026-12-17T22:45:24+00:00",
-      "who": "f05",
-      "kind": "recherchiert",
-      "text": "Stand Omnibus I und VSME-Empfehlung als Obergrenze für Kundenfragen"
-    },
     {
       "time": "2026-12-17T22:46:13+00:00",
       "who": "f05",
@@ -2411,6 +2387,31 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: Direktauftrag macht den Kommunenverkauf einfacher"
+    },
+    {
+      "time": "2026-12-17T22:57:37+00:00",
+      "who": "f16",
+      "kind": "liest",
+      "text": "Eigene Tabelle v1: Discord-Bedingungen nur pauschal"
+    },
+    {
+      "time": "2026-12-17T22:57:37+00:00",
+      "who": "f16",
+      "kind": "recherchiert",
+      "text": "Discord Developer Policy: Message Content Intent, Verifizierung ab 100 Servern, KI-Nutzung von Nachrichten"
+    },
+    {
+      "time": "2026-12-17T22:58:24+00:00",
+      "who": "f16",
+      "kind": "liest",
+      "text": "Discord Developer Policy Regel 21: Nachrichteninhalte nicht zum KI-Training; Message Content Intent ab 10.000 Nutzern nur auf Antrag (seit Juni 2026)",
+      "source": "https://support-dev.discord.com/hc/articles/40281523410967"
+    },
+    {
+      "time": "2026-12-17T22:58:24+00:00",
+      "who": "f16",
+      "kind": "denkt",
+      "text": "Mit Slash-Befehl und Feedback-Formular brauche ich den Message Content Intent gar nicht; das senkt Plattform- und Datenschutzrisiko zugleich"
     }
   ]
 }
