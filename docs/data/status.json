@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:44:41+00:00",
+  "updated_at": "2026-12-17T17:45:36+00:00",
   "running": true,
   "round": 52,
   "phases": [
@@ -182,7 +182,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "liest: DHZ: Offenbacher Malerbetrieb nutzt KI-Assistenten für Angebote – Wettbewerb wächst",
       "score": 832,
       "scores": {
         "problem": 86,
@@ -1567,18 +1567,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:52:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Praxis-Rechner überzeugend, MVP ohne App, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:53:14+00:00",
-      "who": "f14",
-      "kind": "schreibt",
-      "text": "Landingpage mit Schwellen-Fortschrittsbalken und Anmeldung für Clubs und Bands"
-    },
-    {
       "time": "2026-12-17T16:53:15+00:00",
       "who": "f15",
       "kind": "schreibt",
@@ -2051,6 +2039,20 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FeedbackFuchs: AIS.chat-Fund wichtig, private Zahlungsbereitschaft bleibt Kernrisiko"
+    },
+    {
+      "time": "2026-12-17T17:45:36+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "MEGA eG: über 5.600 Maler-Mitglieder, 120 Standorte; VFG-Verbund mit ca. 40 Großhändlern",
+      "source": "https://www.mega.de"
+    },
+    {
+      "time": "2026-12-17T17:45:36+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "DHZ: Offenbacher Malerbetrieb nutzt KI-Assistenten für Angebote – Wettbewerb wächst",
+      "source": "https://www.deutsche-handwerks-zeitung.de/?p=384013"
     }
   ]
 }

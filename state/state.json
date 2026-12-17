@@ -231,7 +231,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "liest: DHZ: Offenbacher Malerbetrieb nutzt KI-Assistenten für Angebote – Wettbewerb wächst",
       "summaries": {
         "expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt.",
         "idee": "Idee: MeisterZeit für Maler- und Lackiererbetriebe mit 1–5 Beschäftigten ohne Handwerkersoftware. Ablauf: Fotos plus Sprachnachricht mit Maßen an eine WhatsApp-Nummer, KI erstellt Positionen nach betriebseigener Preisliste, Inhaber prüft per Link und schickt PDF-Angebot an den Kunden. Abgrenzung: Hero, Das Programm, Synatos, Plancraft haben KI-Angebote bereits eingebaut (Handwerksblatt, heise), richten sich aber an Betriebe, die eine Komplettsoftware nutzen. Viele Kleinstbetriebe schreiben Angebote noch in Word; ein Zimmerer berichtet von 3 Stunden pro Angebot (DHZ). Preis-Idee 29–49 €/Monat. Erweiterbar auf weitere Gewerke.",
@@ -1950,18 +1950,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:28:38+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Ida: Lücke klar, DATEV-Risiko benannt – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:28:50+00:00",
-      "who": "f02",
-      "kind": "denkt",
-      "text": "Kanzlei-Partnerprogramm durchrechnen: Kanzlei empfiehlt, Mandant zahlt 24 €."
-    },
-    {
       "time": "2026-12-17T16:28:50+00:00",
       "who": "f03",
       "kind": "denkt",
@@ -3157,6 +3145,20 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FeedbackFuchs: AIS.chat-Fund wichtig, private Zahlungsbereitschaft bleibt Kernrisiko"
+    },
+    {
+      "time": "2026-12-17T17:45:36+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "MEGA eG: über 5.600 Maler-Mitglieder, 120 Standorte; VFG-Verbund mit ca. 40 Großhändlern",
+      "source": "https://www.mega.de"
+    },
+    {
+      "time": "2026-12-17T17:45:36+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "DHZ: Offenbacher Malerbetrieb nutzt KI-Assistenten für Angebote – Wettbewerb wächst",
+      "source": "https://www.deutsche-handwerks-zeitung.de/?p=384013"
     }
   ]
 }
