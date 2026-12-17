@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:52:52+00:00",
+  "updated_at": "2026-12-17T22:52:54+00:00",
   "running": true,
   "round": 103,
   "phases": [
@@ -1641,7 +1641,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "denkt: Bei Verbraucherzentralen trägt deren RDG-Befugnis (§ 8 Abs. 1 Nr. 4), bei Rechtsschutzversicherern sperrt § 4 RDG jede Einzelfallprüfung",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "score": 724,
       "scores": {
         "problem": 70,
@@ -1921,18 +1921,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:55:09+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:55:09+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
     {
       "time": "2026-12-17T19:55:09+00:00",
       "who": "f21",
@@ -2411,6 +2399,18 @@
       "who": "f11",
       "kind": "denkt",
       "text": "Bei Verbraucherzentralen trägt deren RDG-Befugnis (§ 8 Abs. 1 Nr. 4), bei Rechtsschutzversicherern sperrt § 4 RDG jede Einzelfallprüfung"
+    },
+    {
+      "time": "2026-12-17T22:52:54+00:00",
+      "who": "f11",
+      "kind": "entscheidet",
+      "text": "Verbraucherzentrale wird Anbieterin, wir sind Technik; Versicherer-Modul nur allgemeine Information"
+    },
+    {
+      "time": "2026-12-17T22:52:54+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
