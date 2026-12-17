@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:13:44+00:00",
-  "running": false,
-  "round": 12,
+  "updated_at": "2026-12-17T16:13:47+00:00",
+  "running": true,
+  "round": 13,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Lauf 12: Sarah, Emil und Yasmin liefern starke Ideenphasen. Yasmin hat ihr Startup nach Prüfung der Entschädigungshöhe zu TicketPilot gewechselt. Alle freigegeben.",
     "directives": [
@@ -118,7 +122,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Rechnet Marktgröße: Pflegehaushalte, ungenutzte Entlastungsbeträge, Anbieterdichte",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -638,7 +642,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft Zielbranchen mit hohem Auftragswert pro Anfrage",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -833,7 +837,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Wählt zwischen Kompetenz-Schulung und Nischen-Werkzeug",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -859,10 +863,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T13:21:45+00:00",
-      "text": "Jonas: Recherchiert Finanzen für Selbstständige: Buchhaltung, Steuern, E-Rechnung"
-    },
     {
       "time": "2026-12-17T13:22:21+00:00",
       "text": "Aylin: Recherchiert Bildung & Lernen: Lehrkräftemangel, Nachhilfe, KI im Unterricht"
@@ -978,6 +978,10 @@
     {
       "time": "2026-12-17T16:13:44+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:13:47+00:00",
+      "text": "Lauf 13 startet mit Mara, Max, Ida"
     }
   ],
   "thoughts": [
