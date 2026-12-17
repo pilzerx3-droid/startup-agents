@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:11:36+00:00",
-  "running": false,
-  "round": 11,
+  "updated_at": "2026-12-17T16:11:39+00:00",
+  "running": true,
+  "round": 12,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "superagent": {
     "summary": "Lauf 11: Ben, Clara und Luca haben die Anweisungen umgesetzt. Alle freigegeben. Clara hat das beste Partnermodell, aber den längsten Vertriebszyklus.",
     "directives": [
@@ -633,7 +637,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Rechnet, was Kinder für Ruhe zahlen würden",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -783,7 +787,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft, ob Arbeitgeber oder Eltern zahlen",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 62,
       "scores": {
         "problem": 8,
@@ -818,7 +822,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft, wie Entschädigungen für Zeitkarten berechnet werden",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 54,
       "scores": {
         "problem": 6,
@@ -844,10 +848,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T13:21:06+00:00",
-      "text": "Lauf 1 startet mit Mara, Jonas, Aylin, Tobias, Lea, Karim, Sophie"
-    },
     {
       "time": "2026-12-17T13:21:13+00:00",
       "text": "Mara: Recherchiert den Pflegemarkt: Personalmangel, Dokumentation, Pflegegrade"
@@ -963,6 +963,10 @@
     {
       "time": "2026-12-17T16:11:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:11:39+00:00",
+      "text": "Lauf 12 startet mit Sarah, Emil, Yasmin"
     }
   ],
   "thoughts": [
