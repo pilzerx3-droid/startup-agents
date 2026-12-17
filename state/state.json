@@ -870,7 +870,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Unser Preis 39–59 € liegt genau beim üblichen Trainingsbeitrag – Praxen kennen das Verkaufen schon",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -2027,12 +2027,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:38:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: neue Idee mit klarem Zahler, Kernfrage Ausfallquote offen, freigegeben"
-    },
     {
       "time": "2026-12-17T16:39:08+00:00",
       "who": "f01",
@@ -3252,6 +3246,12 @@
       "who": "f13",
       "kind": "denkt",
       "text": "Unser Preis 39–59 € liegt genau beim üblichen Trainingsbeitrag – Praxen kennen das Verkaufen schon"
+    },
+    {
+      "time": "2026-12-17T17:56:13+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }

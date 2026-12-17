@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:56:03+00:00",
+  "updated_at": "2026-12-17T17:56:13+00:00",
   "running": true,
   "round": 55,
   "phases": [
@@ -750,7 +750,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "denkt: Unser Preis 39–59 € liegt genau beim üblichen Trainingsbeitrag – Praxen kennen das Verkaufen schon",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1612,12 +1612,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:58:33+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Community-Plan realistisch, launchbereit"
-    },
-    {
       "time": "2026-12-17T16:59:18+00:00",
       "who": "f17",
       "kind": "schreibt",
@@ -2116,6 +2110,12 @@
       "who": "f13",
       "kind": "denkt",
       "text": "Unser Preis 39–59 € liegt genau beim üblichen Trainingsbeitrag – Praxen kennen das Verkaufen schon"
+    },
+    {
+      "time": "2026-12-17T17:56:13+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
