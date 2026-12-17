@@ -1,5 +1,5 @@
 {
-  "round": 18,
+  "round": 19,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -738,7 +738,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Marktanalyse: Preise von pme, Kinderzentren-Familienservice, Benefit-Plattformen (Probonio, Hrmony), steuerliche Einordnung mit Steuerberater prüfen.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat."
@@ -778,7 +778,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Marktanalyse: Wettbewerber und Preise (Digitallotsen, Seniorenhandy-Services, Tech-Support-Abos), Zahl alleinlebender Älterer mit Kindern auf Distanz, Paten-Rekrutierung.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern."
@@ -818,7 +818,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Marktanalyse: Anzahl KMU ohne Jobticket, Verkehrsunternehmen mit DT-Job-Programm, Wettbewerber (Mobilitätsbudgets: Belmoto, Probonio, Navit) und Preise.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Yasmin klärt zuerst die Entschädigung: Für Deutschlandticket-Inhaber gibt es laut DB nur 1,50 € je Verspätung ab 60 Minuten, ausgezahlt erst ab 4 €. Zu klein für ein Geschäftsmodell. Sie wechselt zu Problemfeld 3: Jobticket für Arbeitgeber. Kleine Firmen scheuen den Aufwand (Vertrag mit Verkehrsunternehmen, Mindestzuschuss 25 % für Rabatt, Lohnabrechnung, Ein- und Austritte). TicketPilot übernimmt Einrichtung und laufende Verwaltung."
@@ -1111,9 +1111,17 @@
     {
       "time": "2026-12-17T16:24:47+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:24:50+00:00",
+      "text": "Lauf 19 startet mit Sarah, Emil, Yasmin"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "session_start_round": 15,
   "thoughts": [
     {
