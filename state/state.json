@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 46,
-    "founder_tasks": 142
+    "runs": 47,
+    "founder_tasks": 145
   },
   "startups": [
     {
@@ -1054,18 +1054,19 @@
       "field": "Familie & Alltag",
       "startup_name": "FamilienZentrale",
       "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: macht aus Kita- und Schulmails Termine und Aufgaben für beide Eltern.",
-      "phase_index": 6,
+      "phase_index": 7,
       "attempts": 0,
-      "status": "aktiv",
+      "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
+      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat.",
         "markt": "Marktanalyse: § 3 Nr. 34a EStG begünstigt laut Familienportal und Lohnsteuer-Richtlinien die Beratung und Vermittlung von Betreuungspersonen durch Dienstleister sowie Notfallbetreuung (bis 600 €/Jahr) – eine reine Organisations-App fällt voraussichtlich nicht darunter; nur ein echtes Vermittlungsmodul (mit Partner) könnte es. Plan B steuerlich: Sachbezug innerhalb der 50-€-Freigrenze (mit Steuerberater zu prüfen). Wettbewerber: pme Familienservice und andere Familienservices (Rahmenverträge), Benefit-Plattformen (Probonio, Hrmony, Belonio), kostenlose Familienkalender (TimeTree, Cozi, FamCal).",
         "modell": "Benefit-Plattformen (z. B. Sachbezugs-/Benefit-Marktplätze): Listung meist kostenlos, Provision ca. 15–25 % (Schätzung); Netto 4,80 € je Elternteil. CAC über Plattform ca. 20 € je Elternteil vs. ca. 2.000 € je Arbeitgeber im Direktvertrieb. Partnermodell mit Familienservice (z. B. pme Familienservice, Fürstenberg-Institut): FamilienZentrale als digitaler Baustein in deren Arbeitgeberverträgen, Lizenz 3 € je Elternteil, Familienservice verkauft. Break-even: ca. 1.500 aktive Elternteile. 12 Monate: 2 Plattform-Listungen + 1 Familienservice-Pilot → ca. 1.200 Elternteile, ca. 60 T€ ARR (Schätzung).",
         "pitch": "Pitch mit Zielpartner pme Familienservice (großer Anbieter von Familienservices für Arbeitgeber; nicht kontaktiert) – FamilienZentrale als digitaler Baustein, 3 € je aktivem Elternteil. DSGVO-Konzept in einem Satz: Kita- und Schulmails werden nur nach Einwilligung beider Eltern in der EU verarbeitet, nach Termin-Extraktion gelöscht, der Arbeitgeber sieht nur Nutzungszahlen, keine Inhalte. Ask 35 T€; Break-even 1.000–1.500 Elternteile.",
-        "mvp": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern."
+        "mvp": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
+        "launch": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag."
       },
       "score": 764,
       "rank": 13,
@@ -1076,8 +1077,8 @@
         "geschaeftsmodell": 74,
         "qualitaet": 80
       },
-      "directive": "Plane im Go-to-Market Familienservice-, Plattform- und 1 Pilotarbeitgeber-Kontakt mit Wochenzielen.",
-      "feedback": "Vorher/Nachher-Beispiel zeigt den Nutzen sofort, DSGVO sichtbar.",
+      "directive": "Übergib die Menschen-Checkliste und schreibe Familienservice und Plattformen an.",
+      "feedback": "Partner-, Plattform- und Pilotweg klar, Datenschutz bei Kinderdaten erkannt. Launchbereit.",
       "landing_page": "startups/f17/",
       "history": [
         {
@@ -1103,9 +1104,13 @@
         {
           "round": 40,
           "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 47,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
         }
       ],
-      "last_round": 40
+      "last_round": 47
     },
     {
       "id": "f18",
@@ -1114,30 +1119,31 @@
       "field": "Senioren & Generation 60+",
       "startup_name": "TechPate",
       "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten.",
-      "phase_index": 6,
+      "phase_index": 7,
       "attempts": 0,
-      "status": "aktiv",
+      "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
+      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
         "markt": "Marktanalyse: Kostenlose Angebote dominieren (Digitallotsen, Volkshochschulen, Schüler-helfen-Senioren-Aktionen, Verbraucherzentralen-Infos, Mobilfunker-Ratgeber). Bezahlte, laufende Abo-Hilfe mit festem Paten ist in Deutschland kaum vertreten – Indiz für Lücke oder für fehlende Zahlungsbereitschaft. Senioren online laut Bitkom drei Viertel; Zielgruppe Kinder auf Distanz geschätzt 1,5–2,5 Mio. Haushalte. Anlässe (TAN-Umstellung, Betrug) als Einstieg; Betrugs-Check als Kernnutzen, der kostenlos nicht in 15 Minuten verfügbar ist.",
         "modell": "Preistest: 30 Familien, je 15 zufällig 19 € oder 34 €/Monat über zwei Landingpage-Varianten, 8 Wochen, Messgrößen Buchungsrate, Nutzung, Kündigung. Entscheidungsregel: 34 €, wenn Buchungsrate höchstens 30 % niedriger. Gutschein-Kanal: Geschenkgutschein 3 Monate (99 €) zu Weihnachten/Geburtstag, Verkauf online und über Apotheken/Optiker-Kassen; Provision 15 %. Einlösequote ca. 85 %, Übergang ins Abo ca. 40 % (Schätzung). Pate betreut ca. 60 Kunden → Deckungsbeitrag bei 34 € ca. 50 %, bei 19 € nur ca. 10 %. 12 Monate: 250 Abos ≈ 85 T€ ARR bei 34 € (Schätzung).",
         "pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
-        "mvp": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf."
+        "mvp": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
+        "launch": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste."
       },
-      "score": 776,
+      "score": 780,
       "rank": 11,
       "scores": {
         "problem": 80,
         "markt": 72,
         "umsetzbarkeit": 80,
         "geschaeftsmodell": 76,
-        "qualitaet": 80
+        "qualitaet": 82
       },
-      "directive": "Plane im Go-to-Market die Weihnachtsaktion mit Kanälen, Budget und Ziel 40 Gutscheine.",
-      "feedback": "Betrugs-Check als Aufhänger stark und emotional; Gutschein-Test günstig.",
+      "directive": "Übergib die Menschen-Checkliste; entscheide bis 21.12., ob Variante A möglich ist.",
+      "feedback": "Ehrliche Einschätzung, dass Weihnachten zu knapp ist; Plan B mit Budget und Ziel konkret. Launchbereit.",
       "landing_page": "startups/f18/",
       "history": [
         {
@@ -1163,9 +1169,13 @@
         {
           "round": 40,
           "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 47,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
         }
       ],
-      "last_round": 40
+      "last_round": 47
     },
     {
       "id": "f19",
@@ -1173,29 +1183,30 @@
       "background": "Reisebloggerin",
       "field": "Reisen & Mobilität",
       "startup_name": "SchichtStart",
-      "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften.",
-      "phase_index": 4,
+      "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften – als Add-on für Dienstplan-Software.",
+      "phase_index": 5,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 1,
-      "current_activity": "Arbeitet an: Pitch",
+      "current_activity": "Landingpage für Dienstplananbieter und Einrichtungen bauen.",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
         "markt": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
-        "modell": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot."
+        "modell": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
+        "pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€."
       },
-      "score": 712,
+      "score": 716,
       "rank": 20,
       "scores": {
         "problem": 72,
         "markt": 66,
-        "umsetzbarkeit": 72,
+        "umsetzbarkeit": 74,
         "geschaeftsmodell": 68,
         "qualitaet": 78
       },
-      "directive": "Schreibe im Pitch das Partnerangebot an einen Dienstplananbieter und zeige die Interview-Entscheidungsregel.",
-      "feedback": "Beide Wege nachvollziehbar gerechnet, Entscheidung für Add-on begründet, Abbruchregel vorbildlich.",
+      "directive": "Baue die Landingpage mit Demo (Zugausfall → Vorwarnung) und getrennten Formularen für Dienstplananbieter und Einrichtungen.",
+      "feedback": "Partnerangebot konkret und attraktiv für Anbieter; Entscheidungsregel sauber. Interviews bleiben die Voraussetzung.",
       "landing_page": null,
       "history": [
         {
@@ -1221,9 +1232,13 @@
         {
           "round": 40,
           "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 47,
+          "event": "Phase freigegeben: Pitch"
         }
       ],
-      "last_round": 40
+      "last_round": 47
     },
     {
       "id": "f20",
@@ -1347,11 +1362,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 46: Ben, Clara und Luca schließen den Launch-Plan ab. Alle drei sind launchbereit, aber mit kleineren Märkten.",
+    "summary": "Lauf 47: Sarah und Emil schließen den Launch-Plan ab (Emil ehrlich: Weihnachten ist zu knapp, Plan B Muttertag). Yasmin hat den Pitch für SchichtStart mit Partnerangebot fertig.",
     "directives": [
       "Launchbereite Startups: Menschen-Checkliste an Lukas übergeben."
     ],
-    "updated_at": "2026-12-17T16:58:33+00:00"
+    "updated_at": "2026-12-17T16:59:19+00:00"
   },
   "log": [
     {
@@ -1825,51 +1840,23 @@
     {
       "time": "2026-12-17T16:58:35+00:00",
       "text": "Lauf 47 startet mit Sarah, Emil, Yasmin"
+    },
+    {
+      "time": "2026-12-17T16:59:19+00:00",
+      "text": "FamilienZentrale ist launchbereit!"
+    },
+    {
+      "time": "2026-12-17T16:59:19+00:00",
+      "text": "TechPate ist launchbereit!"
+    },
+    {
+      "time": "2026-12-17T16:59:19+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f17",
-    "f18",
-    "f19"
-  ],
+  "batch": [],
   "session_start_round": 43,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:23:09+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Paul: gute Quellenlage, klares Segment – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:23:09+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Hannah: Preise belegt, Positionierung geschärft – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:23:22+00:00",
-      "who": "f14",
-      "kind": "recherchiert",
-      "text": "Gebühren von Eventim Light, Pretix, tixly und Zahlungsabwicklung mit Vorautorisierung."
-    },
-    {
-      "time": "2026-12-17T16:23:22+00:00",
-      "who": "f15",
-      "kind": "recherchiert",
-      "text": "Welche Digitalangebote machen Landessportbünde Vereinen heute?"
-    },
-    {
-      "time": "2026-12-17T16:23:22+00:00",
-      "who": "f16",
-      "kind": "recherchiert",
-      "text": "Preise PlaytestCloud und Discord-Feedback-Bots; Zahl kleiner Studios in DACH."
-    },
-    {
-      "time": "2026-12-17T16:23:49+00:00",
-      "who": "f14",
-      "kind": "fertig",
-      "text": "FanKasse als Modul auf pretix, Reservierung ohne Zahlung."
-    },
     {
       "time": "2026-12-17T16:24:16+00:00",
       "who": "f15",
@@ -3039,6 +3026,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "PlaytestHub: Community-Plan realistisch, launchbereit"
+    },
+    {
+      "time": "2026-12-17T16:59:18+00:00",
+      "who": "f17",
+      "kind": "schreibt",
+      "text": "Go-to-Market: Familienservice, Benefit-Plattformen, 1 Pilotarbeitgeber"
+    },
+    {
+      "time": "2026-12-17T16:59:18+00:00",
+      "who": "f18",
+      "kind": "schreibt",
+      "text": "Go-to-Market: Weihnachtsaktion ist sehr knapp – Last-Minute-PDF-Gutschein plus Plan B Muttertag"
+    },
+    {
+      "time": "2026-12-17T16:59:18+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Pitch: Partnerangebot an Dienstplananbieter mit Interview-Regel"
+    },
+    {
+      "time": "2026-12-17T16:59:19+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Plan mit Partner und Pilot, launchbereit"
+    },
+    {
+      "time": "2026-12-17T16:59:19+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: ehrlich zur zu späten Weihnachtsaktion, Plan B gut, launchbereit"
+    },
+    {
+      "time": "2026-12-17T16:59:19+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: klares Partnerangebot, freigegeben"
     }
   ]
 }
