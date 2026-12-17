@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:41:18+00:00",
-  "running": false,
-  "round": 29,
+  "updated_at": "2026-12-17T16:41:25+00:00",
+  "running": true,
+  "round": 30,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f08",
+    "f09",
+    "f10"
+  ],
   "superagent": {
     "summary": "Lauf 29: Lea, Karim und Sophie schließen den Pitch ab. RetourRadar zeigt einen klaren ROI, GrünAntwort einen greifbaren Musterbericht, SchnellZusage legt vorbildliche Abbruchkriterien fest.",
     "directives": [
@@ -148,7 +152,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch mit Fokus auf Meldepflicht ab 11.09.2026 und Kanzlei-Kanal; Teilnahme an IHK-Webinaren buchen.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 788,
       "scores": {
         "problem": 82,
@@ -413,7 +417,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Margenalarm-Beispiel Schnitzel, Partnerweg Kasse, Pilot 10 Restaurants.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 752,
       "scores": {
         "problem": 78,
@@ -463,7 +467,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch mit Haus & Grund-Ortsverein als Erstpartner vorbereiten; 3 Ortsvereine in NRW anschreiben.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 748,
       "scores": {
         "problem": 76,
@@ -1113,10 +1117,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:19:36+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:19:42+00:00",
       "text": "Lauf 16 startet mit Felix, Nina, David"
     },
@@ -1231,6 +1231,10 @@
     {
       "time": "2026-12-17T16:41:18+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:41:25+00:00",
+      "text": "Lauf 30 startet mit Felix, Nina, David"
     }
   ],
   "thoughts": [
