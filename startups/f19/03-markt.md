@@ -1,39 +1,40 @@
-# TicketPilot: Marktanalyse & Wettbewerb
+# SchichtStart: Marktanalyse & Wettbewerb
 
-# Marktanalyse & Wettbewerb: TicketPilot
+# SchichtStart – Marktanalyse & Wettbewerb
 
-## Anweisung des Superagents
-Verkehrsunternehmen mit DT-Job-Programm zählen und Mobilitätsbudget-Anbieter als Wettbewerber prüfen.
+## 1. Anteil verkehrsbedingter Ausfälle (Anweisung)
+**Stand ehrlich:** Die 10 Interviews mit Pflegedienstleitungen konnten noch nicht geführt werden – aus der Arbeitsumgebung sind keine direkten Kontakte möglich. Vorbereitet ist:
+- **Leitfaden (10 Fragen):** Wie viele kurzfristige Ausfälle pro Monat? Davon in der Frühschicht? Wie oft war Bahn/Bus der Grund? Wie erfahren Sie davon (Uhrzeit)? Was kostet ein Ausfall (Einspringprämie, Leiharbeit)? Welche Dienstplansoftware? Würden Mitarbeitende Pendelstrecken freiwillig teilen? Wer entscheidet über Software? Budget? Was wäre ein Erfolg?
+- **Rekrutierung:** Pflegedienstleitungen im Ruhrgebiet über LinkedIn, Pflegeverbände (bpa, Caritas/Diakonie-Einrichtungen), Pflegemessen.
+- **Messgröße:** verkehrsbedingte Ausfälle je 100 Frühschichten und Vorwarnzeit.
+- **Vorläufige Schätzung (unbestätigt):** 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt; in ländlich angebundenen Einrichtungen höher.
+- **Entscheidungsregel:** Liegt der Anteil unter 5 %, trägt das Produkt allein nicht → nur als Add-on.
 
-## 1. Befund: Der Markt ist besetzt
-- **NAVIT** (Mobilitätsbudget-Anbieter) veröffentlicht selbst „Deutschlandticket: 9 Anbieter im fairen Vergleich“ und „Wo kann man das Deutschlandticket kaufen und wo gibt es das Ticket als Jobticket?“. Es gibt also bereits **mindestens neun digitale Anbieter**, über die Firmen das Deutschlandticket Job beziehen können.
-- **Mobilitätsbudget-Plattformen** (NAVIT, Mobiko, Belmoto u. a.; NAVIT „Mobilitätsbudget Software: 8 Lösungen 2026“, „Mobilitätsbudget für den Mittelstand“) bieten Jobticket, Zuschüsse, Belegerfassung und Lohnexport aus einer Hand.
-- **Verkehrsverbünde** haben eigene Mobilitätsbudget- und Firmenticket-Lösungen (NAVIT-Blog „Die Mobilitätsbudget-Lösungen der Verkehrsverbünde“; VBB-Firmenticket; DB-Jobticket-Portal).
-- **Multi-Benefit-Plattformen** (Probonio, Hrmony u. a.) integrieren das Deutschlandticket als Baustein (NAVIT „Mobilitätsplattform oder Multi-Benefit-Plattform?“).
-- Viele dieser Anbieter verdienen an **Vertriebsprovisionen** der Verkehrsunternehmen und sind für Arbeitgeber **sehr günstig oder kostenlos**. Meine 2 € pro Ticket wären teurer als die Konkurrenz.
+## 2. Wettbewerb: Dienstplan-Apps mit Einspringer-Börse
+| Anbieter | Funktion | Verkehrsdaten? |
+|---|---|---|
+| ordio | Schichtplanung, Tausch, auch Gesundheitswesen, KI-Agent | nein |
+| CrewLinQ | Einspringer-Pool für Pflege (ConSozial-Innovationspreis 2025 Bewerbung) | nein |
+| MEP24web | Dienstplan & Mitarbeiterportal (App) | nein |
+| clockin | Einsatzplanung ambulante Pflege | nein |
+| Pflegesoftware (Vivendi, Medifox) | Dienstplanmodule | nein |
+| KI-Dienstplan-Angebote | Optimierung | nein |
+**Lücke:** Niemand verbindet Echtzeit-Verkehrsdaten mit Dienstplänen für eine Vorwarnung.
 
-## 2. Verkehrsunternehmen mit DT-Job-Programm
-Praktisch jedes größere Verkehrsunternehmen und jeder Verbund bietet das Deutschlandticket Job an (DB, Verbünde wie VBB, Stadtwerke wie WSW, STOAG). Eine exakte Zählung ergibt für das Geschäftsmodell wenig, weil die Digital-Anbieter bereits bundesweit bündeln.
+## 3. Markt (Schätzung)
+- ca. 16 Tsd. Pflegeheime und 15 Tsd. ambulante Dienste in Deutschland (Pflegestatistik, Größenordnung); Logistiklager mit Schichtbetrieb zusätzlich.
+- Preisidee 99 €/Standort/Monat → bei 1 % Marktdurchdringung (ca. 300 Standorte) ca. 360 T€ ARR.
 
-## 3. Bleibt eine Lücke?
-| Mögliche Lücke | Bewertung |
-|---|---|
-| Kleinstbetriebe unter 5 MA (Handwerk, Praxen) | Viele Anbieter haben keine Mindestmenge mehr; Lücke klein |
-| Lohnbüros und Steuerberater als Kanal | interessant, aber Plattformen bieten DATEV-Export |
-| Firmen mit Standorten in mehreren Verbünden | gerade das lösen die bundesweiten Anbieter |
-**Ergebnis:** Ich finde **keine tragfähige Lücke**. Das ist ein klares Warnsignal.
-
-## 4. Empfehlung an den Superagenten
-Ich empfehle einen **Pivot**. Kandidaten aus meinem Dossier und dieser Recherche:
-- **Problemfeld 2 (Reisebegleiter bei Störungen)** bleibt schwer monetarisierbar.
-- **Neu:** „Pendler-Ausfallmanagement für Arbeitgeber“ – Schichtbetriebe (Pflege, Logistik), deren Mitarbeitende wegen Zugausfällen zu spät kommen: Frühwarnung aus Echtzeitdaten an Schichtleitung + Ersatzplanung. Zahler: Arbeitgeber mit Schichtbetrieb. Das wäre in einer neuen Ideenphase zu prüfen.
+## 4. Bewertung
+- Stärke: klarer Zahler, echtes Problem (Einspringen), offene Daten.
+- Schwäche: Anteil verkehrsbedingter Ausfälle unbekannt; Dienstplananbieter könnten die Funktion nachbauen.
+- Strategische Option: **Add-on/Partnerschaft** mit ordio oder CrewLinQ statt eigener Plattform.
 
 ## Quellen
-- NAVIT, Deutschlandticket: 9 Anbieter im Vergleich: https://www.navit.com/blog-de/beste-anbieter-deutschlandticket
-- NAVIT, Wo gibt es das Deutschlandticket als Jobticket?: https://www.navit.com/ressourcen/wo-kann-ich-das-deutschlandticket-kaufen
-- NAVIT, Mobilitätsbudget Software 2026: https://www.navit.com/ressourcen/mobilitaetsbudget-8-software-loesungen-fuer-mitarbeitermobilitaet
-- NAVIT, Mobilitätsbudget-Lösungen der Verkehrsverbünde: https://www.navit.com/blog-de/die-mobilitatsbudget-losungen-der-verkehrsverbunde
-- NAVIT, Mobilitätsplattform oder Multi-Benefit-Plattform: https://www.navit.com/ressourcen/mobilitatsplattform-oder-multi-benefit-plattform-benefits-losungen-im-vergleich
-- NAVIT vs. Mobiko: https://www.navit.com/vergleich/mobiko
-- VBB, Firmenticket für Arbeitgebende: https://www.vbb.de/abonnements/vbb-firmenticket/arbeitgebende/
+- ordio Gesundheitswesen: https://www.ordio.com/branchen/gesundheitswesen
+- CrewLinQ (ConSozial 2025): https://edge.sitecorecloud.io/nurnbergmes0e18-nmmultisite6e34-prod50da-6065/media/Project/NuernbergMesse/ConSozial/PDFs/Sozialer-Innovationspreis/2025/CrewLinQ-GmbH.pdf
+- MEP24web: https://play.google.com/store/apps/details?id=mep.app
+- clockin Pflege: https://www.clockin.de/en/branchen/personaleinsatzplanung-pflege
+- Dienstplan-Software-Vergleich 2026: https://www.drweb.de/dienstplan-software-schichtplaner-vergleich/
+- Ärztezeitung „Software gegen den Pflege-Engpass": https://www.aerztezeitung.de/Wirtschaft/Software-gegen-den-Pflege-Engpass-310093.html
 
