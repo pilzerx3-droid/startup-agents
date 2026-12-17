@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T15:59:46+00:00",
-  "running": false,
-  "round": 5,
+  "updated_at": "2026-12-17T15:59:49+00:00",
+  "running": true,
+  "round": 6,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f20",
+    "f21",
+    "f01"
+  ],
   "superagent": {
     "summary": "Paket 5: Sarah, Emil und Yasmin haben ihre Einarbeitung abgeschlossen. Emils TechPate-Ansatz ist bemerkenswert, weil er ohne Softwareentwicklung startbar ist und die zahlungsbereiten erwachsenen Kinder adressiert. Sarah trifft einen großen Schmerz, braucht aber Arbeitgeber als Zahler. Yasmins Pendler-Idee hat Datenvorteile, die Entschädigungshöhe beim Deutschlandticket könnte aber zu klein für ein Geschäft sein.",
     "directives": [
@@ -215,7 +219,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Wählt aus den fünf Problemfeldern die Startup-Idee aus",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 68,
       "scores": {
         "problem": 8,
@@ -705,7 +709,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 20,
@@ -727,7 +731,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 21,
@@ -811,6 +815,10 @@
     {
       "time": "2026-12-17T15:59:46+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T15:59:49+00:00",
+      "text": "Lauf 6 startet mit Max, Ida, Mara"
     }
   ],
   "thoughts": [
