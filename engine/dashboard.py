@@ -30,6 +30,9 @@ def export(state, running=False):
             "pivots": s["pivots"],
             "landing_page": s["landing_page"],
             "history": s["history"][-10:],
+            "summaries": {
+                p["name"]: s["summaries"][p["key"]] for p in config.PHASES if p["key"] in s["summaries"]
+            },
         })
     startups.sort(key=lambda x: (x["rank"] is None, x["rank"] or 0))
     data = {
@@ -42,6 +45,7 @@ def export(state, running=False):
         "superagent": state.data["superagent"],
         "startups": startups,
         "log": state.data["log"][-30:],
+        "thoughts": state.data.get("thoughts", [])[-80:],
     }
     os.makedirs(os.path.dirname(config.DASHBOARD_JSON), exist_ok=True)
     with open(config.DASHBOARD_JSON, "w", encoding="utf-8") as f:

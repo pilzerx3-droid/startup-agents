@@ -228,6 +228,27 @@ def mark(fid, text):
     dashboard.export(state, running=True)
 
 
+THOUGHT_KINDS = {"liest", "recherchiert", "denkt", "entscheidet", "schreibt", "bewertet", "fertig"}
+
+
+def think(who, kind, text, source=None):
+    """Hängt einen Gedankenschritt an (für das Live-Dashboard)."""
+    if kind not in THOUGHT_KINDS:
+        sys.exit(f"Unbekannte Art '{kind}'. Erlaubt: {', '.join(sorted(THOUGHT_KINDS))}")
+    state = State.load()
+    entry = {"time": now_iso(), "who": who, "kind": kind, "text": text}
+    if source and source.startswith("https://"):
+        entry["source"] = source
+    thoughts = state.data.setdefault("thoughts", [])
+    thoughts.append(entry)
+    state.data["thoughts"] = thoughts[-200:]
+    for s in state.startups:
+        if s["id"] == who:
+            s["current_activity"] = f"{kind}: {text}"
+    state.save()
+    dashboard.export(state, running=True)
+
+
 def status():
     state = State.load()
     dashboard.export(state)
@@ -241,7 +262,10 @@ COMMANDS = {"prepare": prepare, "review": review, "apply": apply, "status": stat
 if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[1] == "mark":
         mark(sys.argv[2], sys.argv[3])
+    elif len(sys.argv) in (5, 6) and sys.argv[1] == "think":
+        think(*sys.argv[2:])
     elif len(sys.argv) == 2 and sys.argv[1] in COMMANDS:
         COMMANDS[sys.argv[1]]()
     else:
-        sys.exit(f"Aufruf: python run_round.py [{'|'.join(COMMANDS)}] | mark <id> <Text>")
+        sys.exit(f"Aufruf: python run_round.py [{'|'.join(COMMANDS)}] | mark <id> <Text> "
+                 "| think <id|superagent> <art> <Text> [https-Quelle]")
