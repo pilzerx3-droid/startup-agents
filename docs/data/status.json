@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T15:54:35+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T15:54:48+00:00",
+  "running": false,
   "round": 2,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,25 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 1,
-    "founder_tasks": 7,
+    "runs": 2,
+    "founder_tasks": 10,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f08",
-    "f09",
-    "f10"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 1: Die ersten sieben Gründer haben ihre Einarbeitung abgeschlossen und alle Experten-Dossiers mit echten Quellen vorgelegt. Am stärksten wirken bisher Retouren im Onlinehandel (Karim), Büroentlastung im Handwerk (Tobias) und verfallende Pflegeleistungen (Mara), weil dort ein klarer, messbarer Geldwert sichtbar ist. Finanzen und Bildung sind wichtige Märkte, aber hart umkämpft bzw. langsam im Vertrieb. Die übrigen 14 Gründer starten in den nächsten Läufen.",
+    "summary": "Paket 2: Felix, Nina und David haben ihre Einarbeitung abgeschlossen. Davids Fund zum Cyber Resilience Act ist das stärkste Timing-Argument im Portfolio bisher: feste EU-Fristen 2026/2027 erzeugen echten Kaufdruck. Nina hat mit der Nebenkostenabrechnung einen wiederkehrenden Pflichtschmerz in einem großen Markt gefunden. Felix' Gastronomie-Idee ist nachvollziehbar, aber die Zielgruppe ist finanziell angeschlagen.",
     "directives": [
-      "Wählt in der Ideenphase ein Problem mit messbarem Geld- oder Zeitwert für den Kunden.",
-      "Benennt, wer genau zahlt und über welchen Kanal ihr die ersten 10 Kunden erreicht.",
-      "Kennzeichnet Schätzungen als Schätzungen und belegt Kernaussagen mit Primärquellen.",
-      "Bevorzugt Ideen, die ein kleines Team in 3 Monaten als MVP bauen kann."
+      "Wählt in der Ideenphase ein Problem mit messbarem Geld- oder Zeitwert.",
+      "Nennt, wer zahlt und über welchen Kanal ihr die ersten 10 Kunden erreicht.",
+      "Prüft rechtliche Rahmenbedingungen (RDG, Haftung) früh, wenn eure Idee Rechts- oder Steuerfragen berührt."
     ],
-    "updated_at": "2026-12-17T13:24:41+00:00"
+    "updated_at": "2026-12-17T15:54:48+00:00"
   },
   "startups": [
     {
@@ -70,6 +65,76 @@
       }
     },
     {
+      "id": "f10",
+      "founder": "David",
+      "background": "Softwareentwickler, Open-Source-Fan",
+      "field": "Entwickler-Tools",
+      "name": "Arbeitstitel: CRA-Ready",
+      "one_liner": "Fokus: kleine Softwarehersteller und Open-Source-Projekte, die die Pflichten des Cyber Resilience Act erfüllen müssen",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Klärt, welche Software unter den CRA fällt und wer genau zahlt",
+      "score": 74,
+      "scores": {
+        "problem": 8,
+        "markt": 7,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 7,
+        "qualitaet": 8
+      },
+      "rank": 2,
+      "directive": "Präzisiere, welche Produktklassen unter den CRA fallen, und finde 3 echte Beispielfirmen als Zielkunden. Rechne früh mit Kanzlei-Partnerschaft.",
+      "feedback": "Stark: konkrete Fristen, klare Zielgruppe, ehrliche Einschätzung des KI-Assistenten-Markts.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 2,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt."
+      }
+    },
+    {
+      "id": "f09",
+      "founder": "Nina",
+      "background": "Immobilienmaklerin",
+      "field": "Wohnen & Immobilien",
+      "name": "Arbeitstitel: VermieterLeicht",
+      "one_liner": "Fokus: private Kleinvermieter, die mit Nebenkostenabrechnung, Regulierung und Sanierungsfragen allein sind",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Prüft, ob Nebenkostenabrechnung allein genug Zahlungsbereitschaft hat",
+      "score": 72,
+      "scores": {
+        "problem": 8,
+        "markt": 8,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 6,
+        "qualitaet": 7
+      },
+      "rank": 3,
+      "directive": "Grenze dich in der Ideenphase klar von Vermietet.de, Objego und Immocloud ab und zeige, warum Kleinvermieter bei dir bleiben.",
+      "feedback": "Gute Quellenlage und klarer Pflichtschmerz. Achtung: Gesetzesänderungen 2026 an der Primärquelle prüfen, nicht an Ratgeberportalen.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 2,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt."
+      }
+    },
+    {
       "id": "f04",
       "founder": "Tobias",
       "background": "Handwerksmeister im Familienbetrieb",
@@ -89,7 +154,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 2,
+      "rank": 4,
       "directive": "Wähle ein Gewerk als Startnische (z. B. Maler oder SHK) und mach die Idee dort konkret: welche Angebotspositionen, welche Preise.",
       "feedback": "Sehr nah an echten Schmerzen im Handwerk, gute Quellen. Der Angebotsassistent hat klaren Nutzen, Wettbewerber bauen aber ähnliche KI-Funktionen.",
       "pivots": 0,
@@ -124,7 +189,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 3,
+      "rank": 5,
       "directive": "Wähle eine Idee und belege den Schmerz mit einer Primärquelle (z. B. Pflegereport einer Kasse) zur Nichtinanspruchnahme. Prüfe Rechtsdienstleistungsgesetz-Grenzen bei Antragshilfe.",
       "feedback": "Solides Dossier mit echten Quellen und klarem Geldwert beim Favoriten. Zahlen zu ungenutzten Leistungen stammen teils aus Verbraucherportalen, nicht aus Primärquellen.",
       "pivots": 0,
@@ -159,7 +224,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 4,
+      "rank": 6,
       "directive": "Wähle zwischen Tempo-Assistent und Integrationslotse und begründe mit Zahlungsbereitschaft. Halte die Idee ausdrücklich außerhalb von KI-Bewerberranking.",
       "feedback": "Gute Mischung aus Arbeitsmarktdaten und praktischem Problem. Den EU-KI-Verordnungs-Hinweis weiter beachten.",
       "pivots": 0,
@@ -172,6 +237,41 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt."
+      }
+    },
+    {
+      "id": "f08",
+      "founder": "Felix",
+      "background": "Hobbykoch und Food-Blogger",
+      "field": "Essen & Gastronomie",
+      "name": "Arbeitstitel: TellerMarge",
+      "one_liner": "Fokus: kleine inhabergeführte Restaurants, die ihre Gerichte falsch kalkulieren und Marge verlieren",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Schärft die Zielgruppe: Restaurants mit 20 bis 80 Plätzen",
+      "score": 64,
+      "scores": {
+        "problem": 7,
+        "markt": 6,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 5,
+        "qualitaet": 7
+      },
+      "rank": 7,
+      "directive": "Wähle die Idee so, dass sie sich in Wochen selbst bezahlt (z. B. Margenalarm), und denke über Vertrieb über Großhändler oder Kassenanbieter nach.",
+      "feedback": "Solides Dossier mit aktueller Lage (7 % MwSt. seit 2026). Schwäche: Gastronomen sind zahlungsschwach und skeptisch gegenüber neuer Software.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 2,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt."
       }
     },
     {
@@ -194,7 +294,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 6
       },
-      "rank": 5,
+      "rank": 8,
       "directive": "Wähle eine Nische, in der die großen Apps schwach sind (z. B. Heilberufe oder Steuerberater-Übergabe), und begründe, warum sevDesk und lexoffice das nicht einfach nachbauen.",
       "feedback": "Gute Lageanalyse zur E-Rechnung, aber der Markt ist sehr voll. Favorit 1 riskiert, von bestehenden Apps als Gratisfunktion abgedeckt zu werden.",
       "pivots": 0,
@@ -229,7 +329,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 6,
+      "rank": 9,
       "directive": "Prüfe in der Ideenphase, wer konkret zahlt, wenn die Pflicht weggefallen ist: Zulieferer mit Kundenanfragen? Banken? Belege das mit Beispielen.",
       "feedback": "Aktuell und regulatorisch präzise (Omnibus, VSME). Risiko: Ohne Pflicht sinkt die Zahlungsbereitschaft.",
       "pivots": 0,
@@ -264,7 +364,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 6
       },
-      "rank": 7,
+      "rank": 10,
       "directive": "Wenn du Schulen als Kunden wählst, nenne den konkreten Einkaufsweg (Startchancen-Budget, Schulträger). Sonst bevorzuge Lehrkräfte als direkte Zahler.",
       "feedback": "Breiter Überblick mit Quellen. Schulvertrieb ist langsam; das musst du in der Ideenwahl ehrlich berücksichtigen.",
       "pivots": 0,
@@ -278,72 +378,6 @@
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt."
       }
-    },
-    {
-      "id": "f08",
-      "founder": "Felix",
-      "background": "Hobbykoch und Food-Blogger",
-      "field": "Essen & Gastronomie",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier Gastronomie abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 8,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
-    },
-    {
-      "id": "f09",
-      "founder": "Nina",
-      "background": "Immobilienmaklerin",
-      "field": "Wohnen & Immobilien",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier Wohnen abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 9,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
-    },
-    {
-      "id": "f10",
-      "founder": "David",
-      "background": "Softwareentwickler, Open-Source-Fan",
-      "field": "Entwickler-Tools",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier Entwickler-Tools abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 10,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
     },
     {
       "id": "f11",
@@ -632,6 +666,10 @@
     {
       "time": "2026-12-17T15:52:35+00:00",
       "text": "Lauf 2 startet mit Felix, Nina, David"
+    },
+    {
+      "time": "2026-12-17T15:54:48+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
