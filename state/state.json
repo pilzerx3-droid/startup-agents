@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 67,
-    "founder_tasks": 200
+    "runs": 68,
+    "founder_tasks": 203
   },
   "startups": [
     {
@@ -747,7 +747,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt.",
         "idee": "David entscheidet sich für einen geführten CRA-Pfad für Hersteller mit 5–100 Mitarbeitern in der Standardkategorie (Selbstbewertung möglich). Kern: SBOM aus dem Build, Schwachstellen-Monitoring, Meldeprozess für die Pflicht ab 11.9.2026, Vorlagen für technische Dokumentation und EU-Konformitätserklärung. Kanzlei-Partner für Einordnung. Zielkunden-Typen statt erfundener Namen; echte Firmen in der Marktanalyse.",
@@ -757,19 +757,20 @@
         "mvp": "MVP: Landingpage mit funktionierendem CRA-Betroffenheitscheck (3 Fragen: Produkt mit Software/Netz in der EU, Sektor-Ausnahmen, reiner Cloud-Dienst → Ersteinschätzung), Fristen-Karten (11.09.2026 Meldepflicht, 11.12.2027 volle Pflichten) und Erstgespräch-Formular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: SBOM mit Open-Source-Werkzeugen (Syft, Dependency-Track) für 3 Pilotkunden als Dienstleistung, Melde-Playbook als Vorlage.",
         "launch": "90-Tage-Plan: Woche 1–2 Anmeldung zu IHK-Webinar Ostwestfalen und BIHK-Webinar Nürnberg (Termine aus Veranstaltungsseiten prüfen), Woche 3–6 Teilnahme + LinkedIn-Nachfassen → 10 Erstgespräche, Woche 7–10 3 Piloten zum halben Preis (SBOM + Monitoring + Playbook), Woche 11–13 Kanzlei-Partner ansprechen mit Pilot-Fallstudien. Konstanz-Seminar 25.02.2027 vor Ort. Erste 100 Kunden nicht in 90 Tagen; Ziel 25 Kunden in 12 Monaten. Kennzahlen: Gespräche→Pilot 30 %, Aufwand je Pilot ≤ 15 h. Abbruch: < 5 Erstgespräche nach 2 Webinaren → Kanzleikanal priorisieren. Menschen-Checkliste inkl. Vermögensschadenhaftpflicht.",
         "v-kunden": "Kundengespräche vorbereitet. Recherche seit Start der Meldepflicht (11.09.2026): PwC-Survey – nur 3 % voll konform, 50 % ohne externen Meldekanal, 34 % der kleineren Firmen nicht begonnen; Bitkom – nur 29 % verstehen die Folgen. Neues Einstiegspaket: Meldekanal + Playbook in 2 Wochen, dann SBOM/Monitoring. 12-Fragen-Leitfaden für Hersteller plus Kanzlei-Fragen; Schwellen 6/10 ohne geübten Meldeprozess, 3/10 Pilot, 5/10 halten 290 € für angemessen, ≥5 Erstgespräche aus 2 Webinaren. 20 Kontakte: sieben IHK-CRA-Angebote, BSI, ZVEI, VDMA, Bitkom, VDE TIC, Mittelstand-Digital, IT-Rechtskanzleien. Drei Anschreiben fertig.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Software-Stücklisten, Schwachstelleninfos (vertraulich), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14); Rechtsberatung (RDG); Vertraulichkeit (GeschGehG). Anwältin prüft: Haftungsbegrenzung, Provisionsmodell mit Kanzleien (§ 49b BRAO)."
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Software-Stücklisten, Schwachstelleninfos (vertraulich), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14); Rechtsberatung (RDG); Vertraulichkeit (GeschGehG). Anwältin prüft: Haftungsbegrenzung, Provisionsmodell mit Kanzleien (§ 49b BRAO).",
+        "v-finanzen": "Finanzplan 36 Monate: 110 Hersteller in Monat 36, Umsatz ca. 50909 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 800 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       },
-      "score": 856,
+      "score": 860,
       "rank": 2,
       "scores": {
         "problem": 90,
         "markt": 80,
-        "umsetzbarkeit": 85,
+        "umsetzbarkeit": 86,
         "geschaeftsmodell": 84,
-        "qualitaet": 89
+        "qualitaet": 90
       },
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Haftung bei versäumter Meldung ist richtig erkannt und mit VO (EU) 2024/2847 Art. 14 belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 800 €. Annahmen sauber gekennzeichnet.",
       "landing_page": "startups/f10/",
       "history": [
         {
@@ -807,10 +808,14 @@
         {
           "round": 61,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 68,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 61,
-      "deepen_index": 2
+      "last_round": 68,
+      "deepen_index": 3
     },
     {
       "id": "f11",
@@ -823,7 +828,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
@@ -833,19 +838,20 @@
         "mvp": "MVP: Landingpage mit 'Bin ich betroffen?'-Check (Kategorie Datenleck/Preiserhöhung/Bankgebühren/Produkt + Kundenstatus → Hinweis auf mögliche Verfahren und Verweis auf Verbandsklageregister; bewusst ohne erfundene konkrete Verfahren), Versicherer-Nutzen und Kontaktformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Verfahrensdatenbank als Tabelle aus dem Register, Klick-Prototyp für Versicherer-Demo.",
         "launch": "90-Tage-Plan: Woche 1–2 Verfahrensdatenbank aus dem Verbandsklageregister aufbauen; Woche 2–4 je 1 Ansprechperson Schaden/Innovation bei ARAG, ROLAND, ADVOCARD (LinkedIn, Innovationsprogramme) → 3 Demo-Termine Woche 5–8; Woche 9–13 Pilotangebot (3 Monate, 5 T€). Parallel kostenlose B2C-Seite für Sichtbarkeit. Abbruch: kein unterschriebener Pilot bis Monat 6 → Projekt einstellen oder an Verbraucherorganisation abgeben. Erste 100 Kunden nicht relevant (B2B, wenige Großkunden). Menschen-Checkliste.",
         "v-kunden": "B2B-Kundengespräche vorbereitet. Recherche: über 856.000 Beteiligte seit 2018, laufende Verfahren mit großen Zahlen (Amazon 199.333, Vodafone 114.291 Anmeldungen, BfJ 01/2026), aber konzentriert auf wenige Verfahren. ARAG bietet nur Beratung/JuraTel, keine Anmeldehilfe – Lücke bestätigt. 12-Fragen-Leitfaden für Verbraucherzentralen und Versicherer (Anfrageaufwand, Kosten von Einzelklagen, Einkaufsweg) mit Schwellen und Abbruchkriterium (kein Pilot bis Monat 6 → einstellen/abgeben). 20 Kontakte: vzbv, VZ NRW/Niedersachsen/Sachsen/Bayern/Hamburg, BfJ, ARAG, ROLAND, ADVOCARD, GDV, InsurLab, BMJV. Drei Anschreiben fertig.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten Betroffener, Angaben zu Verträgen/Schäden, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§ 2 RDG); Datenweitergabe an Versicherer (Art. 6, 26 DSGVO); Werbung (UWG § 5). Anwältin prüft: RDG-Prüfung des Checks."
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten Betroffener, Angaben zu Verträgen/Schäden, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§ 2 RDG); Datenweitergabe an Versicherer (Art. 6, 26 DSGVO); Werbung (UWG § 5). Anwältin prüft: RDG-Prüfung des Checks.",
+        "v-finanzen": "Finanzplan 36 Monate: 10 Lizenzkunden (Versicherer/VZ) in Monat 36, Umsatz ca. 15000 €/Monat; Break-even inkl. Gehalt Monat 15; Finanzierungsbedarf ca. 13500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       },
-      "score": 712,
+      "score": 716,
       "rank": 20,
       "scores": {
         "problem": 70,
         "markt": 60,
-        "umsetzbarkeit": 77,
+        "umsetzbarkeit": 78,
         "geschaeftsmodell": 64,
-        "qualitaet": 85
+        "qualitaet": 86
       },
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Rechtsdienstleistungsgesetz ist richtig erkannt und mit § 2 RDG belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 15 und Finanzierungsbedarf von ca. 13500 €. Annahmen sauber gekennzeichnet.",
       "landing_page": "startups/f11/",
       "history": [
         {
@@ -883,10 +889,14 @@
         {
           "round": 61,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 68,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 61,
-      "deepen_index": 2
+      "last_round": 68,
+      "deepen_index": 3
     },
     {
       "id": "f12",
@@ -899,7 +909,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
         "idee": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
@@ -909,19 +919,20 @@
         "mvp": "MVP: Landingpage mit interaktiver Kontroll-Checkliste (8 Nachweise zum Abhaken, Zähler 'bereit x/8', als nicht-amtliche Übersicht gekennzeichnet), Produktnutzen und Anmeldung für Betriebe, Maschinenringe und LKV-Berater. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Ordnerstruktur in einer einfachen Cloud-Ablage je Hof + SMS-Erinnerungen per Dienst, Einrichtung vor Ort durch Paul mit Ring-Mitarbeiter.",
         "launch": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Betriebsdaten, Tierarzneimittelbelege, Betriebsinhaber-Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Keine amtliche Bestätigung (BGB); Behördendaten (DSGVO, HIT-Nutzungsbedingungen); SMS-Dienst (Art. 44 DSGVO). Anwältin prüft: gering; AGB-Haftung, Partnervertrag."
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Betriebsdaten, Tierarzneimittelbelege, Betriebsinhaber-Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Keine amtliche Bestätigung (BGB); Behördendaten (DSGVO, HIT-Nutzungsbedingungen); SMS-Dienst (Art. 44 DSGVO). Anwältin prüft: gering; AGB-Haftung, Partnervertrag.",
+        "v-finanzen": "Finanzplan 36 Monate: 1500 Betriebe in Monat 36, Umsatz ca. 33056 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Bayern), EXIST nur mit Hochschule."
       },
-      "score": 784,
+      "score": 788,
       "rank": 12,
       "scores": {
         "problem": 80,
         "markt": 70,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 74,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Keine amtliche Bestätigung ist richtig erkannt und mit BGB belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennzeichnet.",
       "landing_page": "startups/f12/",
       "history": [
         {
@@ -959,10 +970,14 @@
         {
           "round": 61,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 68,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 61,
-      "deepen_index": 2
+      "last_round": 68,
+      "deepen_index": 3
     },
     {
       "id": "f13",
@@ -1662,7 +1677,7 @@
     "directives": [
       "Finanzierungsbedarf vor dem Start mit Förderung oder Ersparnissen decken."
     ],
-    "updated_at": "2026-12-17T19:46:28+00:00"
+    "updated_at": "2026-12-17T19:46:36+00:00"
   },
   "log": [
     {
@@ -2324,129 +2339,15 @@
     {
       "time": "2026-12-17T19:46:30+00:00",
       "text": "Lauf 68 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-17T19:46:36+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "session_start_round": 64,
   "thoughts": [
-    {
-      "time": "2026-12-17T18:01:47+00:00",
-      "who": "f18",
-      "kind": "entscheidet",
-      "text": "Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027"
-    },
-    {
-      "time": "2026-12-17T18:01:56+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:02:11+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: ehrlicher Wettbewerbsblick, Markt bleibt dünn"
-    },
-    {
-      "time": "2026-12-17T18:02:11+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Problem belegt, Zahler noch offen"
-    },
-    {
-      "time": "2026-12-17T18:02:11+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: realistische Entscheidung gegen Weihnachten, gutes Timing"
-    },
-    {
-      "time": "2026-12-17T18:03:12+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "Faktenblatt SPNV NRW Q1 2026: nur 83,8 % der Leistung erbracht; nicht vorhersehbare Ausfälle meist Infrastruktur (48,5 %)",
-      "source": "https://infoportal.mobil.nrw/fileadmin/02_Wiki_Seite/02_Information_Service/11_Faktenblaetter/Q1_2026_Faktenblatt_SPNV-Qualitaet_NRW_Ausfallursachen.pdf"
-    },
-    {
-      "time": "2026-12-17T18:03:13+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "CrewLinQ: Ein-Klick-Einspringen per Push in über 100 Einrichtungen – SchichtStart liefert die Frühwarnung davor",
-      "source": "https://www.nuernbergmesse.de"
-    },
-    {
-      "time": "2026-12-17T18:03:13+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Ob 5 % Frühschicht-Ausfälle durch Verkehr real sind, entscheiden allein die Interviews"
-    },
-    {
-      "time": "2026-12-17T18:03:24+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Interviewunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:04:18+00:00",
-      "who": "f20",
-      "kind": "liest",
-      "text": "BSW Q1 2026: Eigenheim-PV −21 %, Heimspeicher stagnieren, Gewerbespeicher +42 %",
-      "source": "https://www.solarserver.de/2026/05/04/q1-26-photovoltaik-ausbau-lahmt-batteriespeicher-boomen/"
-    },
-    {
-      "time": "2026-12-17T18:04:18+00:00",
-      "who": "f20",
-      "kind": "liest",
-      "text": "ZVEH 03/2026: Anteil E-Betriebe mit PV sinkt von 57,1 % auf 52,1 %",
-      "source": "https://www.solarserver.de/2026/03/20/zveh-fruehjahrkonjunkturumfrage-e-handwerk-zieht-sich-aus-photovoltaik-zurueck/"
-    },
-    {
-      "time": "2026-12-17T18:04:18+00:00",
-      "who": "f20",
-      "kind": "denkt",
-      "text": "Schrumpfender Markt: weniger Anfragen, aber jede zählt mehr – Problemstärke kann sinken, Wert pro Termin steigt"
-    },
-    {
-      "time": "2026-12-17T18:04:37+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:24:59+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "DATEV Copilot seit Mai 2026 in MyDATEV, kostenlose Lizenz: entwirft Mails, fasst Dokumente zusammen – kein Posteingangs-Sortieren genannt",
-      "source": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/themen-im-fokus/ki-intelligent-nutzen/datev-copilot-das-kann-der-ki-assistent-heute"
-    },
-    {
-      "time": "2026-12-17T18:24:59+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "DStV-Muster-KI-Anwendungsrichtlinie 04/2026: Mandatsdaten = Risikostufe 3, Tool-Verzeichnis, AVV und § 62a StBerG Pflicht",
-      "source": "https://www.dstv.de/download-pool/muster-ki-anwendungsrichtlinie-04-26"
-    },
-    {
-      "time": "2026-12-17T18:24:59+00:00",
-      "who": "f21",
-      "kind": "entscheidet",
-      "text": "Wir liefern den fertigen Eintrag fürs KI-Tool-Verzeichnis nach DStV-Muster mit – Antwortentwürfe allein kann DATEV gratis"
-    },
-    {
-      "time": "2026-12-17T18:25:38+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:25:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "f19 geprüft und freigegeben"
-    },
     {
       "time": "2026-12-17T18:25:50+00:00",
       "who": "superagent",
@@ -3538,6 +3439,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "VermieterLeicht: Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 12900 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:33+00:00",
+      "who": "f10",
+      "kind": "denkt",
+      "text": "Annahmen: 400 € je Hersteller, 1 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:33+00:00",
+      "who": "f10",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:33+00:00",
+      "who": "f10",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 7"
+    },
+    {
+      "time": "2026-12-17T19:46:33+00:00",
+      "who": "f10",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:33+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:34+00:00",
+      "who": "f11",
+      "kind": "denkt",
+      "text": "Annahmen: 1500 € je Lizenzkunden, 0.5 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:34+00:00",
+      "who": "f11",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:34+00:00",
+      "who": "f11",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 15"
+    },
+    {
+      "time": "2026-12-17T19:46:34+00:00",
+      "who": "f11",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:34+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:34+00:00",
+      "who": "f12",
+      "kind": "denkt",
+      "text": "Annahmen: 16 € je Betriebe, 1 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:35+00:00",
+      "who": "f12",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:35+00:00",
+      "who": "f12",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 7"
+    },
+    {
+      "time": "2026-12-17T19:46:35+00:00",
+      "who": "f12",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, Bayern"
+    },
+    {
+      "time": "2026-12-17T19:46:35+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 800 €. Annahmen sauber gekenn"
+    },
+    {
+      "time": "2026-12-17T19:46:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Nachvollziehbarer Plan mit Break-even in Monat 15 und Finanzierungsbedarf von ca. 13500 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennze"
     }
   ]
 }
