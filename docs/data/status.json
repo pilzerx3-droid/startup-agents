@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:53:01+00:00",
-  "running": false,
-  "round": 87,
+  "updated_at": "2026-12-17T19:53:04+00:00",
+  "running": true,
+  "round": 88,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
@@ -540,7 +544,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 804,
       "scores": {
         "problem": 80,
@@ -874,7 +878,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 800,
       "scores": {
         "problem": 80,
@@ -1539,7 +1543,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 724,
       "scores": {
         "problem": 72,
@@ -1779,10 +1783,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:49:05+00:00",
-      "text": "Lauf 73 startet mit Tobias, Lea, Karim"
-    },
-    {
       "time": "2026-12-17T19:49:09+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1897,6 +1897,10 @@
     {
       "time": "2026-12-17T19:53:01+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:53:04+00:00",
+      "text": "Lauf 88 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
