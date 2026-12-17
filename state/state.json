@@ -742,7 +742,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Preisvorschläge nur aus eigenen Kosten, nie aus Preisen anderer Kunden; sonst bin ich ein Algorithmus zur Preisabstimmung",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
@@ -2960,30 +2960,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:53:00+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
       "who": "f06",
       "kind": "fertig",
       "text": "Marketing-Plan 90 Tage fertig"
@@ -4164,6 +4140,31 @@
       "who": "f07",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:48:34+00:00",
+      "who": "f08",
+      "kind": "liest",
+      "text": "Eigene Risiko-Tabelle v1: PAngV und Kassen-API nur Stichworte"
+    },
+    {
+      "time": "2026-12-17T22:48:34+00:00",
+      "who": "f08",
+      "kind": "recherchiert",
+      "text": "Umsatzsteuer auf Speisen 2026 und Preisangaben für Gaststätten"
+    },
+    {
+      "time": "2026-12-17T22:49:20+00:00",
+      "who": "f08",
+      "kind": "liest",
+      "text": "Seit 1.1.2026 dauerhaft 7 % auf Speisen, Getränke bleiben 19 %; Kalkulation und Kassen anpassen",
+      "source": "https://www.grantthornton.de/themen/2025/gastronomie-ab-2026-7-prozent-fuer-speisen-19-prozent-fuer-getraenke/"
+    },
+    {
+      "time": "2026-12-17T22:49:20+00:00",
+      "who": "f08",
+      "kind": "denkt",
+      "text": "Preisvorschläge nur aus eigenen Kosten, nie aus Preisen anderer Kunden; sonst bin ich ein Algorithmus zur Preisabstimmung"
     }
   ]
 }
