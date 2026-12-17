@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:40:49+00:00",
+  "updated_at": "2026-12-17T22:41:35+00:00",
   "running": true,
   "round": 100,
   "phases": [
@@ -43,7 +43,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "denkt: Meine Anbietergebühr landet in deren Stundenpreis; bei 39,50 €/h Obergrenze (Kreis Düren) wird das zum Preisrisiko",
+      "current_activity": "fertig: Rechtstexte v2 mit AnFöVO-Prüfung abgegeben",
       "score": 884,
       "scores": {
         "problem": 90,
@@ -1920,24 +1920,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T19:54:31+00:00",
-      "who": "f03",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:31+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:31+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
       "time": "2026-12-17T19:54:32+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2399,6 +2381,24 @@
       "who": "f01",
       "kind": "denkt",
       "text": "Meine Anbietergebühr landet in deren Stundenpreis; bei 39,50 €/h Obergrenze (Kreis Düren) wird das zum Preisrisiko"
+    },
+    {
+      "time": "2026-12-17T22:41:35+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Anbietergebühr nicht pro Stunde, sondern als Marketingpauschale ausweisen und vorab schriftlich mit dem Sozialamt Bochum klären"
+    },
+    {
+      "time": "2026-12-17T22:41:35+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Datenschutz-Gliederung mit Einwilligungstext für Pflegegrad (Art. 9 DSGVO)"
+    },
+    {
+      "time": "2026-12-17T22:41:35+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 mit AnFöVO-Prüfung abgegeben"
     }
   ]
 }
