@@ -1296,7 +1296,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "denkt: Ob 5 % Frühschicht-Ausfälle durch Verkehr real sind, entscheiden allein die Interviews",
+      "current_activity": "fertig: Interviewunterlagen abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -2079,12 +2079,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:43:12+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Pilot und Checkliste konkret, freigegeben"
-    },
     {
       "time": "2026-12-17T16:43:12+00:00",
       "who": "superagent",
@@ -3316,6 +3310,12 @@
       "who": "f19",
       "kind": "denkt",
       "text": "Ob 5 % Frühschicht-Ausfälle durch Verkehr real sind, entscheiden allein die Interviews"
+    },
+    {
+      "time": "2026-12-17T18:03:24+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Interviewunterlagen abgegeben"
     }
   ]
 }
