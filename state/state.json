@@ -1466,7 +1466,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Meine Kommunenlizenz (1.200–3.000 €) ist damit ein einfacher Direktauftrag; Ausschreibung ist kein Hindernis mehr, zumindest in Bayern",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
@@ -2984,30 +2984,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:53:27+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f18",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
-      "who": "f18",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:27+00:00",
       "who": "f18",
       "kind": "fertig",
       "text": "Marketing-Plan 90 Tage fertig"
@@ -4195,6 +4171,31 @@
       "who": "f14",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:56:21+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Eigene Tabelle v1: § 34d GewO und Vergaberecht nur grob"
+    },
+    {
+      "time": "2026-12-17T22:56:21+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Tippgeber-Grenze nach § 34d GewO und Direktauftragsgrenzen für Kommunen 2026"
+    },
+    {
+      "time": "2026-12-17T22:57:06+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Bayern: Kommunen dürfen seit 1.1.2026 Dienstleistungen bis 100.000 € netto direkt vergeben",
+      "source": "https://www.stmi.bayern.de/media/a-z/kommunen/vergaben-im-kommunalen-bereich/zulaessige-vergabeverfahren-unterhalb-der-eu-schwellenwerte/2026-01-01_-_%C3%9Cbersicht_Wertgrenzen_kommunaler_Auftraggeber.pdf"
+    },
+    {
+      "time": "2026-12-17T22:57:06+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Meine Kommunenlizenz (1.200–3.000 €) ist damit ein einfacher Direktauftrag; Ausschreibung ist kein Hindernis mehr, zumindest in Bayern"
     }
   ]
 }
