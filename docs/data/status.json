@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:44:00+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:44:06+00:00",
+  "running": false,
   "round": 61,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 60,
-    "founder_tasks": 179,
+    "runs": 61,
+    "founder_tasks": 182,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
       "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T19:43:58+00:00"
+    "updated_at": "2026-12-17T19:44:06+00:00"
   },
   "startups": [
     {
@@ -116,21 +112,21 @@
       "one_liner": "CRA-Pflichten-Paket für kleine Hersteller vernetzter Produkte: SBOM, Schwachstellenprozess und Meldepflicht-Vorbereitung – ab 290 € im Monat.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 852,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 856,
       "scores": {
         "problem": 90,
         "markt": 80,
-        "umsetzbarkeit": 84,
+        "umsetzbarkeit": 85,
         "geschaeftsmodell": 84,
-        "qualitaet": 88
+        "qualitaet": 89
       },
       "rank": 2,
-      "directive": "Zu den IHK-Webinaren Aschaffenburg und BIHK anmelden, Demo-Meldekanal (security.txt + Formular) bauen, nach den Webinaren 5 Erstgespräche vereinbaren.",
-      "feedback": "Ausgezeichnet: aktuelle, belegte Lage seit 11.09.2026 (PwC 3 % konform, 50 % ohne Meldekanal, 34 % kleinerer Firmen nicht begonnen; Bitkom 29 % verstehen Folgen), daraus ein klares Einstiegspaket mit schnellem Ergebnis. Leitfaden ist sachkundig, Kanzlei-Modell berufsrechtlich vorsichtig formuliert. Schwäche: viele Kontakte sind Multiplikatoren, die direkten Herstellerkontakte stehen noch aus.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Haftung bei versäumter Meldung ist richtig erkannt und mit VO (EU) 2024/2847 Art. 14 belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f10/",
       "history": [
@@ -165,6 +161,10 @@
         {
           "round": 54,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 61,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -175,7 +175,8 @@
         "Pitch": "Pitch um zwei Fristen: Meldepflicht für aktiv ausgenutzte Schwachstellen seit 11.09.2026, volle CRA-Pflichten ab 11.12.2027. Kanzleikanal: Zielkanzleien mit Produkt-/IT-Recht-Schwerpunkt (z. B. Taylor Wessing, Noerr – noch nicht kontaktiert), 15 % Umsatzbeteiligung im 1. Jahr. Zielkunden: Wiesemann & Theis, KUNBUS, Gude Systems u. a. (nicht kontaktiert). Ask 50 T€; 25 Kunden in 12 Monaten.",
         "MVP & Landingpage": "MVP: Landingpage mit funktionierendem CRA-Betroffenheitscheck (3 Fragen: Produkt mit Software/Netz in der EU, Sektor-Ausnahmen, reiner Cloud-Dienst → Ersteinschätzung), Fristen-Karten (11.09.2026 Meldepflicht, 11.12.2027 volle Pflichten) und Erstgespräch-Formular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: SBOM mit Open-Source-Werkzeugen (Syft, Dependency-Track) für 3 Pilotkunden als Dienstleistung, Melde-Playbook als Vorlage.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anmeldung zu IHK-Webinar Ostwestfalen und BIHK-Webinar Nürnberg (Termine aus Veranstaltungsseiten prüfen), Woche 3–6 Teilnahme + LinkedIn-Nachfassen → 10 Erstgespräche, Woche 7–10 3 Piloten zum halben Preis (SBOM + Monitoring + Playbook), Woche 11–13 Kanzlei-Partner ansprechen mit Pilot-Fallstudien. Konstanz-Seminar 25.02.2027 vor Ort. Erste 100 Kunden nicht in 90 Tagen; Ziel 25 Kunden in 12 Monaten. Kennzahlen: Gespräche→Pilot 30 %, Aufwand je Pilot ≤ 15 h. Abbruch: < 5 Erstgespräche nach 2 Webinaren → Kanzleikanal priorisieren. Menschen-Checkliste inkl. Vermögensschadenhaftpflicht.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche seit Start der Meldepflicht (11.09.2026): PwC-Survey – nur 3 % voll konform, 50 % ohne externen Meldekanal, 34 % der kleineren Firmen nicht begonnen; Bitkom – nur 29 % verstehen die Folgen. Neues Einstiegspaket: Meldekanal + Playbook in 2 Wochen, dann SBOM/Monitoring. 12-Fragen-Leitfaden für Hersteller plus Kanzlei-Fragen; Schwellen 6/10 ohne geübten Meldeprozess, 3/10 Pilot, 5/10 halten 290 € für angemessen, ≥5 Erstgespräche aus 2 Webinaren. 20 Kontakte: sieben IHK-CRA-Angebote, BSI, ZVEI, VDMA, Bitkom, VDE TIC, Mittelstand-Digital, IT-Rechtskanzleien. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche seit Start der Meldepflicht (11.09.2026): PwC-Survey – nur 3 % voll konform, 50 % ohne externen Meldekanal, 34 % der kleineren Firmen nicht begonnen; Bitkom – nur 29 % verstehen die Folgen. Neues Einstiegspaket: Meldekanal + Playbook in 2 Wochen, dann SBOM/Monitoring. 12-Fragen-Leitfaden für Hersteller plus Kanzlei-Fragen; Schwellen 6/10 ohne geübten Meldeprozess, 3/10 Pilot, 5/10 halten 290 € für angemessen, ≥5 Erstgespräche aus 2 Webinaren. 20 Kontakte: sieben IHK-CRA-Angebote, BSI, ZVEI, VDMA, Bitkom, VDE TIC, Mittelstand-Digital, IT-Rechtskanzleien. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Software-Stücklisten, Schwachstelleninfos (vertraulich), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14); Rechtsberatung (RDG); Vertraulichkeit (GeschGehG). Anwältin prüft: Haftungsbegrenzung, Provisionsmodell mit Kanzleien (§ 49b BRAO)."
       }
     },
     {
@@ -856,21 +857,21 @@
       "one_liner": "Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS – eingerichtet vom Maschinenring.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 780,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 784,
       "scores": {
         "problem": 80,
         "markt": 70,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 74,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 12,
-      "directive": "KBM anschreiben, bei LKV/LKP nach Ackerchef-Export fragen und Pitch-Zahlen aktualisieren.",
-      "feedback": "Wichtiger Fortschritt: Marktgröße jetzt mit LKV-Primärquelle (14.618 MLP-Betriebe, Ø 59,8 Kühe). Ehrlich benannt: LKV/LKP-Ackerchef besetzt einen Teil des Nutzens; die Antwort (Kontroll-Ordner über alles, Andocken statt Konkurrenz) ist schlüssig, aber noch unbewiesen. Leitfaden ist hofnah und praktisch. Stopp-Kriterium ist klug.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Keine amtliche Bestätigung ist richtig erkannt und mit BGB belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f12/",
       "history": [
@@ -905,6 +906,10 @@
         {
           "round": 54,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 61,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -915,7 +920,8 @@
         "Pitch": "Pitch mit Pilot-Maschinenring: Auswahl über das Kuratorium Bayerischer Maschinen- und Betriebshilfsringe (KBM), Zielregion Oberbayern/Allgäu mit hoher Milchviehdichte; 30 Betriebe im Winter 2027, Einrichtung vor Ort durch Ring-Mitarbeiter. Kontroll-Checkliste als Bild: Tierarzneimittel-Nachweise, Bestandsregister/HIT, Düngebedarfsermittlung, Stoffstrombilanz, Melkhygiene, Futtermittel-Belege, Pflanzenschutz-Sachkunde. Preis 190 €/Jahr. Ask 30 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit interaktiver Kontroll-Checkliste (8 Nachweise zum Abhaken, Zähler 'bereit x/8', als nicht-amtliche Übersicht gekennzeichnet), Produktnutzen und Anmeldung für Betriebe, Maschinenringe und LKV-Berater. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Ordnerstruktur in einer einfachen Cloud-Ablage je Hof + SMS-Erinnerungen per Dienst, Einrichtung vor Ort durch Paul mit Ring-Mitarbeiter.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Betriebsdaten, Tierarzneimittelbelege, Betriebsinhaber-Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Keine amtliche Bestätigung (BGB); Behördendaten (DSGVO, HIT-Nutzungsbedingungen); SMS-Dienst (Art. 44 DSGVO). Anwältin prüft: gering; AGB-Haftung, Partnervertrag."
       }
     },
     {
@@ -1442,21 +1448,21 @@
       "one_liner": "Sammelklagen-Finder: führt Betroffene in 5 Minuten zur Anmeldung im Verbandsklageregister – als White-Label-Modul für Rechtsschutzversicherer und Verbraucherzentralen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 708,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 712,
       "scores": {
         "problem": 70,
         "markt": 60,
-        "umsetzbarkeit": 76,
+        "umsetzbarkeit": 77,
         "geschaeftsmodell": 64,
-        "qualitaet": 84
+        "qualitaet": 85
       },
       "rank": 20,
-      "directive": "Verfahrensdatenbank mit Stand-Datum aufbauen, Demo bauen, vzbv und VZ NRW sowie einen Versicherer anschreiben.",
-      "feedback": "Gute Datenbasis (856.000 Beteiligte, BfJ-Zahlen zu laufenden Verfahren) und ehrlicher Hinweis, dass das Volumen auf wenige Verfahren konzentriert ist. Die ARAG-Seite bestätigt die Lücke. Leitfaden fragt die richtigen Kauf- und Kostenfragen. Hauptrisiko unverändert: langer Vertrieb bei öffentlichen Trägern und Versicherern, kleiner Markt.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Rechtsdienstleistungsgesetz ist richtig erkannt und mit § 2 RDG belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f11/",
       "history": [
@@ -1491,6 +1497,10 @@
         {
           "round": 54,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 61,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1501,7 +1511,8 @@
         "Pitch": "Pitch mit Rechtsschutzversicherern als erstem Kunden (schnellere Entscheidung als öffentliche Träger): Zielliste ARAG, ROLAND Rechtsschutz, ADVOCARD (nicht kontaktiert). Nutzen: Versicherte mit Massenschäden (Datenlecks, Preiserhöhungen) werden ins kostenlose Verbandsverfahren gelotst statt teurer Einzelklagen – geschätzt 300–800 € gesparte Kosten je vermiedenem Einzelfall. Preis 15–30 T€/Jahr. Verbraucherzentralen als zweiter Schritt. Ask 40 T€ inkl. Förderung.",
         "MVP & Landingpage": "MVP: Landingpage mit 'Bin ich betroffen?'-Check (Kategorie Datenleck/Preiserhöhung/Bankgebühren/Produkt + Kundenstatus → Hinweis auf mögliche Verfahren und Verweis auf Verbandsklageregister; bewusst ohne erfundene konkrete Verfahren), Versicherer-Nutzen und Kontaktformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Verfahrensdatenbank als Tabelle aus dem Register, Klick-Prototyp für Versicherer-Demo.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Verfahrensdatenbank aus dem Verbandsklageregister aufbauen; Woche 2–4 je 1 Ansprechperson Schaden/Innovation bei ARAG, ROLAND, ADVOCARD (LinkedIn, Innovationsprogramme) → 3 Demo-Termine Woche 5–8; Woche 9–13 Pilotangebot (3 Monate, 5 T€). Parallel kostenlose B2C-Seite für Sichtbarkeit. Abbruch: kein unterschriebener Pilot bis Monat 6 → Projekt einstellen oder an Verbraucherorganisation abgeben. Erste 100 Kunden nicht relevant (B2B, wenige Großkunden). Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "B2B-Kundengespräche vorbereitet. Recherche: über 856.000 Beteiligte seit 2018, laufende Verfahren mit großen Zahlen (Amazon 199.333, Vodafone 114.291 Anmeldungen, BfJ 01/2026), aber konzentriert auf wenige Verfahren. ARAG bietet nur Beratung/JuraTel, keine Anmeldehilfe – Lücke bestätigt. 12-Fragen-Leitfaden für Verbraucherzentralen und Versicherer (Anfrageaufwand, Kosten von Einzelklagen, Einkaufsweg) mit Schwellen und Abbruchkriterium (kein Pilot bis Monat 6 → einstellen/abgeben). 20 Kontakte: vzbv, VZ NRW/Niedersachsen/Sachsen/Bayern/Hamburg, BfJ, ARAG, ROLAND, ADVOCARD, GDV, InsurLab, BMJV. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "B2B-Kundengespräche vorbereitet. Recherche: über 856.000 Beteiligte seit 2018, laufende Verfahren mit großen Zahlen (Amazon 199.333, Vodafone 114.291 Anmeldungen, BfJ 01/2026), aber konzentriert auf wenige Verfahren. ARAG bietet nur Beratung/JuraTel, keine Anmeldehilfe – Lücke bestätigt. 12-Fragen-Leitfaden für Verbraucherzentralen und Versicherer (Anfrageaufwand, Kosten von Einzelklagen, Einkaufsweg) mit Schwellen und Abbruchkriterium (kein Pilot bis Monat 6 → einstellen/abgeben). 20 Kontakte: vzbv, VZ NRW/Niedersachsen/Sachsen/Bayern/Hamburg, BfJ, ARAG, ROLAND, ADVOCARD, GDV, InsurLab, BMJV. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten Betroffener, Angaben zu Verträgen/Schäden, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§ 2 RDG); Datenweitergabe an Versicherer (Art. 6, 26 DSGVO); Werbung (UWG § 5). Anwältin prüft: RDG-Prüfung des Checks."
       }
     },
     {
@@ -1577,10 +1588,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:59:22+00:00",
-      "text": "Lauf 48 startet mit Max, Ida"
-    },
     {
       "time": "2026-12-17T16:59:47+00:00",
       "text": "AnfrageProfi ist launchbereit!"
@@ -1696,125 +1703,13 @@
     {
       "time": "2026-12-17T19:44:00+00:00",
       "text": "Lauf 61 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-17T19:44:06+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T17:59:50+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:00:43+00:00",
-      "who": "f17",
-      "kind": "liest",
-      "text": "R+V-Familienumfrage 2026: 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %; 72 % fehlt passende Hilfe",
-      "source": "https://onlinemarketing.de/karriere/human-resources/studie-zeigt-arbeitgeberinnen-koennen-die-belastung-von-eltern-nicht-laenger-ignorieren"
-    },
-    {
-      "time": "2026-12-17T18:00:43+00:00",
-      "who": "f17",
-      "kind": "recherchiert",
-      "text": "Unternehmensmonitor Familienfreundlichkeit 2026 (IW/BMBFSFJ) als Quelle für HR-Gespräche",
-      "source": "https://www.bmbfsfj.bund.de/Unternehmensmonitor-2026"
-    },
-    {
-      "time": "2026-12-17T18:00:55+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:01:47+00:00",
-      "who": "f18",
-      "kind": "liest",
-      "text": "Bitkom 01/2026: 74 % der Menschen ab 65 online, ab 80 nur 49 %; 54 % lernen über Familie und Freunde",
-      "source": "https://www.bitkom.org/Presse/Presseinformation/Drei-Viertel-der-Senioren-online"
-    },
-    {
-      "time": "2026-12-17T18:01:47+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Kostenlose Konkurrenz: 'Digitaler Engel' (DsiN/BMBFSFJ) tourt mit Infomobil",
-      "source": "https://www.bundesregierung.de/breg-de/aktuelles/digitale-engel-1792892"
-    },
-    {
-      "time": "2026-12-17T18:01:47+00:00",
-      "who": "f18",
-      "kind": "entscheidet",
-      "text": "Variante A (Weihnachtsgutschein) ist ohne Gewerbe und Zahlungsdienst bis 21.12. nicht machbar – Plan B Muttertag 2027"
-    },
-    {
-      "time": "2026-12-17T18:01:56+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:02:11+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: ehrlicher Wettbewerbsblick, Markt bleibt dünn"
-    },
-    {
-      "time": "2026-12-17T18:02:11+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Problem belegt, Zahler noch offen"
-    },
-    {
-      "time": "2026-12-17T18:02:11+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: realistische Entscheidung gegen Weihnachten, gutes Timing"
-    },
-    {
-      "time": "2026-12-17T18:03:12+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "Faktenblatt SPNV NRW Q1 2026: nur 83,8 % der Leistung erbracht; nicht vorhersehbare Ausfälle meist Infrastruktur (48,5 %)",
-      "source": "https://infoportal.mobil.nrw/fileadmin/02_Wiki_Seite/02_Information_Service/11_Faktenblaetter/Q1_2026_Faktenblatt_SPNV-Qualitaet_NRW_Ausfallursachen.pdf"
-    },
-    {
-      "time": "2026-12-17T18:03:13+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "CrewLinQ: Ein-Klick-Einspringen per Push in über 100 Einrichtungen – SchichtStart liefert die Frühwarnung davor",
-      "source": "https://www.nuernbergmesse.de"
-    },
-    {
-      "time": "2026-12-17T18:03:13+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Ob 5 % Frühschicht-Ausfälle durch Verkehr real sind, entscheiden allein die Interviews"
-    },
-    {
-      "time": "2026-12-17T18:03:24+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Interviewunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T18:04:18+00:00",
-      "who": "f20",
-      "kind": "liest",
-      "text": "BSW Q1 2026: Eigenheim-PV −21 %, Heimspeicher stagnieren, Gewerbespeicher +42 %",
-      "source": "https://www.solarserver.de/2026/05/04/q1-26-photovoltaik-ausbau-lahmt-batteriespeicher-boomen/"
-    },
-    {
-      "time": "2026-12-17T18:04:18+00:00",
-      "who": "f20",
-      "kind": "liest",
-      "text": "ZVEH 03/2026: Anteil E-Betriebe mit PV sinkt von 57,1 % auf 52,1 %",
-      "source": "https://www.solarserver.de/2026/03/20/zveh-fruehjahrkonjunkturumfrage-e-handwerk-zieht-sich-aus-photovoltaik-zurueck/"
-    },
-    {
-      "time": "2026-12-17T18:04:18+00:00",
-      "who": "f20",
-      "kind": "denkt",
-      "text": "Schrumpfender Markt: weniger Anfragen, aber jede zählt mehr – Problemstärke kann sinken, Wert pro Termin steigt"
-    },
     {
       "time": "2026-12-17T18:04:37+00:00",
       "who": "f20",
@@ -2188,6 +2083,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "VermieterLeicht: Saubere Risikoliste; das Hauptrisiko Rechtsdienstleistungsgesetz ist richtig erkannt und mit §§ 2, 3 RDG beleg"
+    },
+    {
+      "time": "2026-12-17T19:44:03+00:00",
+      "who": "f10",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für CRA-Compliance-Paket (SBOM, Monitoring, Melde-Playbook) für  geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:03+00:00",
+      "who": "f10",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14)"
+    },
+    {
+      "time": "2026-12-17T19:44:03+00:00",
+      "who": "f10",
+      "kind": "entscheidet",
+      "text": "Umgang: CRA-Ready unterstützt, Hersteller bleibt verantwortlich für Meldung nach Art. 14 CRA; vert"
+    },
+    {
+      "time": "2026-12-17T19:44:03+00:00",
+      "who": "f10",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:03+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:04+00:00",
+      "who": "f11",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Anmeldeassistent für Verbandsklagen (B2B White-Label) geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:04+00:00",
+      "who": "f11",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Rechtsdienstleistungsgesetz (§ 2 RDG)"
+    },
+    {
+      "time": "2026-12-17T19:44:04+00:00",
+      "who": "f11",
+      "kind": "entscheidet",
+      "text": "Umgang: Prüfung, ob jemand betroffen ist, kann Rechtsdienstleistung sein – nur allgemeine Informat"
+    },
+    {
+      "time": "2026-12-17T19:44:04+00:00",
+      "who": "f11",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:04+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:05+00:00",
+      "who": "f12",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Digitaler Kontroll-Ordner für Milchviehbetriebe geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:05+00:00",
+      "who": "f12",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Keine amtliche Bestätigung (BGB)"
+    },
+    {
+      "time": "2026-12-17T19:44:05+00:00",
+      "who": "f12",
+      "kind": "entscheidet",
+      "text": "Umgang: Checkliste ist Hilfe, keine Garantie für bestandene Kontrolle"
+    },
+    {
+      "time": "2026-12-17T19:44:05+00:00",
+      "who": "f12",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:05+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: Saubere Risikoliste; das Hauptrisiko Haftung bei versäumter Meldung ist richtig erkannt und mit VO (EU) 2024/2"
+    },
+    {
+      "time": "2026-12-17T19:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Saubere Risikoliste; das Hauptrisiko Rechtsdienstleistungsgesetz ist richtig erkannt und mit § 2 RDG belegt. T"
+    },
+    {
+      "time": "2026-12-17T19:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Saubere Risikoliste; das Hauptrisiko Keine amtliche Bestätigung ist richtig erkannt und mit BGB belegt. Texte "
     }
   ]
 }
