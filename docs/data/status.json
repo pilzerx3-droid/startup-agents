@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:51:37+00:00",
-  "running": false,
-  "round": 81,
+  "updated_at": "2026-12-17T19:51:39+00:00",
+  "running": true,
+  "round": 82,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
     "directives": [
@@ -122,7 +126,7 @@
       "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
       "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
       "score": 864,
       "scores": {
         "problem": 90,
@@ -948,7 +952,7 @@
       "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
       "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
       "score": 792,
       "scores": {
         "problem": 80,
@@ -1606,7 +1610,7 @@
       "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
       "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
       "score": 720,
       "scores": {
         "problem": 70,
@@ -1761,10 +1765,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:46:22+00:00",
-      "text": "Lauf 67 startet mit Sophie, Felix, Nina"
-    },
-    {
       "time": "2026-12-17T19:46:28+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1879,6 +1879,10 @@
     {
       "time": "2026-12-17T19:51:37+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:51:39+00:00",
+      "text": "Lauf 82 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
