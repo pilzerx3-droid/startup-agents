@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:43:51+00:00",
-  "running": false,
-  "round": 59,
+  "updated_at": "2026-12-17T19:43:53+00:00",
+  "running": true,
+  "round": 60,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
@@ -480,7 +484,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich erstelle die Liste mit 60 Kölner Restaurants und frage DEHOGA Nordrhein nach einem Vortrag.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 792,
       "scores": {
         "problem": 80,
@@ -774,7 +778,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe 3 Haus & Grund-Ortsvereine mit dem Vortragsangebot an.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1355,7 +1359,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich sende die JOIN-Partneranfrage ab und vereinbare die ersten 5 Betriebsgespräche.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 712,
       "scores": {
         "problem": 72,
@@ -1560,10 +1564,6 @@
   "log": [
     {
       "time": "2026-12-17T16:59:19+00:00",
-      "text": "FamilienZentrale ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:59:19+00:00",
       "text": "TechPate ist launchbereit!"
     },
     {
@@ -1677,6 +1677,10 @@
     {
       "time": "2026-12-17T19:43:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:43:53+00:00",
+      "text": "Lauf 60 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
