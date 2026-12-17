@@ -418,7 +418,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Wie verdienen Legal-Tech-Anbieter heute: Provision, Kanzleikooperation, Verbände?",
+      "current_activity": "fertig: AnspruchKlar: Lotse für Sammelklagen, kostenlos für Verbraucher.",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt."
       },
@@ -453,7 +453,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Welche Dokumente muss ein Milchviehbetrieb in Bayern führen? Düngebedarf, Stoffstrom, HIT, QM-Milch.",
+      "current_activity": "entscheidet: Start: Milchviehbetriebe in Bayern, 40–150 Kühe. Konditionalitäten-Checkliste 2026 der LfL als Gerüst.",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt."
       },
@@ -1653,6 +1653,26 @@
       "who": "f13",
       "kind": "recherchiert",
       "text": "Ab wann ist eine Übungs-App ein Medizinprodukt nach MDR? Und was zahlen Selbstzahler?"
+    },
+    {
+      "time": "2026-12-17T16:08:43+00:00",
+      "who": "f11",
+      "kind": "entscheidet",
+      "text": "Klageregister-Lotse: Verbraucher finden passende Sammelklagen; Verbände zahlen für Reichweite, nicht der Verbraucher.",
+      "source": "https://www.vzbv.de/rechtsdurchsetzung"
+    },
+    {
+      "time": "2026-12-17T16:08:43+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "AnspruchKlar: Lotse für Sammelklagen, kostenlos für Verbraucher."
+    },
+    {
+      "time": "2026-12-17T16:08:44+00:00",
+      "who": "f12",
+      "kind": "entscheidet",
+      "text": "Start: Milchviehbetriebe in Bayern, 40–150 Kühe. Konditionalitäten-Checkliste 2026 der LfL als Gerüst.",
+      "source": "https://www.lfl.bayern.de/mam/cms07/iem/dateien/by_konditionalit%C3%A4ten_checkliste_2026.pdf"
     }
   ]
 }

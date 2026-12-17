@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:08:12+00:00",
+  "updated_at": "2026-12-17T16:08:44+00:00",
   "running": true,
   "round": 10,
   "phases": [
@@ -617,7 +617,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "recherchiert: Welche Dokumente muss ein Milchviehbetrieb in Bayern führen? Düngebedarf, Stoffstrom, HIT, QM-Milch.",
+      "current_activity": "entscheidet: Start: Milchviehbetriebe in Bayern, 40–150 Kühe. Konditionalitäten-Checkliste 2026 der LfL als Gerüst.",
       "score": 66,
       "scores": {
         "problem": 8,
@@ -687,7 +687,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "recherchiert: Wie verdienen Legal-Tech-Anbieter heute: Provision, Kanzleikooperation, Verbände?",
+      "current_activity": "fertig: AnspruchKlar: Lotse für Sammelklagen, kostenlos für Verbraucher.",
       "score": 60,
       "scores": {
         "problem": 7,
@@ -928,25 +928,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:57:35+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Experten-Dossier Events abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:57:35+00:00",
-      "who": "f16",
-      "kind": "liest",
-      "text": "game-Verband und Studie zur Games-Branche 2026",
-      "source": "https://background.tagesspiegel.de/digitalisierung-und-ki/monitoring/mehr-unternehmen-weniger-beschaeftigte-deutsche-games-branche-erholt-sich-nur-langsam"
-    },
-    {
-      "time": "2026-12-17T15:58:09+00:00",
-      "who": "f16",
-      "kind": "denkt",
-      "text": "Markt boomt, aber deutsche Studios profitieren kaum, kleine Firmen geben auf: die Studios sind die Kunden"
-    },
     {
       "time": "2026-12-17T15:58:09+00:00",
       "who": "f16",
@@ -1422,6 +1403,26 @@
       "who": "f13",
       "kind": "recherchiert",
       "text": "Ab wann ist eine Übungs-App ein Medizinprodukt nach MDR? Und was zahlen Selbstzahler?"
+    },
+    {
+      "time": "2026-12-17T16:08:43+00:00",
+      "who": "f11",
+      "kind": "entscheidet",
+      "text": "Klageregister-Lotse: Verbraucher finden passende Sammelklagen; Verbände zahlen für Reichweite, nicht der Verbraucher.",
+      "source": "https://www.vzbv.de/rechtsdurchsetzung"
+    },
+    {
+      "time": "2026-12-17T16:08:43+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "AnspruchKlar: Lotse für Sammelklagen, kostenlos für Verbraucher."
+    },
+    {
+      "time": "2026-12-17T16:08:44+00:00",
+      "who": "f12",
+      "kind": "entscheidet",
+      "text": "Start: Milchviehbetriebe in Bayern, 40–150 Kühe. Konditionalitäten-Checkliste 2026 der LfL als Gerüst.",
+      "source": "https://www.lfl.bayern.de/mam/cms07/iem/dateien/by_konditionalit%C3%A4ten_checkliste_2026.pdf"
     }
   ]
 }
