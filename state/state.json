@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 91,
-    "founder_tasks": 272
+    "runs": 92,
+    "founder_tasks": 275
   },
   "startups": [
     {
@@ -803,7 +803,7 @@
         "v-marketing": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       },
       "score": 804,
-      "rank": 8,
+      "rank": 9,
       "scores": {
         "problem": 80,
         "markt": 72,
@@ -1746,7 +1746,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -1759,19 +1759,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pendelstrecken (Wohnort-Bezug), Dienstbeginne, Telefonnummern von Mitarbeitenden, AGB-Kernpunkte. Top-Risiken: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG); Freiwilligkeit (§ 26 Abs. 2 BDSG); Open Data (Lizenz der Datenquelle). Anwältin prüft: Muster-Betriebsvereinbarung.",
         "v-finanzen": "Finanzplan 36 Monate: 800 Standorte (über Partner) in Monat 36, Umsatz ca. 20000 €/Monat; Break-even inkl. Gehalt Monat 22; Finanzierungsbedarf ca. 41900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen."
+        "v-markt": "Markt-Update: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen.",
+        "v-marketing": "Marketing-Plan: 25 zahlende Standorte in 90 Tagen über Einrichtungsleitungen Pflegeheime NRW (Direktansprache); Budget ca. 1100 €."
       },
-      "score": 768,
+      "score": 772,
       "rank": 17,
       "scores": {
         "problem": 76,
         "markt": 68,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 70,
-        "qualitaet": 88
+        "qualitaet": 89
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Einrichtungsleitungen Pflegeheime NRW (Direktansprache)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f19/",
       "history": [
         {
@@ -1829,10 +1830,14 @@
         {
           "round": 85,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 92,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 85,
-      "deepen_index": 5
+      "last_round": 92,
+      "deepen_index": 6
     },
     {
       "id": "f20",
@@ -1845,7 +1850,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -1858,19 +1863,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Anfragen von Endkunden (Name, Adresse, Verbrauch, Fotos), AGB-Kernpunkte. Top-Risiken: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026)); Auftragsverarbeitung (Art. 28 DSGVO); Keine technischen Zusagen (BGB, UWG). Anwältin prüft: KI-Kennzeichnung, AV-Vertrag.",
         "v-finanzen": "Finanzplan 36 Monate: 550 Betriebe in Monat 36, Umsatz ca. 99000 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 1700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Antwortet da ein Roboter meinen Kunden?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst."
+        "v-markt": "Markt-Update: Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst.",
+        "v-marketing": "Marketing-Plan: 30 zahlende Betriebe in 90 Tagen über Solarteur-Facebook-Gruppen und Großhändler; Budget ca. 1500 €."
       },
-      "score": 832,
+      "score": 836,
       "rank": 4,
       "scores": {
         "problem": 84,
         "markt": 76,
-        "umsetzbarkeit": 87,
+        "umsetzbarkeit": 88,
         "geschaeftsmodell": 80,
-        "qualitaet": 89
+        "qualitaet": 90
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Solarteur-Facebook-Gruppen und Großhändler) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f20/",
       "history": [
         {
@@ -1920,10 +1926,14 @@
         {
           "round": 85,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 92,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 85,
-      "deepen_index": 5
+      "last_round": 92,
+      "deepen_index": 6
     },
     {
       "id": "f21",
@@ -1936,7 +1946,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -1949,19 +1959,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette.",
         "v-finanzen": "Finanzplan 36 Monate: 320 Kanzleien in Monat 36, Umsatz ca. 58438 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 2500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit der Verschwiegenheitspflicht vereinbar?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen."
+        "v-markt": "Markt-Update: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen.",
+        "v-marketing": "Marketing-Plan: 15 zahlende Kanzleien in 90 Tagen über Steuerberaterkammern und Kanzlei-Stammtische; Budget ca. 1500 €."
       },
-      "score": 804,
-      "rank": 9,
+      "score": 808,
+      "rank": 8,
       "scores": {
         "problem": 82,
         "markt": 72,
-        "umsetzbarkeit": 83,
+        "umsetzbarkeit": 84,
         "geschaeftsmodell": 76,
-        "qualitaet": 89
+        "qualitaet": 90
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Steuerberaterkammern und Kanzlei-Stammtische) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f21/",
       "history": [
         {
@@ -2011,10 +2022,14 @@
         {
           "round": 85,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 92,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 85,
-      "deepen_index": 5
+      "last_round": 92,
+      "deepen_index": 6
     }
   ],
   "superagent": {
@@ -2022,13 +2037,9 @@
     "directives": [
       "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:53:28+00:00"
+    "updated_at": "2026-12-17T19:53:35+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T15:56:29+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T15:56:32+00:00",
       "text": "Lauf 4 startet mit Ben, Clara, Luca"
@@ -2824,87 +2835,15 @@
     {
       "time": "2026-12-17T19:53:30+00:00",
       "text": "Lauf 92 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T19:53:35+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "session_start_round": 85,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f11",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f11",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f12",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f12",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f12",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:22+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:22+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:22+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:26+00:00",
-      "who": "f13",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:27+00:00",
-      "who": "f13",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:27+00:00",
-      "who": "f13",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:27+00:00",
-      "who": "f14",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:27+00:00",
       "who": "f14",
@@ -4032,6 +3971,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "TechPate: Klarer Hauptkanal (Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen) und messbare Zielzahl; realistisc"
+    },
+    {
+      "time": "2026-12-17T19:53:33+00:00",
+      "who": "f19",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:33+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:33+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:33+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:33+00:00",
+      "who": "f20",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:34+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:34+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:34+00:00",
+      "who": "f21",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:34+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Klarer Hauptkanal (Einrichtungsleitungen Pflegeheime NRW (Direktansprache)) und messbare Zielzahl; realistisch"
+    },
+    {
+      "time": "2026-12-17T19:53:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Klarer Hauptkanal (Solarteur-Facebook-Gruppen und Großhändler) und messbare Zielzahl; realistisch, wenn der Fo"
+    },
+    {
+      "time": "2026-12-17T19:53:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: Klarer Hauptkanal (Steuerberaterkammern und Kanzlei-Stammtische) und messbare Zielzahl; realistisch, wenn der "
     }
   ]
 }
