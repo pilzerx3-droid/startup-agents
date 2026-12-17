@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:41:51+00:00",
+  "updated_at": "2026-12-17T17:42:51+00:00",
   "running": true,
   "round": 51,
   "phases": [
@@ -307,7 +307,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Kanzleien mit Heilberufe-Schwerpunkt: ETL Gesundheitswesen, Ecovis KSO, Rödl",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1551,18 +1551,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T16:51:15+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "Landingpage mit Margen-Rechner und Warteliste gebaut und getestet"
-    },
-    {
-      "time": "2026-12-17T16:51:15+00:00",
-      "who": "f09",
-      "kind": "schreibt",
-      "text": "Landingpage mit Pflichten-Check und Ortsvereins-Warteliste"
-    },
-    {
-      "time": "2026-12-17T16:51:15+00:00",
       "who": "f10",
       "kind": "schreibt",
       "text": "Landingpage mit CRA-Betroffenheitscheck und Erstgespräch-Formular"
@@ -2030,6 +2018,20 @@
       "who": "f01",
       "kind": "fertig",
       "text": "Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:42:51+00:00",
+      "who": "f02",
+      "kind": "liest",
+      "text": "IWW PFB: Umsatzsteuerfreiheit bei Physio nur mit Verordnung – Belege pro Behandlung sind steuerlich heikel",
+      "source": "https://www.iww.de/pfb/wirtschaftsberatung/gesundheitsfachberufe-aktuelle-probleme-aus-beratungssicht-f91332"
+    },
+    {
+      "time": "2026-12-17T17:42:51+00:00",
+      "who": "f02",
+      "kind": "recherchiert",
+      "text": "Kanzleien mit Heilberufe-Schwerpunkt: ETL Gesundheitswesen, Ecovis KSO, Rödl",
+      "source": "https://www.etl.de/branchen/gesundheitswesen/"
     }
   ]
 }
