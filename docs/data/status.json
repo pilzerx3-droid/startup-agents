@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:46:13+00:00",
+  "updated_at": "2026-12-17T22:46:15+00:00",
   "running": true,
   "round": 101,
   "phases": [
@@ -801,7 +801,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "denkt: Ab 27.09.2026 verbietet das UWG Klimaneutral-Aussagen auf Kompensationsbasis. Kunden wollen meinen Bericht genau dafür nutzen; ich muss das im Vertrag abfangen",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "score": 800,
       "scores": {
         "problem": 78,
@@ -1922,18 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T19:54:45+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "VermieterLeicht: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:49+00:00",
-      "who": "f10",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
       "time": "2026-12-17T19:54:49+00:00",
       "who": "f10",
       "kind": "schreibt",
@@ -2405,6 +2393,18 @@
       "who": "f05",
       "kind": "denkt",
       "text": "Ab 27.09.2026 verbietet das UWG Klimaneutral-Aussagen auf Kompensationsbasis. Kunden wollen meinen Bericht genau dafür nutzen; ich muss das im Vertrag abfangen"
+    },
+    {
+      "time": "2026-12-17T22:46:15+00:00",
+      "who": "f05",
+      "kind": "entscheidet",
+      "text": "Kein Siegel, Vermerk 'nicht geprüft' und Formulierungshilfe als Beilage jedes Berichts"
+    },
+    {
+      "time": "2026-12-17T22:46:15+00:00",
+      "who": "f05",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
