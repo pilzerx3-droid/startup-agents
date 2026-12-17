@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 18,
-    "founder_tasks": 58
+    "runs": 19,
+    "founder_tasks": 61
   },
   "startups": [
     {
@@ -70,7 +70,7 @@
         "markt": "Marktanalyse: Zielgruppe nach Berufsgruppen geschätzt (Physio-Praxisinhaber ca. 35–45 Tsd., freiberufliche Hebammen ca. 15–20 Tsd., Heilpraktiker ca. 45–50 Tsd. – Schätzungen, Belegquellen BFB-Statistik 2025 und Verbände verlinkt, Werte noch nicht verifiziert). Steuerberater mit Heilberufe-Fokus: Fachberater für das Gesundheitswesen und Spezialkanzleien (z. B. ETL ADVISION) als Kanal. Wettbewerber: sevDesk, lexoffice/Lexware Office, DATEV Unternehmen online, Candis, Abrechnungssoftware (Theorg, Starke Software) mit Preisen 10–60 €/Monat."
       },
       "score": 66,
-      "rank": 11,
+      "rank": 13,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -115,7 +115,7 @@
         "markt": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung)."
       },
       "score": 66,
-      "rank": 12,
+      "rank": 14,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -655,7 +655,7 @@
         "markt": "Marktanalyse: Landessportbünde sind digital aktiv, aber als Vermittler, nicht Käufer – LSB Niedersachsen, Hessen und ein weiterer LSB betreiben gemeinsam ein Vergleichsportal für Vereinssoftware (2025/2026), bieten KI-Workshops, Förderprogramme Digitalisierung und VIBSS-Vereinsberatung. Chance: FestFertig ins Vergleichsportal und in Förderprogramme bringen; Lizenzkauf durch LSB unwahrscheinlicher als gedacht. Brücke: Pilotkommune. Wettbewerb: Vereinssoftware (easyVerein, ClubDesk, SportMember, kostenlose Lösungen), DFB Digitales Vereinsheim."
       },
       "score": 66,
-      "rank": 13,
+      "rank": 15,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -733,27 +733,28 @@
       "background": "Mutter von drei Kindern, Projektmanagerin",
       "field": "Familie & Alltag",
       "startup_name": "FamilienZentrale",
-      "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: liest Kita- und Schulmails, macht daraus Termine, Fristen und Aufgaben für beide Eltern und hilft bei Betreuungslücken – 6 € pro Elternteil und Monat, steuerfrei für Mitarbeitende.",
-      "phase_index": 2,
+      "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: liest Kita- und Schulmails, macht daraus Termine, Fristen und Aufgaben für beide Eltern und hilft bei Betreuungslücken – 6 € pro Elternteil und Monat.",
+      "phase_index": 3,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "fertig: Steuerhebel gilt wohl nur für Vermittlungsmodul – Kanal Benefit-Plattformen.",
+      "current_activity": "Geschäftsmodell: Preis 6 € vs. Sachbezug-Budget, Partner für Betreuungsvermittlung, CAC über HR-Netzwerke und Benefit-Plattformen als Kanal rechnen.",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
-        "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat."
+        "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat.",
+        "markt": "Marktanalyse: § 3 Nr. 34a EStG begünstigt laut Familienportal und Lohnsteuer-Richtlinien die Beratung und Vermittlung von Betreuungspersonen durch Dienstleister sowie Notfallbetreuung (bis 600 €/Jahr) – eine reine Organisations-App fällt voraussichtlich nicht darunter; nur ein echtes Vermittlungsmodul (mit Partner) könnte es. Plan B steuerlich: Sachbezug innerhalb der 50-€-Freigrenze (mit Steuerberater zu prüfen). Wettbewerber: pme Familienservice und andere Familienservices (Rahmenverträge), Benefit-Plattformen (Probonio, Hrmony, Belonio), kostenlose Familienkalender (TimeTree, Cozi, FamCal)."
       },
-      "score": 70,
-      "rank": 15,
+      "score": 68,
+      "rank": 11,
       "scores": {
         "problem": 7,
-        "markt": 7,
+        "markt": 6,
         "umsetzbarkeit": 7,
-        "geschaeftsmodell": 7,
-        "qualitaet": 7
+        "geschaeftsmodell": 6,
+        "qualitaet": 8
       },
-      "directive": "Lass in der Marktanalyse die Einordnung unter § 3 Nr. 34a EStG mit Quelle prüfen und finde Preise von pme und Benefit-Plattformen.",
-      "feedback": "Budgets gut recherchiert, Steuerhebel klug, Kaufprozess realistisch eingeschätzt. Die steuerliche Einordnung ist offen.",
+      "directive": "Rechne im Geschäftsmodell den Kanal Benefit-Plattformen (Provision, Listung) und ein Partnermodell mit einem Familienservice.",
+      "feedback": "Ehrlicher Steuerbefund, kluger Ausweg über Benefit-Plattformen und Familienservice-Partner.",
       "landing_page": null,
       "history": [
         {
@@ -763,9 +764,13 @@
         {
           "round": 12,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 19,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
         }
       ],
-      "last_round": 12
+      "last_round": 19
     },
     {
       "id": "f18",
@@ -774,26 +779,27 @@
       "field": "Senioren & Generation 60+",
       "startup_name": "TechPate",
       "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten, 34 € im Monat.",
-      "phase_index": 2,
+      "phase_index": 3,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "fertig: Kaum bezahlte Konkurrenz – Lücke oder fehlende Zahlungsbereitschaft. Preistest nötig.",
+      "current_activity": "Geschäftsmodell: Preis-Test 19/34 €, Paten-Auslastung, CAC über Anlass-Marketing (Banken, Verbraucherschutz-Kooperationen) rechnen.",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
-        "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern."
+        "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
+        "markt": "Marktanalyse: Kostenlose Angebote dominieren (Digitallotsen, Volkshochschulen, Schüler-helfen-Senioren-Aktionen, Verbraucherzentralen-Infos, Mobilfunker-Ratgeber). Bezahlte, laufende Abo-Hilfe mit festem Paten ist in Deutschland kaum vertreten – Indiz für Lücke oder für fehlende Zahlungsbereitschaft. Senioren online laut Bitkom drei Viertel; Zielgruppe Kinder auf Distanz geschätzt 1,5–2,5 Mio. Haushalte. Anlässe (TAN-Umstellung, Betrug) als Einstieg; Betrugs-Check als Kernnutzen, der kostenlos nicht in 15 Minuten verfügbar ist."
       },
-      "score": 70,
-      "rank": 16,
+      "score": 68,
+      "rank": 12,
       "scores": {
         "problem": 7,
         "markt": 6,
         "umsetzbarkeit": 8,
         "geschaeftsmodell": 6,
-        "qualitaet": 8
+        "qualitaet": 7
       },
-      "directive": "Finde echte Wettbewerber mit Preisen und klär, wie viele Ältere mit Kindern auf Distanz leben.",
-      "feedback": "Vorbildliche Abo-Rechnung mit Kosten je Minute und ehrlichem 10-Familien-Test. Marge dünn, aber mit Plan.",
+      "directive": "Plane im Geschäftsmodell einen Preistest mit 30 Familien (19 vs. 34 €) und rechne den Gutschein-Kanal.",
+      "feedback": "Klare Lückenanalyse, ehrlich zur Zahlungsbereitschaft. Gute Kaufanlässe.",
       "landing_page": null,
       "history": [
         {
@@ -803,37 +809,32 @@
         {
           "round": 12,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 19,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
         }
       ],
-      "last_round": 12
+      "last_round": 19
     },
     {
       "id": "f19",
       "founder": "Yasmin",
       "background": "Reisebloggerin",
       "field": "Reisen & Mobilität",
-      "startup_name": "TicketPilot",
-      "one_liner": "Das Deutschlandticket-Job für kleine Firmen ohne Verwaltungsaufwand: Wir richten es ein, sammeln Anmeldungen, rechnen Zuschuss und Lohnsteuer sauber ab – ab 2 € pro Ticket und Monat.",
-      "phase_index": 2,
+      "startup_name": null,
+      "one_liner": null,
+      "phase_index": 0,
       "attempts": 0,
       "status": "aktiv",
-      "pivots": 0,
-      "current_activity": "denkt: NAVIT vergleicht schon 9 Deutschlandticket-Anbieter für Firmen. Mein Markt ist voller als gedacht.",
-      "summaries": {
-        "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
-        "idee": "Yasmin klärt zuerst die Entschädigung: Für Deutschlandticket-Inhaber gibt es laut DB nur 1,50 € je Verspätung ab 60 Minuten, ausgezahlt erst ab 4 €. Zu klein für ein Geschäftsmodell. Sie wechselt zu Problemfeld 3: Jobticket für Arbeitgeber. Kleine Firmen scheuen den Aufwand (Vertrag mit Verkehrsunternehmen, Mindestzuschuss 25 % für Rabatt, Lohnabrechnung, Ein- und Austritte). TicketPilot übernimmt Einrichtung und laufende Verwaltung."
-      },
-      "score": 68,
+      "pivots": 1,
+      "current_activity": "Pivot: sucht eine neue Idee",
+      "summaries": {},
+      "score": null,
       "rank": 21,
-      "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 6,
-        "qualitaet": 8
-      },
-      "directive": "Zähle die Verkehrsunternehmen mit DT-Job-Programm und prüfe Mobilitätsbudget-Anbieter als Wettbewerber.",
-      "feedback": "Anweisung exakt befolgt: Entschädigung zu klein, sauberer Wechsel zu einem B2B-Problem mit Zahler.",
+      "scores": {},
+      "directive": "Pivot: Prüfe in einer neuen Ideenphase das Pendler-Ausfallmanagement für Schichtbetriebe (Pflege, Logistik) – wer zahlt, wie groß ist der Schaden durch Zugausfälle, welche Daten gibt es.",
+      "feedback": "Vorbildlich ehrliche Analyse: Der Jobticket-Markt ist besetzt und für Arbeitgeber kostenlos. Kein tragfähiges Geschäft.",
       "landing_page": null,
       "history": [
         {
@@ -843,9 +844,13 @@
         {
           "round": 12,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 19,
+          "event": "Pivot: 'TicketPilot' verworfen"
         }
       ],
-      "last_round": 12
+      "last_round": 19
     },
     {
       "id": "f20",
@@ -904,7 +909,7 @@
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat."
       },
       "score": 72,
-      "rank": 14,
+      "rank": 16,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -929,11 +934,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 18: Ben, Clara und Luca liefern realistische Marktanalysen. Luca hat einen sehr kleinen Markt – Warnsignal. Alle freigegeben.",
+    "summary": "Lauf 19: Sarah und Emil freigegeben. Yasmin hat ehrlich festgestellt, dass TicketPilot keinen Platz im Markt hat – Superagent ordnet einen Pivot an.",
     "directives": [
-      "Geschäftsmodell: Zeige, ab wie vielen Kunden das Startup eine Person ernährt (ca. 4.000 € Monatsumsatz)."
+      "Ein Pivot ist kein Scheitern: früh wechseln spart Monate."
     ],
-    "updated_at": "2026-12-17T16:24:47+00:00"
+    "updated_at": "2026-12-17T16:26:26+00:00"
   },
   "log": [
     {
@@ -1115,40 +1120,19 @@
     {
       "time": "2026-12-17T16:24:50+00:00",
       "text": "Lauf 19 startet mit Sarah, Emil, Yasmin"
+    },
+    {
+      "time": "2026-12-17T16:26:26+00:00",
+      "text": "Yasmin: Pivot, 'TicketPilot' wird verworfen"
+    },
+    {
+      "time": "2026-12-17T16:26:26+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f17",
-    "f18",
-    "f19"
-  ],
+  "batch": [],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:55:50+00:00",
-      "who": "f11",
-      "kind": "fertig",
-      "text": "Experten-Dossier Recht abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:55:52+00:00",
-      "who": "f12",
-      "kind": "liest",
-      "text": "Bayerische Umfrage zu Bürokratie: Dokumentationspflichten und Termine belasten am meisten",
-      "source": "https://www.topagrar.com/betriebsleitung/news/dokumentationspflichten-und-terminvorgaben-belasten-bauern-am-meisten-20002988.html"
-    },
-    {
-      "time": "2026-12-17T15:55:52+00:00",
-      "who": "f12",
-      "kind": "entscheidet",
-      "text": "Favorit: Dokumentations- und Fristen-Assistent für Familienbetriebe"
-    },
-    {
-      "time": "2026-12-17T15:55:53+00:00",
-      "who": "f12",
-      "kind": "fertig",
-      "text": "Experten-Dossier Landwirtschaft abgegeben"
-    },
     {
       "time": "2026-12-17T15:55:53+00:00",
       "who": "f13",
@@ -2361,6 +2345,30 @@
       "kind": "denkt",
       "text": "NAVIT vergleicht schon 9 Deutschlandticket-Anbieter für Firmen. Mein Markt ist voller als gedacht.",
       "source": "https://www.navit.com/blog-de/beste-anbieter-deutschlandticket"
+    },
+    {
+      "time": "2026-12-17T16:26:25+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Keine tragfähige Lücke gefunden – ich empfehle einen Pivot."
+    },
+    {
+      "time": "2026-12-17T16:26:25+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Sarah: Steuerhebel fällt weitgehend weg, Kanal Benefit-Plattformen klug – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:26:25+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Emil: kaum bezahlte Konkurrenz, Preistest nötig – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:26:26+00:00",
+      "who": "superagent",
+      "kind": "entscheidet",
+      "text": "Yasmin: TicketPilot ohne Lücke. Pivot auf Pendler-Ausfallmanagement für Schichtbetriebe."
     }
   ]
 }
