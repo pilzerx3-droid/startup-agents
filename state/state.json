@@ -213,7 +213,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "entscheidet: Fokus Shopify-Modehändler: Größenberatung vor dem Kauf statt Retourenportal danach.",
+      "current_activity": "fertig: RetourRadar: Ursachen-Dashboard plus Fit-Hinweise, Ersparnis ca. 13–21 Tsd. € bei 1 Mio. € Shop (Schätzung).",
       "summaries": {
         "expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt."
       },
@@ -248,7 +248,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "denkt: Tempo-Assistent oder Integrationsleitfaden – was zahlen Arbeitgeber wirklich?",
+      "current_activity": "entscheidet: Tempo-Assistent gewinnt: Arbeitgeber zahlen für schnellere Zusagen, nicht für Leitfäden.",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt."
       },
@@ -1479,6 +1479,19 @@
       "kind": "entscheidet",
       "text": "Fokus Shopify-Modehändler: Größenberatung vor dem Kauf statt Retourenportal danach.",
       "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
+    },
+    {
+      "time": "2026-12-17T16:05:21+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "RetourRadar: Ursachen-Dashboard plus Fit-Hinweise, Ersparnis ca. 13–21 Tsd. € bei 1 Mio. € Shop (Schätzung)."
+    },
+    {
+      "time": "2026-12-17T16:05:21+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Tempo-Assistent gewinnt: Arbeitgeber zahlen für schnellere Zusagen, nicht für Leitfäden.",
+      "source": "https://www.stepstone.de/e-recruiting/hr-wissen/recruiting/time-to-hire-berechnen-durchschnitt"
     }
   ]
 }

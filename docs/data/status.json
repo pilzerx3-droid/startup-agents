@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:04:53+00:00",
+  "updated_at": "2026-12-17T16:05:21+00:00",
   "running": true,
   "round": 8,
   "phases": [
@@ -164,7 +164,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "entscheidet: Fokus Shopify-Modehändler: Größenberatung vor dem Kauf statt Retourenportal danach.",
+      "current_activity": "fertig: RetourRadar: Ursachen-Dashboard plus Fit-Hinweise, Ersparnis ca. 13–21 Tsd. € bei 1 Mio. € Shop (Schätzung).",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -414,7 +414,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "denkt: Tempo-Assistent oder Integrationsleitfaden – was zahlen Arbeitgeber wirklich?",
+      "current_activity": "entscheidet: Tempo-Assistent gewinnt: Arbeitgeber zahlen für schnellere Zusagen, nicht für Leitfäden.",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -884,19 +884,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:54:58+00:00",
-      "who": "f12",
-      "kind": "recherchiert",
-      "text": "Landwirtschaft: Bürokratie, Direktvermarktung, Hofnachfolge"
-    },
-    {
-      "time": "2026-12-17T15:55:49+00:00",
-      "who": "f11",
-      "kind": "liest",
-      "text": "vzbv-Gutachten zu Legal Tech und Regelungsvorhaben 2026",
-      "source": "https://www.vzbv.de/sites/default/files/2024-02/23-12-02_vzbv_Gutachten_Legal-Tech.pdf"
-    },
     {
       "time": "2026-12-17T15:55:50+00:00",
       "who": "f11",
@@ -1379,6 +1366,19 @@
       "kind": "entscheidet",
       "text": "Fokus Shopify-Modehändler: Größenberatung vor dem Kauf statt Retourenportal danach.",
       "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
+    },
+    {
+      "time": "2026-12-17T16:05:21+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "RetourRadar: Ursachen-Dashboard plus Fit-Hinweise, Ersparnis ca. 13–21 Tsd. € bei 1 Mio. € Shop (Schätzung)."
+    },
+    {
+      "time": "2026-12-17T16:05:21+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Tempo-Assistent gewinnt: Arbeitgeber zahlen für schnellere Zusagen, nicht für Leitfäden.",
+      "source": "https://www.stepstone.de/e-recruiting/hr-wissen/recruiting/time-to-hire-berechnen-durchschnitt"
     }
   ]
 }
