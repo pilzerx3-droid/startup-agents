@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:58:21+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T17:58:46+00:00",
+  "running": false,
   "round": 55,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 54,
-    "founder_tasks": 161,
+    "runs": 55,
+    "founder_tasks": 164,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 54: CRA-Ready, AnspruchKlar und HofAkte bereiten Gespräche vor. CRA-Ready hat seit Start der Meldepflicht den stärksten Rückenwind (PwC: 50 % ohne Meldekanal) und schärft sein Einstiegspaket. HofAkte verifiziert endlich die Marktgröße, entdeckt aber mit dem LKP-Ackerchef einen Konkurrenten im eigenen Kanal und reagiert richtig mit Andocken. AnspruchKlar bestätigt die Lücke bei Versicherern, bleibt aber vom langen B2B-Vertrieb abhängig. Zwölf von 21 Gründern sind mit der Gesprächsvorbereitung fertig.",
+    "summary": "Lauf 55: WeiterStark, FanKasse und FestFertig bereiten Gespräche vor, und bei allen drei verbessert die Recherche den Fit. WeiterStark findet mit dem Branchenreport Physiotherapie 2026 einen Beleg, dass fast alle Praxen schon Selbstzahler verkaufen. FanKasse trifft mit leeren, geblockten Terminen in Leipzig einen benannten Schmerz. FestFertig entdeckt Landratsämter als Zahler. Fünfzehn von 21 Gründern sind fertig vorbereitet.",
     "directives": [
-      "Alle: Prüfen, ob ein Partner im eigenen Kanal (Verband, Plattform) gerade selbst eine ähnliche Funktion startet.",
-      "Alle: Marktzahlen im Pitch durch die jetzt gefundenen Primärquellen ersetzen.",
+      "Alle: Prüfen, wer heute schon Zeit oder Geld in das Problem steckt (Schulungen, Checklisten) – das ist der wahrscheinlichste Zahler.",
+      "Alle: Erfolgsschwellen vor dem ersten Gespräch festlegen und nach 10 Gesprächen auswerten.",
       "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:55:08+00:00"
+    "updated_at": "2026-12-17T17:58:46+00:00"
   },
   "startups": [
     {
@@ -313,6 +309,77 @@
       }
     },
     {
+      "id": "f13",
+      "founder": "Hannah",
+      "background": "Physiotherapeutin und Läuferin",
+      "field": "Sport & Fitness",
+      "name": "WeiterStark",
+      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich starte die Videoproduktion und vereinbare die ersten 5 Praxisgespräche.",
+      "score": 804,
+      "scores": {
+        "problem": 80,
+        "markt": 76,
+        "umsetzbarkeit": 82,
+        "geschaeftsmodell": 78,
+        "qualitaet": 86
+      },
+      "rank": 5,
+      "directive": "Videoproduktion starten und 5 Praxisgespräche führen; MDR-Abgrenzung vor Pilotstart klären.",
+      "feedback": "Sehr gute Recherche: Branchenreport 2026 (500 Praxen) belegt 86,8 % Selbstzahler-Angebot und 54,82 € Trainingsbeitrag; das entschärft das größte Modellrisiko. Abgrenzung zu Physitrack ist klar. Leitfaden prüft Wegfall nach Rezept und Modellvorliebe sinnvoll, Plan B (Brücke ins Training) ist klug. Offene Punkte: MDR/HWG-Prüfung und echte Kaufquote erst im Pilot.",
+      "pivots": 0,
+      "landing_page": "startups/f13/",
+      "history": [
+        {
+          "round": 3,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 10,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 38,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 45,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 55,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
+        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
+        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig."
+      }
+    },
+    {
       "id": "f02",
       "founder": "Jonas",
       "background": "Steuerberater mit Faible für Automatisierung",
@@ -333,7 +400,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 84
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "30 Kanzleien mit Fachberater Gesundheitswesen aus den Kammer-Suchdiensten listen, die ersten 10 E-Mails senden und die Nachforderungszeit je Mandant erfragen.",
       "feedback": "Gute Vorbereitung mit klarer Kanzlei-zuerst-Logik und einem neuen, belegten Argument (Verordnung als Voraussetzung der Umsatzsteuerbefreiung, BFH XI R 13/14). Schwellen inklusive Plan B (Kanzlei-Lizenz) sind vorbildlich. Schwäche: Die Zielgruppengrößen sind weiterhin unbestätigte Schätzungen, und mehrere Kontakte (Rödl, KPMG-Niveau) passen nicht zu kleinen Praxen.",
       "pivots": 0,
@@ -404,7 +471,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 84
       },
-      "rank": 6,
+      "rank": 7,
       "directive": "Liste mit 60 Kölner Restaurants erstellen, DEHOGA Nordrhein und IG Gastro anfragen, erste 5 Besuche machen.",
       "feedback": "Gute lokale Vorbereitung mit IHK-Köln-Anlaufstellen und einer klugen Produktidee aus der Recherche: Alarm auch für günstiger gewordene Gerichte. Leitfaden ist alltagsnah (Besuchszeiten, Rechnungsformat, Kasse). Risiko: Ob Inhaber:innen wöchentlich Rechnungen fotografieren, ist der Knackpunkt; Plan B über digitale Großhändler-Rechnungen ist richtig.",
       "pivots": 0,
@@ -475,7 +542,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 86
       },
-      "rank": 7,
+      "rank": 8,
       "directive": "3 Ortsvereine mit dem Vortragsangebot anschreiben und die Vorlagen von einer Fachanwältin prüfen lassen.",
       "feedback": "Sehr gut: Vermieterbefragung 2026 liefert harte Zahlen (58 % mit 1–5 Einheiten, 29,5 % Betriebskosten-Konflikte, 59 % über 60), und die Gründerin zieht die richtige Folgerung für Kanal und Ansprache. Fristen Ende 2026 und 30.09.2027 sind echte Vortragsaufhänger. Kleine Schwäche: Die genauen Ortsvereine in Bochum/Dortmund/Essen sind noch nicht verifiziert.",
       "pivots": 0,
@@ -546,7 +613,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 86
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Landingpage auf VS umstellen und die 10 Bankberater-Anfragen verschicken; nach 5 Gesprächen auswerten.",
       "feedback": "Sehr gut recherchiert: VS statt VSME, Value-Chain-Cap ab 2027 und KfW-Panel-Zahlen (37 % ab 50 Beschäftigten) sind belegt und werden ehrlich in ihre Folgen übersetzt. Leitfaden trennt Banken und Zulieferer, Schwellen und Plan B sind klar. Risiko: Der Cap kann die Nachfrage aus Kundenanfragen senken; das Geschäft hängt stärker an Bankempfehlungen, die noch unbewiesen sind.",
       "pivots": 0,
@@ -617,7 +684,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 84
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "Shopify-Partnerkonto anlegen, Pitch-Rechnung mit 8-€-Szenario neu rechnen und 4 Agenturen anschreiben.",
       "feedback": "Ehrliche Korrektur: EHI 2026 zeigt Kosten je Retoure meist unter 10 €, die 15-€-Annahme wird zum oberen Szenario. Leitfaden prüft gut, ob Händler den Grund ihrer Retouren kennen. Agenturliste ist konkret, aber keine Agentur ist nachweislich modespezialisiert. Plan B (Audit 490 €) ist sinnvoll. Geschäftsmodell wird durch niedrigere Kosten je Retoure schwächer.",
       "pivots": 0,
@@ -688,7 +755,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 86
       },
-      "rank": 10,
+      "rank": 11,
       "directive": "KBM anschreiben, bei LKV/LKP nach Ackerchef-Export fragen und Pitch-Zahlen aktualisieren.",
       "feedback": "Wichtiger Fortschritt: Marktgröße jetzt mit LKV-Primärquelle (14.618 MLP-Betriebe, Ø 59,8 Kühe). Ehrlich benannt: LKV/LKP-Ackerchef besetzt einen Teil des Nutzens; die Antwort (Kontroll-Ordner über alles, Andocken statt Konkurrenz) ist schlüssig, aber noch unbewiesen. Leitfaden ist hofnah und praktisch. Stopp-Kriterium ist klug.",
       "pivots": 0,
@@ -736,72 +803,6 @@
         "MVP & Landingpage": "MVP: Landingpage mit interaktiver Kontroll-Checkliste (8 Nachweise zum Abhaken, Zähler 'bereit x/8', als nicht-amtliche Übersicht gekennzeichnet), Produktnutzen und Anmeldung für Betriebe, Maschinenringe und LKV-Berater. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Ordnerstruktur in einer einfachen Cloud-Ablage je Hof + SMS-Erinnerungen per Dienst, Einrichtung vor Ort durch Paul mit Ring-Mitarbeiter.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig."
-      }
-    },
-    {
-      "id": "f13",
-      "founder": "Hannah",
-      "background": "Physiotherapeutin und Läuferin",
-      "field": "Sport & Fitness",
-      "name": "WeiterStark",
-      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
-      "score": 780,
-      "scores": {
-        "problem": 80,
-        "markt": 72,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 76,
-        "qualitaet": 80
-      },
-      "rank": 11,
-      "directive": "Übergib die Menschen-Checkliste und starte die Videoproduktion.",
-      "feedback": "Saubere Messung der Kaufquote, rechtliche Punkte (MDR, HWG) erkannt. Launchbereit.",
-      "pivots": 0,
-      "landing_page": "startups/f13/",
-      "history": [
-        {
-          "round": 3,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 31,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 38,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 45,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
-        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
-        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste."
       }
     },
     {
@@ -1082,21 +1083,21 @@
       "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
-      "score": 748,
+      "current_activity": "Ich terminiere die 5 Clubbesuche und bereite die pretix-Testinstanz vor.",
+      "score": 752,
       "scores": {
-        "problem": 76,
-        "markt": 66,
+        "problem": 78,
+        "markt": 64,
         "umsetzbarkeit": 80,
-        "geschaeftsmodell": 72,
-        "qualitaet": 80
+        "geschaeftsmodell": 70,
+        "qualitaet": 84
       },
       "rank": 16,
-      "directive": "Übergib die Menschen-Checkliste und terminiere die Clubbesuche.",
-      "feedback": "Konkreter Leipzig-Plan mit Clubs und Bands, sinnvolle Kennzahlen. Launchbereit.",
+      "directive": "5 Clubbesuche terminieren und pretix-Testinstanz mit Schwelle aufsetzen; nach 5 Besuchen Abbruchkriterium prüfen.",
+      "feedback": "Lokale, aktuelle Quelle (Stadt nach Acht, Nov. 2026) belegt den Schmerz der leeren geblockten Termine; LiveKomm-Zahlen zeigen den Kostendruck. Kollektive als zweite Zielgruppe ist ein guter Fund. Leitfaden fragt Clubs und Bands getrennt. Schwäche: Geschäftsmodell bleibt klein (1 € je Ticket), Skalierung über Leipzig hinaus unklar; zwei der Zielclubs stammen aus dem Plan, nicht aus neuer Quelle.",
       "pivots": 0,
       "landing_page": "startups/f14/",
       "history": [
@@ -1127,6 +1128,10 @@
         {
           "round": 46,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 55,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -1136,7 +1141,79 @@
         "Geschäftsmodell & Preise": "Pilot 5 Leipziger Clubs (150–400 Plätze), je 4 Schwellen-Konzerte/Monat. Gebühr 1,00 € je bestätigtem Ticket (Fan) + 0 € für Club im Pilot. Annahme Abbruchquote: 35 % der Konzerte erreichen die 60 %-Schwelle nicht (Schätzung); bei Reservierung ohne Zahlung zusätzlich 20 % No-Show der Reservierer. Pilot ergibt ca. 13 bestätigte Konzerte/Monat × ca. 140 Tickets ≈ 1.800 € Monatsumsatz. Kosten pretix-Hosting ca. 50 €/Monat. Ab 30 Clubs trägt es eine Person (ca. 10 T€/Monat, Schätzung). LTV/CAC je Club ca. 10.",
         "Pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste."
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig."
+      }
+    },
+    {
+      "id": "f15",
+      "founder": "Clara",
+      "background": "Eventplanerin",
+      "field": "Events & Freizeit",
+      "name": "FestFertig",
+      "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich schreibe 10 Versicherungsagenturen und das Landratsamt Donau-Ries an.",
+      "score": 732,
+      "scores": {
+        "problem": 74,
+        "markt": 64,
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 66,
+        "qualitaet": 84
+      },
+      "rank": 17,
+      "directive": "10 Versicherungsagenturen und das Landratsamt Donau-Ries anschreiben; nach 4 Wochen auf den Kanal mit der besten Resonanz fokussieren.",
+      "feedback": "Wertvoller Fund: Landratsämter schulen Vereine bereits (Donau-Ries 04/2026) und sind ein plausibler Zahler; Fristen und Kosten aus dem Foliensatz machen das Produkt konkret. Ehrlich: kostenlose Checklisten von Versicherern existieren. Leitfaden deckt drei Gruppen ab. Schwäche: Drei Zahlergruppen gleichzeitig verdünnen den Fokus; Markt und Zahlungsbereitschaft bleiben unbewiesen.",
+      "pivots": 0,
+      "landing_page": "startups/f15/",
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 11,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 18,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 25,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 32,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 39,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 46,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 55,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Landessportbünde sind digital aktiv, aber als Vermittler, nicht Käufer – LSB Niedersachsen, Hessen und ein weiterer LSB betreiben gemeinsam ein Vergleichsportal für Vereinssoftware (2025/2026), bieten KI-Workshops, Förderprogramme Digitalisierung und VIBSS-Vereinsberatung. Chance: FestFertig ins Vergleichsportal und in Förderprogramme bringen; Lizenzkauf durch LSB unwahrscheinlicher als gedacht. Brücke: Pilotkommune. Wettbewerb: Vereinssoftware (easyVerein, ClubDesk, SportMember, kostenlose Lösungen), DFB Digitales Vereinsheim.",
+        "Geschäftsmodell & Preise": "Kommunen-Lizenz 1.200–3.000 €/Jahr je Gemeinde (nach Einwohnern), Versicherungsbüro-Lizenz 900 €/Jahr als Kundenbindungs-Tool. Break-even (Gründerin 2.500 €/Monat + 300 € Kosten): ca. 20 Kommunen oder Mix 12 Kommunen + 10 Büros. Förderprogramme: Deutsche Stiftung für Engagement und Ehrenamt (DSEE) und Landesförderung Ehrenamt-Digitalisierung als Anschubfinanzierung, nicht als Dauerzahlung. Freistaaten-Ehrenamtskarten-Partner möglich. 12 Monate: 8 Kommunen + 6 Büros ≈ 20 T€ ARR (Schätzung).",
+        "Pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig."
       }
     },
     {
@@ -1160,7 +1237,7 @@
         "geschaeftsmodell": 68,
         "qualitaet": 80
       },
-      "rank": 17,
+      "rank": 18,
       "directive": "Übergib die Menschen-Checkliste und terminiere die Interviews.",
       "feedback": "Konsequenter Plan: erst Interviews, dann Pilot, dann Partner. Betriebsverfassungsrecht richtig erkannt. Launchbereit mit Vorbehalt.",
       "pivots": 1,
@@ -1234,7 +1311,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 82
       },
-      "rank": 18,
+      "rank": 19,
       "directive": "JOIN-Partneranfrage absenden und 5 Betriebsgespräche führen; nach 5 Gesprächen Zwischenstand zu H2 (konkrete Verluste) melden.",
       "feedback": "Solide und ehrlich: StepStone-Erwartung von einer Woche und DGFP-Befund sind belegt, die Lücke bei JOIN ist geprüft, und es wird offen gesagt, dass Abspringen nur indirekt belegt ist. Vier Hypothesen mit Schwellen und klarem Einstellkriterium. Schwäche bleibt das Geschäftsmodell: Es hängt an einer JOIN-Partnerschaft, die noch nicht existiert.",
       "pivots": 0,
@@ -1282,72 +1359,6 @@
         "MVP & Landingpage": "MVP: Landingpage mit SLA-Ampel-Demo (Tabelle mit grün/gelb/rot nach Wartezeit), SMS-Beispiel und Warteliste für JOIN-Kunden. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). Anfrage an JOIN-Partnerprogramm als Text vorbereitet, noch nicht versendet (kein Absenderkonto). MVP-Ansatz: Make-Szenario JOIN → SMS-Dienst → Statusrückschreibung, erst für 3 Pilotbetriebe.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1 JOIN-Partneranfrage versenden (Entwurf liegt vor), Woche 1–4 3 Pilotbetriebe aus Warteliste/regionalen KMU (Handwerk, Logistik), Woche 4–12 Pilot mit Messung Zeit bis Rückmeldung. Abbruchkriterien angewendet: Monat 4 ohne JOIN-Listung → Personio-Marktplatz prüfen; < 15 zahlende Kunden bis Monat 6 oder < 30 % Verbesserung → einstellen. Erste 100 Kunden nur mit JOIN-Kanal realistisch. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: 61 % der Bewerbenden erwarten Rückmeldung binnen einer Woche (StepStone via IHK Lüneburg-Wolfsburg), DGFP betont Zusammenspiel HR/Fachbereich; JOIN nennt 2025/26 nur Job Studio als Neuheit, keine Freigabe-Funktion. Ehrlich: Abspringen wegen Wartezeit nur indirekt belegt. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/10 Fachabteilung als Engpass, 4/10 konkreter Verlust, 3/10 Pilot mit Folgepreis); sonst einstellen. 20 Kontakte: JOIN Partnerschaft/API, Make, Personio- und Recruitee-Marketplace, DGFP, KOFA, HWK Dortmund, IHK Bochum, bpa NRW, Logistikverbände. Drei Anschreiben fertig."
-      }
-    },
-    {
-      "id": "f15",
-      "founder": "Clara",
-      "background": "Eventplanerin",
-      "field": "Events & Freizeit",
-      "name": "FestFertig",
-      "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "denkt: Landratsämter machen Präsenz-Schulungen – ein digitaler Planer wäre deren Nachbereitung",
-      "score": 712,
-      "scores": {
-        "problem": 72,
-        "markt": 62,
-        "umsetzbarkeit": 78,
-        "geschaeftsmodell": 66,
-        "qualitaet": 78
-      },
-      "rank": 19,
-      "directive": "Übergib die Menschen-Checkliste und schreibe 10 Agenturen an.",
-      "feedback": "Realistischer Plan, Abbruch im Monat 4 konsequent. Launchbereit.",
-      "pivots": 0,
-      "landing_page": "startups/f15/",
-      "history": [
-        {
-          "round": 4,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 11,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 18,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 25,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 32,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 39,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 46,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Landessportbünde sind digital aktiv, aber als Vermittler, nicht Käufer – LSB Niedersachsen, Hessen und ein weiterer LSB betreiben gemeinsam ein Vergleichsportal für Vereinssoftware (2025/2026), bieten KI-Workshops, Förderprogramme Digitalisierung und VIBSS-Vereinsberatung. Chance: FestFertig ins Vergleichsportal und in Förderprogramme bringen; Lizenzkauf durch LSB unwahrscheinlicher als gedacht. Brücke: Pilotkommune. Wettbewerb: Vereinssoftware (easyVerein, ClubDesk, SportMember, kostenlose Lösungen), DFB Digitales Vereinsheim.",
-        "Geschäftsmodell & Preise": "Kommunen-Lizenz 1.200–3.000 €/Jahr je Gemeinde (nach Einwohnern), Versicherungsbüro-Lizenz 900 €/Jahr als Kundenbindungs-Tool. Break-even (Gründerin 2.500 €/Monat + 300 € Kosten): ca. 20 Kommunen oder Mix 12 Kommunen + 10 Büros. Förderprogramme: Deutsche Stiftung für Engagement und Ehrenamt (DSEE) und Landesförderung Ehrenamt-Digitalisierung als Anschubfinanzierung, nicht als Dauerzahlung. Freistaaten-Ehrenamtskarten-Partner möglich. 12 Monate: 8 Kommunen + 6 Büros ≈ 20 T€ ARR (Schätzung).",
-        "Pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste."
       }
     },
     {
@@ -1491,10 +1502,6 @@
   "log": [
     {
       "time": "2026-12-17T16:57:57+00:00",
-      "text": "HofAkte ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:57:57+00:00",
       "text": "WeiterStark ist launchbereit!"
     },
     {
@@ -1608,33 +1615,13 @@
     {
       "time": "2026-12-17T17:55:11+00:00",
       "text": "Lauf 55 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T17:58:46+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:59:46+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "Go-to-Market: DStV-Webinar, 5 Pilotkanzleien"
-    },
-    {
-      "time": "2026-12-17T16:59:46+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Pilot und Großhändler parallel, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:59:47+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Webinar und Pilot sauber, launchbereit"
-    },
-    {
-      "time": "2026-12-17T17:00:17+00:00",
-      "who": "f19",
-      "kind": "schreibt",
-      "text": "Landingpage mit Zugausfall-Demo und Formular für Anbieter und Einrichtungen"
-    },
     {
       "time": "2026-12-17T17:00:18+00:00",
       "who": "superagent",
@@ -2120,6 +2107,30 @@
       "who": "f15",
       "kind": "denkt",
       "text": "Landratsämter machen Präsenz-Schulungen – ein digitaler Planer wäre deren Nachbereitung"
+    },
+    {
+      "time": "2026-12-17T17:58:30+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:58:46+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Branchenreport entschärft das Verkaufsrisiko"
+    },
+    {
+      "time": "2026-12-17T17:58:46+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: lokaler Schmerz belegt, Erlösmodell bleibt klein"
+    },
+    {
+      "time": "2026-12-17T17:58:46+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Landratsämter als Zahler gefunden, Fokus nötig"
     }
   ]
 }
