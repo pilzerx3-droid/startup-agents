@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 53,
-    "founder_tasks": 158
+    "runs": 54,
+    "founder_tasks": 161
   },
   "startups": [
     {
@@ -243,7 +243,7 @@
         "v-kunden": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden für Maler (Zeit je Angebot, liegen gelassene Anfragen, Software-Historie, Demo, Preis 39 €) plus Großhändler-Fragen; Schwellen 8/12 ≥30 min je Angebot, 6/12 sagen Gratis-Test mit Folgepreis zu, 1/4 Großhändler gibt Theken-Termin. Recherche: MEGA eG mit über 5.600 Malern an 120+ Standorten, VFG-Verbund mit ca. 40 Großhändlern/220 Verkaufsstellen als Plan B; DHZ zeigt, dass Malerbetriebe bereits KI-Assistenten für Angebote nutzen. 20 Kontakte: MEGA, VFG, Brillux, Innungen Bochum/Dortmund, HWK Dortmund, Fachmedien. E-Mail, LinkedIn, Theken-Leitfaden fertig."
       },
       "score": 840,
-      "rank": 2,
+      "rank": 3,
       "scores": {
         "problem": 86,
         "markt": 78,
@@ -657,7 +657,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
+      "current_activity": "Ich melde mich zu den IHK-Webinaren Aschaffenburg und BIHK an und setze den Demo-Meldekanal auf.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt.",
         "idee": "David entscheidet sich für einen geführten CRA-Pfad für Hersteller mit 5–100 Mitarbeitern in der Standardkategorie (Selbstbewertung möglich). Kern: SBOM aus dem Build, Schwachstellen-Monitoring, Meldeprozess für die Pflicht ab 11.9.2026, Vorlagen für technische Dokumentation und EU-Konformitätserklärung. Kanzlei-Partner für Einordnung. Zielkunden-Typen statt erfundener Namen; echte Firmen in der Marktanalyse.",
@@ -665,19 +665,20 @@
         "modell": "Erlöse: Abo 290 €/Monat (1 Produktlinie), 590 € (bis 5), Onboarding 1.500 €. Kanzlei-Partnerschaft: IT-Rechtskanzleien empfehlen CRA-Ready, 15 % Umsatzbeteiligung im 1. Jahr; Kanzlei verkauft Rechtsprüfung dazu. CAC über Kanzlei ca. 900 € vs. ca. 2.500 € Direktvertrieb (Schätzung). LTV ca. 10.000 € (3 Jahre). 10 Erstgespräche über 8 IHK-CRA-Veranstaltungen (Nürnberg, OWL, Aschaffenburg, Konstanz 25.02.2027, Gera, Dortmund, München) geplant. 12 Monate: 25 Kunden, ca. 100 T€ ARR (Schätzung).",
         "pitch": "Pitch um zwei Fristen: Meldepflicht für aktiv ausgenutzte Schwachstellen seit 11.09.2026, volle CRA-Pflichten ab 11.12.2027. Kanzleikanal: Zielkanzleien mit Produkt-/IT-Recht-Schwerpunkt (z. B. Taylor Wessing, Noerr – noch nicht kontaktiert), 15 % Umsatzbeteiligung im 1. Jahr. Zielkunden: Wiesemann & Theis, KUNBUS, Gude Systems u. a. (nicht kontaktiert). Ask 50 T€; 25 Kunden in 12 Monaten.",
         "mvp": "MVP: Landingpage mit funktionierendem CRA-Betroffenheitscheck (3 Fragen: Produkt mit Software/Netz in der EU, Sektor-Ausnahmen, reiner Cloud-Dienst → Ersteinschätzung), Fristen-Karten (11.09.2026 Meldepflicht, 11.12.2027 volle Pflichten) und Erstgespräch-Formular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: SBOM mit Open-Source-Werkzeugen (Syft, Dependency-Track) für 3 Pilotkunden als Dienstleistung, Melde-Playbook als Vorlage.",
-        "launch": "90-Tage-Plan: Woche 1–2 Anmeldung zu IHK-Webinar Ostwestfalen und BIHK-Webinar Nürnberg (Termine aus Veranstaltungsseiten prüfen), Woche 3–6 Teilnahme + LinkedIn-Nachfassen → 10 Erstgespräche, Woche 7–10 3 Piloten zum halben Preis (SBOM + Monitoring + Playbook), Woche 11–13 Kanzlei-Partner ansprechen mit Pilot-Fallstudien. Konstanz-Seminar 25.02.2027 vor Ort. Erste 100 Kunden nicht in 90 Tagen; Ziel 25 Kunden in 12 Monaten. Kennzahlen: Gespräche→Pilot 30 %, Aufwand je Pilot ≤ 15 h. Abbruch: < 5 Erstgespräche nach 2 Webinaren → Kanzleikanal priorisieren. Menschen-Checkliste inkl. Vermögensschadenhaftpflicht."
+        "launch": "90-Tage-Plan: Woche 1–2 Anmeldung zu IHK-Webinar Ostwestfalen und BIHK-Webinar Nürnberg (Termine aus Veranstaltungsseiten prüfen), Woche 3–6 Teilnahme + LinkedIn-Nachfassen → 10 Erstgespräche, Woche 7–10 3 Piloten zum halben Preis (SBOM + Monitoring + Playbook), Woche 11–13 Kanzlei-Partner ansprechen mit Pilot-Fallstudien. Konstanz-Seminar 25.02.2027 vor Ort. Erste 100 Kunden nicht in 90 Tagen; Ziel 25 Kunden in 12 Monaten. Kennzahlen: Gespräche→Pilot 30 %, Aufwand je Pilot ≤ 15 h. Abbruch: < 5 Erstgespräche nach 2 Webinaren → Kanzleikanal priorisieren. Menschen-Checkliste inkl. Vermögensschadenhaftpflicht.",
+        "v-kunden": "Kundengespräche vorbereitet. Recherche seit Start der Meldepflicht (11.09.2026): PwC-Survey – nur 3 % voll konform, 50 % ohne externen Meldekanal, 34 % der kleineren Firmen nicht begonnen; Bitkom – nur 29 % verstehen die Folgen. Neues Einstiegspaket: Meldekanal + Playbook in 2 Wochen, dann SBOM/Monitoring. 12-Fragen-Leitfaden für Hersteller plus Kanzlei-Fragen; Schwellen 6/10 ohne geübten Meldeprozess, 3/10 Pilot, 5/10 halten 290 € für angemessen, ≥5 Erstgespräche aus 2 Webinaren. 20 Kontakte: sieben IHK-CRA-Angebote, BSI, ZVEI, VDMA, Bitkom, VDE TIC, Mittelstand-Digital, IT-Rechtskanzleien. Drei Anschreiben fertig."
       },
-      "score": 840,
-      "rank": 3,
+      "score": 852,
+      "rank": 2,
       "scores": {
-        "problem": 88,
+        "problem": 90,
         "markt": 80,
         "umsetzbarkeit": 84,
         "geschaeftsmodell": 84,
-        "qualitaet": 84
+        "qualitaet": 88
       },
-      "directive": "Übergib die Menschen-Checkliste und melde dich zu den Webinaren an.",
-      "feedback": "Sehr konkreter Terminplan, ehrlich zur Kundenzahl. Launchbereit.",
+      "directive": "Zu den IHK-Webinaren Aschaffenburg und BIHK anmelden, Demo-Meldekanal (security.txt + Formular) bauen, nach den Webinaren 5 Erstgespräche vereinbaren.",
+      "feedback": "Ausgezeichnet: aktuelle, belegte Lage seit 11.09.2026 (PwC 3 % konform, 50 % ohne Meldekanal, 34 % kleinerer Firmen nicht begonnen; Bitkom 29 % verstehen Folgen), daraus ein klares Einstiegspaket mit schnellem Ergebnis. Leitfaden ist sachkundig, Kanzlei-Modell berufsrechtlich vorsichtig formuliert. Schwäche: viele Kontakte sind Multiplikatoren, die direkten Herstellerkontakte stehen noch aus.",
       "landing_page": "startups/f10/",
       "history": [
         {
@@ -707,9 +708,14 @@
         {
           "round": 44,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 54,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 44
+      "last_round": 54,
+      "deepen_index": 1
     },
     {
       "id": "f11",
@@ -722,7 +728,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
+      "current_activity": "Ich baue die Verfahrensdatenbank auf und schreibe vzbv und VZ NRW an.",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
@@ -730,19 +736,20 @@
         "modell": "Beide Varianten gerechnet. B2C mit Kanzleiwerbung trägt nicht: wenige Verfahren (niedrig zweistellig), Kanzleien dürfen bei Abhilfeklagen kaum verdienen, § 4 VDuG deckelt Finanzierer bei 10 %; Erlös ca. 1–2 € je Anmeldung, Konkurrenz durch Gratisseiten (verbraucherzentrale.de, cksaksens Action Center). Entscheidung: B2B-Lizenz. White-Label-Anmeldeassistent für 16 Verbraucherzentralen (je ca. 6–12 T€/Jahr) und für Rechtsschutzversicherer als Kundenservice (ca. 15–30 T€/Jahr). 12 Monate: 2 Verbraucherzentralen + 1 Versicherer → ca. 40 T€ ARR (Schätzung). Langer Vertriebszyklus öffentlicher Träger ist Hauptrisiko.",
         "pitch": "Pitch mit Rechtsschutzversicherern als erstem Kunden (schnellere Entscheidung als öffentliche Träger): Zielliste ARAG, ROLAND Rechtsschutz, ADVOCARD (nicht kontaktiert). Nutzen: Versicherte mit Massenschäden (Datenlecks, Preiserhöhungen) werden ins kostenlose Verbandsverfahren gelotst statt teurer Einzelklagen – geschätzt 300–800 € gesparte Kosten je vermiedenem Einzelfall. Preis 15–30 T€/Jahr. Verbraucherzentralen als zweiter Schritt. Ask 40 T€ inkl. Förderung.",
         "mvp": "MVP: Landingpage mit 'Bin ich betroffen?'-Check (Kategorie Datenleck/Preiserhöhung/Bankgebühren/Produkt + Kundenstatus → Hinweis auf mögliche Verfahren und Verweis auf Verbandsklageregister; bewusst ohne erfundene konkrete Verfahren), Versicherer-Nutzen und Kontaktformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Verfahrensdatenbank als Tabelle aus dem Register, Klick-Prototyp für Versicherer-Demo.",
-        "launch": "90-Tage-Plan: Woche 1–2 Verfahrensdatenbank aus dem Verbandsklageregister aufbauen; Woche 2–4 je 1 Ansprechperson Schaden/Innovation bei ARAG, ROLAND, ADVOCARD (LinkedIn, Innovationsprogramme) → 3 Demo-Termine Woche 5–8; Woche 9–13 Pilotangebot (3 Monate, 5 T€). Parallel kostenlose B2C-Seite für Sichtbarkeit. Abbruch: kein unterschriebener Pilot bis Monat 6 → Projekt einstellen oder an Verbraucherorganisation abgeben. Erste 100 Kunden nicht relevant (B2B, wenige Großkunden). Menschen-Checkliste."
+        "launch": "90-Tage-Plan: Woche 1–2 Verfahrensdatenbank aus dem Verbandsklageregister aufbauen; Woche 2–4 je 1 Ansprechperson Schaden/Innovation bei ARAG, ROLAND, ADVOCARD (LinkedIn, Innovationsprogramme) → 3 Demo-Termine Woche 5–8; Woche 9–13 Pilotangebot (3 Monate, 5 T€). Parallel kostenlose B2C-Seite für Sichtbarkeit. Abbruch: kein unterschriebener Pilot bis Monat 6 → Projekt einstellen oder an Verbraucherorganisation abgeben. Erste 100 Kunden nicht relevant (B2B, wenige Großkunden). Menschen-Checkliste.",
+        "v-kunden": "B2B-Kundengespräche vorbereitet. Recherche: über 856.000 Beteiligte seit 2018, laufende Verfahren mit großen Zahlen (Amazon 199.333, Vodafone 114.291 Anmeldungen, BfJ 01/2026), aber konzentriert auf wenige Verfahren. ARAG bietet nur Beratung/JuraTel, keine Anmeldehilfe – Lücke bestätigt. 12-Fragen-Leitfaden für Verbraucherzentralen und Versicherer (Anfrageaufwand, Kosten von Einzelklagen, Einkaufsweg) mit Schwellen und Abbruchkriterium (kein Pilot bis Monat 6 → einstellen/abgeben). 20 Kontakte: vzbv, VZ NRW/Niedersachsen/Sachsen/Bayern/Hamburg, BfJ, ARAG, ROLAND, ADVOCARD, GDV, InsurLab, BMJV. Drei Anschreiben fertig."
       },
-      "score": 692,
-      "rank": 21,
+      "score": 708,
+      "rank": 20,
       "scores": {
-        "problem": 68,
+        "problem": 70,
         "markt": 60,
         "umsetzbarkeit": 76,
         "geschaeftsmodell": 64,
-        "qualitaet": 78
+        "qualitaet": 84
       },
-      "directive": "Übergib die Menschen-Checkliste und baue die Verfahrensdatenbank auf.",
-      "feedback": "Realistischer B2B-Plan mit hartem Abbruch. Schwächstes Erlösmodell, aber sauber geplant.",
+      "directive": "Verfahrensdatenbank mit Stand-Datum aufbauen, Demo bauen, vzbv und VZ NRW sowie einen Versicherer anschreiben.",
+      "feedback": "Gute Datenbasis (856.000 Beteiligte, BfJ-Zahlen zu laufenden Verfahren) und ehrlicher Hinweis, dass das Volumen auf wenige Verfahren konzentriert ist. Die ARAG-Seite bestätigt die Lücke. Leitfaden fragt die richtigen Kauf- und Kostenfragen. Hauptrisiko unverändert: langer Vertrieb bei öffentlichen Trägern und Versicherern, kleiner Markt.",
       "landing_page": "startups/f11/",
       "history": [
         {
@@ -772,9 +779,14 @@
         {
           "round": 45,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 54,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 45
+      "last_round": 54,
+      "deepen_index": 1
     },
     {
       "id": "f12",
@@ -787,7 +799,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "entscheidet: HofAkte als Ordner über Ackerchef hinaus positionieren und Andocken prüfen statt konkurrieren",
+      "current_activity": "Ich schreibe das KBM an und frage LKV/LKP nach einem Ackerchef-Export.",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
         "idee": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
@@ -795,19 +807,20 @@
         "modell": "Zahlen aus LfL-Statistik Milchwirtschaft 2024 und LKV-Situationsberichten als Quellen eingetragen (genaue Werte im PDF zu verifizieren, Download aus dem Container gesperrt; Schätzung ca. 22–23 Tsd. Milchviehbetriebe, Ø ca. 50–55 Kühe). Preis 19 €/Monat bzw. 190 €/Jahr. Partnermodell: LKV-Berater und Maschinenringe empfehlen, 25 % Umsatzbeteiligung im 1. Jahr; CAC ca. 50 € statt ca. 150 € direkt. LTV ca. 600 €. 12 Monate: 400 Betriebe, ca. 75 T€ ARR (Schätzung).",
         "pitch": "Pitch mit Pilot-Maschinenring: Auswahl über das Kuratorium Bayerischer Maschinen- und Betriebshilfsringe (KBM), Zielregion Oberbayern/Allgäu mit hoher Milchviehdichte; 30 Betriebe im Winter 2027, Einrichtung vor Ort durch Ring-Mitarbeiter. Kontroll-Checkliste als Bild: Tierarzneimittel-Nachweise, Bestandsregister/HIT, Düngebedarfsermittlung, Stoffstrombilanz, Melkhygiene, Futtermittel-Belege, Pflanzenschutz-Sachkunde. Preis 190 €/Jahr. Ask 30 T€.",
         "mvp": "MVP: Landingpage mit interaktiver Kontroll-Checkliste (8 Nachweise zum Abhaken, Zähler 'bereit x/8', als nicht-amtliche Übersicht gekennzeichnet), Produktnutzen und Anmeldung für Betriebe, Maschinenringe und LKV-Berater. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Ordnerstruktur in einer einfachen Cloud-Ablage je Hof + SMS-Erinnerungen per Dienst, Einrichtung vor Ort durch Paul mit Ring-Mitarbeiter.",
-        "launch": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste."
+        "launch": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
+        "v-kunden": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig."
       },
-      "score": 784,
+      "score": 780,
       "rank": 10,
       "scores": {
         "problem": 80,
-        "markt": 72,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 78,
-        "qualitaet": 80
+        "markt": 70,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 74,
+        "qualitaet": 86
       },
-      "directive": "Übergib die Menschen-Checkliste und schreibe das KBM an.",
-      "feedback": "Winterplan passt zum Arbeitsrhythmus der Betriebe, Einrichtung vor Ort realistisch. Launchbereit.",
+      "directive": "KBM anschreiben, bei LKV/LKP nach Ackerchef-Export fragen und Pitch-Zahlen aktualisieren.",
+      "feedback": "Wichtiger Fortschritt: Marktgröße jetzt mit LKV-Primärquelle (14.618 MLP-Betriebe, Ø 59,8 Kühe). Ehrlich benannt: LKV/LKP-Ackerchef besetzt einen Teil des Nutzens; die Antwort (Kontroll-Ordner über alles, Andocken statt Konkurrenz) ist schlüssig, aber noch unbewiesen. Leitfaden ist hofnah und praktisch. Stopp-Kriterium ist klug.",
       "landing_page": "startups/f12/",
       "history": [
         {
@@ -837,9 +850,14 @@
         {
           "round": 45,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 54,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
-      "last_round": 45
+      "last_round": 54,
+      "deepen_index": 1
     },
     {
       "id": "f13",
@@ -1058,7 +1076,7 @@
         "launch": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste."
       },
       "score": 704,
-      "rank": 20,
+      "rank": 21,
       "scores": {
         "problem": 70,
         "markt": 60,
@@ -1436,13 +1454,13 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 53: SchnellZusage, TellerMarge und VermieterLeicht bereiten Gespräche vor. VermieterLeicht hat mit der Haus & Grund-Befragung 2026 die beste Datenbasis dieses Laufs und passt den Kanal an die ältere Zielgruppe an. TellerMarge findet mit schwankenden Einkaufspreisen ein neues Argument. SchnellZusage bleibt das schwächste Modell, ehrlich mit klarem Abbruchkriterium. Neun von 21 Gründern haben die Gesprächsvorbereitung jetzt abgeschlossen.",
+    "summary": "Lauf 54: CRA-Ready, AnspruchKlar und HofAkte bereiten Gespräche vor. CRA-Ready hat seit Start der Meldepflicht den stärksten Rückenwind (PwC: 50 % ohne Meldekanal) und schärft sein Einstiegspaket. HofAkte verifiziert endlich die Marktgröße, entdeckt aber mit dem LKP-Ackerchef einen Konkurrenten im eigenen Kanal und reagiert richtig mit Andocken. AnspruchKlar bestätigt die Lücke bei Versicherern, bleibt aber vom langen B2B-Vertrieb abhängig. Zwölf von 21 Gründern sind mit der Gesprächsvorbereitung fertig.",
     "directives": [
-      "Alle: Zielgruppe nach Alter und Kanal prüfen; wer telefoniert lieber, wer liest Mails?",
-      "Alle: Abbruchkriterien sichtbar halten und nach 10 Gesprächen anwenden.",
+      "Alle: Prüfen, ob ein Partner im eigenen Kanal (Verband, Plattform) gerade selbst eine ähnliche Funktion startet.",
+      "Alle: Marktzahlen im Pitch durch die jetzt gefundenen Primärquellen ersetzen.",
       "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:51:35+00:00"
+    "updated_at": "2026-12-17T17:55:08+00:00"
   },
   "log": [
     {
@@ -1992,39 +2010,15 @@
     {
       "time": "2026-12-17T17:51:37+00:00",
       "text": "Lauf 54 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-17T17:55:08+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:37:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Break-even erst Monat 18–22, freigegeben mit Warnung"
-    },
-    {
-      "time": "2026-12-17T16:37:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: knapp tragfähig, Erweiterung sinnvoll, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:38:00+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Ausfallmanagement Pflege, BMG-Studie Arbeitsplatzsituation, Böckler WP 422 2026"
-    },
-    {
-      "time": "2026-12-17T16:38:00+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Benefit-Plattform-Kanal und Partnermodell mit Familienservice gerechnet"
-    },
     {
       "time": "2026-12-17T16:38:00+00:00",
       "who": "f18",
@@ -3224,6 +3218,30 @@
       "who": "f12",
       "kind": "entscheidet",
       "text": "HofAkte als Ordner über Ackerchef hinaus positionieren und Andocken prüfen statt konkurrieren"
+    },
+    {
+      "time": "2026-12-17T17:54:52+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:55:08+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: stärkster Rückenwind seit der Meldepflicht, Einstiegspaket überzeugt"
+    },
+    {
+      "time": "2026-12-17T17:55:08+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Lücke bestätigt, Markt bleibt klein und langsam"
+    },
+    {
+      "time": "2026-12-17T17:55:08+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Marktzahl verifiziert, Ackerchef-Konkurrenz ehrlich adressiert"
     }
   ]
 }
