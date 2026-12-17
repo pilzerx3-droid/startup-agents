@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:51:25+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:51:30+00:00",
+  "running": false,
   "round": 80,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 79,
-    "founder_tasks": 236,
+    "runs": 80,
+    "founder_tasks": 239,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f04",
-    "f05",
-    "f06"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Markt-Update: CRA-Ready profitiert stark (Meldepflicht seit 11.09.2026 aktiv, laut Bitkom nur 3 von 10 Unternehmen vorbereitet). Risiken: DATEV-KI für KanzleiKompass, BetaHub für PlaytestHub, schwächerer PV-Markt für AnfrageProfi.",
     "directives": [
       "Neue Wettbewerber beobachten und Positionierung schärfen."
     ],
-    "updated_at": "2026-12-17T19:51:23+00:00"
+    "updated_at": "2026-12-17T19:51:30+00:00"
   },
   "startups": [
     {
@@ -205,10 +201,10 @@
       "one_liner": "MeisterZeit macht aus Fotos und einer Sprachnachricht per WhatsApp in wenigen Minuten ein fertiges Angebot für kleine Malerbetriebe – ohne neue Software.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 852,
       "scores": {
         "problem": 86,
@@ -218,15 +214,11 @@
         "qualitaet": 89
       },
       "rank": 3,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Wettbewerb ist da, setzt aber eine Handwerkersoftware voraus. Unsere Lücke: kleine Malerbetriebe ohne Software, nur WhatsApp. Positionierung „ohne neue Software“ schärfen.",
       "pivots": 0,
       "landing_page": "startups/f04/",
       "history": [
-        {
-          "round": 7,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 14,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -262,6 +254,10 @@
         {
           "round": 73,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 80,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -275,7 +271,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden für Maler (Zeit je Angebot, liegen gelassene Anfragen, Software-Historie, Demo, Preis 39 €) plus Großhändler-Fragen; Schwellen 8/12 ≥30 min je Angebot, 6/12 sagen Gratis-Test mit Folgepreis zu, 1/4 Großhändler gibt Theken-Termin. Recherche: MEGA eG mit über 5.600 Malern an 120+ Standorten, VFG-Verbund mit ca. 40 Großhändlern/220 Verkaufsstellen als Plan B; DHZ zeigt, dass Malerbetriebe bereits KI-Assistenten für Angebote nutzen. 20 Kontakte: MEGA, VFG, Brillux, Innungen Bochum/Dortmund, HWK Dortmund, Fachmedien. E-Mail, LinkedIn, Theken-Leitfaden fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fotos aus Kundenwohnungen, Sprachnachrichten, Kunden- und Betriebsdaten, AGB-Kernpunkte. Top-Risiken: Fotos aus Wohnungen (DSGVO Art. 5, 6); WhatsApp Business API (Art. 44 ff. DSGVO); Haftung für Angebotsfehler (BGB §§ 305 ff.). Anwältin prüft: Haftungsbegrenzung, Drittlandtransfer WhatsApp.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 600 Malerbetriebe in Monat 36, Umsatz ca. 23400 €/Monat; Break-even inkl. Gehalt Monat 12; Finanzierungsbedarf ca. 4900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss ich dafür eine neue App lernen?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss ich dafür eine neue App lernen?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Wettbewerb ist da, setzt aber eine Handwerkersoftware voraus. Unsere Lücke: kleine Malerbetriebe ohne Software, nur WhatsApp. Positionierung „ohne neue Software“ schärfen."
       }
     },
     {
@@ -780,10 +777,10 @@
       "one_liner": "Der 9-Tage-Basisbericht nach dem freiwilligen EU-Standard (VS, ehem. VSME) für Zulieferer mit 20–250 Mitarbeitern – fertig für Bank- und Kundenanfragen, ab 1.490 €.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 796,
       "scores": {
         "problem": 78,
@@ -793,15 +790,11 @@
         "qualitaet": 89
       },
       "rank": 10,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Kostenlose Leitfäden erklären, nehmen aber keine Arbeit ab. Unser Festpreis-Bericht in 9 Tagen bleibt das Angebot; Begriff „VS“ überall konsequent verwenden.",
       "pivots": 0,
       "landing_page": "startups/f05/",
       "history": [
-        {
-          "round": 8,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 15,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -837,6 +830,10 @@
         {
           "round": 73,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 80,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -850,7 +847,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet und Annahmen aktualisiert: Der freiwillige Standard heißt jetzt VS (DIHK, Okt. 2026), gilt bis 1.000 Beschäftigte, Value-Chain-Cap ab 2027 begrenzt Kundenanfragen – das Bankgespräch wird der wichtigere Auslöser. KfW-Panel: 37 % der Mittelständler ab 50 Beschäftigten werden im Kreditgespräch auf Nachhaltigkeit angesprochen. 12-Fragen-Leitfaden (5 Bank, 7 Zulieferer) mit Schwellen 3/5 Banker, 4/8 Zulieferer akzeptieren 1.490 €. 20 Kontakte: Sparkassen/Volksbank Ruhr, DSGV, KfW Research, fünf IHKs mit VS-Webinaren, DRSC, Effizienz-Agentur NRW, NRW.BANK, Metall-Unternehmerverband. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Unternehmensdaten (Energie, Personal-Kennzahlen aggregiert), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung für Kennzahlen (BGB § 634 ff., § 280); Greenwashing (UWG § 5, RL (EU) 2024/825); Personaldaten (DSGVO Art. 5). Anwältin prüft: Vertragsmuster mit Haftungsbegrenzung, Abgrenzung zu Prüfungsleistungen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 90 Berichtskunden (Folgejahr 690 €) in Monat 36, Umsatz ca. 11043 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 2900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist der VS-Standard für uns Pflicht?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist der VS-Standard für uns Pflicht?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Kostenlose Leitfäden erklären, nehmen aber keine Arbeit ab. Unser Festpreis-Bericht in 9 Tagen bleibt das Angebot; Begriff „VS“ überall konsequent verwenden."
       }
     },
     {
@@ -862,10 +860,10 @@
       "one_liner": "Retouren-Ursachenanalyse und Größenhinweise für Shopify-Modehändler mit 0,5–5 Mio. € Umsatz – zeigt, welche Artikel wegen Passform zurückkommen, und senkt die Quote.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
-      "deepen_count": 4,
+      "phase_name": "Vertiefung: Marketing-Inhalte",
+      "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "score": 796,
       "scores": {
         "problem": 80,
@@ -875,15 +873,11 @@
         "qualitaet": 87
       },
       "rank": 11,
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Studie vor dem Verkaufsgespräch nachlesen.",
       "pivots": 0,
       "landing_page": "startups/f06/",
       "history": [
-        {
-          "round": 8,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
         {
           "round": 15,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
@@ -919,6 +913,10 @@
         {
           "round": 73,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 80,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
       "summaries": {
@@ -932,7 +930,8 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. EHI Retourenmanagement 2026: 67,8 % der Modehändler über 20 % Quote, Kosten je Retoure meist unter 10 €, über ein Viertel kennt die Kosten nicht – unsere 15-€-Annahme wird oberes Szenario, 8 € kommt als vorsichtiges dazu. 12-Fragen-Leitfaden für Händler plus Agentur-Fragen; Schwellen 7/10 kennen Top-Artikel aber nicht den Grund, 4/10 zahlen ≥79 €, 2/4 Agenturen bringen Pilotshops; Plan B: Audit für 490 €. 20 Kontakte: Latori, tante-e, eBakery, ecom flow, NICCOS u. a. Agenturen, EHI, Uni Bamberg, Händlerbund, bevh, Fachpresse. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bestell- und Retourendaten mit Kundendaten der Shops (Auftragsverarbeitung), AGB-Kernpunkte. Top-Risiken: Auftragsverarbeitung (Art. 28 DSGVO); Shopify-Bedingungen (Shopify Partner Terms); Irreführende Größenhinweise (UWG § 5). Anwältin prüft: AV-Vertrag, AGB auf Shopify-Bedingungen abstimmen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 Shops in Monat 36, Umsatz ca. 33000 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 600 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt."
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Studie vor dem Verkaufsgespräch nachlesen."
       }
     },
     {
@@ -1759,10 +1758,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:46:12+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:46:14+00:00",
       "text": "Lauf 66 startet mit Tobias, Lea, Karim"
     },
@@ -1877,81 +1872,13 @@
     {
       "time": "2026-12-17T19:51:25+00:00",
       "text": "Lauf 80 startet mit Tobias, Lea, Karim"
+    },
+    {
+      "time": "2026-12-17T19:51:30+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:49:07+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:08+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:08+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:08+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:08+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:09+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:09+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:14+00:00",
-      "who": "f07",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:14+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:14+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:14+00:00",
-      "who": "f08",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:14+00:00",
       "who": "f08",
@@ -2359,6 +2286,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FeedbackFuchs: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der"
+    },
+    {
+      "time": "2026-12-17T19:51:28+00:00",
+      "who": "f04",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:28+00:00",
+      "who": "f04",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:28+00:00",
+      "who": "f04",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:28+00:00",
+      "who": "f05",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:28+00:00",
+      "who": "f05",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:28+00:00",
+      "who": "f05",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:29+00:00",
+      "who": "f06",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:29+00:00",
+      "who": "f06",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:29+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:29+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "MeisterZeit: Wettbewerb ist da, setzt aber eine Handwerkersoftware voraus. Unsere Lücke: kleine Malerbetriebe ohne Software"
+    },
+    {
+      "time": "2026-12-17T19:51:29+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "GrünAntwort: Kostenlose Leitfäden erklären, nehmen aber keine Arbeit ab. Unser Festpreis-Bericht in 9 Tagen bleibt das Ange"
+    },
+    {
+      "time": "2026-12-17T19:51:30+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "RetourRadar: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Stu"
     }
   ]
 }
