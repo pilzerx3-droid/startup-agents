@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:44:35+00:00",
-  "running": false,
-  "round": 51,
+  "updated_at": "2026-12-17T17:44:41+00:00",
+  "running": true,
+  "round": 52,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f04",
+    "f05",
+    "f06"
+  ],
   "superagent": {
     "summary": "Lauf 51 startet die Vertiefung mit Kundengesprächen. PflegeKompass liefert die schärfste Vorbereitung: Bochum-Zahlen aus der städtischen Pflegeplanung und klare Abbruchschwellen. KlarBeleg Praxis findet mit der Verordnungspflicht für die Umsatzsteuerbefreiung ein echtes Kanzlei-Argument. FeedbackFuchs reagiert auf die Umbenennung von telli in AIS.chat und hält die Positionierung sauber. Alle drei brauchen jetzt echte Gespräche, keine weiteren Dokumente.",
     "directives": [
@@ -178,7 +182,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 832,
       "scores": {
         "problem": 86,
@@ -381,7 +385,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -579,7 +583,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1441,10 +1445,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:56:44+00:00",
-      "text": "Lauf 44 startet mit Felix, Nina, David"
-    },
-    {
       "time": "2026-12-17T16:57:21+00:00",
       "text": "TellerMarge ist launchbereit!"
     },
@@ -1559,6 +1559,10 @@
     {
       "time": "2026-12-17T17:44:35+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:44:41+00:00",
+      "text": "Lauf 52 startet mit Tobias, Lea, Karim"
     }
   ],
   "thoughts": [
