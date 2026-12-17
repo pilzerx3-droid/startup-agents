@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 75,
-    "founder_tasks": 224
+    "runs": 76,
+    "founder_tasks": 227
   },
   "startups": [
     {
@@ -119,7 +119,7 @@
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt."
       },
       "score": 812,
-      "rank": 5,
+      "rank": 6,
       "scores": {
         "problem": 82,
         "markt": 74,
@@ -1050,7 +1050,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -1061,19 +1061,20 @@
         "launch": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG.",
-        "v-finanzen": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "v-finanzen": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt."
       },
-      "score": 812,
-      "rank": 6,
+      "score": 816,
+      "rank": 5,
       "scores": {
         "problem": 80,
         "markt": 76,
-        "umsetzbarkeit": 84,
+        "umsetzbarkeit": 85,
         "geschaeftsmodell": 78,
-        "qualitaet": 88
+        "qualitaet": 89
       },
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 15000 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "landing_page": "startups/f13/",
       "history": [
         {
@@ -1115,10 +1116,14 @@
         {
           "round": 69,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 76,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 69,
-      "deepen_index": 3
+      "last_round": 76,
+      "deepen_index": 4
     },
     {
       "id": "f14",
@@ -1131,7 +1136,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
@@ -1142,19 +1147,20 @@
         "launch": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung.",
-        "v-finanzen": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule."
+        "v-finanzen": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule.",
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert, wenn das Konzert nicht stattfindet?“) und Passt-zu-mir-Check ergänzt."
       },
-      "score": 760,
+      "score": 764,
       "rank": 16,
       "scores": {
         "problem": 78,
         "markt": 64,
-        "umsetzbarkeit": 82,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 70,
-        "qualitaet": 86
+        "qualitaet": 87
       },
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 700 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "landing_page": "startups/f14/",
       "history": [
         {
@@ -1196,10 +1202,14 @@
         {
           "round": 69,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 76,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 69,
-      "deepen_index": 3
+      "last_round": 76,
+      "deepen_index": 4
     },
     {
       "id": "f15",
@@ -1212,7 +1222,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
@@ -1223,19 +1233,20 @@
         "launch": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO.",
-        "v-finanzen": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "v-finanzen": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Genehmigung durch das Amt?“) und Passt-zu-mir-Check ergänzt."
       },
-      "score": 736,
+      "score": 740,
       "rank": 18,
       "scores": {
         "problem": 74,
         "markt": 64,
-        "umsetzbarkeit": 79,
+        "umsetzbarkeit": 80,
         "geschaeftsmodell": 66,
-        "qualitaet": 85
+        "qualitaet": 86
       },
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 27 und Finanzierungsbedarf von ca. 38700 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "landing_page": "startups/f15/",
       "history": [
         {
@@ -1277,10 +1288,14 @@
         {
           "round": 69,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 76,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 69,
-      "deepen_index": 3
+      "last_round": 76,
+      "deepen_index": 4
     },
     {
       "id": "f16",
@@ -1782,7 +1797,7 @@
     "directives": [
       "Vor Livegang: Formulardienst und Impressum anbinden."
     ],
-    "updated_at": "2026-12-17T19:49:22+00:00"
+    "updated_at": "2026-12-17T19:49:29+00:00"
   },
   "log": [
     {
@@ -2508,87 +2523,15 @@
     {
       "time": "2026-12-17T19:49:24+00:00",
       "text": "Lauf 76 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:49:29+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "session_start_round": 71,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Telefon- und Fernhilfe für Senioren geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:19+00:00",
-      "who": "f18",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Fernzugriff (DSGVO, § 202a StGB)"
-    },
-    {
-      "time": "2026-12-17T19:44:20+00:00",
-      "who": "f18",
-      "kind": "entscheidet",
-      "text": "Umgang: nur mit Zustimmung in jeder Sitzung, nie Online-Banking/Passwörter, Protokoll"
-    },
-    {
-      "time": "2026-12-17T19:44:20+00:00",
-      "who": "f18",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:20+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:44:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Saubere Risikoliste; das Hauptrisiko Discord-Bedingungen ist richtig erkannt und mit Discord Developer Policy "
-    },
-    {
-      "time": "2026-12-17T19:44:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Saubere Risikoliste; das Hauptrisiko Daten Dritter in Mails ist richtig erkannt und mit Art. 5, 6 DSGVO belegt"
-    },
-    {
-      "time": "2026-12-17T19:44:21+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Saubere Risikoliste; das Hauptrisiko Fernzugriff ist richtig erkannt und mit DSGVO, § 202a StGB belegt. Texte "
-    },
-    {
-      "time": "2026-12-17T19:44:25+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Verkehrs-Frühwarnung als Modul für Dienstplan-Software geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:25+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG)"
-    },
-    {
-      "time": "2026-12-17T19:44:25+00:00",
-      "who": "f19",
-      "kind": "entscheidet",
-      "text": "Umgang: Erfassung von Pendelwegen kann als Überwachung gelten → Betriebsvereinbarung"
-    },
-    {
-      "time": "2026-12-17T19:44:25+00:00",
-      "who": "f19",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
     {
       "time": "2026-12-17T19:44:25+00:00",
       "who": "f19",
@@ -3716,6 +3659,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:26+00:00",
+      "who": "f13",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:27+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:27+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:27+00:00",
+      "who": "f14",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:27+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:27+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:27+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:28+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:28+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
     }
   ]
 }
