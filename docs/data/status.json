@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:49:16+00:00",
-  "running": false,
-  "round": 74,
+  "updated_at": "2026-12-17T19:49:18+00:00",
+  "running": true,
+  "round": 75,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
     "directives": [
@@ -121,7 +125,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 860,
       "scores": {
         "problem": 90,
@@ -937,7 +941,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1587,7 +1591,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 716,
       "scores": {
         "problem": 70,
@@ -1740,10 +1744,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:43:53+00:00",
-      "text": "Lauf 60 startet mit Sophie, Felix, Nina"
-    },
-    {
       "time": "2026-12-17T19:43:58+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1858,6 +1858,10 @@
     {
       "time": "2026-12-17T19:49:16+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:49:18+00:00",
+      "text": "Lauf 75 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
