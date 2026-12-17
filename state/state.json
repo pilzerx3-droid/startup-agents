@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 87,
-    "founder_tasks": 260
+    "runs": 88,
+    "founder_tasks": 263
   },
   "startups": [
     {
@@ -419,7 +419,7 @@
         "v-marketing": "Marketing-Plan: 5 zahlende Berichtskunden in 90 Tagen über Einkaufsabteilungen großer Kunden (Zulieferer-Programm); Budget ca. 500 €."
       },
       "score": 800,
-      "rank": 9,
+      "rank": 10,
       "scores": {
         "problem": 78,
         "markt": 72,
@@ -515,7 +515,7 @@
         "v-marketing": "Marketing-Plan: 10 zahlende Shops in 90 Tagen über Shopify App Store; Budget ca. 650 €."
       },
       "score": 800,
-      "rank": 10,
+      "rank": 11,
       "scores": {
         "problem": 80,
         "markt": 74,
@@ -594,7 +594,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -607,19 +607,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bewerberdaten (Name, Stelle, Status), Telefonnummern von Fachabteilungen, AGB-Kernpunkte. Top-Risiken: Bewerberdaten (Art. 5, 17 DSGVO, § 26 BDSG); SMS-Dienst (Art. 44 DSGVO); Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG). Anwältin prüft: Mitbestimmung bei der SLA-Ampel, AV-Vertrag.",
         "v-finanzen": "Finanzplan 36 Monate: 180 Betriebe in Monat 36, Umsatz ca. 11700 €/Monat; Break-even inkl. Gehalt Monat 19; Finanzierungsbedarf ca. 20000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Müssen unsere Abteilungsleiter ein neues Tool nutzen?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber."
+        "v-markt": "Markt-Update: Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber.",
+        "v-marketing": "Marketing-Plan: 10 zahlende Betriebe in 90 Tagen über JOIN-Marketplace/Partnerseite; Budget ca. 750 €."
       },
-      "score": 724,
+      "score": 728,
       "rank": 19,
       "scores": {
         "problem": 72,
         "markt": 62,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 62,
-        "qualitaet": 85
+        "qualitaet": 86
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (JOIN-Marketplace/Partnerseite) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f07/",
       "history": [
         {
@@ -669,10 +670,14 @@
         {
           "round": 81,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 88,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 81,
-      "deepen_index": 5
+      "last_round": 88,
+      "deepen_index": 6
     },
     {
       "id": "f08",
@@ -685,7 +690,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
@@ -698,19 +703,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Rechnungsdaten von Großhändlern, Rezepturen, Betriebsdaten; kaum personenbezogen, AGB-Kernpunkte. Top-Risiken: Preisvorschläge (BGB); Preisangabenverordnung (PAngV); Kassen-Schnittstelle (Partnerbedingungen). Anwältin prüft: AGB-Haftungsbegrenzung (gering riskant).",
         "v-finanzen": "Finanzplan 36 Monate: 400 Restaurants in Monat 36, Umsatz ca. 31488 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Köln/bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Wie viel Arbeit macht das jede Woche?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber)."
+        "v-markt": "Markt-Update: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber).",
+        "v-marketing": "Marketing-Plan: 18 zahlende Restaurants in 90 Tagen über Persönlicher Besuch bei Restaurants in Köln (Nachmittag); Budget ca. 650 €."
       },
-      "score": 804,
+      "score": 808,
       "rank": 7,
       "scores": {
         "problem": 80,
         "markt": 74,
-        "umsetzbarkeit": 83,
+        "umsetzbarkeit": 84,
         "geschaeftsmodell": 78,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber).",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Persönlicher Besuch bei Restaurants in Köln (Nachmittag)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f08/",
       "history": [
         {
@@ -760,10 +766,14 @@
         {
           "round": 81,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 88,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 81,
-      "deepen_index": 5
+      "last_round": 88,
+      "deepen_index": 6
     },
     {
       "id": "f09",
@@ -776,7 +786,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
@@ -789,19 +799,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel.",
         "v-finanzen": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich."
+        "v-markt": "Markt-Update: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich.",
+        "v-marketing": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       },
-      "score": 800,
-      "rank": 11,
+      "score": 804,
+      "rank": 8,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 85,
+        "umsetzbarkeit": 86,
         "geschaeftsmodell": 74,
-        "qualitaet": 89
+        "qualitaet": 90
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Haus & Grund-Ortsvereine (Mitgliederrabatt)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f09/",
       "history": [
         {
@@ -851,10 +862,14 @@
         {
           "round": 81,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 88,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 81,
-      "deepen_index": 5
+      "last_round": 88,
+      "deepen_index": 6
     },
     {
       "id": "f10",
@@ -1892,7 +1907,7 @@
         "v-markt": "Markt-Update: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen."
       },
       "score": 804,
-      "rank": 8,
+      "rank": 9,
       "scores": {
         "problem": 82,
         "markt": 72,
@@ -1962,13 +1977,9 @@
     "directives": [
       "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:53:01+00:00"
+    "updated_at": "2026-12-17T19:53:08+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T13:23:08+00:00",
-      "text": "Lea: Recherchiert Klima & Nachhaltigkeit: CO2-Berichtspflichten, Energie, Kreislaufwirtschaft"
-    },
     {
       "time": "2026-12-17T13:23:31+00:00",
       "text": "Karim: Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager"
@@ -2764,87 +2775,15 @@
     {
       "time": "2026-12-17T19:53:04+00:00",
       "text": "Lauf 88 startet mit Sophie, Felix, Nina"
+    },
+    {
+      "time": "2026-12-17T19:53:08+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f07",
-    "f08",
-    "f09"
-  ],
+  "batch": [],
   "session_start_round": 85,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f21",
-      "kind": "denkt",
-      "text": "Annahmen: 170 € je Kanzleien, 1 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "f21",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 8"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: Nachvollziehbarer Plan mit Break-even in Monat 22 und Finanzierungsbedarf von ca. 41900 €. Annahmen sauber gek"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 1700 €. Annahmen sauber geken"
-    },
-    {
-      "time": "2026-12-17T19:47:00+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 2500 €. Annahmen sauber geken"
-    },
-    {
-      "time": "2026-12-17T19:49:00+00:00",
-      "who": "f01",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:00+00:00",
-      "who": "f01",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:00+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f02",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:01+00:00",
       "who": "f02",
@@ -3972,6 +3911,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Klarer Hauptkanal (Shopify App Store) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht"
+    },
+    {
+      "time": "2026-12-17T19:53:06+00:00",
+      "who": "f07",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:06+00:00",
+      "who": "f07",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:06+00:00",
+      "who": "f07",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:06+00:00",
+      "who": "f08",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:06+00:00",
+      "who": "f08",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:07+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:07+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:07+00:00",
+      "who": "f09",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:07+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:08+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: Klarer Hauptkanal (JOIN-Marketplace/Partnerseite) und messbare Zielzahl; realistisch, wenn der Formulardienst "
+    },
+    {
+      "time": "2026-12-17T19:53:08+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: Klarer Hauptkanal (Persönlicher Besuch bei Restaurants in Köln (Nachmittag)) und messbare Zielzahl; realistisc"
+    },
+    {
+      "time": "2026-12-17T19:53:08+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: Klarer Hauptkanal (Haus & Grund-Ortsvereine (Mitgliederrabatt)) und messbare Zielzahl; realistisch, wenn der F"
     }
   ]
 }
