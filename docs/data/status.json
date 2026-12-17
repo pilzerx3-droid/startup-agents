@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:43:58+00:00",
-  "running": false,
-  "round": 60,
+  "updated_at": "2026-12-17T19:44:00+00:00",
+  "running": true,
+  "round": 61,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
@@ -115,7 +119,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich melde mich zu den IHK-Webinaren Aschaffenburg und BIHK an und setze den Demo-Meldekanal auf.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 852,
       "scores": {
         "problem": 90,
@@ -855,7 +859,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe das KBM an und frage LKV/LKP nach einem Ackerchef-Export.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1441,7 +1445,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "Ich baue die Verfahrensdatenbank auf und schreibe vzbv und VZ NRW an.",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 708,
       "scores": {
         "problem": 70,
@@ -1574,10 +1578,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:59:19+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:59:22+00:00",
       "text": "Lauf 48 startet mit Max, Ida"
     },
@@ -1692,6 +1692,10 @@
     {
       "time": "2026-12-17T19:43:58+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:44:00+00:00",
+      "text": "Lauf 61 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
