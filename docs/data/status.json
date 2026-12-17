@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:40:20+00:00",
-  "running": false,
-  "round": 28,
+  "updated_at": "2026-12-17T16:40:22+00:00",
+  "running": true,
+  "round": 29,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f05",
+    "f06",
+    "f07"
+  ],
   "superagent": {
     "summary": "Lauf 28: Jonas, Aylin und Tobias schließen den Pitch ab. MeisterZeit hat die anschaulichste Demo, KlarBeleg die stärkste Partner-Rechnung, FeedbackFuchs bleibt durch telli riskant.",
     "directives": [
@@ -956,7 +960,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Pilotdesign und Beispielrechnung 1-Mio.-Shop als Kern.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 80,
       "scores": {
         "problem": 8,
@@ -1006,7 +1010,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Bank-Zitat aus Interviews, Musterbericht, Preisblatt.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -1056,7 +1060,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Klarer Fokus Fachabteilung ohne Login, Partnerschaft JOIN als Hebel.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 66,
       "scores": {
         "problem": 6,
@@ -1097,10 +1101,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:17:54+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:17:57+00:00",
       "text": "Lauf 15 startet mit Lea, Karim, Sophie"
@@ -1216,6 +1216,10 @@
     {
       "time": "2026-12-17T16:40:20+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:40:22+00:00",
+      "text": "Lauf 29 startet mit Lea, Karim, Sophie"
     }
   ],
   "thoughts": [
