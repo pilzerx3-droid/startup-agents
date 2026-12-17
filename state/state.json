@@ -865,7 +865,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Wie viele PV-Fachbetriebe gibt es, und was kostet ein Solar-Lead bei Portalen?",
+      "current_activity": "fertig: Leads kosten Betriebe Tausende im Monat – Sofortantwort rechnet sich.",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal."
@@ -1143,12 +1143,6 @@
   ],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:56:29+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte (Paul): größter Schmerz laut Umfrage, Regeln ändern sich gerade"
-    },
     {
       "time": "2026-12-17T15:56:29+00:00",
       "who": "superagent",
@@ -2379,6 +2373,12 @@
       "who": "f01",
       "kind": "fertig",
       "text": "Festgebühr statt Provision, Break-even bei ca. 50 Anbietern im Ruhrgebiet."
+    },
+    {
+      "time": "2026-12-17T16:28:04+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Leads kosten Betriebe Tausende im Monat – Sofortantwort rechnet sich."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:27:39+00:00",
+  "updated_at": "2026-12-17T16:28:04+00:00",
   "running": true,
   "round": 20,
   "phases": [
@@ -447,7 +447,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Wie viele PV-Fachbetriebe gibt es, und was kostet ein Solar-Lead bei Portalen?",
+      "current_activity": "fertig: Leads kosten Betriebe Tausende im Monat – Sofortantwort rechnet sich.",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -1083,12 +1083,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:13:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Yasmin: Anweisung vorbildlich befolgt, Wechsel zu TicketPilot begründet – freigegeben."
-    },
-    {
       "time": "2026-12-17T16:13:57+00:00",
       "who": "f01",
       "kind": "recherchiert",
@@ -1573,6 +1567,12 @@
       "who": "f01",
       "kind": "fertig",
       "text": "Festgebühr statt Provision, Break-even bei ca. 50 Anbietern im Ruhrgebiet."
+    },
+    {
+      "time": "2026-12-17T16:28:04+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Leads kosten Betriebe Tausende im Monat – Sofortantwort rechnet sich."
     }
   ]
 }
