@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 105,
-    "founder_tasks": 314
+    "runs": 106,
+    "founder_tasks": 317
   },
   "startups": [
     {
@@ -867,7 +867,7 @@
         "v-marketing": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       },
       "score": 812,
-      "rank": 7,
+      "rank": 8,
       "scores": {
         "problem": 81,
         "markt": 72,
@@ -1283,7 +1283,7 @@
         "v-marketing": "Marketing-Plan: 15 zahlende aktive Praxen in 90 Tagen über Persönliche Demo in Physio-Praxen (eigene Region); Budget ca. 1100 €."
       },
       "score": 810,
-      "rank": 8,
+      "rank": 9,
       "scores": {
         "problem": 80,
         "markt": 74,
@@ -1387,7 +1387,7 @@
         "v-marketing": "Marketing-Plan: 5 zahlende Clubs in 90 Tagen über Clubs und Booker in Leipzig/Dresden; Budget ca. 900 €."
       },
       "score": 774,
-      "rank": 15,
+      "rank": 16,
       "scores": {
         "problem": 78,
         "markt": 64,
@@ -1890,7 +1890,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
+      "current_activity": "Ich schreibe die einseitige Beschäftigten-Info mit Freiwilligkeit und Datensparsamkeit und eine Kurzfassung für MAV und Betriebsrat.",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -1900,23 +1900,23 @@
         "mvp": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
         "launch": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Einrichtungsleitungen Pflegeheime NRW (Direktansprache), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pendelstrecken (Wohnort-Bezug), Dienstbeginne, Telefonnummern von Mitarbeitenden, AGB-Kernpunkte. Top-Risiken: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG); Freiwilligkeit (§ 26 Abs. 2 BDSG); Open Data (Lizenz der Datenquelle). Anwältin prüft: Muster-Betriebsvereinbarung.",
+        "v-recht": "Rechtstexte v2 mit drei Präzisierungen. (1) Datensparsamkeit: SchichtStart speichert keine Wohnadressen, nur die Verbindung „Starthaltestelle → Zielhaltestelle, Abfahrt“, die Beschäftigte freiwillig selbst eintragen; der Arbeitgeber sieht nur „Ausfall möglich: ja/nein“ je Schicht, keine Wege. (2) Kirchliche Träger (Caritas, Diakonie) unterliegen dem KDG bzw. DSG-EKD mit eigener Aufsicht und eigenen Datenschutzgerichten; AV-Vertrag in zwei Fassungen, Mitbestimmung über MAV statt Betriebsrat. (3) DB-Fahrplandaten stehen unter CC BY 4.0: kommerzielle Nutzung erlaubt, Namensnennung Pflicht, kein Anschein einer DB-Partnerschaft. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
         "v-finanzen": "Finanzplan 36 Monate: 800 Standorte (über Partner) in Monat 36, Umsatz ca. 20000 €/Monat; Break-even inkl. Gehalt Monat 22; Finanzierungsbedarf ca. 41900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen.",
         "v-marketing": "Marketing-Plan: 25 zahlende Standorte in 90 Tagen über Einrichtungsleitungen Pflegeheime NRW (Direktansprache); Budget ca. 1100 €."
       },
-      "score": 772,
-      "rank": 16,
+      "score": 776,
+      "rank": 15,
       "scores": {
         "problem": 76,
         "markt": 68,
         "umsetzbarkeit": 83,
         "geschaeftsmodell": 70,
-        "qualitaet": 89
+        "qualitaet": 91
       },
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Beschäftigten-Info und MAV-Kurzfassung schreiben und die Nutzungsbedingungen der konkreten Echtzeitquelle für die Pilotregion belegen.",
+      "feedback": "Gut: Datensparsamkeit (Haltestellenpaar statt Wohnadresse, Arbeitgeber sieht nur ja/nein) entschärft Mitbestimmung und Freiwilligkeit, das kirchliche Datenschutzrecht (KDG, DSG-EKD, MAV) ist für Pflegeheime ein echter, oft übersehener Punkt. CC BY 4.0 für Fahrplandaten belegt, Echtzeitquellen noch offen.",
       "landing_page": "startups/f19/",
       "history": [
         {
@@ -1982,10 +1982,14 @@
         {
           "round": 99,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 106,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 99,
-      "deepen_index": 7
+      "last_round": 106,
+      "deepen_index": 8
     },
     {
       "id": "f20",
@@ -1998,7 +2002,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
+      "current_activity": "Ich baue Hinweistext und Zustimmungsfrage in die Muster-Erstantwort ein und frage zwei Installateure, ob Kunden das abschreckt.",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -2008,23 +2012,23 @@
         "mvp": "MVP: Landingpage mit Beispiel-Anfrage (19:42) und Antwort (19:46, 4 Rückfragen + 3 Terminvorschläge, ohne Preiszusagen) plus Postfach-Zusammenfassung, Preis 149 €, Pilot 3 Monate gratis, Pilotanmeldung mit Großhändler-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Mail-Weiterleitung an AnfrageProfi, KI-Entwurf, in den ersten 2 Wochen Freigabe durch den Betrieb vor Versand.",
         "launch": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Solarteur-Facebook-Gruppen und Großhändler, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Anfragen von Endkunden (Name, Adresse, Verbrauch, Fotos), AGB-Kernpunkte. Top-Risiken: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026)); Auftragsverarbeitung (Art. 28 DSGVO); Keine technischen Zusagen (BGB, UWG). Anwältin prüft: KI-Kennzeichnung, AV-Vertrag.",
+        "v-recht": "Rechtstexte v2 mit zwei harten Regeln. (1) Art. 50 AI Act gilt seit 2.8.2026 ohne Aufschub; der AI-Omnibus (VO (EU) 2026/1744) verschob nur Hochrisiko-Pflichten. Als Anbieter eines Systems, das direkt mit Endkunden schreibt, muss AnfrageProfi kenntlich machen, dass eine KI antwortet: fester Hinweis in jeder automatischen Antwort, Name des Ansprechpartners für Rückfragen. (2) Nachfass-Mails: Die Bestandskunden-Ausnahme (§ 7 Abs. 3 UWG) setzt einen Verkauf voraus, eine Anfrage reicht nicht. Deshalb Zustimmungsfrage in der ersten Antwort, höchstens zwei Erinnerungen zur konkreten Anfrage, danach Schluss. Dazu AV-Vertrag, Dachfotos, keine Preis- oder Ertragszusagen, Großhändler-Vertrag, Impressum, Datenschutz, AGB, Prüfpunkte.",
         "v-finanzen": "Finanzplan 36 Monate: 550 Betriebe in Monat 36, Umsatz ca. 99000 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 1700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Antwortet da ein Roboter meinen Kunden?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst.",
         "v-marketing": "Marketing-Plan: 30 zahlende Betriebe in 90 Tagen über Solarteur-Facebook-Gruppen und Großhändler; Budget ca. 1500 €."
       },
-      "score": 836,
+      "score": 838,
       "rank": 4,
       "scores": {
         "problem": 84,
         "markt": 76,
         "umsetzbarkeit": 88,
-        "geschaeftsmodell": 80,
-        "qualitaet": 90
+        "geschaeftsmodell": 79,
+        "qualitaet": 92
       },
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Muster-Erstantwort mit KI-Hinweis und Zustimmungsfrage fertigstellen und mit zwei Installateuren die Wirkung auf Antwortquoten besprechen.",
+      "feedback": "Präzise: Art. 50 AI Act gilt seit 2.8.2026 ohne Aufschub (nur Hochrisiko verschoben), daraus fester KI-Hinweis im Automatik-Modus; § 7 Abs. 3 UWG korrekt als nicht anwendbar erkannt und Nachfassen auf Zustimmung umgestellt. Ehrlich, dass der Hebel 'Nachfassen' kleiner wird und der Wert in der Antwortgeschwindigkeit liegt.",
       "landing_page": "startups/f20/",
       "history": [
         {
@@ -2082,10 +2086,14 @@
         {
           "round": 99,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 106,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 99,
-      "deepen_index": 7
+      "last_round": 106,
+      "deepen_index": 8
     },
     {
       "id": "f21",
@@ -2098,7 +2106,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Mein Posteingang wertet konkrete Mandantenmails aus; nach IWW-Auffassung braucht die Kanzlei dann Mandanteneinwilligung. Ich liefere die Einwilligungsklausel gleich mit",
+      "current_activity": "Ich schreibe die Muster-Einwilligungsklausel und die einseitige Mandanteninfo und frage beim DStV, wie die Kammern § 62a Abs. 5 für Posteingangs-KI sehen.",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -2108,23 +2116,23 @@
         "mvp": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
         "launch": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Steuerberaterkammern und Kanzlei-Stammtische, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette.",
+        "v-recht": "Rechtstexte v2 mit dem vollen Pflichtenkatalog aus § 62a StBerG: Vertrag in Textform, Verschwiegenheitsverpflichtung mit Belehrung über die Strafbarkeit, Kenntnisnahme nur soweit nötig, Unterauftragnehmer ebenfalls in Textform verpflichtet, Auslandsverarbeitung nur bei vergleichbarem Schutzniveau; § 62a gilt neben der DSGVO, ein AV-Vertrag allein reicht nicht. Neu: Weil KanzleiKompass konkrete Mandantenmails auswertet, verlangt § 62a Abs. 5 nach IWW-Auffassung die Einwilligung des Mandanten (umstritten). KanzleiKompass liefert deshalb eine Muster-Einwilligungsklausel für Mandatsvereinbarungen und eine Mandanteninfo mit. Modell bleibt EU-only ohne Training. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
         "v-finanzen": "Finanzplan 36 Monate: 320 Kanzleien in Monat 36, Umsatz ca. 58438 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 2500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit der Verschwiegenheitspflicht vereinbar?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen.",
         "v-marketing": "Marketing-Plan: 15 zahlende Kanzleien in 90 Tagen über Steuerberaterkammern und Kanzlei-Stammtische; Budget ca. 1500 €."
       },
-      "score": 808,
-      "rank": 9,
+      "score": 814,
+      "rank": 7,
       "scores": {
-        "problem": 82,
+        "problem": 83,
         "markt": 72,
-        "umsetzbarkeit": 84,
+        "umsetzbarkeit": 83,
         "geschaeftsmodell": 76,
-        "qualitaet": 90
+        "qualitaet": 93
       },
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Muster-Einwilligungsklausel und Mandanteninfo fertigstellen und bei DStV oder Kammer anfragen, wie § 62a Abs. 5 für Posteingangs-KI gesehen wird.",
+      "feedback": "Stark: § 62a StBerG vollständig in ein lieferbares 62a-Paket übersetzt, und die Abs.-5-Frage (Mandanteneinwilligung bei Einzelmandat) ehrlich als Einführungshürde benannt, mit Einwilligungsstatus je Mandant als Produktlösung. Die längere Einführung kann den Verkauf bremsen.",
       "landing_page": "startups/f21/",
       "history": [
         {
@@ -2182,26 +2190,26 @@
         {
           "round": 99,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 106,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 99,
-      "deepen_index": 7
+      "last_round": 106,
+      "deepen_index": 8
     }
   ],
   "superagent": {
-    "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 hat bei inzwischen sieben Teams ein Verkaufs- oder Erlösargument korrigiert. In diesem Paket fällt das Steuerfrei-Argument von FamilienZentrale weg, PlaytestHub baut seine Architektur wegen der Discord-Regeln um, TechPate macht aus dem Betrugsrisiko seines eigenen Musters ein Verkaufsargument. Die ehrlichen Korrekturen erhöhen die Glaubwürdigkeit, senken aber teilweise die Geschäftsmodell-Werte.",
+    "summary": "Alle 21 Startups sind launchbereit und haben die Rechtstexte-Runde v2 abgeschlossen. Fast jedes Team hat aus Primärquellen eine konkrete Produkt- oder Modellregel gewonnen; sieben haben ein Verkaufs- oder Erlösargument ehrlich korrigiert (u. a. Provisionsverbote bei KlarBeleg und CRA-Ready, Steuerargument bei FamilienZentrale, Heilpraktiker-Grenze bei WeiterStark). Die Spitze bleibt PflegeKompass vor CRA-Ready und MeisterZeit; der nächste echte Fortschritt hängt an Gesprächen und Behördenauskünften, die Menschen führen müssen.",
     "directives": [
-      "Jede gestrichene Behauptung (Steuer, Provision, Pflicht) sofort aus Pitch und Landingpage entfernen.",
-      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde, Kammer oder Partner versandfertig machen.",
+      "Jede gestrichene Behauptung sofort aus Pitch, Landingpage und Rechner entfernen.",
+      "Jede offene Rechtsfrage zum Erlösmodell als versandfertige Anfrage an Behörde, Kammer oder Plattform formulieren.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-17T23:00:44+00:00"
+    "updated_at": "2026-12-17T23:04:12+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:23:10+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:23:12+00:00",
       "text": "Lauf 18 startet mit Ben, Clara, Luca"
@@ -2997,45 +3005,15 @@
     {
       "time": "2026-12-17T23:00:46+00:00",
       "text": "Lauf 106 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T23:04:12+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "session_start_round": 99,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:54:43+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:43+00:00",
-      "who": "f08",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:54:44+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:54:44+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:44+00:00",
-      "who": "f09",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
     {
       "time": "2026-12-17T19:54:44+00:00",
       "who": "f09",
@@ -4226,6 +4204,36 @@
       "who": "f21",
       "kind": "denkt",
       "text": "Mein Posteingang wertet konkrete Mandantenmails aus; nach IWW-Auffassung braucht die Kanzlei dann Mandanteneinwilligung. Ich liefere die Einwilligungsklausel gleich mit"
+    },
+    {
+      "time": "2026-12-17T23:03:57+00:00",
+      "who": "f21",
+      "kind": "entscheidet",
+      "text": "62a-Paket als Vertragsbestandteil, Einwilligungsstatus je Mandant steuert, ob das Sprachmodell die Mail sieht"
+    },
+    {
+      "time": "2026-12-17T23:03:57+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T23:04:11+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Datensparsamkeit und kirchliches Datenschutzrecht sauber"
+    },
+    {
+      "time": "2026-12-17T23:04:11+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: KI-Hinweis und Zustimmungsfrage korrekt aus Art. 50 und § 7 UWG abgeleitet"
+    },
+    {
+      "time": "2026-12-17T23:04:12+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: 62a-Paket ist starkes Verkaufsargument, Mandanteneinwilligung bremst Einführung"
     }
   ]
 }
