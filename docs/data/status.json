@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T23:00:27+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T23:00:44+00:00",
+  "running": false,
   "round": 105,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 104,
-    "founder_tasks": 311,
+    "runs": 105,
+    "founder_tasks": 314,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 hat bei fünf Teams das Modell oder die Positionierung verändert. In diesem Paket muss WeiterStark sein Programm wegen der Heilpraktiker-Grenze als Prävention nach abgeschlossener Behandlung positionieren und mit 19 % USt rechnen, FanKasse veröffentlicht sein Plugin wegen der pretix-Lizenz offen, FestFertig gewinnt durch hohe Direktauftragsgrenzen einen leichteren Kommunenvertrieb. Ranking bleibt eng; Gespräche entscheiden.",
+    "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 hat bei inzwischen sieben Teams ein Verkaufs- oder Erlösargument korrigiert. In diesem Paket fällt das Steuerfrei-Argument von FamilienZentrale weg, PlaytestHub baut seine Architektur wegen der Discord-Regeln um, TechPate macht aus dem Betrugsrisiko seines eigenen Musters ein Verkaufsargument. Die ehrlichen Korrekturen erhöhen die Glaubwürdigkeit, senken aber teilweise die Geschäftsmodell-Werte.",
     "directives": [
-      "Jede neue Positionierung aus der Rechtsrunde in Pitch, Landingpage und Rechner nachziehen.",
-      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde, Kammer oder Plattform versandfertig machen.",
+      "Jede gestrichene Behauptung (Steuer, Provision, Pflicht) sofort aus Pitch und Landingpage entfernen.",
+      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde, Kammer oder Partner versandfertig machen.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-17T22:57:25+00:00"
+    "updated_at": "2026-12-17T23:00:44+00:00"
   },
   "startups": [
     {
@@ -958,6 +954,90 @@
       }
     },
     {
+      "id": "f18",
+      "founder": "Emil",
+      "background": "Rentner, Ex-Ingenieur",
+      "field": "Senioren & Generation 60+",
+      "name": "TechPate",
+      "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
+      "progress_pct": 100,
+      "current_activity": "Ich schreibe den einseitigen Begrüßungsbrief für Eltern mit den fünf Erkennungsregeln und dem Codewort-Feld.",
+      "score": 802,
+      "scores": {
+        "problem": 81,
+        "markt": 72,
+        "umsetzbarkeit": 82,
+        "geschaeftsmodell": 74,
+        "qualitaet": 92
+      },
+      "rank": 12,
+      "directive": "Begrüßungsbrief mit den fünf Regeln fertigstellen und in Familiengesprächen testen, ob Codewort und Regeln beruhigen oder abschrecken.",
+      "feedback": "Starke Einsicht: Das eigene Muster (Anruf plus Fernzugriff) gleicht der verbreitetsten Betrugsmasche; die fünf Erkennungsregeln mit Codewort lösen das und werden zum Verkaufsargument. Einzweckgutschein mit USt bei Verkauf korrekt, Einwilligung der Eltern klar. Gut für Vertrauen und Positionierung.",
+      "pivots": 0,
+      "landing_page": "startups/f18/",
+      "history": [
+        {
+          "round": 40,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 47,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 56,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 63,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 70,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 77,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 84,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 91,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 98,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 105,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Kostenlose Angebote dominieren (Digitallotsen, Volkshochschulen, Schüler-helfen-Senioren-Aktionen, Verbraucherzentralen-Infos, Mobilfunker-Ratgeber). Bezahlte, laufende Abo-Hilfe mit festem Paten ist in Deutschland kaum vertreten – Indiz für Lücke oder für fehlende Zahlungsbereitschaft. Senioren online laut Bitkom drei Viertel; Zielgruppe Kinder auf Distanz geschätzt 1,5–2,5 Mio. Haushalte. Anlässe (TAN-Umstellung, Betrug) als Einstieg; Betrugs-Check als Kernnutzen, der kostenlos nicht in 15 Minuten verfügbar ist.",
+        "Geschäftsmodell & Preise": "Preistest: 30 Familien, je 15 zufällig 19 € oder 34 €/Monat über zwei Landingpage-Varianten, 8 Wochen, Messgrößen Buchungsrate, Nutzung, Kündigung. Entscheidungsregel: 34 €, wenn Buchungsrate höchstens 30 % niedriger. Gutschein-Kanal: Geschenkgutschein 3 Monate (99 €) zu Weihnachten/Geburtstag, Verkauf online und über Apotheken/Optiker-Kassen; Provision 15 %. Einlösequote ca. 85 %, Übergang ins Abo ca. 40 % (Schätzung). Pate betreut ca. 60 Kunden → Deckungsbeitrag bei 34 € ca. 50 %, bei 19 € nur ca. 10 %. 12 Monate: 250 Abos ≈ 85 T€ ARR bei 34 € (Schätzung).",
+        "Pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
+        "Go-to-Market & Launch-Plan": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit einem Kernfund aus der Verbraucherzentrale-Warnung zum falschen Microsoft-Support: Betrüger arbeiten genau mit Anruf plus Fernzugriff, also dem Muster meines eigenen Dienstes. TechPate führt deshalb feste Erkennungsregeln ein: Wir rufen nie unaufgefordert an, Fernzugriff nur nach Anruf der Eltern bei unserer Nummer, persönliches Codewort, fester Pate mit Namen, nie Banking, nie Zahlungen, nie Gutscheinkarten. Diese Regeln stehen in AGB, Begrüßungsbrief und werden zur Lernbotschaft für die Eltern. Dazu: Vertrag zugunsten der Eltern mit eigener Einwilligung, Gutscheine als Einzweckgutscheine (USt bei Verkauf, § 3 Abs. 14 UStG), Verkauf über Apotheken als Vermittlung, Impressum, Datenschutz, AGB, Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss mein Vater dafür etwas installieren?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt eigenständig. Kostenlose Kurse offen als Ergänzung nennen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 62 zahlende Abos in 90 Tagen über Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen; Budget ca. 1000 €."
+      }
+    },
+    {
       "id": "f12",
       "founder": "Paul",
       "background": "Landwirt der dritten Generation",
@@ -978,7 +1058,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 91
       },
-      "rank": 12,
+      "rank": 13,
       "directive": "Pflichtenkatalog vollständig gegen aktuelle Rechtsgrundlagen prüfen und mit einem Maschinenring klären, welche Melktechnik in der Region verbreitet ist und ob Data-Act-Exporte funktionieren.",
       "feedback": "Gut: Wegfall der Stoffstrombilanz erkannt und als Katalogpflege-Prinzip umgesetzt; Data Act als zweiter Datenweg mit Pflichten als Empfänger durchdacht; HIT-Zugang bleibt sauber getrennt. Ob Hersteller Daten praktisch liefern, ist offen und ehrlich benannt.",
       "pivots": 0,
@@ -1042,90 +1122,6 @@
       }
     },
     {
-      "id": "f18",
-      "founder": "Emil",
-      "background": "Rentner, Ex-Ingenieur",
-      "field": "Senioren & Generation 60+",
-      "name": "TechPate",
-      "one_liner": "Persönliche Digital-Hilfe für Menschen ab 65 per Telefon und Fernzugriff, gebucht von den erwachsenen Kindern: fester Pate, Betrugs-Check in 15 Minuten.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
-      "progress_pct": 100,
-      "current_activity": "denkt: Mein Dienst sieht für Eltern genauso aus wie die Masche: Anruf plus Fernzugriff. Ohne klare Erkennungsregeln bringe ich ihnen das Falsche bei",
-      "score": 796,
-      "scores": {
-        "problem": 80,
-        "markt": 72,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 74,
-        "qualitaet": 90
-      },
-      "rank": 13,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
-      "pivots": 0,
-      "landing_page": "startups/f18/",
-      "history": [
-        {
-          "round": 33,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 40,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 47,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 56,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 63,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 70,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 77,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 84,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        },
-        {
-          "round": 91,
-          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
-        },
-        {
-          "round": 98,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Kostenlose Angebote dominieren (Digitallotsen, Volkshochschulen, Schüler-helfen-Senioren-Aktionen, Verbraucherzentralen-Infos, Mobilfunker-Ratgeber). Bezahlte, laufende Abo-Hilfe mit festem Paten ist in Deutschland kaum vertreten – Indiz für Lücke oder für fehlende Zahlungsbereitschaft. Senioren online laut Bitkom drei Viertel; Zielgruppe Kinder auf Distanz geschätzt 1,5–2,5 Mio. Haushalte. Anlässe (TAN-Umstellung, Betrug) als Einstieg; Betrugs-Check als Kernnutzen, der kostenlos nicht in 15 Minuten verfügbar ist.",
-        "Geschäftsmodell & Preise": "Preistest: 30 Familien, je 15 zufällig 19 € oder 34 €/Monat über zwei Landingpage-Varianten, 8 Wochen, Messgrößen Buchungsrate, Nutzung, Kündigung. Entscheidungsregel: 34 €, wenn Buchungsrate höchstens 30 % niedriger. Gutschein-Kanal: Geschenkgutschein 3 Monate (99 €) zu Weihnachten/Geburtstag, Verkauf online und über Apotheken/Optiker-Kassen; Provision 15 %. Einlösequote ca. 85 %, Übergang ins Abo ca. 40 % (Schätzung). Pate betreut ca. 60 Kunden → Deckungsbeitrag bei 34 € ca. 50 %, bei 19 € nur ca. 10 %. 12 Monate: 250 Abos ≈ 85 T€ ARR bei 34 € (Schätzung).",
-        "Pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
-        "Go-to-Market & Launch-Plan": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss mein Vater dafür etwas installieren?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt eigenständig. Kostenlose Kurse offen als Ergänzung nennen.",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 62 zahlende Abos in 90 Tagen über Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen; Budget ca. 1000 €."
-      }
-    },
-    {
       "id": "f17",
       "founder": "Sarah",
       "background": "Mutter von drei Kindern, Projektmanagerin",
@@ -1134,28 +1130,24 @@
       "one_liner": "Der Familien-Organisationsassistent als Arbeitgeber-Benefit: macht aus Kita- und Schulmails Termine und Aufgaben für beide Eltern.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
-      "score": 788,
+      "current_activity": "Ich streiche „steuerfrei nach § 3 Nr. 34a“ aus Pitch und Landingpage und frage pme Familienservice, ob FamilienZentrale als Baustein in deren Verträgen laufen kann.",
+      "score": 782,
       "scores": {
         "problem": 80,
-        "markt": 72,
+        "markt": 70,
         "umsetzbarkeit": 82,
-        "geschaeftsmodell": 72,
-        "qualitaet": 88
+        "geschaeftsmodell": 67,
+        "qualitaet": 92
       },
       "rank": 14,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Steuerversprechen überall streichen und mit einem Familienservice (z. B. pme) klären, ob FamilienZentrale als Baustein in deren steuerfreien Verträgen mitlaufen kann.",
+      "feedback": "Ehrlich und wichtig: Das Steuerfrei-Argument nach § 3 Nr. 34a EStG trägt nicht, § 3 Nr. 45 auch nicht; realistische Alternativen (50-€-Grenze, § 37b, Baustein im Familienservice) sind benannt. Datenminimierung für Daten Dritter sauber. Das Geschäftsmodell wird dadurch schwächer, der Familienservice-Kanal ist jetzt entscheidend.",
       "pivots": 0,
       "landing_page": "startups/f17/",
       "history": [
-        {
-          "round": 33,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 40,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -1191,6 +1183,10 @@
         {
           "round": 98,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 105,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1202,7 +1198,7 @@
         "MVP & Landingpage": "MVP: HR-Landingpage mit Vorher/Nachher-Beispiel (Kitamail → 4 Einträge: Schließtag mit Betreuungslücken-Warnung, Anmeldefrist, Ausflug, Wechselkleidung), Arbeitgeber-Nutzen, DSGVO-Hinweis und Demo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Eltern leiten Mails an eine Sammeladresse weiter, KI erkennt Termine, Ergebnis als geteilter Kalender (ICS) für beide Eltern.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für HR/Benefit-Verantwortliche (LinkedIn), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit einer ehrlichen Korrektur beim Steuerargument. Die Steuerbefreiung für Familienservices (§ 3 Nr. 34a EStG) erfasst Beratung und Vermittlung von Betreuungspersonen sowie kurzfristige Betreuung bis 600 € – eine Organisations-App ist das nicht. § 3 Nr. 45 EStG (Software-Überlassung) gilt nur für Programme, die der Arbeitgeber auch im Betrieb nutzt; Apps werden restriktiv beurteilt. Realistisch bleiben: 50-€-Sachbezugsfreigrenze (6 €/Monat passt, wenn nicht schon ausgeschöpft), Pauschalsteuer nach § 37b EStG oder Einbindung in einen Familienservice-Vertrag mit echter Betreuungsvermittlung. Pitch und Landingpage werden angepasst. Dazu Daten Dritter (Kinder, andere Eltern), strikte Trennung vom Arbeitgeber, Impressum, Datenschutz, AGB, Prüfpunkte.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 6000 aktive Elternteile in Monat 36, Umsatz ca. 27000 €/Monat; Break-even inkl. Gehalt Monat 17; Finanzierungsbedarf ca. 25100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Sieht mein Arbeitgeber meine Familientermine?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Endkunden-Apps sind zahlreich. Der Arbeitgeber-Kanal ist durch heynanny bestätigt. FamilyMind AI ist der nächste Wettbewerber und sollte genauer analysiert werden.",
@@ -1630,6 +1626,90 @@
       }
     },
     {
+      "id": "f16",
+      "founder": "Luca",
+      "background": "Gamer und Community-Manager",
+      "field": "Gaming & Communities",
+      "name": "PlaytestHub",
+      "one_liner": "Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
+      "progress_pct": 100,
+      "current_activity": "Ich baue den Slash-Befehl /feedback mit Formular als Hauptweg und schreibe den Hinweistext für Playtest-Server.",
+      "score": 730,
+      "scores": {
+        "problem": 70,
+        "markt": 58,
+        "umsetzbarkeit": 85,
+        "geschaeftsmodell": 61,
+        "qualitaet": 91
+      },
+      "rank": 20,
+      "directive": "In zwei Playtest-Servern testen, wie viele Spieler /feedback nutzen, und daraus eine Mindestquote für den Pilot ableiten.",
+      "feedback": "Gut recherchiert: Die Intent-Änderung vom Juni 2026 (10.000 Nutzer) und Regel 21 der Developer Policy (kein KI-Training inkl. LLM) sind korrekt eingeordnet, der Umbau auf Slash-Befehl und Formular senkt Plattform- und Datenschutzrisiko zugleich. Er kostet aber den automatischen Charakter des Produkts; ob Spieler Formulare nutzen, ist unbewiesen. Markt bleibt klein.",
+      "pivots": 0,
+      "landing_page": "startups/f16/",
+      "history": [
+        {
+          "round": 39,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 46,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 56,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 63,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 70,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 77,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 84,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 91,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 98,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 105,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut game-Verband 2026 gibt es 956 Games-Unternehmen in Deutschland (mehr Firmen, weniger Beschäftigte); die meisten sind klein. DACH-Zielgruppe geschätzt 800–1.200 Studios, davon 300–500 mit aktiven Playtests pro Jahr – kleiner Markt, daher früh international (Englisch). Wettbewerber: PlaytestCloud (bezahlte Tester, Preise pro Session, eher Mobile/Publisher), Discord-eigene Features, Feedback-Bots und Formular-Tools, Steam Playtest (kostenlos). Lücke: Auswertung des Feedbacks, nicht Rekrutierung.",
+        "Geschäftsmodell & Preise": "Weltweit ca. 15–25 Tsd. aktive Indie-Studios mit 2–10 Leuten auf Discord (Schätzung aus Steam-Releases ca. 18–19 Tsd./Jahr). Preis 15 $/Monat je Server. Ziel 1 Person ernährt (ca. 4.000 $/Monat netto) = ca. 300 zahlende Server – bei 2 % Conversion 15 Tsd. Installationen nötig. Nur Indie: knapp machbar. Erweiterung auf Discord-Communities allgemein (Open-Source-Projekte, Creator-Server, SaaS-Communities) vervielfacht Markt. Entscheidung: Kernnische Indie behalten, zweites Paket 'Community Feedback' mit gleichem Bot. 12 Monate: 180 zahlende Server ≈ 32 T$ ARR (Schätzung).",
+        "Pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
+        "MVP & Landingpage": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Discord-Communities für Gamedev, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 auf Basis der Discord-Primärquellen. Seit Juni 2026 hängt der Zugang zum Message Content Intent an der Nutzerzahl: ab 10.000 Nutzern über alle Server nur mit Antrag und jährlicher Neuprüfung. Die Developer Policy verbietet, Nachrichteninhalte zum Training von KI-Modellen inkl. LLMs zu nutzen (Regel 21), sie zu verkaufen oder an Werbedienste zu geben, und verlangt Datennutzung nur für die beschriebene Funktion. Neue Architektur: Feedback kommt über Slash-Befehl und Formular statt Mitlesen aller Nachrichten; KI-Zusammenfassung nur bei Anbietern ohne Training und ohne Speicherung. Spieler können minderjährig sein (Discord ab 13): Hinweis, Datensparsamkeit, Löschung. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Liest der Bot alle Nachrichten?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der direkte Wettbewerber ist BetaHub. Unser Unterschied muss der tägliche Kurzbericht mit zusammengefassten Doppelungen sein. BetaHub-Preise vor dem Launch prüfen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 45 zahlende Server in 90 Tagen über Discord-Communities für Gamedev; Budget ca. 550 €."
+      }
+    },
+    {
       "id": "f11",
       "founder": "Elif",
       "background": "Juristin mit Fokus auf Verbraucherrecht",
@@ -1650,7 +1730,7 @@
         "geschaeftsmodell": 63,
         "qualitaet": 91
       },
-      "rank": 20,
+      "rank": 21,
       "directive": "Eine einseitige Rollenbeschreibung für Verbraucherzentralen schreiben und eine Verbraucherzentrale fragen, ob sie lizenzieren oder selbst bauen würde.",
       "feedback": "Klarer Fortschritt: § 46 VDuG wörtlich in Produktregeln übersetzt (keine Werktagsverlängerung, eigene Versicherung, keine Anmeldung im Namen), Rollenmodell VZ als Anbieterin nach § 8 Abs. 1 Nr. 4 RDG und § 4 RDG-Grenze für Versicherer sind die richtigen Weichen. Marktbeleg mit 17 Verfahren ist echt, zeigt aber auch, wie klein der Markt bleibt.",
       "pivots": 0,
@@ -1712,97 +1792,9 @@
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 3 zahlende Lizenzkunden in 90 Tagen über Direktvertrieb an Rechtsschutzversicherer; Budget ca. 1500 €."
       }
-    },
-    {
-      "id": "f16",
-      "founder": "Luca",
-      "background": "Gamer und Community-Manager",
-      "field": "Gaming & Communities",
-      "name": "PlaytestHub",
-      "one_liner": "Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
-      "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben",
-      "score": 724,
-      "scores": {
-        "problem": 70,
-        "markt": 58,
-        "umsetzbarkeit": 84,
-        "geschaeftsmodell": 62,
-        "qualitaet": 88
-      },
-      "rank": 21,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
-      "pivots": 0,
-      "landing_page": "startups/f16/",
-      "history": [
-        {
-          "round": 32,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 39,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 46,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 56,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 63,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 70,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 77,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 84,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        },
-        {
-          "round": 91,
-          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
-        },
-        {
-          "round": 98,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut game-Verband 2026 gibt es 956 Games-Unternehmen in Deutschland (mehr Firmen, weniger Beschäftigte); die meisten sind klein. DACH-Zielgruppe geschätzt 800–1.200 Studios, davon 300–500 mit aktiven Playtests pro Jahr – kleiner Markt, daher früh international (Englisch). Wettbewerber: PlaytestCloud (bezahlte Tester, Preise pro Session, eher Mobile/Publisher), Discord-eigene Features, Feedback-Bots und Formular-Tools, Steam Playtest (kostenlos). Lücke: Auswertung des Feedbacks, nicht Rekrutierung.",
-        "Geschäftsmodell & Preise": "Weltweit ca. 15–25 Tsd. aktive Indie-Studios mit 2–10 Leuten auf Discord (Schätzung aus Steam-Releases ca. 18–19 Tsd./Jahr). Preis 15 $/Monat je Server. Ziel 1 Person ernährt (ca. 4.000 $/Monat netto) = ca. 300 zahlende Server – bei 2 % Conversion 15 Tsd. Installationen nötig. Nur Indie: knapp machbar. Erweiterung auf Discord-Communities allgemein (Open-Source-Projekte, Creator-Server, SaaS-Communities) vervielfacht Markt. Entscheidung: Kernnische Indie behalten, zweites Paket 'Community Feedback' mit gleichem Bot. 12 Monate: 180 zahlende Server ≈ 32 T$ ARR (Schätzung).",
-        "Pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
-        "MVP & Landingpage": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Discord-Communities für Gamedev, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Liest der Bot alle Nachrichten?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der direkte Wettbewerber ist BetaHub. Unser Unterschied muss der tägliche Kurzbericht mit zusammengefassten Doppelungen sein. BetaHub-Preise vor dem Launch prüfen.",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 45 zahlende Server in 90 Tagen über Discord-Communities für Gamedev; Budget ca. 550 €."
-      }
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:53:22+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T19:53:24+00:00",
       "text": "Lauf 91 startet mit Luca, Sarah, Emil"
@@ -1918,40 +1910,13 @@
     {
       "time": "2026-12-17T22:57:27+00:00",
       "text": "Lauf 105 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T23:00:44+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T22:47:23+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Datenminimierung gut, Vernichtungsverbot ehrlich gestrichen"
-    },
-    {
-      "time": "2026-12-17T22:47:36+00:00",
-      "who": "f07",
-      "kind": "liest",
-      "text": "Eigene Risiko-Tabelle v1: Betriebsrat und AGG nur als Stichworte"
-    },
-    {
-      "time": "2026-12-17T22:47:36+00:00",
-      "who": "f07",
-      "kind": "recherchiert",
-      "text": "Entgelttransparenzrichtlinie: Was müssen Arbeitgeber Bewerbenden seit Juni 2026 mitteilen?"
-    },
-    {
-      "time": "2026-12-17T22:48:23+00:00",
-      "who": "f07",
-      "kind": "liest",
-      "text": "Bewerberdaten: bis 6 Monate nach Absage (§ 15 Abs. 4 AGG + § 61b ArbGG + 1 Monat), Talentpool nur mit Einwilligung",
-      "source": "https://www.dr-datenschutz.de/aufbewahrungsfrist-wann-sind-bewerbungen-zu-loeschen/"
-    },
-    {
-      "time": "2026-12-17T22:48:23+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Entgelttransparenz: Frist 7.6.2026, deutsches Gesetz unsicher; als optionales Gehaltsfeld vorbereiten statt als Pflicht verkaufen"
-    },
     {
       "time": "2026-12-17T22:48:26+00:00",
       "who": "f07",
@@ -2412,6 +2377,36 @@
       "who": "f18",
       "kind": "denkt",
       "text": "Mein Dienst sieht für Eltern genauso aus wie die Masche: Anruf plus Fernzugriff. Ohne klare Erkennungsregeln bringe ich ihnen das Falsche bei"
+    },
+    {
+      "time": "2026-12-17T23:00:29+00:00",
+      "who": "f18",
+      "kind": "entscheidet",
+      "text": "Fünf Erkennungsregeln mit Codewort werden Vertragsbestandteil und Kern des Betrugs-Checks"
+    },
+    {
+      "time": "2026-12-17T23:00:29+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T23:00:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Discord-Regeln sauber umgesetzt, Markt bleibt klein"
+    },
+    {
+      "time": "2026-12-17T23:00:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Steuerfrei-Argument ehrlich gestrichen, Familienservice-Kanal wird entscheidend"
+    },
+    {
+      "time": "2026-12-17T23:00:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: Erkennungsregeln gegen Betrugsmasche sind echter Vertrauensvorteil"
     }
   ]
 }
