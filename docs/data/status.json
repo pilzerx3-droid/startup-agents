@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:46:12+00:00",
-  "running": false,
-  "round": 65,
+  "updated_at": "2026-12-17T19:46:14+00:00",
+  "running": true,
+  "round": 66,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f04",
+    "f05",
+    "f06"
+  ],
   "superagent": {
     "summary": "Vertiefung Finanzplan: Die B2B-Modelle mit hohem Kundenwert (CRA-Ready, AnfrageProfi, MeisterZeit) erreichen den Break-even am schnellsten; Modelle mit sehr kleinen Preisen brauchen viele Kunden.",
     "directives": [
@@ -196,7 +200,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 844,
       "scores": {
         "problem": 86,
@@ -733,7 +737,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 788,
       "scores": {
         "problem": 78,
@@ -809,7 +813,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1645,10 +1649,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T17:40:00+00:00",
-      "text": "Lauf 51 startet mit Mara, Jonas, Aylin"
-    },
-    {
       "time": "2026-12-17T17:44:35+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1763,6 +1763,10 @@
     {
       "time": "2026-12-17T19:46:12+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:46:14+00:00",
+      "text": "Lauf 66 startet mit Tobias, Lea, Karim"
     }
   ],
   "thoughts": [
