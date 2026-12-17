@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:52:31+00:00",
+  "updated_at": "2026-12-17T17:52:40+00:00",
   "running": true,
   "round": 54,
   "phases": [
@@ -187,7 +187,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "liest: Bitkom 10.09.2026: 67 % kennen den CRA, nur 29 % verstehen die Folgen",
+      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
       "score": 840,
       "scores": {
         "problem": 88,
@@ -1597,18 +1597,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:57:19+00:00",
-      "who": "f09",
-      "kind": "schreibt",
-      "text": "Go-to-Market: Ortsvereins-Vortrag, 80 Wartelisteneinträge"
-    },
-    {
-      "time": "2026-12-17T16:57:19+00:00",
-      "who": "f10",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 2 IHK-Webinare, 10 Erstgespräche, 3 Piloten"
-    },
-    {
       "time": "2026-12-17T16:57:20+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2095,6 +2083,18 @@
       "kind": "liest",
       "text": "Bitkom 10.09.2026: 67 % kennen den CRA, nur 29 % verstehen die Folgen",
       "source": "https://www.bitkom.org/index.php/Presse/Presseinformation/Cyber-Resilience-Act-3-von-10-Unternehmen-vorbereitet"
+    },
+    {
+      "time": "2026-12-17T17:52:40+00:00",
+      "who": "f10",
+      "kind": "entscheidet",
+      "text": "Einstiegspaket: öffentlicher Meldekanal + Playbook in 2 Wochen – das fehlt der Hälfte"
+    },
+    {
+      "time": "2026-12-17T17:52:40+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
     }
   ]
 }
