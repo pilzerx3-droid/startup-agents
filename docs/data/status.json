@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:49:02+00:00",
-  "running": false,
-  "round": 72,
+  "updated_at": "2026-12-17T19:49:05+00:00",
+  "running": true,
+  "round": 73,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f04",
+    "f05",
+    "f06"
+  ],
   "superagent": {
     "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
     "directives": [
@@ -202,7 +206,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 848,
       "scores": {
         "problem": 86,
@@ -770,7 +774,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 792,
       "scores": {
         "problem": 78,
@@ -851,7 +855,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 792,
       "scores": {
         "problem": 80,
@@ -1734,10 +1738,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:43:38+00:00",
-      "text": "Lauf 58 startet mit Mara, Jonas, Aylin"
-    },
-    {
       "time": "2026-12-17T19:43:44+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1852,6 +1852,10 @@
     {
       "time": "2026-12-17T19:49:02+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:49:05+00:00",
+      "text": "Lauf 73 startet mit Tobias, Lea, Karim"
     }
   ],
   "thoughts": [
