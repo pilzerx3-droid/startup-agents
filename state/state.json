@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -1922,24 +1922,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:24:58+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Welche Verkehrsunternehmen haben DT-Job-Programme, und wer verwaltet Mobilitätsbudgets?"
-    },
-    {
-      "time": "2026-12-17T16:25:31+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Steuerhebel gilt wohl nur für Vermittlungsmodul – Kanal Benefit-Plattformen."
-    },
-    {
-      "time": "2026-12-17T16:25:55+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Kaum bezahlte Konkurrenz – Lücke oder fehlende Zahlungsbereitschaft. Preistest nötig."
-    },
-    {
       "time": "2026-12-17T16:25:55+00:00",
       "who": "f19",
       "kind": "denkt",
@@ -3125,6 +3107,26 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchichtStart: Plan steht und fällt mit den Interviews – launchbereit mit Vorbehalt"
+    },
+    {
+      "time": "2026-12-17T17:40:19+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Für echte Gespräche brauche ich zwei Seiten: Familien und Alltagshilfe-Anbieter in Bochum"
+    },
+    {
+      "time": "2026-12-17T17:40:58+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "Bericht Pflegeplanung Bochum 2024/25: 88 anerkannte Alltagshilfe-Anbieter, 62 % nur Pflegegeld",
+      "source": "https://www.bochum.de/C125830C0042AB74/vwContentByKey/W2D2QAS8457BOCMDE/$FILE/Bericht_Pflegeplanung_Bochum_2024_25.pdf"
+    },
+    {
+      "time": "2026-12-17T17:40:58+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
+      "source": "https://www.pflegewegweiser-nrw.de"
     }
   ]
 }

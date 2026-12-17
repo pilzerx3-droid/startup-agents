@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:40:00+00:00",
+  "updated_at": "2026-12-17T17:40:58+00:00",
   "running": true,
   "round": 51,
   "phases": [
@@ -43,7 +43,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
       "score": 860,
       "scores": {
         "problem": 90,
@@ -1550,24 +1550,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:49:52+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Landingpage mit Musterbericht-Vorschau, Festpreis und Erstgespräch-Formular"
-    },
-    {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Landingpage mit Retouren-Rechner und Pilotanmeldung"
-    },
-    {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Landingpage mit SLA-Ampel-Demo, Warteliste und Anfrage an JOIN"
-    },
-    {
       "time": "2026-12-17T16:49:53+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2028,6 +2010,26 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchichtStart: Plan steht und fällt mit den Interviews – launchbereit mit Vorbehalt"
+    },
+    {
+      "time": "2026-12-17T17:40:19+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Für echte Gespräche brauche ich zwei Seiten: Familien und Alltagshilfe-Anbieter in Bochum"
+    },
+    {
+      "time": "2026-12-17T17:40:58+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "Bericht Pflegeplanung Bochum 2024/25: 88 anerkannte Alltagshilfe-Anbieter, 62 % nur Pflegegeld",
+      "source": "https://www.bochum.de/C125830C0042AB74/vwContentByKey/W2D2QAS8457BOCMDE/$FILE/Bericht_Pflegeplanung_Bochum_2024_25.pdf"
+    },
+    {
+      "time": "2026-12-17T17:40:58+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
+      "source": "https://www.pflegewegweiser-nrw.de"
     }
   ]
 }
