@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:42:18+00:00",
-  "running": false,
-  "round": 30,
+  "updated_at": "2026-12-17T16:42:21+00:00",
+  "running": true,
+  "round": 31,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Lauf 30: Felix, Nina und David schließen den Pitch ab. CRA-Ready hat mit den gesetzlichen Fristen den stärksten Dringlichkeitshebel im Portfolio.",
     "directives": [
@@ -528,7 +532,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch für LKV Bayern und einen Maschinenring vorbereiten; Beispiel-Kontrolle (Cross-Compliance) im Prototyp zeigen.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 744,
       "scores": {
         "problem": 74,
@@ -578,7 +582,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch mit Beispielrechnung für eine Praxis mit 4 Therapeuten; 5 Pilotpraxen über Physio-Deutschland-Landesverband ansprechen.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 740,
       "scores": {
         "problem": 74,
@@ -1086,7 +1090,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch für Verbraucherzentralen-Bundesverband und einen Rechtsschutzversicherer vorbereiten; Pilot mit einer Landes-Verbraucherzentrale anfragen.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 656,
       "scores": {
         "problem": 64,
@@ -1127,10 +1131,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:21:26+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:21:29+00:00",
       "text": "Lauf 17 startet mit Elif, Paul, Hannah"
@@ -1246,6 +1246,10 @@
     {
       "time": "2026-12-17T16:42:18+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:42:21+00:00",
+      "text": "Lauf 31 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
