@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:46:43+00:00",
-  "running": false,
-  "round": 34,
+  "updated_at": "2026-12-17T16:46:45+00:00",
+  "running": true,
+  "round": 35,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f02",
+    "f03",
+    "f04"
+  ],
   "superagent": {
     "summary": "Lauf 34: Mara baut als Erste ein funktionierendes MVP (Leistungs-Check in Euro), Max und Ida schließen den Pitch ab.",
     "directives": [
@@ -153,7 +157,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Demo-Video-Ablauf und Pilotanmeldung für Malerbetriebe bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 800,
       "scores": {
         "problem": 82,
@@ -373,7 +377,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage für Kanzleien mit Rechner (Mandanten × Zeitersparnis) und Anmeldeformular bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 768,
       "scores": {
         "problem": 78,
@@ -813,7 +817,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Demo-Aufsatz und Pilotschul-Anmeldung bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 724,
       "scores": {
         "problem": 74,
@@ -1188,10 +1192,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:26:29+00:00",
-      "text": "Lauf 20 startet mit Mara, Max, Ida"
-    },
-    {
       "time": "2026-12-17T16:28:39+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1306,6 +1306,10 @@
     {
       "time": "2026-12-17T16:46:43+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:46:45+00:00",
+      "text": "Lauf 35 startet mit Jonas, Aylin, Tobias"
     }
   ],
   "thoughts": [
