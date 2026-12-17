@@ -1434,7 +1434,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "entscheidet: Wir liefern den fertigen Eintrag fürs KI-Tool-Verzeichnis nach DStV-Muster mit – Antwortentwürfe allein kann DATEV gratis",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -2079,24 +2079,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:44:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FanKasse: konkrete Monatsrechnung, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:44:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FestFertig: Förderprogramme jetzt konkret, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:44:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: klare Abgrenzung, kleine Nische, freigegeben"
-    },
     {
       "time": "2026-12-17T16:45:07+00:00",
       "who": "f19",
@@ -3318,6 +3300,26 @@
       "who": "f20",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:24:59+00:00",
+      "who": "f21",
+      "kind": "liest",
+      "text": "DATEV Copilot seit Mai 2026 in MyDATEV, kostenlose Lizenz: entwirft Mails, fasst Dokumente zusammen – kein Posteingangs-Sortieren genannt",
+      "source": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/themen-im-fokus/ki-intelligent-nutzen/datev-copilot-das-kann-der-ki-assistent-heute"
+    },
+    {
+      "time": "2026-12-17T18:24:59+00:00",
+      "who": "f21",
+      "kind": "liest",
+      "text": "DStV-Muster-KI-Anwendungsrichtlinie 04/2026: Mandatsdaten = Risikostufe 3, Tool-Verzeichnis, AVV und § 62a StBerG Pflicht",
+      "source": "https://www.dstv.de/download-pool/muster-ki-anwendungsrichtlinie-04-26"
+    },
+    {
+      "time": "2026-12-17T18:24:59+00:00",
+      "who": "f21",
+      "kind": "entscheidet",
+      "text": "Wir liefern den fertigen Eintrag fürs KI-Tool-Verzeichnis nach DStV-Muster mit – Antwortentwürfe allein kann DATEV gratis"
     }
   ]
 }
