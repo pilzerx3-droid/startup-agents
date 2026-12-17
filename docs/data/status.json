@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:49:54+00:00",
-  "running": false,
-  "round": 36,
+  "updated_at": "2026-12-17T16:50:00+00:00",
+  "running": true,
+  "round": 37,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f08",
+    "f09",
+    "f10"
+  ],
   "superagent": {
     "summary": "Lauf 36: Lea, Karim und Sophie liefern funktionierende Landingpages. RetourRadar testet ohne App per CSV – schnell und günstig.",
     "directives": [
@@ -158,7 +162,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit CRA-Fristen-Check (Produktart, Firmware, Vertrieb in EU) und Erstgespräch-Formular bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 804,
       "scores": {
         "problem": 84,
@@ -503,7 +507,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Rechnungsfoto-Demo und Margen-Rechner bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 760,
       "scores": {
         "problem": 76,
@@ -613,7 +617,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Pflichten-Check (Anzahl Wohnungen, Heizung, Baujahr) und Warteliste bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 756,
       "scores": {
         "problem": 76,
@@ -1218,10 +1222,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:30:34+00:00",
-      "text": "Lauf 22 startet mit Lea, Karim, Sophie"
-    },
-    {
       "time": "2026-12-17T16:32:00+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1336,6 +1336,10 @@
     {
       "time": "2026-12-17T16:49:54+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:50:00+00:00",
+      "text": "Lauf 37 startet mit Felix, Nina, David"
     }
   ],
   "thoughts": [
