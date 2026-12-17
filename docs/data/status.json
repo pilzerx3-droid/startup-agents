@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T13:42:51+00:00",
-  "running": false,
-  "round": 1,
+  "updated_at": "2026-12-17T15:52:35+00:00",
+  "running": true,
+  "round": 2,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -16,9 +16,13 @@
     "runs": 1,
     "founder_tasks": 7,
     "mode": "Claude-Abo",
-    "batch_size": 7
+    "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f08",
+    "f09",
+    "f10"
+  ],
   "superagent": {
     "summary": "Lauf 1: Die ersten sieben Gründer haben ihre Einarbeitung abgeschlossen und alle Experten-Dossiers mit echten Quellen vorgelegt. Am stärksten wirken bisher Retouren im Onlinehandel (Karim), Büroentlastung im Handwerk (Tobias) und verfallende Pflegeleistungen (Mara), weil dort ein klarer, messbarer Geldwert sichtbar ist. Finanzen und Bildung sind wichtige Märkte, aber hart umkämpft bzw. langsam im Vertrieb. Die übrigen 14 Gründer starten in den nächsten Läufen.",
     "directives": [
@@ -286,7 +290,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 8,
@@ -308,7 +312,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 9,
@@ -330,7 +334,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 10,
@@ -624,6 +628,10 @@
     {
       "time": "2026-12-17T13:24:41+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T15:52:35+00:00",
+      "text": "Lauf 2 startet mit Felix, Nina, David"
     }
   ],
   "thoughts": []
