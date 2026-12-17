@@ -1266,7 +1266,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Mein Programm muss nach Abschluss der Behandlung als Prävention starten, nicht als Fortsetzung der Therapie; und ohne Verordnung fallen meist 19 % USt an",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -2984,18 +2984,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:53:21+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:21+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Klarer Hauptkanal (Persönliche Demo in Physio-Praxen (eigene Region)) und messbare Zielzahl; realistisch, wenn"
-    },
-    {
-      "time": "2026-12-17T19:53:21+00:00",
       "who": "superagent",
       "kind": "bewertet",
       "text": "FanKasse: Klarer Hauptkanal (Clubs und Booker in Leipzig/Dresden) und messbare Zielzahl; realistisch, wenn der Formulard"
@@ -4194,6 +4182,18 @@
       "who": "f13",
       "kind": "denkt",
       "text": "Mein Programm muss nach Abschluss der Behandlung als Prävention starten, nicht als Fortsetzung der Therapie; und ohne Verordnung fallen meist 19 % USt an"
+    },
+    {
+      "time": "2026-12-17T22:55:15+00:00",
+      "who": "f13",
+      "kind": "entscheidet",
+      "text": "Programm wird Prävention nach abgeschlossener Behandlung; Preise brutto mit 19 % rechnen"
+    },
+    {
+      "time": "2026-12-17T22:55:15+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
