@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T15:57:35+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T15:58:10+00:00",
+  "running": false,
   "round": 4,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 3,
-    "founder_tasks": 13,
+    "runs": 4,
+    "founder_tasks": 16,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f14",
-    "f15",
-    "f16"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Paket 3: Elif, Paul und Hannah haben ihre Einarbeitung abgeschlossen. Paul trifft mit Bürokratie in der Landwirtschaft den nachweislich größten Schmerz der Branche, muss aber den laufenden Bürokratieabbau im Blick behalten. Hannahs Idee, die Physiopraxis als Vertriebskanal zu nutzen, ist clever. Elif hat eine echte Informationslücke gefunden, das Erlösmodell ist noch offen.",
+    "summary": "Paket 4: Ben, Clara und Luca haben ihre Einarbeitung abgeschlossen. Ben hat mit fan-finanzierten Konzerten einen originellen Ansatz, der ein echtes Risiko auf beiden Seiten senkt. Luca adressiert ein tägliches Problem kleiner Studios in einem internationalen Markt. Clara trifft einen echten Bürokratieschmerz, aber Vereine haben wenig Budget.",
     "directives": [
       "Wählt in der Ideenphase ein Problem mit messbarem Geld- oder Zeitwert.",
       "Nennt, wer zahlt und über welchen Kanal ihr die ersten 10 Kunden erreicht.",
-      "Prüft Regulierung früh (RDG, Medizinprodukte, Datenschutz)."
+      "Prüft, ob es schon gescheiterte Vorgänger gibt, und lernt daraus."
     ],
-    "updated_at": "2026-12-17T15:56:29+00:00"
+    "updated_at": "2026-12-17T15:58:10+00:00"
   },
   "startups": [
     {
@@ -279,6 +275,41 @@
       }
     },
     {
+      "id": "f16",
+      "founder": "Luca",
+      "background": "Gamer und Community-Manager",
+      "field": "Gaming & Communities",
+      "name": "Arbeitstitel: PlaytestHub",
+      "one_liner": "Fokus: kleine Indie-Studios, die ohne Marketingbudget eine Community aufbauen und ihr Spiel früh testen müssen",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Prüft Zahlungsbereitschaft kleiner Studios",
+      "score": 68,
+      "scores": {
+        "problem": 7,
+        "markt": 6,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 6,
+        "qualitaet": 7
+      },
+      "rank": 8,
+      "directive": "Definiere in der Ideenphase den kleinsten Nutzen, der Studios sofort Zeit spart, und finde 5 Studios für Gespräche.",
+      "feedback": "Gute Branchenkenntnis und internationaler Markt. Discord kann Funktionen selbst nachbauen.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt."
+      }
+    },
+    {
       "id": "f12",
       "founder": "Paul",
       "background": "Landwirt der dritten Generation",
@@ -298,7 +329,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 6
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Wähle ein Bundesland und einen Betriebstyp (z. B. Milchvieh in Bayern) als Start und liste die konkreten Pflichtdokumente auf.",
       "feedback": "Klarer, belegter Schmerz. Risiko: Der Gesetzgeber baut gerade Pflichten ab, das Produkt muss flexibel bleiben.",
       "pivots": 0,
@@ -333,7 +364,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "Wähle die Idee so, dass sie sich in Wochen selbst bezahlt (z. B. Margenalarm), und denke über Vertrieb über Großhändler oder Kassenanbieter nach.",
       "feedback": "Solides Dossier mit aktueller Lage (7 % MwSt. seit 2026). Schwäche: Gastronomen sind zahlungsschwach und skeptisch gegenüber neuer Software.",
       "pivots": 0,
@@ -368,7 +399,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 6
       },
-      "rank": 10,
+      "rank": 11,
       "directive": "Wähle eine Nische, in der die großen Apps schwach sind (z. B. Heilberufe oder Steuerberater-Übergabe), und begründe, warum sevDesk und lexoffice das nicht einfach nachbauen.",
       "feedback": "Gute Lageanalyse zur E-Rechnung, aber der Markt ist sehr voll. Favorit 1 riskiert, von bestehenden Apps als Gratisfunktion abgedeckt zu werden.",
       "pivots": 0,
@@ -403,7 +434,7 @@
         "geschaeftsmodell": 5,
         "qualitaet": 7
       },
-      "rank": 11,
+      "rank": 12,
       "directive": "Prüfe in der Ideenphase, wer konkret zahlt, wenn die Pflicht weggefallen ist: Zulieferer mit Kundenanfragen? Banken? Belege das mit Beispielen.",
       "feedback": "Aktuell und regulatorisch präzise (Omnibus, VSME). Risiko: Ohne Pflicht sinkt die Zahlungsbereitschaft.",
       "pivots": 0,
@@ -438,7 +469,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 7
       },
-      "rank": 12,
+      "rank": 13,
       "directive": "Kläre in der Ideenphase das Erlösmodell (Verbände, Kanzleien, Provision?) und bleib sicher innerhalb des RDG.",
       "feedback": "Fundiertes Rechtswissen und aktuelle Regulierungslage. Schwäche: Verbraucher zahlen selten für Informationen.",
       "pivots": 0,
@@ -451,6 +482,76 @@
       ],
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt."
+      }
+    },
+    {
+      "id": "f14",
+      "founder": "Ben",
+      "background": "Musiker und Content Creator",
+      "field": "Creator Economy & Medien",
+      "name": "Arbeitstitel: FanKasse",
+      "one_liner": "Fokus: kleine Musiker und Creator, die trotz Reichweite kaum Geld verdienen und vom Algorithmus abhängig sind",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Vergleicht Fan-Mitgliedschaften und Konzert-Vorverkauf",
+      "score": 60,
+      "scores": {
+        "problem": 6,
+        "markt": 5,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 5,
+        "qualitaet": 7
+      },
+      "rank": 14,
+      "directive": "Recherchiere in der Ideenphase gescheiterte Vorgänger und begründe, warum es diesmal klappt. Starte in einer Stadt mit 5 Clubs.",
+      "feedback": "Originell und ehrlich zu Lücken. Ähnliche Konzert-Crowdfunding-Modelle sind früher gescheitert; das musst du erklären.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt."
+      }
+    },
+    {
+      "id": "f15",
+      "founder": "Clara",
+      "background": "Eventplanerin",
+      "field": "Events & Freizeit",
+      "name": "Arbeitstitel: FestFertig",
+      "one_liner": "Fokus: Vereine und Ehrenamtliche, die Feste und Veranstaltungen trotz Bürokratie und Helfermangel stemmen",
+      "status": "aktiv",
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
+      "current_activity": "Prüft, ob Vereine oder Kommunen zahlen würden",
+      "score": 58,
+      "scores": {
+        "problem": 7,
+        "markt": 5,
+        "umsetzbarkeit": 7,
+        "geschaeftsmodell": 4,
+        "qualitaet": 6
+      },
+      "rank": 15,
+      "directive": "Prüfe Kommunen, Landessportbünde oder Versicherer als zahlende Partner statt einzelner Vereine.",
+      "feedback": "Sauberer Bürokratiebefund mit Quellen. Schwäche: Vereine zahlen ungern für Software.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 4,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt."
       }
     },
     {
@@ -473,7 +574,7 @@
         "geschaeftsmodell": 4,
         "qualitaet": 6
       },
-      "rank": 13,
+      "rank": 16,
       "directive": "Wenn du Schulen als Kunden wählst, nenne den konkreten Einkaufsweg (Startchancen-Budget, Schulträger). Sonst bevorzuge Lehrkräfte als direkte Zahler.",
       "feedback": "Breiter Überblick mit Quellen. Schulvertrieb ist langsam; das musst du in der Ideenwahl ehrlich berücksichtigen.",
       "pivots": 0,
@@ -487,72 +588,6 @@
       "summaries": {
         "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt."
       }
-    },
-    {
-      "id": "f14",
-      "founder": "Ben",
-      "background": "Musiker und Content Creator",
-      "field": "Creator Economy & Medien",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier Creator Economy abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 14,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
-    },
-    {
-      "id": "f15",
-      "founder": "Clara",
-      "background": "Eventplanerin",
-      "field": "Events & Freizeit",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "fertig: Experten-Dossier Events abgegeben",
-      "score": null,
-      "scores": {},
-      "rank": 15,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
-    },
-    {
-      "id": "f16",
-      "founder": "Luca",
-      "background": "Gamer und Community-Manager",
-      "field": "Gaming & Communities",
-      "name": null,
-      "one_liner": null,
-      "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
-      "current_activity": "liest: game-Verband und Studie zur Games-Branche 2026",
-      "score": null,
-      "scores": {},
-      "rank": 16,
-      "directive": null,
-      "feedback": null,
-      "pivots": 0,
-      "landing_page": null,
-      "history": [],
-      "summaries": {}
     },
     {
       "id": "f17",
@@ -725,6 +760,10 @@
     {
       "time": "2026-12-17T15:56:32+00:00",
       "text": "Lauf 4 startet mit Ben, Clara, Luca"
+    },
+    {
+      "time": "2026-12-17T15:58:10+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
@@ -982,6 +1021,42 @@
       "kind": "liest",
       "text": "game-Verband und Studie zur Games-Branche 2026",
       "source": "https://background.tagesspiegel.de/digitalisierung-und-ki/monitoring/mehr-unternehmen-weniger-beschaeftigte-deutsche-games-branche-erholt-sich-nur-langsam"
+    },
+    {
+      "time": "2026-12-17T15:58:09+00:00",
+      "who": "f16",
+      "kind": "denkt",
+      "text": "Markt boomt, aber deutsche Studios profitieren kaum, kleine Firmen geben auf: die Studios sind die Kunden"
+    },
+    {
+      "time": "2026-12-17T15:58:09+00:00",
+      "who": "f16",
+      "kind": "entscheidet",
+      "text": "Favorit: Community- und Playtest-Werkzeug für kleine Indie-Studios"
+    },
+    {
+      "time": "2026-12-17T15:58:09+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Experten-Dossier Gaming abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:58:10+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse (Ben): Zusage-Schwelle senkt Risiko für Künstler und Clubs"
+    },
+    {
+      "time": "2026-12-17T15:58:10+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig (Clara): großer Laienmarkt, Zahlungsbereitschaft der Vereine fraglich"
+    },
+    {
+      "time": "2026-12-17T15:58:10+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub (Luca): echter Alltagsschmerz, internationaler Markt"
     }
   ]
 }
