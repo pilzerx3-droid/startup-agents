@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 90,
-    "founder_tasks": 269
+    "runs": 91,
+    "founder_tasks": 272
   },
   "startups": [
     {
@@ -1458,7 +1458,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
@@ -1471,19 +1471,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Discord-Nachrichten, Nutzernamen, Server-IDs, AGB-Kernpunkte. Top-Risiken: Discord-Bedingungen (Discord Developer Policy); Daten Dritter (Art. 13/14 DSGVO); USt digitale Dienstleistungen (UStG § 18j). Anwältin prüft: ToS auf Englisch, Steuerberater für OSS.",
         "v-finanzen": "Finanzplan 36 Monate: 700 Server in Monat 36, Umsatz ca. 11200 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 14100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (international), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Liest der Bot alle Nachrichten?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Der direkte Wettbewerber ist BetaHub. Unser Unterschied muss der tägliche Kurzbericht mit zusammengefassten Doppelungen sein. BetaHub-Preise vor dem Launch prüfen."
+        "v-markt": "Markt-Update: Der direkte Wettbewerber ist BetaHub. Unser Unterschied muss der tägliche Kurzbericht mit zusammengefassten Doppelungen sein. BetaHub-Preise vor dem Launch prüfen.",
+        "v-marketing": "Marketing-Plan: 45 zahlende Server in 90 Tagen über Discord-Communities für Gamedev; Budget ca. 550 €."
       },
-      "score": 720,
+      "score": 724,
       "rank": 21,
       "scores": {
         "problem": 70,
         "markt": 58,
-        "umsetzbarkeit": 83,
+        "umsetzbarkeit": 84,
         "geschaeftsmodell": 62,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Der direkte Wettbewerber ist BetaHub. Unser Unterschied muss der tägliche Kurzbericht mit zusammengefassten Doppelungen sein. BetaHub-Preise vor dem Launch prüfen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Discord-Communities für Gamedev) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f16/",
       "history": [
         {
@@ -1533,10 +1534,14 @@
         {
           "round": 84,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 91,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 84,
-      "deepen_index": 5
+      "last_round": 91,
+      "deepen_index": 6
     },
     {
       "id": "f17",
@@ -1549,7 +1554,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat.",
@@ -1562,19 +1567,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kita-/Schulmails mit Daten von Kindern und Dritten (andere Eltern, Erzieher), AGB-Kernpunkte. Top-Risiken: Daten Dritter in Mails (Art. 5, 6 DSGVO); Arbeitgeber darf nichts sehen (§ 26 BDSG, § 87 BetrVG); Steuerliche Behandlung (§ 8 EStG). Anwältin prüft: Datenschutz-Folgenabschätzung, Lohnsteuer-Einordnung.",
         "v-finanzen": "Finanzplan 36 Monate: 6000 aktive Elternteile in Monat 36, Umsatz ca. 27000 €/Monat; Break-even inkl. Gehalt Monat 17; Finanzierungsbedarf ca. 25100 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Sieht mein Arbeitgeber meine Familientermine?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Endkunden-Apps sind zahlreich. Der Arbeitgeber-Kanal ist durch heynanny bestätigt. FamilyMind AI ist der nächste Wettbewerber und sollte genauer analysiert werden."
+        "v-markt": "Markt-Update: Endkunden-Apps sind zahlreich. Der Arbeitgeber-Kanal ist durch heynanny bestätigt. FamilyMind AI ist der nächste Wettbewerber und sollte genauer analysiert werden.",
+        "v-marketing": "Marketing-Plan: 300 zahlende aktive Elternteile in 90 Tagen über HR/Benefit-Verantwortliche (LinkedIn); Budget ca. 1500 €."
       },
-      "score": 784,
+      "score": 788,
       "rank": 14,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 72,
-        "qualitaet": 87
+        "qualitaet": 88
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Endkunden-Apps sind zahlreich. Der Arbeitgeber-Kanal ist durch heynanny bestätigt. FamilyMind AI ist der nächste Wettbewerber und sollte genauer analysiert werden.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (HR/Benefit-Verantwortliche (LinkedIn)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f17/",
       "history": [
         {
@@ -1624,10 +1630,14 @@
         {
           "round": 84,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 91,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 84,
-      "deepen_index": 5
+      "last_round": 91,
+      "deepen_index": 6
     },
     {
       "id": "f18",
@@ -1640,7 +1650,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
+      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
@@ -1653,19 +1663,20 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten, Gerätedaten, während Fernzugriff ggf. alle Inhalte des Geräts, AGB-Kernpunkte. Top-Risiken: Fernzugriff (DSGVO, § 202a StGB); Vertragspartner (BGB, Art. 7 DSGVO); Gutscheine (§ 195 BGB). Anwältin prüft: Fernzugriffs-Einwilligung, Haftung bei Schäden am Gerät.",
         "v-finanzen": "Finanzplan 36 Monate: 1000 Abos in Monat 36, Umsatz ca. 34000 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 8000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss mein Vater dafür etwas installieren?“) und Passt-zu-mir-Check ergänzt.",
-        "v-markt": "Markt-Update: Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt eigenständig. Kostenlose Kurse offen als Ergänzung nennen."
+        "v-markt": "Markt-Update: Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt eigenständig. Kostenlose Kurse offen als Ergänzung nennen.",
+        "v-marketing": "Marketing-Plan: 62 zahlende Abos in 90 Tagen über Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen; Budget ca. 1000 €."
       },
-      "score": 792,
+      "score": 796,
       "rank": 13,
       "scores": {
         "problem": 80,
         "markt": 72,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 74,
-        "qualitaet": 89
+        "qualitaet": 90
       },
-      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
-      "feedback": "Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt eigenständig. Kostenlose Kurse offen als Ergänzung nennen.",
+      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
+      "feedback": "Klarer Hauptkanal (Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
       "landing_page": "startups/f18/",
       "history": [
         {
@@ -1715,10 +1726,14 @@
         {
           "round": 84,
           "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 91,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
         }
       ],
-      "last_round": 84,
-      "deepen_index": 5
+      "last_round": 91,
+      "deepen_index": 6
     },
     {
       "id": "f19",
@@ -2007,13 +2022,9 @@
     "directives": [
       "Erst Formular und Impressum, dann Ansprache."
     ],
-    "updated_at": "2026-12-17T19:53:22+00:00"
+    "updated_at": "2026-12-17T19:53:28+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T15:54:48+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T15:54:50+00:00",
       "text": "Lauf 3 startet mit Elif, Paul, Hannah"
@@ -2809,87 +2820,15 @@
     {
       "time": "2026-12-17T19:53:24+00:00",
       "text": "Lauf 91 startet mit Luca, Sarah, Emil"
+    },
+    {
+      "time": "2026-12-17T19:53:28+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f16",
-    "f17",
-    "f18"
-  ],
+  "batch": [],
   "session_start_round": 85,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:49:14+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:14+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:15+00:00",
-      "who": "f09",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:15+00:00",
-      "who": "f09",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:15+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:15+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:15+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:16+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "VermieterLeicht: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
-    },
-    {
-      "time": "2026-12-17T19:49:20+00:00",
-      "who": "f10",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:20+00:00",
-      "who": "f10",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f10",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:21+00:00",
-      "who": "f11",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:21+00:00",
       "who": "f11",
@@ -4017,6 +3956,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: Klarer Hauptkanal (Gemeinden und Ehrenamtsbüros) und messbare Zielzahl; realistisch, wenn der Formulardienst v"
+    },
+    {
+      "time": "2026-12-17T19:53:26+00:00",
+      "who": "f16",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:26+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:26+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:27+00:00",
+      "who": "f17",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:27+00:00",
+      "who": "f17",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:27+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:27+00:00",
+      "who": "f18",
+      "kind": "denkt",
+      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
+    },
+    {
+      "time": "2026-12-17T19:53:27+00:00",
+      "who": "f18",
+      "kind": "schreibt",
+      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
+    },
+    {
+      "time": "2026-12-17T19:53:27+00:00",
+      "who": "f18",
+      "kind": "fertig",
+      "text": "Marketing-Plan 90 Tage fertig"
+    },
+    {
+      "time": "2026-12-17T19:53:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Klarer Hauptkanal (Discord-Communities für Gamedev) und messbare Zielzahl; realistisch, wenn der Formulardiens"
+    },
+    {
+      "time": "2026-12-17T19:53:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FamilienZentrale: Klarer Hauptkanal (HR/Benefit-Verantwortliche (LinkedIn)) und messbare Zielzahl; realistisch, wenn der Formula"
+    },
+    {
+      "time": "2026-12-17T19:53:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TechPate: Klarer Hauptkanal (Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen) und messbare Zielzahl; realistisc"
     }
   ]
 }
