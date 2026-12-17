@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:21:38+00:00",
+  "updated_at": "2026-12-17T16:22:11+00:00",
   "running": true,
   "round": 17,
   "phases": [
@@ -852,7 +852,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Wie viele Abhilfeklagen laufen, und welche Prozessfinanzierer stehen dahinter?",
+      "current_activity": "fertig: Nutzen bestätigt, Erlösmodell schwach (10 %-Deckel). Pivot-Option B2B für Verbraucherzentralen.",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -1045,12 +1045,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:08:12+00:00",
-      "who": "f13",
-      "kind": "recherchiert",
-      "text": "Ab wann ist eine Übungs-App ein Medizinprodukt nach MDR? Und was zahlen Selbstzahler?"
-    },
     {
       "time": "2026-12-17T16:08:43+00:00",
       "who": "f11",
@@ -1540,6 +1534,12 @@
       "who": "f13",
       "kind": "recherchiert",
       "text": "Was kosten Physitrack und Medbridge, und was zahlen Selbstzahler in Physiopraxen?"
+    },
+    {
+      "time": "2026-12-17T16:22:11+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Nutzen bestätigt, Erlösmodell schwach (10 %-Deckel). Pivot-Option B2B für Verbraucherzentralen."
     }
   ]
 }
