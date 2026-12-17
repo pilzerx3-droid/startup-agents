@@ -5,7 +5,7 @@
 Ziel: die 5 Pilotgespräche aus dem Marketing-Plan führen, mit dem Wissen aus Markt-Update und Landingpage v2.
 
 ## Erstnachricht (für die ersten 30 Kontakte über: Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache))
-> Guten Tag [Name], ich baue gerade KlarBeleg Praxis. Kurz gesagt: Belege nie wieder im Schuhkarton“ – Zeitersparnis für die Kanzlei. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
+> Guten Tag [Name], ich baue gerade KlarBeleg Praxis. Kurz gesagt: KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
 
 ## Gesprächsleitfaden v2
 1. Erzählen Sie vom letzten Mal, als [Problem] passiert ist. Was haben Sie getan?

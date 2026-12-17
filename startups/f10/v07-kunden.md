@@ -5,7 +5,7 @@
 Ziel: die 5 Pilotgespräche aus dem Marketing-Plan führen, mit dem Wissen aus Markt-Update und Landingpage v2.
 
 ## Erstnachricht (für die ersten 30 Kontakte über: LinkedIn-Ansprache von Geschäftsführern/Entwicklungsleitern kleiner Hersteller)
-> Guten Tag [Name], ich baue gerade CRA-Ready. Kurz gesagt: Bitkom: nur 3 von 10 vorbereitet – Selbstcheck in 5 Minuten. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
+> Guten Tag [Name], ich baue gerade CRA-Ready. Kurz gesagt: CRA-Ready CRA-Pflichten-Paket für kleine Hersteller vernetzter Produkte: SBOM, Schwachstellenprozess und Meldepflicht-Vorbereitung. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
 
 ## Gesprächsleitfaden v2
 1. Erzählen Sie vom letzten Mal, als [Problem] passiert ist. Was haben Sie getan?

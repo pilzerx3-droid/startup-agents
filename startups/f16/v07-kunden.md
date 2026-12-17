@@ -5,7 +5,7 @@
 Ziel: die 5 Pilotgespräche aus dem Marketing-Plan führen, mit dem Wissen aus Markt-Update und Landingpage v2.
 
 ## Erstnachricht (für die ersten 30 Kontakte über: Discord-Communities für Gamedev)
-> Guten Tag [Name], ich baue gerade PlaytestHub. Kurz gesagt: Jeden Morgen ein Playtest-Bericht. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
+> Guten Tag [Name], ich baue gerade PlaytestHub. Kurz gesagt: PlaytestHub Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
 
 ## Gesprächsleitfaden v2
 1. Erzählen Sie vom letzten Mal, als [Problem] passiert ist. Was haben Sie getan?

@@ -5,7 +5,7 @@
 Ziel: die 5 Pilotgespräche aus dem Marketing-Plan führen, mit dem Wissen aus Markt-Update und Landingpage v2.
 
 ## Erstnachricht (für die ersten 30 Kontakte über: Steuerberaterkammern und Kanzlei-Stammtische)
-> Guten Tag [Name], ich baue gerade KanzleiKompass. Kurz gesagt: Ihr Posteingang sortiert, bevor Sie kommen. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
+> Guten Tag [Name], ich baue gerade KanzleiKompass. Kurz gesagt: KanzleiKompass KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
 
 ## Gesprächsleitfaden v2
 1. Erzählen Sie vom letzten Mal, als [Problem] passiert ist. Was haben Sie getan?

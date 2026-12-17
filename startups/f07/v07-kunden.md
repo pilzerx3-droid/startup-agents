@@ -5,7 +5,7 @@
 Ziel: die 5 Pilotgespräche aus dem Marketing-Plan führen, mit dem Wissen aus Markt-Update und Landingpage v2.
 
 ## Erstnachricht (für die ersten 30 Kontakte über: JOIN-Marketplace/Partnerseite)
-> Guten Tag [Name], ich baue gerade SchnellZusage. Kurz gesagt: Bewerber warten 9 Tage – Ihre Abteilung entscheidet in 1 Klick. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
+> Guten Tag [Name], ich baue gerade SchnellZusage. Kurz gesagt: SchnellZusage Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben. Ich suche fünf [Zielgruppe], die mir 20 Minuten lang erzählen, wie sie das heute lösen. Ich verkaufe in dem Gespräch nichts. Hätten Sie nächste Woche Zeit? Viele Grüße, [Ihr Name]
 
 ## Gesprächsleitfaden v2
 1. Erzählen Sie vom letzten Mal, als [Problem] passiert ist. Was haben Sie getan?
