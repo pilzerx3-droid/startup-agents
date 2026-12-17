@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T22:54:08+00:00",
-  "running": false,
-  "round": 103,
+  "updated_at": "2026-12-17T22:54:10+00:00",
+  "running": true,
+  "round": 104,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f13",
+    "f14",
+    "f15"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 zeigt bei Partner- und Provisionsmodellen das größte Risiko im Portfolio: Nach KlarBeleg (§ 9 StBerG) muss nun auch CRA-Ready seine Kanzleiprovision wegen § 49b Abs. 3 BRAO und BGH IX ZR 89/23 streichen. AnspruchKlar klärt mit der Rolle der Verbraucherzentrale als RDG-befugter Anbieterin sein Kernrisiko, HofAkte findet mit dem Data Act einen neuen Datenweg. Das Ranking bleibt eng; Gespräche entscheiden.",
     "directives": [
@@ -377,7 +381,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 820,
       "scores": {
         "problem": 80,
@@ -1217,7 +1221,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 772,
       "scores": {
         "problem": 78,
@@ -1469,7 +1473,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 744,
       "scores": {
         "problem": 74,
@@ -1796,10 +1800,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:53:10+00:00",
-      "text": "Lauf 89 startet mit David, Elif, Paul"
-    },
-    {
       "time": "2026-12-17T19:53:15+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T22:54:08+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T22:54:10+00:00",
+      "text": "Lauf 104 startet mit Hannah, Ben, Clara"
     }
   ],
   "thoughts": [
