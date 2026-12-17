@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:55:15+00:00",
+  "updated_at": "2026-12-17T22:56:10+00:00",
   "running": true,
   "round": 104,
   "phases": [
@@ -1221,7 +1221,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Mein Wert ist nicht der Code, sondern Clubs und Schwellenlogik; Plugin offen unter Apache 2.0 veröffentlichen statt Lizenzstreit",
       "score": 772,
       "scores": {
         "problem": 78,
@@ -1922,30 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:42:34+00:00",
-      "who": "f02",
-      "kind": "entscheidet",
-      "text": "20 % Kanzlei-Provision wird gestrichen; stattdessen Mandantenrabatt und kostenloser Kanzleizugang"
-    },
-    {
-      "time": "2026-12-17T22:42:37+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "Partnermodell ohne Provision und Schwärzung von Patientennamen im Kanzleipaket"
-    },
-    {
-      "time": "2026-12-17T22:42:37+00:00",
-      "who": "f02",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben, Provision gestrichen"
-    },
-    {
-      "time": "2026-12-17T22:42:45+00:00",
-      "who": "f03",
-      "kind": "recherchiert",
-      "text": "Fällt KI-Feedback zu Aufsätzen unter Hochrisiko nach EU AI Act Anhang III Bildung?"
-    },
-    {
       "time": "2026-12-17T22:43:29+00:00",
       "who": "f03",
       "kind": "liest",
@@ -2411,6 +2387,31 @@
       "who": "f13",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:55:25+00:00",
+      "who": "f14",
+      "kind": "liest",
+      "text": "Eigene Tabelle v1: ZAG und PAngV, aber Kartenzahlung später und pretix-Lizenz fehlen"
+    },
+    {
+      "time": "2026-12-17T22:55:25+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "pretix-Lizenz für eigene Plugins und spätere Kartenbelastung ohne Kunde (SCA)"
+    },
+    {
+      "time": "2026-12-17T22:56:10+00:00",
+      "who": "f14",
+      "kind": "liest",
+      "text": "pretix-Lizenz: Plugins in SaaS-Umgebungen müssen unter pretix-kompatibler Lizenz offengelegt werden",
+      "source": "https://docs.pretix.eu/trust/licensing/faq/"
+    },
+    {
+      "time": "2026-12-17T22:56:10+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "Mein Wert ist nicht der Code, sondern Clubs und Schwellenlogik; Plugin offen unter Apache 2.0 veröffentlichen statt Lizenzstreit"
     }
   ]
 }
