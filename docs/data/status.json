@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:48:06+00:00",
+  "updated_at": "2026-12-17T17:49:00+00:00",
   "running": true,
   "round": 53,
   "phases": [
@@ -1271,7 +1271,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: JOIN-Neuheiten 2025/26: nur Job Studio, keine Freigabe- oder Erinnerungsfunktion für Fachabteilungen",
       "score": 704,
       "scores": {
         "problem": 72,
@@ -1581,18 +1581,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:55:15+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "Landingpage mit Posteingang vorher/nachher"
-    },
-    {
-      "time": "2026-12-17T16:55:15+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: vollständiger 90-Tage-Plan mit Rechts-Checkliste – launchbereit"
-    },
     {
       "time": "2026-12-17T16:55:15+00:00",
       "who": "superagent",
@@ -2072,6 +2060,20 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: ehrliche Kostenkorrektur nach EHI, Modell wird etwas schwächer"
+    },
+    {
+      "time": "2026-12-17T17:49:00+00:00",
+      "who": "f07",
+      "kind": "liest",
+      "text": "IHK Lüneburg-Wolfsburg 'Tempo im Recruiting': 61 % der Bewerber erwarten Rückmeldung binnen einer Woche (StepStone)",
+      "source": "https://www.ihk.de/ihklw/online-magazin/neuer-inhalt2026-02-titel-ausbildung/tempo-im-recruiting-6946990"
+    },
+    {
+      "time": "2026-12-17T17:49:00+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "JOIN-Neuheiten 2025/26: nur Job Studio, keine Freigabe- oder Erinnerungsfunktion für Fachabteilungen",
+      "source": "https://join.com/de/recruitment-hr-blog/was-ist-neu-bei-join-2025-2026"
     }
   ]
 }
