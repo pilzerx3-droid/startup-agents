@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:18:07+00:00",
+  "updated_at": "2026-12-17T16:18:40+00:00",
   "running": true,
   "round": 15,
   "phases": [
@@ -782,7 +782,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Suche Banken, die VSME-Daten im Rating nutzen, und Preise von 3 Wettbewerbern.",
+      "current_activity": "fertig: Kein Bank-Zinsversprechen belegbar – Wertversprechen angepasst: echte statt Branchendaten.",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -1015,13 +1015,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:04:53+00:00",
-      "who": "f06",
-      "kind": "entscheidet",
-      "text": "Fokus Shopify-Modehändler: Größenberatung vor dem Kauf statt Retourenportal danach.",
-      "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
-    },
     {
       "time": "2026-12-17T16:05:21+00:00",
       "who": "f06",
@@ -1512,6 +1505,12 @@
       "who": "f07",
       "kind": "recherchiert",
       "text": "Welche Bewerbermanagement-Systeme haben schon Erinnerungen und Self-Service-Termine?"
+    },
+    {
+      "time": "2026-12-17T16:18:40+00:00",
+      "who": "f05",
+      "kind": "fertig",
+      "text": "Kein Bank-Zinsversprechen belegbar – Wertversprechen angepasst: echte statt Branchendaten."
     }
   ]
 }
