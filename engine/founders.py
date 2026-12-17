@@ -1,4 +1,5 @@
-"""Die 21 Gründer-Agents. Jeder hat einen eigenen Hintergrund und ein Suchfeld."""
+"""Die 21 Gründer-Agents. Jeder hat einen eigenen Hintergrund und ein Startfeld, in das er
+sich einarbeitet. Welches Startup daraus entsteht, entscheidet der Gründer selbst."""
 
 FOUNDERS = [
     ("f01", "Mara", "Ex-Pflegekraft, kennt den Klinikalltag", "Gesundheit & Pflege"),

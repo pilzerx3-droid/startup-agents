@@ -1,29 +1,27 @@
-"""Zentrale Einstellungen: Modelle, Budget, Phasen."""
+"""Zentrale Einstellungen: Phasen, Batchgröße, Pfade."""
 import os
 
-# Modelle: Gründer arbeiten mit dem günstigen Haiku, der Superagent mit Sonnet.
-FOUNDER_MODEL = os.environ.get("FOUNDER_MODEL", "claude-haiku-5-5")
-SUPERAGENT_MODEL = os.environ.get("SUPERAGENT_MODEL", "claude-sonnet-5-5")
-
-# Preise in USD pro 1 Mio. Tokens (input, output). Stand: Dezember 2026.
-PRICES = {
-    "claude-haiku-5-5": (0.10, 0.50),
-    "claude-sonnet-5-5": (2.00, 10.00),
-    "claude-opus-5-5": (4.00, 20.00),
-}
-
-# Budget pro Kalendermonat. Bewusst unter 20 $, damit Puffer bleibt.
-MONTHLY_BUDGET_USD = float(os.environ.get("MONTHLY_BUDGET_USD", "15"))
-# Geschätzte Höchstkosten eines einzelnen Aufrufs; vor jedem Aufruf geprüft.
-MAX_COST_PER_CALL_USD = {FOUNDER_MODEL: 0.02, SUPERAGENT_MODEL: 0.40}
+# Die Agenten laufen über das Claude-Abo (geplante Claude-Code-Sitzung), nicht über die API.
+# Pro Lauf arbeitet nur ein Teil der Gründer, damit das Abo-Kontingent reicht.
+BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "7"))
 
 # Phasen bis zum Launch. Jede freigegebene Phase bringt gleich viel Fortschritt.
 PHASES = [
     {
+        "key": "expertise",
+        "name": "Einarbeitung & Expertise",
+        "task": "Bevor du irgendetwas startest, wirst du Experte in deinem Feld. Recherchiere "
+        "gründlich (Web-Recherche ausdrücklich erwünscht): wie die Branche funktioniert, wer die "
+        "Kunden sind, welche Probleme sie wirklich haben (Foren, Bewertungen, Studien), welche "
+        "Trends, Regulierungen und Wettbewerber es gibt und wo es Lücken gibt. Schreibe ein "
+        "Experten-Dossier mit Quellen und schließe mit 3 bis 5 vielversprechenden "
+        "Problemfeldern, die du als Gründer angehen könntest.",
+    },
+    {
         "key": "idee",
         "name": "Idee & Problem",
-        "task": "Finde ein konkretes, echtes Problem einer klar umrissenen Zielgruppe und eine "
-        "Startup-Idee, die es löst. Beschreibe Problem, Zielgruppe, Lösung, warum jetzt, und "
+        "task": "Entscheide auf Basis deines Experten-Dossiers selbst, welches Startup du baust: "
+        "ein konkretes, echtes Problem einer klar umrissenen Zielgruppe und eine Idee, die es löst. Begründe die Wahl gegenüber den anderen Problemfeldern. Beschreibe Problem, Zielgruppe, Lösung, warum jetzt, und "
         "warum du als kleines Team das umsetzen kannst. Die Idee muss mit sehr wenig Kapital "
         "startbar sein (Software, Service oder digitales Produkt bevorzugt).",
     },
@@ -70,5 +68,6 @@ LANDING_PHASE = "mvp"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_FILE = os.path.join(ROOT, "state", "state.json")
 STARTUP_DIR = os.path.join(ROOT, "startups")
+WORK_DIR = os.path.join(ROOT, "work")
 DASHBOARD_JSON = os.path.join(ROOT, "docs", "data", "status.json")
 LANDING_DIR = os.path.join(ROOT, "docs", "startups")

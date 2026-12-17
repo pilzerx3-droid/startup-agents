@@ -5,57 +5,56 @@ gibt Anweisungen und erstellt ein Live-Ranking mit Fortschritt bis zum Launch.
 
 ## So funktioniert es
 
-Jeden Tag um 07:00 Uhr läuft automatisch eine **Runde** (GitHub Actions, kostenlos):
+Die Agenten laufen über das **Claude-Abo** (geplante Claude-Code-Sitzungen), nicht über
+die kostenpflichtige API. Dreimal am Tag startet automatisch ein **Lauf** (siehe
+[RUNBOOK.md](RUNBOOK.md)):
 
-1. Jeder aktive Gründer bearbeitet seine aktuelle Phase (Modell: Claude Haiku 5.5).
-2. Der Superagent (Claude Sonnet 5.5) liest alle Ergebnisse, gibt Phasen frei oder
-   fordert Überarbeitung, gibt jedem Gründer eine Anweisung, empfiehlt bei schwachen
-   Ideen einen Pivot und erstellt das Ranking (70 % Bewertung, 30 % Fortschritt).
-3. Ergebnisse werden ins Repo committet, das Dashboard liest `docs/data/status.json`.
+1. `run_round.py prepare` wählt 7 Gründer aus (wer am längsten nicht dran war) und schreibt
+   für jeden ein Briefing. So kommt jeder Gründer einmal pro Tag dran.
+2. Claude bearbeitet jedes Briefing in der Rolle des jeweiligen Gründers. Vor jedem Gründer
+   wird die Live-Aktivität ins Dashboard gepusht.
+3. Claude bewertet als Superagent: Phase freigeben oder überarbeiten lassen, Anweisung für
+   den nächsten Lauf, Pivot bei hoffnungslosen Ideen, Teilwerte für das Ranking
+   (70 % Bewertung, 30 % Fortschritt).
+4. `run_round.py apply` speichert alles, das Ergebnis wird ins Repo gepusht und das
+   Dashboard (`docs/`, GitHub Pages) zeigt den neuen Stand.
 
 ### Phasen bis zum Launch
 
 | # | Phase | Fortschritt nach Freigabe |
 |---|-------|---------------------------|
-| 1 | Idee & Problem | 17 % |
-| 2 | Marktanalyse & Wettbewerb | 33 % |
-| 3 | Geschäftsmodell & Preise | 50 % |
-| 4 | Pitch | 67 % |
-| 5 | MVP & Landingpage (echte HTML-Seite) | 83 % |
-| 6 | Go-to-Market & Launch-Plan | 100 % = launchbereit |
+| 1 | Einarbeitung & Expertise (Recherche, Experten-Dossier) | 14 % |
+| 2 | Idee & Problem (der Gründer entscheidet selbst) | 29 % |
+| 3 | Marktanalyse & Wettbewerb | 43 % |
+| 4 | Geschäftsmodell & Preise | 57 % |
+| 5 | Pitch | 71 % |
+| 6 | MVP & Landingpage (echte HTML-Seite) | 86 % |
+| 7 | Go-to-Market & Launch-Plan | 100 % = launchbereit |
 
 Danach ist ein Mensch dran: Gewerbe, Impressum, Zahlungen, echtes Produkt.
 
 ## Kosten
 
-Eine Runde kostet grob 0,20 bis 0,40 USD. Die Budgetbremse (`MONTHLY_BUDGET_USD`,
-Standard 15 USD) stoppt alle Aufrufe, bevor das Monatsbudget erreicht ist. Zusätzlich
-sollte in der Anthropic Console ein hartes Ausgabenlimit von 20 USD gesetzt werden.
+Keine zusätzlichen Kosten: Die Läufe verbrauchen Kontingent des Claude-Abos. Ist das
+Kontingent erschöpft, bricht ein Lauf ab und die fehlenden Gründer kommen beim nächsten
+Lauf zuerst dran. Die Batchgröße steht in `engine/config.py` (`BATCH_SIZE`).
 
-## Einrichtung
-
-1. Repo auf GitHub anlegen und diesen Code hochladen.
-2. API-Key: auf https://console.anthropic.com einen Key erstellen, Guthaben aufladen,
-   Ausgabenlimit 20 USD setzen. Im Repo unter *Settings → Secrets and variables →
-   Actions* als `ANTHROPIC_API_KEY` speichern.
-3. GitHub Pages: *Settings → Pages → Branch `main`, Ordner `/docs`*.
-4. Erste Runde: *Actions → Agenten-Runde → Run workflow*.
-
-## Lokal testen
+## Lokal ausprobieren
 
 ```bash
-pip install -r requirements.txt
-python run_round.py --dry-run     # ohne API-Kosten
-ANTHROPIC_API_KEY=... python run_round.py
+pip install pydantic
+python run_round.py prepare   # Briefings in work/briefings/
+python run_round.py status    # aktuelles Ranking
 ```
 
 ## Struktur
 
-- `engine/config.py` – Modelle, Preise, Budget, Phasen
+- `engine/config.py` – Phasen und Batchgröße
 - `engine/founders.py` – die 21 Gründer
 - `engine/founder.py` – Arbeit eines Gründers an einer Phase
 - `engine/superagent.py` – Bewertung, Anweisungen, Ranking
-- `run_round.py` – eine komplette Runde
+- `run_round.py` – prepare / review / apply / status
+- `RUNBOOK.md` – Ablauf eines Laufs für Claude
 - `state/state.json` – Gedächtnis zwischen den Runden
 - `startups/<id>/` – alle Arbeitsergebnisse als Markdown
 - `docs/` – Dashboard und Landingpages (GitHub Pages)

@@ -36,6 +36,7 @@ def new_startup(fid, name, background, field):
         "feedback": None,
         "landing_page": None,
         "history": [],
+        "last_round": None,  # letzter Lauf, in dem der Gründer gearbeitet hat
     }
 
 
@@ -52,19 +53,19 @@ class State:
             data = {
                 "round": 0,
                 "created_at": now_iso(),
-                "budget": {"month": current_month(), "spent_usd": 0.0, "calls": 0},
+                "usage": {"month": current_month(), "runs": 0, "founder_tasks": 0},
                 "startups": [new_startup(*f) for f in FOUNDERS],
                 "superagent": {"summary": None, "directives": [], "updated_at": None},
                 "log": [],
             }
-        # Neuer Monat -> Budget zurücksetzen
-        if data["budget"]["month"] != current_month():
-            data["budget"] = {"month": current_month(), "spent_usd": 0.0, "calls": 0}
+        # Neuer Monat -> Zähler zurücksetzen
+        if data["usage"]["month"] != current_month():
+            data["usage"] = {"month": current_month(), "runs": 0, "founder_tasks": 0}
         return cls(data)
 
     @property
-    def budget(self):
-        return self.data["budget"]
+    def usage(self):
+        return self.data["usage"]
 
     @property
     def startups(self):

@@ -34,31 +34,38 @@ SYSTEM = """Du bist der Superagent eines Inkubators mit 21 KI-Gründern. Dein Zi
 schnell echte, marktfähige Startups hervorbringen, die mit sehr wenig Kapital in Deutschland
 starten können. Bewerte streng aber fair wie ein erfahrener Investor. Gib eine Phase nur frei,
 wenn das Ergebnis konkret und brauchbar ist. Empfiehl einen Pivot nur bei klar hoffnungslosen
-Ideen (höchstens 3 pro Runde). Antworte auf Deutsch und liefere für jedes Startup genau eine
-Bewertung mit seiner id."""
+Ideen (höchstens 3 pro Lauf). Antworte auf Deutsch."""
 
 
-def build_prompt(state, round_results):
+def briefing(state, batch_ids, round_results):
+    """Aufgabe für Claude in der Rolle des Superagents: bewertet die Gründer dieses Laufs."""
     items = []
     for s in state.startups:
         phase = config.PHASES[min(s["phase_index"], config.NUM_PHASES - 1)]
-        r = round_results.get(s["id"])
-        items.append({
+        item = {
             "id": s["id"],
             "gruender": f"{s['founder']} ({s['field']})",
             "startup": s["startup_name"],
             "one_liner": s["one_liner"],
             "status": s["status"],
             "fortschritt_prozent": progress_pct(s),
-            "aktuelle_phase": phase["name"],
-            "versuche_in_phase": s["attempts"],
-            "freigegebene_phasen": s["summaries"],
-            "ergebnis_dieser_runde": r and {"kurzfassung": r["summary"], "auszug": r["excerpt"]},
-        })
+            "score": s["score"],
+        }
+        if s["id"] in batch_ids:
+            r = round_results.get(s["id"])
+            item.update({
+                "zu_bewerten": True,
+                "aktuelle_phase": phase["name"],
+                "versuche_in_phase": s["attempts"],
+                "freigegebene_phasen": s["summaries"],
+                "ergebnis_dieses_laufs": r and {"kurzfassung": r["summary"], "auszug": r["excerpt"]},
+            })
+        items.append(item)
     return (
-        f"Runde {state.data['round']}. Hier ist der Stand aller Startups als JSON. "
-        "Wenn 'ergebnis_dieser_runde' leer ist, gab es diese Runde kein neues Ergebnis: "
-        "setze approve_phase dann auf false.\n\n"
+        SYSTEM
+        + f"\n\nLauf {state.data['round']}. Bewerte genau die Startups mit 'zu_bewerten': true "
+        f"({', '.join(sorted(batch_ids))}); die übrigen dienen nur als Vergleich für die "
+        "Portfolio-Zusammenfassung. Fehlt 'ergebnis_dieses_laufs', setze approve_phase auf false.\n\n"
         + json.dumps(items, ensure_ascii=False, indent=1)
     )
 
@@ -66,14 +73,3 @@ def build_prompt(state, round_results):
 def total_score(scores: Scores):
     raw = scores.problem + scores.markt + scores.umsetzbarkeit + scores.geschaeftsmodell + scores.qualitaet
     return round(raw * 2)  # 0-100
-
-
-def evaluate(llm, state, round_results):
-    return llm.parse(
-        config.SUPERAGENT_MODEL,
-        SYSTEM,
-        build_prompt(state, round_results),
-        Evaluation,
-        max_tokens=20000,
-        effort="medium",
-    )

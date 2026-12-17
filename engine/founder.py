@@ -7,8 +7,8 @@ from . import config
 
 
 class PhaseResult(BaseModel):
-    startup_name: str = Field(description="Name des Startups (kurz, merkbar)")
-    one_liner: str = Field(description="Ein Satz: was das Startup für wen löst")
+    startup_name: str = Field(description="Name des Startups (kurz, merkbar); in der Einarbeitungsphase ein Arbeitstitel")
+    one_liner: str = Field(description="Ein Satz: was das Startup für wen löst; in der Einarbeitungsphase dein Fokus")
     document_markdown: str = Field(description="Das vollständige Arbeitsergebnis dieser Phase in Markdown")
     summary: str = Field(description="Kurzfassung des Ergebnisses in höchstens 120 Wörtern")
     next_activity: str = Field(description="Ein Satz, woran du als Nächstes arbeitest")
@@ -19,7 +19,8 @@ class MvpPhaseResult(PhaseResult):
 
 
 SYSTEM = """Du bist {founder}, Gründer:in eines jungen Startups. Hintergrund: {background}.
-Dein Suchfeld: {field}.
+Dein Startfeld, in dem du dich zum Experten machst: {field}.
+Welches Startup du baust, entscheidest du selbst auf Basis deiner Recherche.
 Du arbeitest eigenständig daran, ein echtes, marktfähiges Startup aufzubauen, das mit sehr wenig
 Kapital in Deutschland starten kann. Ein Superagent bewertet deine Arbeit und gibt dir Anweisungen;
 befolge sie. Sei konkret, ehrlich und realistisch: keine erfundenen Studien oder Zahlen ohne
@@ -44,14 +45,19 @@ def build_prompt(startup):
     return "\n".join(parts)
 
 
-def work(llm, startup):
+def schema_for(startup):
     phase = config.PHASES[startup["phase_index"]]
-    schema = MvpPhaseResult if phase["key"] == config.LANDING_PHASE else PhaseResult
-    system = SYSTEM.format(**startup)
-    result = llm.parse(config.FOUNDER_MODEL, system, build_prompt(startup), schema)
-    if result is None:
-        return None
+    return MvpPhaseResult if phase["key"] == config.LANDING_PHASE else PhaseResult
 
+
+def briefing(startup):
+    """Rollenbeschreibung und Aufgabe, die Claude in der Rolle des Gründers bearbeitet."""
+    return SYSTEM.format(**startup) + "\n\n" + build_prompt(startup)
+
+
+def store(startup, result):
+    """Speichert ein Phasenergebnis und gibt die Daten für den Superagent zurück."""
+    phase = config.PHASES[startup["phase_index"]]
     folder = os.path.join(config.STARTUP_DIR, startup["id"])
     os.makedirs(folder, exist_ok=True)
     doc_path = os.path.join(folder, f"{startup['phase_index'] + 1:02d}-{phase['key']}.md")
@@ -68,7 +74,6 @@ def work(llm, startup):
     startup["startup_name"] = result.startup_name
     startup["one_liner"] = result.one_liner
     startup["attempts"] += 1
-    startup["current_activity"] = f"{phase['name']}: wartet auf Bewertung"
     return {
         "phase_key": phase["key"],
         "summary": result.summary,
