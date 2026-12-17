@@ -658,7 +658,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Wie viel geben Arbeitgeber für Familien-Benefits aus, und wie lange kauft HR?",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt."
       },
@@ -693,7 +693,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "denkt: Rechne ein Paten-Abo: Preis, Stunden, Marge – und spiele es mit 10 Familien durch.",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt."
       },
@@ -728,7 +728,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Wie hoch ist die Entschädigung für Deutschlandticket-Inhaber wirklich?",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt."
       },
@@ -1831,6 +1831,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Luca: kleinster Nutzen glasklar, 5 Kandidaten benannt – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:11:48+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "Wie viel geben Arbeitgeber für Familien-Benefits aus, und wie lange kauft HR?"
+    },
+    {
+      "time": "2026-12-17T16:11:48+00:00",
+      "who": "f18",
+      "kind": "denkt",
+      "text": "Rechne ein Paten-Abo: Preis, Stunden, Marge – und spiele es mit 10 Familien durch."
+    },
+    {
+      "time": "2026-12-17T16:11:48+00:00",
+      "who": "f19",
+      "kind": "recherchiert",
+      "text": "Wie hoch ist die Entschädigung für Deutschlandticket-Inhaber wirklich?"
     }
   ]
 }
