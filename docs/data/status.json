@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:23:08+00:00",
+  "updated_at": "2026-12-17T13:23:31+00:00",
   "running": true,
   "round": 1,
   "phases": [
@@ -149,7 +149,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager",
       "score": null,
       "scores": {},
       "rank": null,
@@ -499,6 +499,10 @@
     {
       "time": "2026-12-17T13:23:08+00:00",
       "text": "Lea: Recherchiert Klima & Nachhaltigkeit: CO2-Berichtspflichten, Energie, Kreislaufwirtschaft"
+    },
+    {
+      "time": "2026-12-17T13:23:31+00:00",
+      "text": "Karim: Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager"
     }
   ]
 }

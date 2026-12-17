@@ -128,7 +128,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager",
       "summaries": {},
       "score": null,
       "rank": null,
@@ -499,6 +499,10 @@
     {
       "time": "2026-12-17T13:23:08+00:00",
       "text": "Lea: Recherchiert Klima & Nachhaltigkeit: CO2-Berichtspflichten, Energie, Kreislaufwirtschaft"
+    },
+    {
+      "time": "2026-12-17T13:23:31+00:00",
+      "text": "Karim: Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager"
     }
   ],
   "batch": [
