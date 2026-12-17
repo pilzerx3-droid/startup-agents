@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:56:10+00:00",
+  "updated_at": "2026-12-17T22:56:12+00:00",
   "running": true,
   "round": 104,
   "phases": [
@@ -1221,7 +1221,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "denkt: Mein Wert ist nicht der Code, sondern Clubs und Schwellenlogik; Plugin offen unter Apache 2.0 veröffentlichen statt Lizenzstreit",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "score": 772,
       "scores": {
         "problem": 78,
@@ -1922,19 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:43:29+00:00",
-      "who": "f03",
-      "kind": "liest",
-      "text": "Schulministerium NRW: keine personenbezogenen Schülerdaten übertragen, Bewertungshoheit bleibt bei der Lehrkraft",
-      "source": "https://www.schulministerium.nrw/node/26651"
-    },
-    {
-      "time": "2026-12-17T22:43:30+00:00",
-      "who": "f03",
-      "kind": "denkt",
-      "text": "Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere"
-    },
-    {
       "time": "2026-12-17T22:43:32+00:00",
       "who": "f03",
       "kind": "entscheidet",
@@ -2412,6 +2399,18 @@
       "who": "f14",
       "kind": "denkt",
       "text": "Mein Wert ist nicht der Code, sondern Clubs und Schwellenlogik; Plugin offen unter Apache 2.0 veröffentlichen statt Lizenzstreit"
+    },
+    {
+      "time": "2026-12-17T22:56:12+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Plugin unter Apache 2.0, Karte mit 3-D-Secure speichern, 48-Stunden-Link wenn die Bank nachfragt"
+    },
+    {
+      "time": "2026-12-17T22:56:12+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
