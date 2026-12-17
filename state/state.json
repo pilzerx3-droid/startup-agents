@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 16,
-    "founder_tasks": 52
+    "runs": 17,
+    "founder_tasks": 55
   },
   "startups": [
     {
@@ -70,7 +70,7 @@
         "markt": "Marktanalyse: Zielgruppe nach Berufsgruppen geschätzt (Physio-Praxisinhaber ca. 35–45 Tsd., freiberufliche Hebammen ca. 15–20 Tsd., Heilpraktiker ca. 45–50 Tsd. – Schätzungen, Belegquellen BFB-Statistik 2025 und Verbände verlinkt, Werte noch nicht verifiziert). Steuerberater mit Heilberufe-Fokus: Fachberater für das Gesundheitswesen und Spezialkanzleien (z. B. ETL ADVISION) als Kanal. Wettbewerber: sevDesk, lexoffice/Lexware Office, DATEV Unternehmen online, Candis, Abrechnungssoftware (Theorg, Starke Software) mit Preisen 10–60 €/Monat."
       },
       "score": 66,
-      "rank": 10,
+      "rank": 11,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -115,7 +115,7 @@
         "markt": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung)."
       },
       "score": 66,
-      "rank": 11,
+      "rank": 12,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -160,7 +160,7 @@
         "markt": "Marktanalyse: Größenordnung rund 35–40 Tsd. Maler- und Lackiererbetriebe in Deutschland (Statista-Zeitreihe bis 31.12.2024, exakter Wert zu verifizieren), überwiegend 1–9 Beschäftigte. Anteil ohne Branchensoftware geschätzt 40–60 % (keine belastbare Studie gefunden; Indizien aus Handwerks-Digitalisierungsberichten). Wettbewerberpreise: Hero ab ca. 50–100 €/Monat, Plancraft ab ca. 40–80 €, Das Programm/Synatos ähnlich, Ofertio/Craftboxx; MeisterZeit 39 €/Monat. Ziel-Segment: Betriebe 1–5 Personen, die Angebote in Word/Excel schreiben."
       },
       "score": 72,
-      "rank": 4,
+      "rank": 5,
       "scores": {
         "problem": 8,
         "markt": 6,
@@ -205,7 +205,7 @@
         "markt": "Marktanalyse: Keine Bank sagt öffentlich zu, dass ein VSME-Bericht den Zins senkt; belegt ist aber, dass Banken ESG-Daten erheben und ohne Daten Branchenwerte ansetzen (Frankfurt School ESG-Daten-Monitor 2026), Sparkassen und Genossenschaftsbanken empfehlen den VSME aktiv. Zielgruppe: ca. 30–40 Tsd. produzierende und handelnde Unternehmen mit 20–249 Beschäftigten (Schätzung auf Basis Destatis-Unternehmensregister, zu verifizieren). Wettbewerber: Software (Tanso, Planted, ecoplanet, Envoria, Plan A) ab ca. 3–15 Tsd. €/Jahr, Berater 5–15 Tsd. € je Bericht, kostenlose Tools (Sparkassen-ESG-Fragebogen, DIHK). GrünAntwort liegt mit 1.490 € darunter."
       },
       "score": 70,
-      "rank": 7,
+      "rank": 9,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -250,7 +250,7 @@
         "markt": "Marktanalyse: Größenberatung wirkt – Großhändler investieren massiv (Zalando 3D-Avatare, Bonprix KI-Größenempfehlung 2026, Deloitte-Briefing 2026 zu weniger Fashion-Retouren dank KI); Anbieter nennen Retourensenkungen im ein- bis niedrigen zweistelligen Prozentbereich (Herstellerangaben, nicht unabhängig). Für RetourRadar bleiben 3 Prozentpunkte eine Hypothese für den Pilot. Shopify-Modeshops DACH: Schätzung 8–15 Tsd., davon 2–4 Tsd. im Zielumsatz. Wettbewerber: Fit Finder, Easysize, Kiwisizing, ReturnGo/Loop/parcelLab und Shopify-Apps; Preise 20–500+ €/Monat."
       },
       "score": 72,
-      "rank": 5,
+      "rank": 6,
       "scores": {
         "problem": 8,
         "markt": 7,
@@ -385,7 +385,7 @@
         "markt": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis)."
       },
       "score": 72,
-      "rank": 6,
+      "rank": 7,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -464,26 +464,27 @@
       "field": "Recht & Verwaltung",
       "startup_name": "AnspruchKlar",
       "one_liner": "Findet für Verbraucher passende laufende Sammelklagen und Musterverfahren und führt sie in 5 Minuten durch die Anmeldung zum Klageregister – kostenlos für Verbraucher, bezahlt über Partner.",
-      "phase_index": 2,
+      "phase_index": 3,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "fertig: Nutzen bestätigt, Erlösmodell schwach (10 %-Deckel). Pivot-Option B2B für Verbraucherzentralen.",
+      "current_activity": "Geschäftsmodell: Erlös neu gewichten – Kanzleivermittlung für Einzelansprüche und B2B-Reichweite für Verbände; Kosten SEO-Content; Break-even prüfen, ggf. Pivot-Option offenhalten.",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
-        "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst."
+        "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
+        "markt": "Marktanalyse: Laufende Verfahren werden im Verbandsklageregister des Bundesamts für Justiz und auf verbraucherzentrale.de/verfahren gelistet; seit 2023 eine überschaubare Zahl von Abhilfe- und Musterverfahren (Schätzung niedrige zweistellige Zahl, Register zu zählen), aber mit teils Hunderttausenden Betroffenen. § 4 VDuG erlaubt Drittfinanzierung, begrenzt den Anteil des Finanzierers jedoch (max. 10 % der Leistung) – das schwächt das Prozessfinanzierer-Erlösmodell deutlich. Kandidaten: Foris, Legial, Omni Bridgeway, Nivalion (nicht bestätigt). Wettbewerber/Ersatz: Verbraucherzentralen-Seiten, test.de, Anwaltskanzleien mit Sammelklage-Landingpages, Ratgeberportale (advocado)."
       },
-      "score": 66,
-      "rank": 20,
+      "score": 62,
+      "rank": 18,
       "scores": {
         "problem": 7,
-        "markt": 6,
+        "markt": 5,
         "umsetzbarkeit": 7,
-        "geschaeftsmodell": 5,
+        "geschaeftsmodell": 4,
         "qualitaet": 8
       },
-      "directive": "Prüfe in der Marktanalyse, wie viele Abhilfeklagen laufen und wie viele Anmeldungen es gibt, und finde 2 Prozessfinanzierer, die Verbandsklagen finanzieren.",
-      "feedback": "Sehr gute RDG-sichere Wahl, echte Reichweitenlücke. Erlösmodell hängt an Partnern, deren Zahlungsbereitschaft unbelegt ist.",
+      "directive": "Rechne im Geschäftsmodell beide Varianten (B2C mit Kanzlei-Werbung vs. B2B-Lizenz für Verbraucherzentralen) und entscheide. Wenn beide nicht tragen, schlage einen Pivot vor.",
+      "feedback": "Sehr ehrlich, § 4 VDuG als harte Grenze erkannt. Nutzen klar, Geld nicht.",
       "landing_page": null,
       "history": [
         {
@@ -493,9 +494,13 @@
         {
           "round": 10,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
         }
       ],
-      "last_round": 10
+      "last_round": 17
     },
     {
       "id": "f12",
@@ -504,17 +509,18 @@
       "field": "Landwirtschaft & Regionales",
       "startup_name": "HofAkte",
       "one_liner": "Der digitale Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS, und für die Kontrolle in 10 Minuten bereit.",
-      "phase_index": 2,
+      "phase_index": 3,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "fertig: Ca. 8–11 Tsd. Zielbetriebe in Bayern, Lücke zwischen amtlichen Einzelprogrammen.",
+      "current_activity": "Geschäftsmodell: 29/49 €, Vertrieb über LKV-Berater/Maschinenringe, CAC und Einrichtungsaufwand rechnen.",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
-        "idee": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften."
+        "idee": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
+        "markt": "Marktanalyse: Bayern hat die meisten Milchviehhalter Deutschlands, Größenordnung gut 20.000 Betriebe mit durchschnittlich unter 60 Kühen (LfL-Statistik Milchwirtschaft 2024, LKV-Jahresbericht MLP 2025; genaue Werte zu verifizieren); Strukturwandel stark (top agrar: −36 % Milchbauern in rund zehn Jahren). Zielsegment 40–150 Kühe geschätzt 8–11 Tsd. Betriebe. Wettbewerber: 365FarmNet (Basis kostenlos, Bausteine kostenpflichtig), LfL-Programme (kostenlos, Einzelanwendungen), Herdenmanagement (LKV-Programme, Melktechnik-Software), Berater/Maschinenringe. Lücke: übergreifender Kontroll-Ordner und Fristen."
       },
       "score": 74,
-      "rank": 8,
+      "rank": 4,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -522,8 +528,8 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "directive": "Belege die Zahl der Milchviehbetriebe in Bayern mit 40–150 Kühen und prüfe 365FarmNet und LfL-Angebote genau.",
-      "feedback": "Konkrete Pflichtenliste mit guten Quellen, klare Nische, sinnvoller Vertriebskanal.",
+      "directive": "Trage im Geschäftsmodell die genauen LfL-Zahlen ein und rechne das LKV/Maschinenring-Partnermodell.",
+      "feedback": "Gute Quellenlage, Segment plausibel, Lücke zwischen amtlichen Programmen klar.",
       "landing_page": null,
       "history": [
         {
@@ -533,9 +539,13 @@
         {
           "round": 10,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
         }
       ],
-      "last_round": 10
+      "last_round": 17
     },
     {
       "id": "f13",
@@ -544,17 +554,18 @@
       "field": "Sport & Fitness",
       "startup_name": "WeiterStark",
       "one_liner": "Physio-Praxen geben Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App mit – die Praxis verdient 39 € pro Patient, der Patient fällt nicht zurück.",
-      "phase_index": 2,
+      "phase_index": 3,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "schreibt: Physitrack kostet laut eigener Preisseite 18,99 $ pro Therapeut – mein Programmpreis muss sich davon abheben.",
+      "current_activity": "Geschäftsmodell: Preis neu kalibrieren (z. B. 9 € je verkauftem Programm statt Flatrate), CAC über Physio-Fortbildungen/Verbände rechnen.",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
-        "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen."
+        "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
+        "markt": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen."
       },
       "score": 72,
-      "rank": 12,
+      "rank": 8,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -562,8 +573,8 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "directive": "Belege Selbstzahlerpreise in Physiopraxen und die Preise von Physitrack und Medbridge.",
-      "feedback": "Beide Rechnungen vorgelegt, B2B2C überzeugend begründet, MDR-Abgrenzung durchdacht.",
+      "directive": "Rechne im Geschäftsmodell das erfolgsbasierte Preismodell mit Kosten pro Praxis-Onboarding.",
+      "feedback": "Wettbewerbspreise belegt, Positionierung über Praxisumsatz richtig geschärft.",
       "landing_page": null,
       "history": [
         {
@@ -573,9 +584,13 @@
         {
           "round": 10,
           "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
         }
       ],
-      "last_round": 10
+      "last_round": 17
     },
     {
       "id": "f14",
@@ -634,7 +649,7 @@
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest."
       },
       "score": 68,
-      "rank": 18,
+      "rank": 19,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -794,7 +809,7 @@
         "idee": "Yasmin klärt zuerst die Entschädigung: Für Deutschlandticket-Inhaber gibt es laut DB nur 1,50 € je Verspätung ab 60 Minuten, ausgezahlt erst ab 4 €. Zu klein für ein Geschäftsmodell. Sie wechselt zu Problemfeld 3: Jobticket für Arbeitgeber. Kleine Firmen scheuen den Aufwand (Vertrag mit Verkehrsunternehmen, Mindestzuschuss 25 % für Rabatt, Lohnabrechnung, Ein- und Austritte). TicketPilot übernimmt Einrichtung und laufende Verwaltung."
       },
       "score": 68,
-      "rank": 19,
+      "rank": 20,
       "scores": {
         "problem": 7,
         "markt": 6,
@@ -834,7 +849,7 @@
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal."
       },
       "score": 74,
-      "rank": 9,
+      "rank": 10,
       "scores": {
         "problem": 7,
         "markt": 7,
@@ -899,11 +914,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 16: Felix, Nina und David schließen die Marktanalyse ab. Nina liefert die beste RDG-Klärung im Portfolio. Alle freigegeben.",
+    "summary": "Lauf 17: Elif, Paul und Hannah schließen die Marktanalyse ab. Elif stößt auf eine harte Grenze (10-%-Deckel für Finanzierer) – ihr Erlösmodell muss neu gedacht werden.",
     "directives": [
-      "Geschäftsmodell: CAC, Deckungsbeitrag und Break-even in einer Tabelle."
+      "Geschäftsmodell: Wenn die Marktanalyse ein Erlösmodell schwächt, rechne die Alternative durch und entscheide."
     ],
-    "updated_at": "2026-12-17T16:21:26+00:00"
+    "updated_at": "2026-12-17T16:23:10+00:00"
   },
   "log": [
     {
@@ -1069,40 +1084,15 @@
     {
       "time": "2026-12-17T16:21:29+00:00",
       "text": "Lauf 17 startet mit Elif, Paul, Hannah"
+    },
+    {
+      "time": "2026-12-17T16:23:10+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f11",
-    "f12",
-    "f13"
-  ],
+  "batch": [],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:52:44+00:00",
-      "who": "f08",
-      "kind": "liest",
-      "text": "DEHOGA-Zahlen und Destatis-Gastgewerbeumsatz"
-    },
-    {
-      "time": "2026-12-17T15:53:18+00:00",
-      "who": "f08",
-      "kind": "denkt",
-      "text": "Seit Januar 2026 gelten wieder 7 % auf Speisen, die Kosten bleiben trotzdem das Kernproblem",
-      "source": "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/7-mehrwertsteuer-warum-der-dehoga-nicht-mit-preissenkungen-rechnet/"
-    },
-    {
-      "time": "2026-12-17T15:53:19+00:00",
-      "who": "f08",
-      "kind": "entscheidet",
-      "text": "Favorit: Wareneinsatz und Kalkulation für kleine Restaurants ohne Warenwirtschaft"
-    },
-    {
-      "time": "2026-12-17T15:53:21+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Experten-Dossier Gastronomie abgegeben"
-    },
     {
       "time": "2026-12-17T15:53:21+00:00",
       "who": "f09",
@@ -2317,6 +2307,30 @@
       "kind": "schreibt",
       "text": "Physitrack kostet laut eigener Preisseite 18,99 $ pro Therapeut – mein Programmpreis muss sich davon abheben.",
       "source": "https://www.physitrack.com/de/physitrack-pricing"
+    },
+    {
+      "time": "2026-12-17T16:23:09+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Physitrack günstig und etabliert – Differenzierung über Praxis-Umsatz, 9 € je Programm."
+    },
+    {
+      "time": "2026-12-17T16:23:09+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Elif: ehrlicher Befund, Erlösmodell geschwächt – freigegeben, Pivot zu B2B beobachten."
+    },
+    {
+      "time": "2026-12-17T16:23:09+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Paul: gute Quellenlage, klares Segment – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:23:09+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Hannah: Preise belegt, Positionierung geschärft – freigegeben."
     }
   ]
 }
