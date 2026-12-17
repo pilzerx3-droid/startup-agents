@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:46:38+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:46:44+00:00",
+  "running": false,
   "round": 69,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 68,
-    "founder_tasks": 203,
+    "runs": 69,
+    "founder_tasks": 206,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Finanzplan: Die B2B-Modelle mit hohem Kundenwert (CRA-Ready, AnfrageProfi, MeisterZeit) erreichen den Break-even am schnellsten; Modelle mit sehr kleinen Preisen brauchen viele Kunden.",
     "directives": [
       "Finanzierungsbedarf vor dem Start mit Förderung oder Ersparnissen decken."
     ],
-    "updated_at": "2026-12-17T19:46:36+00:00"
+    "updated_at": "2026-12-17T19:46:44+00:00"
   },
   "startups": [
     {
@@ -351,6 +347,87 @@
       }
     },
     {
+      "id": "f13",
+      "founder": "Hannah",
+      "background": "Physiotherapeutin und Läuferin",
+      "field": "Sport & Fitness",
+      "name": "WeiterStark",
+      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 3,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "score": 812,
+      "scores": {
+        "problem": 80,
+        "markt": 76,
+        "umsetzbarkeit": 84,
+        "geschaeftsmodell": 78,
+        "qualitaet": 88
+      },
+      "rank": 5,
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 15000 €. Annahmen sauber gekennzeichnet.",
+      "pivots": 0,
+      "landing_page": "startups/f13/",
+      "history": [
+        {
+          "round": 3,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 10,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 38,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 45,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 55,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 62,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 69,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
+        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
+        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+      }
+    },
+    {
       "id": "f02",
       "founder": "Jonas",
       "background": "Steuerberater mit Faible für Automatisierung",
@@ -371,7 +448,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 86
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
       "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 14 und Finanzierungsbedarf von ca. 7000 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
@@ -429,82 +506,6 @@
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
-      }
-    },
-    {
-      "id": "f13",
-      "founder": "Hannah",
-      "background": "Physiotherapeutin und Läuferin",
-      "field": "Sport & Fitness",
-      "name": "WeiterStark",
-      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 2,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
-      "score": 808,
-      "scores": {
-        "problem": 80,
-        "markt": 76,
-        "umsetzbarkeit": 83,
-        "geschaeftsmodell": 78,
-        "qualitaet": 87
-      },
-      "rank": 6,
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Medizinprodukt (MDR) ist richtig erkannt und mit VO (EU) 2017/745 Art. 2 belegt. Texte sind Entwürfe, keine Prüfung.",
-      "pivots": 0,
-      "landing_page": "startups/f13/",
-      "history": [
-        {
-          "round": 3,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 31,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 38,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 45,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 55,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 62,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
-        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
-        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Praxis-Rechner (Patienten, Kaufquote, Preis → Programme und Netto; Beispiel 320/5 %/49 € → 16 Programme, 7.680 €/Jahr), Ablauf in 3 Schritten und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Programm als Video-Playlist + wöchentliche Check-in-Mail statt eigener App, Verkaufsleitfaden für die Rezeption.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen) – 86,8 % bieten Selbstzahler-Leistungen, Ø 6,5 je Praxis, betreutes Training Ø 54,82 €/Monat. Damit ist das Risiko fehlender Verkaufsroutine kleiner; offen bleibt, ob das App-Programm neben Training verkauft wird. Physitrack als Werkzeug-Wettbewerber abgegrenzt. 12-Fragen-Leitfaden mit Schwellen (7/10 sehen Wegfall nach Rezept als Problem, 5/10 Pilotzusagen, 7/10 bevorzugen Pro-Verkauf-Modell); Plan B: Programm als Brücke ins Praxistraining. 20 Kontakte: Physio Deutschland NRW/Bayern, IFK, ETL ADVISION, physio.de, hsg Bochum, Zentrale Prüfstelle Prävention, KddR. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Gesundheitsdaten der Patienten (Beschwerden, Fortschritt), AGB-Kernpunkte. Top-Risiken: Medizinprodukt (MDR) (VO (EU) 2017/745 Art. 2); Gesundheitsdaten (Art. 9 DSGVO); Heilmittelwerbegesetz (HWG §§ 3, 11). Anwältin prüft: MDR-Zweckbestimmung, Werbetexte nach HWG."
       }
     },
     {
@@ -1230,21 +1231,21 @@
       "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 2,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
-      "score": 756,
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "score": 760,
       "scores": {
         "problem": 78,
         "markt": 64,
-        "umsetzbarkeit": 81,
+        "umsetzbarkeit": 82,
         "geschaeftsmodell": 70,
-        "qualitaet": 85
+        "qualitaet": 86
       },
       "rank": 16,
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Verbraucherrecht ist richtig erkannt und mit § 312g Abs. 2 Nr. 9 BGB belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 700 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
       "landing_page": "startups/f14/",
       "history": [
@@ -1283,6 +1284,10 @@
         {
           "round": 62,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 69,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
       "summaries": {
@@ -1294,7 +1299,8 @@
         "MVP & Landingpage": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Leipzig vorbereitet. Recherche: LiveKomm-Monitoring (245 Spielstätten) – 97 % stark gestiegene Kosten, 78 % brauchen Förderung; Konferenz 'Stadt nach Acht' (Nov. 2026, L-IZ): Agenturen lassen Clubs Termine blocken, die leer bleiben – genau der Schmerz für Schwellen-Konzerte. Neu: Kollektive als zweite Zielgruppe. 12-Fragen-Leitfaden für Clubs und Bands mit vier Hypothesen und Schwellen (3/5 Clubs ≥2 schwache Termine, 2/5 sagen Testtermin zu, 4/6 Bands trauen sich 60 % zu). 20 Kontakte: Moritzbastei, Kupfersaal, Distillery, naTo, Ilses Erika, Livekommbinat, LiveKomm, Bundesstiftung LiveKultur, Kulturamt, pretix, Stadtmagazine. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung."
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fan-Kontaktdaten, Reservierungen, Zahlungsdaten (über Zahlungsdienst), AGB-Kernpunkte. Top-Risiken: Verbraucherrecht (§ 312g Abs. 2 Nr. 9 BGB); Fan-Daten an Bands (Art. 6 DSGVO); Preisangaben (PAngV § 3). Anwältin prüft: Ablauf Reservierung → Kauf, ZAG-Abgrenzung.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule."
       }
     },
     {
@@ -1386,10 +1392,10 @@
       "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 2,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
       "score": 736,
       "scores": {
         "problem": 74,
@@ -1399,8 +1405,8 @@
         "qualitaet": 85
       },
       "rank": 18,
-      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
-      "feedback": "Saubere Risikoliste; das Hauptrisiko Versicherungsvermittlung ist richtig erkannt und mit § 34d GewO belegt. Texte sind Entwürfe, keine Prüfung.",
+      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
+      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 27 und Finanzierungsbedarf von ca. 38700 €. Annahmen sauber gekennzeichnet.",
       "pivots": 0,
       "landing_page": "startups/f15/",
       "history": [
@@ -1439,6 +1445,10 @@
         {
           "round": 62,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 69,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
       "summaries": {
@@ -1450,7 +1460,8 @@
         "MVP & Landingpage": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Landratsamt Donau-Ries schult Vereine in Präsenz ('How To Vereinsfeste', 04/2026: Anzeige 1 Woche, ab 200 Gästen 4 Wochen mit Plänen, Sanitätsdienst ca. 12–17 €/h) – Landratsämter sind ein passender Zahler. ARAG nutzt eine kostenlose Checkliste als Werbung für Ausfallversicherung: Versicherer sehen den Anlass, statische Checklisten gibt es aber gratis – Mehrwert muss das Geführte sein. 12-Fragen-Leitfaden für Vereine, Agenturen und Ämter mit Schwellen (4/6 knappe Fristen, 1/4 Agentur-Pilot, 1/3 Ämter interessiert). 20 Kontakte: Landratsamt Donau-Ries, BRK, Gemeinden mit Leitfäden, DSEE, ARAG, Allianz, DEVK, VEMA, BLSV, Feuerwehrverband. Drei Anschreiben fertig.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO."
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Vereinskontakte, Veranstaltungsdaten, AGB-Kernpunkte. Top-Risiken: Versicherungsvermittlung (§ 34d GewO); Haftung für Checkliste (BGB); Vergaberecht Kommunen (Landesvergaberecht). Anwältin prüft: Abgrenzung § 34d GewO.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       }
     },
     {
@@ -1694,10 +1705,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T17:55:08+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T17:55:11+00:00",
       "text": "Lauf 55 startet mit Hannah, Ben, Clara"
     },
@@ -1812,117 +1819,13 @@
     {
       "time": "2026-12-17T19:46:38+00:00",
       "text": "Lauf 69 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-17T19:46:44+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:44:26+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für KI-Posteingang für Steuerkanzleien geprüft"
-    },
-    {
-      "time": "2026-12-17T19:44:27+00:00",
-      "who": "f21",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Berufsgeheimnis (§ 62a StBerG, § 203 StGB)"
-    },
-    {
-      "time": "2026-12-17T19:44:27+00:00",
-      "who": "f21",
-      "kind": "entscheidet",
-      "text": "Umgang: Dienstleister muss nach § 62a StBerG zur Verschwiegenheit verpflichtet werden; § 203 StGB"
-    },
-    {
-      "time": "2026-12-17T19:44:27+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:44:27+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:44:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: Saubere Risikoliste; das Hauptrisiko Mitbestimmung ist richtig erkannt und mit § 87 Abs. 1 Nr. 6 BetrVG; kirch"
-    },
-    {
-      "time": "2026-12-17T19:44:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Saubere Risikoliste; das Hauptrisiko KI-Transparenz ist richtig erkannt und mit KI-VO Art. 50 (ab 2.8.2026) be"
-    },
-    {
-      "time": "2026-12-17T19:44:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Saubere Risikoliste; das Hauptrisiko Berufsgeheimnis ist richtig erkannt und mit § 62a StBerG, § 203 StGB bele"
-    },
-    {
-      "time": "2026-12-17T19:46:08+00:00",
-      "who": "f01",
-      "kind": "denkt",
-      "text": "Annahmen: 55 € je zahlende, 2 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:08+00:00",
-      "who": "f01",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:08+00:00",
-      "who": "f01",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 18"
-    },
-    {
-      "time": "2026-12-17T19:46:08+00:00",
-      "who": "f01",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, NRW"
-    },
-    {
-      "time": "2026-12-17T19:46:09+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:09+00:00",
-      "who": "f02",
-      "kind": "denkt",
-      "text": "Annahmen: 23 € je Praxen, 2 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:09+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:09+00:00",
-      "who": "f02",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 14"
-    },
-    {
-      "time": "2026-12-17T19:46:09+00:00",
-      "who": "f02",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:09+00:00",
-      "who": "f02",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
     {
       "time": "2026-12-17T19:46:10+00:00",
       "who": "f03",
@@ -2294,6 +2197,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennze"
+    },
+    {
+      "time": "2026-12-17T19:46:41+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Annahmen: 72 € je aktive, 3 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:41+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:41+00:00",
+      "who": "f13",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 16"
+    },
+    {
+      "time": "2026-12-17T19:46:41+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:41+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:42+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "Annahmen: 360 € je Clubs, 3 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:42+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:42+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 8"
+    },
+    {
+      "time": "2026-12-17T19:46:42+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, Sachsen"
+    },
+    {
+      "time": "2026-12-17T19:46:42+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:42+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Annahmen: 90 € je Büros/Kommunen, 1.5 % Abwanderung"
+    },
+    {
+      "time": "2026-12-17T19:46:43+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "36-Monats-Plan mit Halbjahreswerten"
+    },
+    {
+      "time": "2026-12-17T19:46:43+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Break-even Monat 27"
+    },
+    {
+      "time": "2026-12-17T19:46:43+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
+    },
+    {
+      "time": "2026-12-17T19:46:43+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Finanzplan und Förderübersicht fertig"
+    },
+    {
+      "time": "2026-12-17T19:46:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 15000 €. Annahmen sauber gek"
+    },
+    {
+      "time": "2026-12-17T19:46:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 700 €. Annahmen sauber gekenn"
+    },
+    {
+      "time": "2026-12-17T19:46:44+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Nachvollziehbarer Plan mit Break-even in Monat 27 und Finanzierungsbedarf von ca. 38700 €. Annahmen sauber gek"
     }
   ]
 }
