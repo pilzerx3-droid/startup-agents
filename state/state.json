@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 81,
-    "founder_tasks": 242
+    "runs": 82,
+    "founder_tasks": 245
   },
   "startups": [
     {
@@ -837,7 +837,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt.",
         "idee": "David entscheidet sich für einen geführten CRA-Pfad für Hersteller mit 5–100 Mitarbeitern in der Standardkategorie (Selbstbewertung möglich). Kern: SBOM aus dem Build, Schwachstellen-Monitoring, Meldeprozess für die Pflicht ab 11.9.2026, Vorlagen für technische Dokumentation und EU-Konformitätserklärung. Kanzlei-Partner für Einordnung. Zielkunden-Typen statt erfundener Namen; echte Firmen in der Marktanalyse.",
@@ -849,19 +849,20 @@
         "v-kunden": "Kundengespräche vorbereitet. Recherche seit Start der Meldepflicht (11.09.2026): PwC-Survey – nur 3 % voll konform, 50 % ohne externen Meldekanal, 34 % der kleineren Firmen nicht begonnen; Bitkom – nur 29 % verstehen die Folgen. Neues Einstiegspaket: Meldekanal + Playbook in 2 Wochen, dann SBOM/Monitoring. 12-Fragen-Leitfaden für Hersteller plus Kanzlei-Fragen; Schwellen 6/10 ohne geübten Meldeprozess, 3/10 Pilot, 5/10 halten 290 € für angemessen, ≥5 Erstgespräche aus 2 Webinaren. 20 Kontakte: sieben IHK-CRA-Angebote, BSI, ZVEI, VDMA, Bitkom, VDE TIC, Mittelstand-Digital, IT-Rechtskanzleien. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Software-Stücklisten, Schwachstelleninfos (vertraulich), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung bei versäumter Meldung (VO (EU) 2024/2847 Art. 14); Rechtsberatung (RDG); Vertraulichkeit (GeschGehG). Anwältin prüft: Haftungsbegrenzung, Provisionsmodell mit Kanzleien (§ 49b BRAO).",
         "v-finanzen": "Finanzplan 36 Monate: 110 Hersteller in Monat 36, Umsatz ca. 50909 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 800 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ab wann gilt der Cyber Resilience Act?“) und Passt-zu-mir-Check ergänzt."
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ab wann gilt der Cyber Resilience Act?“) und Passt-zu-mir-Check ergänzt.",
+        "v-markt": "Markt-Update: Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Portfolio. Bitkom-Zahl in Pitch und Seite übernehmen."
       },
-      "score": 864,
+      "score": 868,
       "rank": 2,
       "scores": {
         "problem": 90,
         "markt": 80,
-        "umsetzbarkeit": 87,
+        "umsetzbarkeit": 88,
         "geschaeftsmodell": 84,
-        "qualitaet": 91
+        "qualitaet": 92
       },
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Portfolio. Bitkom-Zahl in Pitch und Seite übernehmen.",
       "landing_page": "startups/f10/",
       "history": [
         {
@@ -907,10 +908,14 @@
         {
           "round": 75,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 82,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
-      "last_round": 75,
-      "deepen_index": 4
+      "last_round": 82,
+      "deepen_index": 5
     },
     {
       "id": "f11",
@@ -923,7 +928,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "summaries": {
         "expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
         "idee": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
@@ -935,7 +940,8 @@
         "v-kunden": "B2B-Kundengespräche vorbereitet. Recherche: über 856.000 Beteiligte seit 2018, laufende Verfahren mit großen Zahlen (Amazon 199.333, Vodafone 114.291 Anmeldungen, BfJ 01/2026), aber konzentriert auf wenige Verfahren. ARAG bietet nur Beratung/JuraTel, keine Anmeldehilfe – Lücke bestätigt. 12-Fragen-Leitfaden für Verbraucherzentralen und Versicherer (Anfrageaufwand, Kosten von Einzelklagen, Einkaufsweg) mit Schwellen und Abbruchkriterium (kein Pilot bis Monat 6 → einstellen/abgeben). 20 Kontakte: vzbv, VZ NRW/Niedersachsen/Sachsen/Bayern/Hamburg, BfJ, ARAG, ROLAND, ADVOCARD, GDV, InsurLab, BMJV. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Kontaktdaten Betroffener, Angaben zu Verträgen/Schäden, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§ 2 RDG); Datenweitergabe an Versicherer (Art. 6, 26 DSGVO); Werbung (UWG § 5). Anwältin prüft: RDG-Prüfung des Checks.",
         "v-finanzen": "Finanzplan 36 Monate: 10 Lizenzkunden (Versicherer/VZ) in Monat 36, Umsatz ca. 15000 €/Monat; Break-even inkl. Gehalt Monat 15; Finanzierungsbedarf ca. 13500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das Rechtsberatung?“) und Passt-zu-mir-Check ergänzt."
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das Rechtsberatung?“) und Passt-zu-mir-Check ergänzt.",
+        "v-markt": "Markt-Update: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe."
       },
       "score": 720,
       "rank": 20,
@@ -946,8 +952,8 @@
         "geschaeftsmodell": 64,
         "qualitaet": 87
       },
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe.",
       "landing_page": "startups/f11/",
       "history": [
         {
@@ -993,10 +999,14 @@
         {
           "round": 75,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 82,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
-      "last_round": 75,
-      "deepen_index": 4
+      "last_round": 82,
+      "deepen_index": 5
     },
     {
       "id": "f12",
@@ -1009,7 +1019,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "summaries": {
         "expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
         "idee": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
@@ -1021,7 +1031,8 @@
         "v-kunden": "Kundengespräche vorbereitet und Markt verifiziert: LKV-MLP 2025 – 14.618 Betriebe, 873.972 Kühe, Ø 59,8 Kühe, Rückgang nur 2,8 %. Neuer Wettbewerb im eigenen Kanal: LKV und LKP bieten Mitgliedern den Ackerchef (digitale Schlagkartei, Dünge-/Pflanzenschutz-Doku). Konsequenz: HofAkte positioniert sich als Kontroll-Ordner über alles (Tierhaltung, QM-Milch, Fristen) und will Ackerchef andocken statt ersetzen. 12-Fragen-Leitfaden für Betriebe plus Ring-/LKV-Fragen; Schwellen 6/10 Kontrollaufwand, 4/10 zahlen 19 € + Termin, 1 Ring-Infoabend; klares Stopp-Kriterium, falls Ackerchef selbst erweitert wird. 20 Kontakte: KBM, LKV, LKP, 3 Maschinenringe, BBV, LfL, AELF, QM-Milch, Molkereien. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Betriebsdaten, Tierarzneimittelbelege, Betriebsinhaber-Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Keine amtliche Bestätigung (BGB); Behördendaten (DSGVO, HIT-Nutzungsbedingungen); SMS-Dienst (Art. 44 DSGVO). Anwältin prüft: gering; AGB-Haftung, Partnervertrag.",
         "v-finanzen": "Finanzplan 36 Monate: 1500 Betriebe in Monat 36, Umsatz ca. 33056 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Bayern), EXIST nur mit Hochschule.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert mit meinen Daten?“) und Passt-zu-mir-Check ergänzt."
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert mit meinen Daten?“) und Passt-zu-mir-Check ergänzt.",
+        "v-markt": "Markt-Update: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen."
       },
       "score": 792,
       "rank": 12,
@@ -1032,8 +1043,8 @@
         "geschaeftsmodell": 74,
         "qualitaet": 89
       },
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen.",
       "landing_page": "startups/f12/",
       "history": [
         {
@@ -1079,10 +1090,14 @@
         {
           "round": 75,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 82,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
-      "last_round": 75,
-      "deepen_index": 4
+      "last_round": 82,
+      "deepen_index": 5
     },
     {
       "id": "f13",
@@ -1872,7 +1887,7 @@
     "directives": [
       "Neue Wettbewerber beobachten und Positionierung schärfen."
     ],
-    "updated_at": "2026-12-17T19:51:37+00:00"
+    "updated_at": "2026-12-17T19:51:43+00:00"
   },
   "log": [
     {
@@ -2646,87 +2661,15 @@
     {
       "time": "2026-12-17T19:51:39+00:00",
       "text": "Lauf 82 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-17T19:51:43+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "session_start_round": 78,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:46:26+00:00",
-      "who": "f09",
-      "kind": "denkt",
-      "text": "Annahmen: 4.5 € je Vermieter, 1.5 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:27+00:00",
-      "who": "f09",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:27+00:00",
-      "who": "f09",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 16"
-    },
-    {
-      "time": "2026-12-17T19:46:27+00:00",
-      "who": "f09",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, NRW"
-    },
-    {
-      "time": "2026-12-17T19:46:27+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Nachvollziehbarer Plan mit Break-even in Monat 19 und Finanzierungsbedarf von ca. 20000 €. Annahmen sauber gek"
-    },
-    {
-      "time": "2026-12-17T19:46:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 0 €. Annahmen sauber gekennze"
-    },
-    {
-      "time": "2026-12-17T19:46:28+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "VermieterLeicht: Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 12900 €. Annahmen sauber gek"
-    },
-    {
-      "time": "2026-12-17T19:46:33+00:00",
-      "who": "f10",
-      "kind": "denkt",
-      "text": "Annahmen: 400 € je Hersteller, 1 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:33+00:00",
-      "who": "f10",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:33+00:00",
-      "who": "f10",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 7"
-    },
-    {
-      "time": "2026-12-17T19:46:33+00:00",
-      "who": "f10",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
     {
       "time": "2026-12-17T19:46:33+00:00",
       "who": "f10",
@@ -3854,6 +3797,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "VermieterLeicht: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/J"
+    },
+    {
+      "time": "2026-12-17T19:51:41+00:00",
+      "who": "f10",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:41+00:00",
+      "who": "f10",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:41+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:42+00:00",
+      "who": "f11",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:42+00:00",
+      "who": "f11",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:42+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:42+00:00",
+      "who": "f12",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:42+00:00",
+      "who": "f12",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:42+00:00",
+      "who": "f12",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:43+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Po"
+    },
+    {
+      "time": "2026-12-17T19:51:43+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind "
+    },
+    {
+      "time": "2026-12-17T19:51:43+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-"
     }
   ]
 }
