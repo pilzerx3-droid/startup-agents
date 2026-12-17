@@ -263,7 +263,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "liest: DEHOGA-Zahlen und Destatis-Gastgewerbeumsatz",
+      "current_activity": "entscheidet: Favorit: Wareneinsatz und Kalkulation für kleine Restaurants ohne Warenwirtschaft",
       "summaries": {},
       "score": null,
       "rank": 8,
@@ -635,6 +635,19 @@
       "who": "f08",
       "kind": "liest",
       "text": "DEHOGA-Zahlen und Destatis-Gastgewerbeumsatz"
+    },
+    {
+      "time": "2026-12-17T15:53:18+00:00",
+      "who": "f08",
+      "kind": "denkt",
+      "text": "Seit Januar 2026 gelten wieder 7 % auf Speisen, die Kosten bleiben trotzdem das Kernproblem",
+      "source": "https://www.hogapage.de/nachrichten/wirtschaft/gastronomie/7-mehrwertsteuer-warum-der-dehoga-nicht-mit-preissenkungen-rechnet/"
+    },
+    {
+      "time": "2026-12-17T15:53:19+00:00",
+      "who": "f08",
+      "kind": "entscheidet",
+      "text": "Favorit: Wareneinsatz und Kalkulation für kleine Restaurants ohne Warenwirtschaft"
     }
   ]
 }
