@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:52:35+00:00",
+  "updated_at": "2026-12-17T15:52:44+00:00",
   "running": true,
   "round": 2,
   "phases": [
@@ -290,7 +290,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "liest: DEHOGA-Zahlen und Destatis-Gastgewerbeumsatz",
       "score": null,
       "scores": {},
       "rank": 8,
@@ -634,5 +634,18 @@
       "text": "Lauf 2 startet mit Felix, Nina, David"
     }
   ],
-  "thoughts": []
+  "thoughts": [
+    {
+      "time": "2026-12-17T15:52:44+00:00",
+      "who": "f08",
+      "kind": "recherchiert",
+      "text": "Lage der Gastronomie: Umsätze, Mehrwertsteuer auf Speisen, Personalmangel"
+    },
+    {
+      "time": "2026-12-17T15:52:44+00:00",
+      "who": "f08",
+      "kind": "liest",
+      "text": "DEHOGA-Zahlen und Destatis-Gastgewerbeumsatz"
+    }
+  ]
 }
