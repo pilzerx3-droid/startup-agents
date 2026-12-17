@@ -1,5 +1,5 @@
 {
-  "round": 2,
+  "round": 3,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -368,7 +368,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "summaries": {},
       "score": null,
       "rank": 11,
@@ -390,7 +390,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "summaries": {},
       "score": null,
       "rank": 12,
@@ -412,7 +412,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "summaries": {},
       "score": null,
       "rank": 13,
@@ -657,9 +657,17 @@
     {
       "time": "2026-12-17T15:54:48+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T15:54:50+00:00",
+      "text": "Lauf 3 startet mit Elif, Paul, Hannah"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "session_start_round": 1,
   "thoughts": [
     {

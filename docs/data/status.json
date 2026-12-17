@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T15:54:48+00:00",
-  "running": false,
-  "round": 2,
+  "updated_at": "2026-12-17T15:54:50+00:00",
+  "running": true,
+  "round": 3,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Paket 2: Felix, Nina und David haben ihre Einarbeitung abgeschlossen. Davids Fund zum Cyber Resilience Act ist das stärkste Timing-Argument im Portfolio bisher: feste EU-Fristen 2026/2027 erzeugen echten Kaufdruck. Nina hat mit der Nebenkostenabrechnung einen wiederkehrenden Pflichtschmerz in einem großen Markt gefunden. Felix' Gastronomie-Idee ist nachvollziehbar, aber die Zielgruppe ist finanziell angeschlagen.",
     "directives": [
@@ -390,7 +394,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 11,
@@ -412,7 +416,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 12,
@@ -434,7 +438,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Wartet auf die erste Runde",
+      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
       "score": null,
       "scores": {},
       "rank": 13,
@@ -670,6 +674,10 @@
     {
       "time": "2026-12-17T15:54:48+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T15:54:50+00:00",
+      "text": "Lauf 3 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
