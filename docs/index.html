@@ -29,7 +29,7 @@ td{padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
 tr.row{cursor:pointer}tr.row:hover td{background:var(--grid)}
 tr.det td{background:var(--bg);font-size:14px}
 .pill{display:inline-block;padding:1px 8px;border-radius:999px;font-size:12px;border:1px solid currentColor;white-space:nowrap}
-.st-aktiv{color:var(--ok)}.st-launchbereit{color:var(--accent)}
+.st-aktiv{color:var(--ok)}.st-jetzt{color:var(--fg);background:var(--grid)}.agent.now{border-color:var(--ok);box-shadow:0 0 0 1px var(--ok)}tr.now td:first-child{box-shadow:inset 3px 0 0 var(--ok)}.st-launchbereit{color:var(--accent)}
 .live{display:inline-flex;align-items:center;gap:6px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--muted)}
 .dot.on{background:var(--ok);animation:p 1.6s infinite}
@@ -60,10 +60,10 @@ details{color:var(--muted)}
   </header>
 
   <section class="kpis">
-    <div class="card"><div class="sub">Agenten aktiv</div><div class="kpi-val" id="k-aktiv">—</div><div class="sub" id="k-aktiv-sub"></div></div>
+    <div class="card"><div class="sub">Gerade im Lauf</div><div class="kpi-val" id="k-batch">—</div><div class="sub" id="k-batch-sub"></div></div>
     <div class="card"><div class="sub">Ø % bis Launch</div><div class="kpi-val" id="k-avg">—</div><div class="sub">Durchschnitt aller Ideen</div></div>
     <div class="card"><div class="sub">Launchbereit</div><div class="kpi-val" id="k-launch">—</div><div class="sub">alle Phasen abgeschlossen</div></div>
-    <div class="card"><div class="sub">Kosten diesen Monat (USD)</div><div class="kpi-val" id="k-kosten">—</div><div class="sub" id="k-kosten-sub"></div><div class="bar"><span id="k-kosten-bar" style="width:0"></span></div></div>
+    <div class="card"><div class="sub">Läufe diesen Monat</div><div class="kpi-val" id="k-runs">—</div><div class="sub" id="k-runs-sub"></div></div>
   </section>
 
   <section class="card super">
@@ -93,7 +93,7 @@ details{color:var(--muted)}
 
   <details>
     <summary>Wie „% bis Launch“ berechnet wird</summary>
-    <p>Jede Idee durchläuft sechs Phasen. Der Superagent prüft das Ergebnis jeder Phase, erst nach Freigabe geht es weiter. Der Prozentwert ergibt sich aus den abgeschlossenen Phasen. Der Score (0–100) ist die Gesamtbewertung des Superagenten aus Problem, Markt, Umsetzbarkeit, Geschäftsmodell und Qualität.</p>
+    <p>Läufe starten dreimal täglich (8:39, 13:39 und 20:39 Uhr), in jedem arbeiten bis zu sieben Gründer. Jede Idee durchläuft alle Phasen, beginnend mit der Einarbeitung. Der Superagent prüft das Ergebnis jeder Phase, erst nach Freigabe geht es weiter. Der Prozentwert ergibt sich aus den abgeschlossenen Phasen. Der Score (0–100) ist die Gesamtbewertung des Superagenten aus Problem, Markt, Umsetzbarkeit, Geschäftsmodell und Qualität.</p>
   </details>
 </div>
 
@@ -112,22 +112,20 @@ function render(d) {
   const launch = S.filter((s) => s.status === 'launchbereit').length;
   const avg = n ? Math.round(S.reduce((a, s) => a + (+s.progress_pct || 0), 0) / n) : 0;
   const top = S.filter((s) => s.rank != null).sort((a, b) => a.rank - b.rank)[0];
-  const b = d.budget || {}, spent = +b.spent_usd || 0, limit = +b.limit_usd || 20;
+  const u = d.usage || {}, batch = new Set(d.running ? (d.batch || []) : []);
 
   $('lead').textContent = (top ? `${top.name || top.founder} führt das Ranking an. ` : 'Noch kein Ranking. ') +
-    `${aktiv} von ${n} Agenten arbeiten, im Schnitt sind die Ideen zu ${avg} % bis zum Launch fertig.`;
+    (batch.size ? `${batch.size} Gründer arbeiten gerade, ` : `${aktiv} von ${n} Ideen sind in Arbeit, `) + `im Schnitt sind sie zu ${avg} % bis zum Launch fertig.`;
   $('dot').className = 'dot' + (d.running ? ' on' : '');
   $('live-text').textContent = d.running ? 'Runde läuft' : 'wartet auf die nächste Runde';
   $('meta').textContent = ` · Runde ${d.round ?? 0} · zuletzt aktualisiert ${d.updated_at ? new Date(d.updated_at).toLocaleString('de-DE') : '—'}`;
 
-  $('k-aktiv').textContent = fmt(aktiv); $('k-aktiv-sub').textContent = `von ${n}, Status „aktiv“`;
+  $('k-batch').textContent = fmt(batch.size);
+  $('k-batch-sub').textContent = batch.size ? S.filter((s) => batch.has(s.id)).map((s) => s.founder).join(', ') : `kein Lauf aktiv · ${aktiv} von ${n} Ideen in Arbeit`;
   $('k-avg').textContent = fmt(avg) + ' %';
   $('k-launch').textContent = fmt(launch);
-  $('k-kosten').textContent = fmt(spent, 2);
-  $('k-kosten-sub').textContent = `Budget: ${fmt(limit)} USD · ${fmt(b.calls)} API-Aufrufe`;
-  const share = Math.min(1, spent / limit), kb = $('k-kosten-bar');
-  kb.style.width = share * 100 + '%';
-  kb.style.background = share > .85 ? 'var(--bad)' : share > .6 ? 'var(--warn)' : 'var(--ok)';
+  $('k-runs').textContent = fmt(u.runs);
+  $('k-runs-sub').textContent = `${fmt(u.founder_tasks)} Gründer-Aufgaben · ${u.mode || 'Claude-Abo'}, ${fmt(u.batch_size || 7)} Gründer pro Lauf`;
 
   const sa = d.superagent || {};
   $('sa-summary').textContent = sa.summary || 'Der Superagent hat noch nicht bewertet.';
@@ -135,11 +133,12 @@ function render(d) {
 
   const rows = [];
   for (const s of S) {
-    const tr = el('tr', 'row');
+    const now = batch.has(s.id);
+    const tr = el('tr', 'row' + (now ? ' now' : ''));
     const name = el('td'); name.append(el('div', null, s.name || '(Idee folgt)'), el('div', 'sub', s.one_liner || s.field || ''));
     const pct = el('td', 'num'); const bar = el('div', 'bar'); const f = el('span');
     f.style.width = (+s.progress_pct || 0) + '%'; bar.append(f); pct.append(el('div', null, fmt(s.progress_pct)), bar);
-    const st = el('td'); st.append(el('span', 'pill st-' + s.status, s.status));
+    const st = el('td'); st.append(el('span', 'pill st-' + (now ? 'jetzt' : s.status), now ? 'arbeitet jetzt' : s.status));
     tr.append(el('td', 'num', s.rank ?? '–'), name, el('td', null, s.founder), el('td', null, s.phase_name), pct, el('td', 'num', s.score ?? '–'), st, el('td', null, s.current_activity || ''));
     const det = el('tr', 'det'); det.hidden = !openRows.has(s.id);
     const dt = el('td'); dt.colSpan = 8;
@@ -172,9 +171,11 @@ function render(d) {
   const log = (d.log || []).slice().reverse();
   $('feed').replaceChildren(...(log.length ? log.map((l) => { const li = el('li'); li.append(el('time', null, hhmm(l.time)), el('span', null, l.text)); return li; }) : [el('li', 'sub', 'Noch keine Aktivität.')]));
 
-  $('grid').replaceChildren(...S.map((s) => {
-    const c = el('div', 'agent'), t = el('div', 'agent-top');
-    t.append(el('strong', null, `${s.founder} · ${s.name || '(Idee folgt)'}`), el('span', 'pill st-' + s.status, s.status));
+  const order = S.slice().sort((a, b) => batch.has(b.id) - batch.has(a.id));
+  $('grid').replaceChildren(...order.map((s) => {
+    const now = batch.has(s.id);
+    const c = el('div', 'agent' + (now ? ' now' : '')), t = el('div', 'agent-top');
+    t.append(el('strong', null, `${s.founder} · ${s.name || '(Idee folgt)'}`), el('span', 'pill st-' + (now ? 'jetzt' : s.status), now ? 'arbeitet jetzt' : s.status));
     const steps = el('div', 'steps'); steps.setAttribute('aria-label', `Phase ${Math.min(s.phase_index + 1, phases.length)} von ${phases.length}`);
     for (let i = 0; i < phases.length; i++) steps.append(el('i', (s.status === 'launchbereit' || i < s.phase_index) ? 'on' : ''));
     c.append(t, steps, el('div', 'sub', `${s.phase_name} · ${fmt(s.progress_pct)} % bis Launch`), el('div', null, s.current_activity || ''));
@@ -186,13 +187,16 @@ async function load() {
   try {
     const r = await fetch('data/status.json?t=' + Date.now(), {cache: 'no-store'});
     if (!r.ok) throw new Error('HTTP ' + r.status);
-    render(await r.json());
+    const d = await r.json();
+    render(d);
+    return !!d.running;
   } catch (e) {
     $('lead').replaceChildren(el('span', 'err', 'Noch keine Daten: data/status.json fehlt oder ist fehlerhaft. Sie entsteht nach der ersten Runde.'));
   }
 }
-load();
-setInterval(load, 60000);
+let timer;
+async function tick() { const running = await load(); clearTimeout(timer); timer = setTimeout(tick, running ? 10000 : 60000); }
+tick();
 </script>
 </body>
 </html>
