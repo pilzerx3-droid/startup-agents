@@ -1890,7 +1890,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "denkt: Ein großer Teil der Pflegeheime ist kirchlich; mein AV-Vertrag braucht eine DSGVO- und eine KDG/DSG-EKD-Fassung, und statt Betriebsrat sitzt dort die MAV",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -3006,18 +3006,6 @@
   ],
   "session_start_round": 99,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:37+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
     {
       "time": "2026-12-17T19:54:37+00:00",
       "who": "f05",
@@ -4224,6 +4212,18 @@
       "who": "f19",
       "kind": "denkt",
       "text": "Ein großer Teil der Pflegeheime ist kirchlich; mein AV-Vertrag braucht eine DSGVO- und eine KDG/DSG-EKD-Fassung, und statt Betriebsrat sitzt dort die MAV"
+    },
+    {
+      "time": "2026-12-17T23:01:49+00:00",
+      "who": "f19",
+      "kind": "entscheidet",
+      "text": "Keine Wohnadressen, Arbeitgeber sieht nur ja/nein je Schicht; AV-Vertrag auch in kirchlicher Fassung"
+    },
+    {
+      "time": "2026-12-17T23:01:49+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
