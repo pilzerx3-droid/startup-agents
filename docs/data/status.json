@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:44:28+00:00",
-  "running": false,
-  "round": 64,
+  "updated_at": "2026-12-17T19:46:05+00:00",
+  "running": true,
+  "round": 65,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
@@ -39,7 +43,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 872,
       "scores": {
         "problem": 90,
@@ -419,7 +423,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 804,
       "scores": {
         "problem": 82,
@@ -1103,7 +1107,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 760,
       "scores": {
         "problem": 78,
@@ -1631,10 +1635,6 @@
   "log": [
     {
       "time": "2026-12-17T17:00:36+00:00",
-      "text": "SchichtStart ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T17:00:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
     {
@@ -1748,6 +1748,10 @@
     {
       "time": "2026-12-17T19:44:28+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:46:05+00:00",
+      "text": "Lauf 65 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
