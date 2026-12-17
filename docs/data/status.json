@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:29:59+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:30:31+00:00",
+  "running": false,
   "round": 21,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 20,
-    "founder_tasks": 64,
+    "runs": 21,
+    "founder_tasks": 67,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f02",
-    "f03",
-    "f04"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 20: Mara schließt als Erste das Geschäftsmodell ab und führt das Portfolio an. Max und Ida liefern überzeugende Marktanalysen. Alle freigegeben.",
+    "summary": "Lauf 21: Jonas, Aylin und Tobias haben ihre Geschäftsmodelle abgeschlossen. Tobias hat die stärksten Unit Economics. Hinweis: Viele amtliche Statistikseiten sind aus der Arbeitsumgebung gesperrt; Zahlen bleiben dort Schätzungen.",
     "directives": [
-      "Pitch-Phase: maximal 10 Folien, jede Zahl mit Quelle oder als Schätzung markiert."
+      "Pitch: Schätzungen sichtbar kennzeichnen, Primärquelle nennen."
     ],
-    "updated_at": "2026-12-17T16:28:39+00:00"
+    "updated_at": "2026-12-17T16:30:31+00:00"
   },
   "startups": [
     {
@@ -82,6 +78,56 @@
       }
     },
     {
+      "id": "f04",
+      "founder": "Tobias",
+      "background": "Handwerksmeister im Familienbetrieb",
+      "field": "Handwerk & KMU",
+      "name": "MeisterZeit",
+      "one_liner": "MeisterZeit macht aus Fotos und einer Sprachnachricht per WhatsApp in wenigen Minuten ein fertiges Angebot für kleine Malerbetriebe, ohne dass sie eine Handwerkersoftware einführen müssen.",
+      "status": "aktiv",
+      "phase_index": 4,
+      "phase_name": "Pitch",
+      "progress_pct": 57,
+      "current_activity": "Pitch: Live-Demo WhatsApp → Angebot im Deck, Großhändler-Pilot in einer Region.",
+      "score": 78,
+      "scores": {
+        "problem": 8,
+        "markt": 7,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 8,
+        "qualitaet": 8
+      },
+      "rank": 2,
+      "directive": "Zeige im Pitch eine Demo-Folge (Sprachnachricht → Angebot) und den Großhändler-Pilot.",
+      "feedback": "Sehr gute Unit Economics und konkreter Großhändler-Pilot. Betriebszahl offen.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 7,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 14,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 21,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: MeisterZeit für Maler- und Lackiererbetriebe mit 1–5 Beschäftigten ohne Handwerkersoftware. Ablauf: Fotos plus Sprachnachricht mit Maßen an eine WhatsApp-Nummer, KI erstellt Positionen nach betriebseigener Preisliste, Inhaber prüft per Link und schickt PDF-Angebot an den Kunden. Abgrenzung: Hero, Das Programm, Synatos, Plancraft haben KI-Angebote bereits eingebaut (Handwerksblatt, heise), richten sich aber an Betriebe, die eine Komplettsoftware nutzen. Viele Kleinstbetriebe schreiben Angebote noch in Word; ein Zimmerer berichtet von 3 Stunden pro Angebot (DHZ). Preis-Idee 29–49 €/Monat. Erweiterbar auf weitere Gewerke.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Größenordnung rund 35–40 Tsd. Maler- und Lackiererbetriebe in Deutschland (Statista-Zeitreihe bis 31.12.2024, exakter Wert zu verifizieren), überwiegend 1–9 Beschäftigte. Anteil ohne Branchensoftware geschätzt 40–60 % (keine belastbare Studie gefunden; Indizien aus Handwerks-Digitalisierungsberichten). Wettbewerberpreise: Hero ab ca. 50–100 €/Monat, Plancraft ab ca. 40–80 €, Das Programm/Synatos ähnlich, Ofertio/Craftboxx; MeisterZeit 39 €/Monat. Ziel-Segment: Betriebe 1–5 Personen, die Angebote in Word/Excel schreiben.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: 39 €/Monat (Jahr 349 €), variable KI-Kosten je Angebot ca. 5–15 Cent (Sprache-zu-Text, Bildanalyse, Textgenerierung), WhatsApp-Business-API-Kosten wenige Cent je Gespräch. Deckungsbeitrag >90 %. Vertrieb über Farbengroßhändler (MEGA eG, Brillux-Niederlassungen, regionale Händler) mit 20 % Provision im ersten Jahr: CAC ca. 90–120 €. Break-even 4.000 €/Monat bei ca. 115 Betrieben. ZDH-Betriebszahlen identifiziert (Zeitreihen ab 1998), Zugriff aus der Arbeitsumgebung gesperrt – Zahl bleibt Schätzung."
+      }
+    },
+    {
       "id": "f08",
       "founder": "Felix",
       "background": "Hobbykoch und Food-Blogger",
@@ -101,7 +147,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 2,
+      "rank": 3,
       "directive": "Rechne im Geschäftsmodell die Erkennungskosten pro Rechnung und ein Partnermodell mit ready2order.",
       "feedback": "Schnittstellenfrage klar beantwortet, Startpartner ready2order sinnvoll. Preise nur Größenordnungen.",
       "pivots": 0,
@@ -146,7 +192,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 3,
+      "rank": 4,
       "directive": "Rechne im Geschäftsmodell die Kanzlei-Partnerschaft und plane 10 Erstgespräche über IHK-CRA-Veranstaltungen.",
       "feedback": "Sechs echte Firmen genannt, zwei eher Referenzkunden. Wettbewerb gut strukturiert, Zeitfenster klar.",
       "pivots": 0,
@@ -191,7 +237,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 4,
+      "rank": 5,
       "directive": "Trage im Geschäftsmodell die genauen LfL-Zahlen ein und rechne das LKV/Maschinenring-Partnermodell.",
       "feedback": "Gute Quellenlage, Segment plausibel, Lücke zwischen amtlichen Programmen klar.",
       "pivots": 0,
@@ -236,7 +282,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 5,
+      "rank": 6,
       "directive": "Rechne im Geschäftsmodell die KI-Kosten pro Anfrage und einen Großhändler-Partnerdeal.",
       "feedback": "Überzeugende Lead-Kosten-Rechnung, gute Partnerkanäle. Betriebszahl geschätzt.",
       "pivots": 0,
@@ -262,28 +308,28 @@
       }
     },
     {
-      "id": "f04",
-      "founder": "Tobias",
-      "background": "Handwerksmeister im Familienbetrieb",
-      "field": "Handwerk & KMU",
-      "name": "MeisterZeit",
-      "one_liner": "MeisterZeit macht aus Fotos und einer Sprachnachricht per WhatsApp in wenigen Minuten ein fertiges Angebot für kleine Malerbetriebe, ohne dass sie eine Handwerkersoftware einführen müssen.",
+      "id": "f02",
+      "founder": "Jonas",
+      "background": "Steuerberater mit Faible für Automatisierung",
+      "field": "Finanzen für Selbstständige",
+      "name": "KlarBeleg Praxis",
+      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
       "status": "aktiv",
-      "phase_index": 3,
-      "phase_name": "Geschäftsmodell & Preise",
-      "progress_pct": 43,
-      "current_activity": "denkt: KI-Kosten je Angebot und Vertrieb über Farbengroßhändler rechnen.",
-      "score": 72,
+      "phase_index": 4,
+      "phase_name": "Pitch",
+      "progress_pct": 57,
+      "current_activity": "Pitch: 10 Folien mit Kanzlei-Partnerprogramm im Zentrum.",
+      "score": 68,
       "scores": {
-        "problem": 8,
+        "problem": 7,
         "markt": 6,
-        "umsetzbarkeit": 8,
+        "umsetzbarkeit": 7,
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 6,
-      "directive": "Belege die Betriebszahl mit ZDH-Handwerksstatistik und rechne im Geschäftsmodell die KI-Kosten pro Angebot und den Vertrieb über Großhändler.",
-      "feedback": "Realistische Zielgruppe und klare Positionierung gegen Excel. Betriebszahl unbelegt.",
+      "rank": 7,
+      "directive": "Baue den Pitch um das Kanzlei-Partnerprogramm und zeige eine Kanzlei-Rechnung auf einer Folie.",
+      "feedback": "Kanzlei-Partnerprogramm durchdacht, Break-even klar. Zielgruppenzahlen weiterhin Schätzungen, Primärquellen benannt.",
       "pivots": 0,
       "landing_page": null,
       "history": [
@@ -298,12 +344,67 @@
         {
           "round": 14,
           "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 21,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
         }
       ],
       "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Idee: MeisterZeit für Maler- und Lackiererbetriebe mit 1–5 Beschäftigten ohne Handwerkersoftware. Ablauf: Fotos plus Sprachnachricht mit Maßen an eine WhatsApp-Nummer, KI erstellt Positionen nach betriebseigener Preisliste, Inhaber prüft per Link und schickt PDF-Angebot an den Kunden. Abgrenzung: Hero, Das Programm, Synatos, Plancraft haben KI-Angebote bereits eingebaut (Handwerksblatt, heise), richten sich aber an Betriebe, die eine Komplettsoftware nutzen. Viele Kleinstbetriebe schreiben Angebote noch in Word; ein Zimmerer berichtet von 3 Stunden pro Angebot (DHZ). Preis-Idee 29–49 €/Monat. Erweiterbar auf weitere Gewerke.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Größenordnung rund 35–40 Tsd. Maler- und Lackiererbetriebe in Deutschland (Statista-Zeitreihe bis 31.12.2024, exakter Wert zu verifizieren), überwiegend 1–9 Beschäftigte. Anteil ohne Branchensoftware geschätzt 40–60 % (keine belastbare Studie gefunden; Indizien aus Handwerks-Digitalisierungsberichten). Wettbewerberpreise: Hero ab ca. 50–100 €/Monat, Plancraft ab ca. 40–80 €, Das Programm/Synatos ähnlich, Ofertio/Craftboxx; MeisterZeit 39 €/Monat. Ziel-Segment: Betriebe 1–5 Personen, die Angebote in Word/Excel schreiben."
+        "Einarbeitung & Expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Zielgruppe nach Berufsgruppen geschätzt (Physio-Praxisinhaber ca. 35–45 Tsd., freiberufliche Hebammen ca. 15–20 Tsd., Heilpraktiker ca. 45–50 Tsd. – Schätzungen, Belegquellen BFB-Statistik 2025 und Verbände verlinkt, Werte noch nicht verifiziert). Steuerberater mit Heilberufe-Fokus: Fachberater für das Gesundheitswesen und Spezialkanzleien (z. B. ETL ADVISION) als Kanal. Wettbewerber: sevDesk, lexoffice/Lexware Office, DATEV Unternehmen online, Candis, Abrechnungssoftware (Theorg, Starke Software) mit Preisen 10–60 €/Monat.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Mandant zahlt 24 €/Monat (Jahresabo 19 €), Kanzleien erhalten kostenlosen Kanzlei-Zugang und 20 % wiederkehrende Empfehlungsprovision oder Rabatt für Mandanten. CAC über Kanzlei ca. 60 €, direkt ca. 120–180 €. Break-even (4.000 € Monatsumsatz) bei ca. 190 zahlenden Praxen, erreichbar über 10–15 Partnerkanzleien mit je 15–20 Heilberufe-Mandanten. Quellen-Verifikation: frei lesbare Primärquellen (GKV-Spitzenverband Hebammen-Daten, opta-data-Jahrbuch Heilmittel 2026, bifg-Factsheet) identifiziert; Zugriff aus dieser Umgebung blockiert, Werte bleiben vorerst Schätzungen."
+      }
+    },
+    {
+      "id": "f03",
+      "founder": "Aylin",
+      "background": "Lehrerin und EdTech-Fan",
+      "field": "Bildung & Lernen",
+      "name": "FeedbackFuchs",
+      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
+      "status": "aktiv",
+      "phase_index": 4,
+      "phase_name": "Pitch",
+      "progress_pct": 57,
+      "current_activity": "Pitch: Positionierung neben telli, Pilot mit 3 Schulen, Preisblatt.",
+      "score": 68,
+      "scores": {
+        "problem": 7,
+        "markt": 5,
+        "umsetzbarkeit": 8,
+        "geschaeftsmodell": 6,
+        "qualitaet": 8
+      },
+      "rank": 8,
+      "directive": "Positioniere im Pitch FeedbackFuchs klar neben telli und plane einen Schulpilot mit 3 Schulen.",
+      "feedback": "Saubere Kostenrechnung, ehrliche Reaktion auf telli. Zahlungsbereitschaft bleibt Hauptrisiko.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 7,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 14,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 21,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung).",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: KI-Kosten je Aufsatz ca. 1–3 Cent (Schätzung), Klassensatz unter 1 €. Einzelpreis 6,90 €/Monat (Schuljahr 59 €), Schullizenz ab Jahr 2: 4 € je Deutschlehrkraft/Monat, mind. 290 €/Jahr. Größtes Risiko: Länder rollen 2026 telli (FWU) kostenlos aus; FeedbackFuchs muss als Spezialwerkzeug (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen) neben telli bestehen oder als Baustein dort andocken. Break-even 4.000 €/Monat bei ca. 680 Einzelnutzern oder 120 Schulen."
       }
     },
     {
@@ -326,7 +427,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 7
       },
-      "rank": 7,
+      "rank": 9,
       "directive": "Plane im Geschäftsmodell den 3-Shop-Pilot genau (Messmethode) und kläre die Preisstaffel.",
       "feedback": "Gute Indizien aus dem Markt, ehrlicher Umgang mit Herstellerzahlen. Shopzahlen geschätzt.",
       "pivots": 0,
@@ -371,7 +472,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 8
       },
-      "rank": 8,
+      "rank": 10,
       "directive": "Lege im Geschäftsmodell den neuen Preis fest und rechne den Haus & Grund-Kanal durch.",
       "feedback": "Hervorragende RDG-Klärung mit Leitentscheidung. Preisbefund ehrlich, Konsequenz richtig.",
       "pivots": 0,
@@ -416,7 +517,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 9,
+      "rank": 11,
       "directive": "Rechne im Geschäftsmodell das erfolgsbasierte Preismodell mit Kosten pro Praxis-Onboarding.",
       "feedback": "Wettbewerbspreise belegt, Positionierung über Praxisumsatz richtig geschärft.",
       "pivots": 0,
@@ -461,7 +562,7 @@
         "geschaeftsmodell": 7,
         "qualitaet": 8
       },
-      "rank": 10,
+      "rank": 12,
       "directive": "Rechne im Geschäftsmodell Preis und CAC über DStV-Landesverbände und prüfe die DATEV-Marktplatz-Bedingungen.",
       "feedback": "Präzise Analyse der DATEV-Abdeckung, ehrliche Risikoeinschätzung.",
       "pivots": 0,
@@ -506,7 +607,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 8
       },
-      "rank": 11,
+      "rank": 13,
       "directive": "Befrage für das Geschäftsmodell 5 Firmenkundenberater (Leitfaden schreiben) und rechne Lieferstunden je Bericht.",
       "feedback": "Vorbildlich ehrlich: kein belegbarer Zinsvorteil, Wertversprechen sinnvoll angepasst.",
       "pivots": 0,
@@ -551,7 +652,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 8
       },
-      "rank": 12,
+      "rank": 14,
       "directive": "Rechne im Geschäftsmodell den Kanal Benefit-Plattformen (Provision, Listung) und ein Partnermodell mit einem Familienservice.",
       "feedback": "Ehrlicher Steuerbefund, kluger Ausweg über Benefit-Plattformen und Familienservice-Partner.",
       "pivots": 0,
@@ -596,7 +697,7 @@
         "geschaeftsmodell": 6,
         "qualitaet": 7
       },
-      "rank": 13,
+      "rank": 15,
       "directive": "Plane im Geschäftsmodell einen Preistest mit 30 Familien (19 vs. 34 €) und rechne den Gutschein-Kanal.",
       "feedback": "Klare Lückenanalyse, ehrlich zur Zahlungsbereitschaft. Gute Kaufanlässe.",
       "pivots": 0,
@@ -619,96 +720,6 @@
         "Einarbeitung & Expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "Idee & Problem": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
         "Marktanalyse & Wettbewerb": "Marktanalyse: Kostenlose Angebote dominieren (Digitallotsen, Volkshochschulen, Schüler-helfen-Senioren-Aktionen, Verbraucherzentralen-Infos, Mobilfunker-Ratgeber). Bezahlte, laufende Abo-Hilfe mit festem Paten ist in Deutschland kaum vertreten – Indiz für Lücke oder für fehlende Zahlungsbereitschaft. Senioren online laut Bitkom drei Viertel; Zielgruppe Kinder auf Distanz geschätzt 1,5–2,5 Mio. Haushalte. Anlässe (TAN-Umstellung, Betrug) als Einstieg; Betrugs-Check als Kernnutzen, der kostenlos nicht in 15 Minuten verfügbar ist."
-      }
-    },
-    {
-      "id": "f02",
-      "founder": "Jonas",
-      "background": "Steuerberater mit Faible für Automatisierung",
-      "field": "Finanzen für Selbstständige",
-      "name": "KlarBeleg Praxis",
-      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
-      "status": "aktiv",
-      "phase_index": 3,
-      "phase_name": "Geschäftsmodell & Preise",
-      "progress_pct": 43,
-      "current_activity": "fertig: Break-even bei ca. 190 Praxen über 10–15 Partnerkanzleien.",
-      "score": 66,
-      "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 7,
-        "qualitaet": 6
-      },
-      "rank": 14,
-      "directive": "Verifiziere im Geschäftsmodell die Zahlen über frei lesbare Verbandsquellen (Physio Deutschland, Hebammenverband) und rechne das Kanzlei-Partnerprogramm durch.",
-      "feedback": "Ehrlich gekennzeichnete Schätzungen, guter Steuerberater-Kanal. Die geforderten Belege fehlen aber noch.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 7,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 14,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Zielgruppe nach Berufsgruppen geschätzt (Physio-Praxisinhaber ca. 35–45 Tsd., freiberufliche Hebammen ca. 15–20 Tsd., Heilpraktiker ca. 45–50 Tsd. – Schätzungen, Belegquellen BFB-Statistik 2025 und Verbände verlinkt, Werte noch nicht verifiziert). Steuerberater mit Heilberufe-Fokus: Fachberater für das Gesundheitswesen und Spezialkanzleien (z. B. ETL ADVISION) als Kanal. Wettbewerber: sevDesk, lexoffice/Lexware Office, DATEV Unternehmen online, Candis, Abrechnungssoftware (Theorg, Starke Software) mit Preisen 10–60 €/Monat."
-      }
-    },
-    {
-      "id": "f03",
-      "founder": "Aylin",
-      "background": "Lehrerin und EdTech-Fan",
-      "field": "Bildung & Lernen",
-      "name": "FeedbackFuchs",
-      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
-      "status": "aktiv",
-      "phase_index": 3,
-      "phase_name": "Geschäftsmodell & Preise",
-      "progress_pct": 43,
-      "current_activity": "fertig: 2–3 Cent pro Aufsatz, Schullizenz ab Jahr 2; telli ist das große Risiko.",
-      "score": 66,
-      "scores": {
-        "problem": 7,
-        "markt": 6,
-        "umsetzbarkeit": 7,
-        "geschaeftsmodell": 6,
-        "qualitaet": 7
-      },
-      "rank": 15,
-      "directive": "Rechne im Geschäftsmodell die KI-Kosten pro korrigiertem Aufsatz und plane eine Schullizenz als Hauptprodukt ab Jahr 2.",
-      "feedback": "Guter Vergleich, die Mühlhoff-Kritik stützt die Positionierung. Kostenlose Landeslizenzen sind ein echtes Risiko.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 7,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 14,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung)."
       }
     },
     {
@@ -976,10 +987,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:01:39+00:00",
-      "text": "Lauf 7 startet mit Jonas, Aylin, Tobias"
-    },
-    {
       "time": "2026-12-17T16:03:23+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1094,33 +1101,13 @@
     {
       "time": "2026-12-17T16:28:42+00:00",
       "text": "Lauf 21 startet mit Jonas, Aylin, Tobias"
+    },
+    {
+      "time": "2026-12-17T16:30:31+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:15:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Max: starke Branchenwahl, Ablauf ohne CRM klar – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:15:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Ida: Vergleich sauber, Nische mit Berufsrecht-Hürde gut gewählt – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:16:05+00:00",
-      "who": "f02",
-      "kind": "recherchiert",
-      "text": "Wie viele selbstständige Physios, Hebammen, Heilpraktiker gibt es? Und Steuerberater mit Heilberufe-Fokus?"
-    },
-    {
-      "time": "2026-12-17T16:16:05+00:00",
-      "who": "f03",
-      "kind": "recherchiert",
-      "text": "Fünf Wettbewerber für KI-Korrekturhilfen vergleichen: fobizz, to-teach, schulKI, Fiete, ChatGPT."
-    },
     {
       "time": "2026-12-17T16:16:05+00:00",
       "who": "f04",
@@ -1586,6 +1573,30 @@
       "who": "f03",
       "kind": "fertig",
       "text": "2–3 Cent pro Aufsatz, Schullizenz ab Jahr 2; telli ist das große Risiko."
+    },
+    {
+      "time": "2026-12-17T16:30:30+00:00",
+      "who": "f04",
+      "kind": "fertig",
+      "text": "5–15 Cent je Angebot, Break-even ca. 115 Betriebe über Großhändler."
+    },
+    {
+      "time": "2026-12-17T16:30:30+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Jonas: Kanzlei-Modell solide, Zahlen weiter unbelegt (Netzsperre) – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:30:31+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Aylin: Kosten sauber, telli-Risiko ernst genommen – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:30:31+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "Tobias: sehr gute Unit Economics, Großhändler-Kanal konkret – freigegeben."
     }
   ]
 }
