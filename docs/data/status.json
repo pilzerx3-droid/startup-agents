@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:43:58+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T17:44:35+00:00",
+  "running": false,
   "round": 51,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 50,
-    "founder_tasks": 149,
+    "runs": 51,
+    "founder_tasks": 152,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 50: Yasmin schließt den Launch-Plan ab. Alle 21 Startups haben jetzt alle 7 Phasen durchlaufen.",
+    "summary": "Lauf 51 startet die Vertiefung mit Kundengesprächen. PflegeKompass liefert die schärfste Vorbereitung: Bochum-Zahlen aus der städtischen Pflegeplanung und klare Abbruchschwellen. KlarBeleg Praxis findet mit der Verordnungspflicht für die Umsatzsteuerbefreiung ein echtes Kanzlei-Argument. FeedbackFuchs reagiert auf die Umbenennung von telli in AIS.chat und hält die Positionierung sauber. Alle drei brauchen jetzt echte Gespräche, keine weiteren Dokumente.",
     "directives": [
+      "Alle: Erfolgsschwellen vor dem ersten Gespräch festlegen und nach 10 Gesprächen ehrlich auswerten.",
+      "Alle: Zielkontakte nur aus öffentlichen Quellen, keine Privatpersonen.",
       "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:00:36+00:00"
+    "updated_at": "2026-12-17T17:44:35+00:00"
   },
   "startups": [
     {
@@ -40,21 +38,21 @@
       "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "fertig: Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben",
-      "score": 860,
+      "current_activity": "Ich frage die Anbieterliste bei der Stadt Bochum an und führe die ersten 10 Anbieter-Anrufe.",
+      "score": 868,
       "scores": {
         "problem": 90,
         "markt": 84,
-        "umsetzbarkeit": 86,
+        "umsetzbarkeit": 88,
         "geschaeftsmodell": 82,
-        "qualitaet": 88
+        "qualitaet": 90
       },
       "rank": 1,
-      "directive": "Übergib die Menschen-Checkliste und starte nach Freigabe die Anbieter-Telefonakquise in Bochum.",
-      "feedback": "Vollständiger, realistischer 90-Tage-Plan mit Wochenzielen, Abbruchkriterium und sauberer Rechts-Checkliste (Gesundheitsdaten nach Art. 9 richtig erkannt). PflegeKompass ist bereit für den Start durch einen Menschen.",
+      "directive": "Anbieterliste bei der Stadt Bochum anfragen, 10 Anbieter anrufen und Ergebnisse (Kapazität, Akquiseweg, Interesse) als Tabelle festhalten.",
+      "feedback": "Sehr gut: echte lokale Datenbasis (12.015 reine Pflegegeld-Bezieher, 88 anerkannte Anbieter in Bochum), Leitfaden trennt Problemstärke (Familien) und Zahlungsbereitschaft (Anbieter) und fragt nach vergangenem Verhalten. Schwellen sind messbar. Schwächen: Zeilen 6–9 der Kontaktliste fassen vier Seniorenbüros zusammen, und VdK sowie Hausarztpraxen sind nur als Rollen ohne direkte Quelle belegt.",
       "pivots": 0,
       "landing_page": "startups/f01/",
       "history": [
@@ -85,6 +83,10 @@
         {
           "round": 41,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 51,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -94,7 +96,8 @@
         "Geschäftsmodell & Preise": "Geschäftsmodell: Familien kostenlos. Anbieter zahlen statt Provision eine Festgebühr (Starter 49 €/Monat + 19 € je vermitteltem Neukunden), weil eine Provision aus dem Entlastungsbetrag rechtlich unsicher ist (AnFöVO NRW verlangt transparente, angemessene Preise; mit Anerkennungsstelle/Anwalt klären). Ruhrgebiet-Rechnung: CAC Familie ca. 25–40 € (SEO, Pflegeberatung, Hausärzte), Anbieter-CAC ca. 150 €. Break-even bei ca. 60 zahlenden Anbietern und 600 vermittelten Familien/Jahr – ca. 4.000 € Monatsumsatz für eine Person, erreichbar in 12–18 Monaten (Schätzung).",
         "Pitch": "Pitch: 60-Sekunden-Elevator-Pitch und 10 Folien. Kern ist der Ruhrgebiet-Pilot: Essen, Bochum, Dortmund, 20 anerkannte Anbieter, 200 Familien in 6 Monaten; Erfolgskriterien 70 % der Familien nutzen den Entlastungsbetrag innerhalb von 8 Wochen, 15 zahlende Anbieter nach Monat 6. Familienweg in 3 Bildern: Check (5 Minuten, Ansprüche in Euro) → Helfer finden (Anbieter mit freien Kapazitäten, Abtretung) → Erinnerung (Fristen 30.6., Restbetrag). Ask: 60 T€ Pre-Seed/Förderung (z. B. Gründungsstipendium NRW) für 12 Monate.",
         "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Leistungs-Check (Pflegegrad, Pflegeform, bereits genutzter Entlastungsbetrag → Ansprüche in Euro: Entlastungsbetrag 1.572 €/Jahr, Pflegegeld, Entlastungsbudget 3.539 €, Pflegehilfsmittel 504 €, Wohnraumanpassung 4.180 €; Stand 2025, ohne Gewähr) und Vormerk-Formular für Anbieter in Essen, Bochum, Dortmund. Im Browser getestet. Formular zeigt Bestätigung; echter Versand braucht einen Formulardienst (Konto nötig). MVP-Plan: Concierge-Vermittlung per Hand für die ersten 200 Familien.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Launchplan Bochum: Woche 1–4 Anbieter-Telefonakquise (Liste anerkannter Angebote, 40 Anrufe/Woche, Ziel 10 Anbieter), Woche 3–12 Familien über 3 Pflegestützpunkte, 15 Hausarztpraxen (Flyer + Wartezimmer-Plakat mit QR zum Check), lokale SEO 'Entlastungsbetrag Bochum'. Ziel 50 Familien in Bochum bis Tag 60, 100 Kunden (Familien mit Termin) bis Tag 90 inkl. Essen/Dortmund. Kennzahlen: Check→Kontakt 15 %, Kontakt→Termin 50 %, Nutzung Entlastungsbetrag binnen 8 Wochen 70 %. Rechtliches: Gewerbeanmeldung, Impressum, DSGVO (Gesundheitsdaten Art. 9!), AGB Anbieter, Klärung Vermittlungsgebühr mit Anerkennungsstelle. Menschen-Checkliste mit 10 Punkten für Lukas/Gründerin."
+        "Go-to-Market & Launch-Plan": "90-Tage-Launchplan Bochum: Woche 1–4 Anbieter-Telefonakquise (Liste anerkannter Angebote, 40 Anrufe/Woche, Ziel 10 Anbieter), Woche 3–12 Familien über 3 Pflegestützpunkte, 15 Hausarztpraxen (Flyer + Wartezimmer-Plakat mit QR zum Check), lokale SEO 'Entlastungsbetrag Bochum'. Ziel 50 Familien in Bochum bis Tag 60, 100 Kunden (Familien mit Termin) bis Tag 90 inkl. Essen/Dortmund. Kennzahlen: Check→Kontakt 15 %, Kontakt→Termin 50 %, Nutzung Entlastungsbetrag binnen 8 Wochen 70 %. Rechtliches: Gewerbeanmeldung, Impressum, DSGVO (Gesundheitsdaten Art. 9!), AGB Anbieter, Klärung Vermittlungsgebühr mit Anerkennungsstelle. Menschen-Checkliste mit 10 Punkten für Lukas/Gründerin.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Bochum vorbereitet: 12-Fragen-Leitfaden in zwei Teilen (7 für Angehörige zu Problemstärke, 5 für Anbieter zu Zahlungsbereitschaft 49 €/Monat + 19 €/Neukunde), klare Erfolgsschwellen (7/12 Familien mit gescheitertem Versuch, 4/8 Anbieter-LOIs). 20 Zielkontakte als Organisationen/Rollen mit Quelle, u. a. Fachdienst Altenhilfe, Seniorenbüros, Alzheimer Gesellschaft Bochum, KKB-Sozialdienst, AOK-Pflegeberatung, wir pflegen NRW. Basis: Pflegeplanung Bochum 2024/25 (12.015 reine Pflegegeld-Bezieher, 88 anerkannte Anbieter). Drei fertige Anschreiben: E-Mail, LinkedIn, Telefon-Leitfaden mit Einwandbehandlung."
       }
     },
     {
@@ -304,21 +307,21 @@
       "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
       "progress_pct": 100,
-      "current_activity": "fertig: Leitfaden, Kontaktliste und Anschreiben abgegeben",
-      "score": 788,
+      "current_activity": "Ich filtere 30 Kanzleien mit Fachberater Gesundheitswesen in NRW und verschicke die ersten 10 E-Mails.",
+      "score": 800,
       "scores": {
-        "problem": 80,
+        "problem": 82,
         "markt": 74,
         "umsetzbarkeit": 82,
         "geschaeftsmodell": 78,
-        "qualitaet": 80
+        "qualitaet": 84
       },
       "rank": 5,
-      "directive": "Übergib die Menschen-Checkliste und starte die 30 Kanzlei-Anschreiben.",
-      "feedback": "Realistischer Plan mit Kanzlei-Fokus, Wochenzielen und Abbruch. Launchbereit.",
+      "directive": "30 Kanzleien mit Fachberater Gesundheitswesen aus den Kammer-Suchdiensten listen, die ersten 10 E-Mails senden und die Nachforderungszeit je Mandant erfragen.",
+      "feedback": "Gute Vorbereitung mit klarer Kanzlei-zuerst-Logik und einem neuen, belegten Argument (Verordnung als Voraussetzung der Umsatzsteuerbefreiung, BFH XI R 13/14). Schwellen inklusive Plan B (Kanzlei-Lizenz) sind vorbildlich. Schwäche: Die Zielgruppengrößen sind weiterhin unbestätigte Schätzungen, und mehrere Kontakte (Rödl, KPMG-Niveau) passen nicht zu kleinen Praxen.",
       "pivots": 0,
       "landing_page": "startups/f02/",
       "history": [
@@ -349,6 +352,10 @@
         {
           "round": 42,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 51,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -358,7 +365,8 @@
         "Geschäftsmodell & Preise": "Geschäftsmodell: Mandant zahlt 24 €/Monat (Jahresabo 19 €), Kanzleien erhalten kostenlosen Kanzlei-Zugang und 20 % wiederkehrende Empfehlungsprovision oder Rabatt für Mandanten. CAC über Kanzlei ca. 60 €, direkt ca. 120–180 €. Break-even (4.000 € Monatsumsatz) bei ca. 190 zahlenden Praxen, erreichbar über 10–15 Partnerkanzleien mit je 15–20 Heilberufe-Mandanten. Quellen-Verifikation: frei lesbare Primärquellen (GKV-Spitzenverband Hebammen-Daten, opta-data-Jahrbuch Heilmittel 2026, bifg-Factsheet) identifiziert; Zugriff aus dieser Umgebung blockiert, Werte bleiben vorerst Schätzungen.",
         "Pitch": "Pitch um das Kanzlei-Partnerprogramm: Kanzlei mit 20 Heilberufe-Mandanten spart ca. 2 Stunden Belegnachforderung je Mandant und Monat; bei 60 €/Stunde intern ca. 2.400 €/Monat Kapazität, plus 20 % Provision (ca. 96 €/Monat). Mandant zahlt 24 €/Monat. Kanzlei-Folie zeigt diese Rechnung. Ask 40 T€ für 12 Monate, Ziel 15 Partnerkanzleien und 190 Praxen bis Break-even. Alle Mengen Schätzungen.",
         "MVP & Landingpage": "MVP: Kanzlei-Landingpage mit funktionierendem Rechner (Mandanten × Stunden × Stundensatz, Annahme 75 % Ersparnis; Beispiel 20 Mandanten → 30 h, 1.800 €/Monat, 96 € Provision) und Partneranmeldung. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Concierge – Belege der ersten 10 Praxen per Mail-Weiterleitung und Foto sammeln, Paket für Kanzlei halb manuell mit Dokumenten-KI erstellen.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste."
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden (6 für Kanzleien zu Zeitverlust durch Nachforderungen, 6 für Praxen zu Zahlungsbereitschaft 19–24 €) mit Erfolgsschwellen (5/8 Kanzleien ≥1 h/Mandant/Monat, 6/10 Praxen ≥19 €; sonst Umstieg auf Kanzlei-Lizenz). Neues Argument aus Recherche: Umsatzsteuerbefreiung bei Physio hängt an der Verordnung (IWW, BFH XI R 13/14), saubere Zuordnung ist Steuerrisiko-Schutz. 20 Zielkontakte: ETL Gesundheitswesen, Ecovis KSO, Kammer-Suchdienste, IFK, Physio Deutschland NRW, Hebammenverbände, Heilpraktiker-Verbände, Theorg, opta data, DATEV Marktplatz. E-Mail, LinkedIn und Telefon-Leitfaden fertig."
       }
     },
     {
@@ -956,6 +964,77 @@
       }
     },
     {
+      "id": "f03",
+      "founder": "Aylin",
+      "background": "Lehrerin und EdTech-Fan",
+      "field": "Bildung & Lernen",
+      "name": "FeedbackFuchs",
+      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich stelle die Landingpage auf AIS.chat um und schicke die ersten 6 Fachschafts-Mails.",
+      "score": 756,
+      "scores": {
+        "problem": 78,
+        "markt": 68,
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 70,
+        "qualitaet": 84
+      },
+      "rank": 15,
+      "directive": "Landingpage auf AIS.chat umstellen, Datenschutzkonzept fertigstellen und 6 Fachschaften anschreiben.",
+      "feedback": "Wichtiger Fund: telli heißt jetzt AIS.chat und hat laut Ministerium keine Korrekturfunktion. Leitfaden prüft Korrekturzeit, KI-Haltung und private Zahlungsbereitschaft mit klaren Schwellen. Schwächen: Die private Zahlungsbereitschaft bleibt das Kernrisiko, und die Schullizenz hängt an langen Datenschutzfreigaben; der Markt bleibt eng.",
+      "pivots": 0,
+      "landing_page": "startups/f03/",
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 7,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 14,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 21,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 28,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 35,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 42,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 51,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung).",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: KI-Kosten je Aufsatz ca. 1–3 Cent (Schätzung), Klassensatz unter 1 €. Einzelpreis 6,90 €/Monat (Schuljahr 59 €), Schullizenz ab Jahr 2: 4 € je Deutschlehrkraft/Monat, mind. 290 €/Jahr. Größtes Risiko: Länder rollen 2026 telli (FWU) kostenlos aus; FeedbackFuchs muss als Spezialwerkzeug (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen) neben telli bestehen oder als Baustein dort andocken. Break-even 4.000 €/Monat bei ca. 680 Einzelnutzern oder 120 Schulen.",
+        "Pitch": "Pitch: Positionierung neben telli – telli ist der allgemeine KI-Chat der Länder, FeedbackFuchs das Spezialwerkzeug für Aufsatzkorrektur (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen, keine Noten). Ziel: als Baustein/Integration neben telli. Schulpilot: 3 Schulen (Gymnasium, Gesamtschule, Realschule) in einem Bundesland, je 5 Deutschlehrkräfte, 8 Wochen, Messung Korrekturzeit je Aufsatz (Ziel −30 %), Zufriedenheit, Schülerverständnis. Kostenlos im Pilot, danach Schullizenz 290 €/Jahr. Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Pilotschulen in einem Bundesland über Fachschaftsleitungen Deutsch, Medienberatung und Lehrkräfte-Netzwerke; Datenschutzfreigabe: Datenschutzkonzept + AV-Vertrag an Schulleitung, behördlichen Datenschutzbeauftragten und Schulträger (4–8 Wochen einplanen), pseudonymisierte Texte. Zeitplan: Woche 1–4 Gespräche (Ziel 6 Schulen), Woche 5–10 Freigaben, Woche 11–13 Pilotstart mit 15 Lehrkräften; parallel Einzelnutzer-Abo 6,90 € über Lehrkräfte-Communities (Ziel 100 Einzelnutzer). Abbruch: keine Freigabe bis Woche 12 → nur Einzelnutzer-Modell. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Neu aus der Recherche: telli heißt seit 18.05.2026 AIS.chat, laut SchulMail NRW ohne Korrekturfunktion; Positionierung als Spezialwerkzeug daneben bleibt. 12-Fragen-Leitfaden zu Korrekturzeit, KI-Erfahrung, Noten-Haltung und Zahlungsbereitschaft mit Schwellen (9/12 >8 h je Klassensatz, 4/12 zahlen ≥6,90 €, 8/12 lehnen KI-Noten ab). 20 Zielkontakte: Fachverband Deutsch NW, QUA-LiS, Medienberatung NRW, FWU, GEW/VBE/PhV NRW, ZfsL-Fachleitungen, Uni Duisburg-Essen, eduki, Datenschutzbeauftragte der Bezirksregierungen, Startchancen-Schulen. E-Mail, LinkedIn und Telefon-Leitfaden fertig."
+      }
+    },
+    {
       "id": "f14",
       "founder": "Ben",
       "background": "Musiker und Content Creator",
@@ -976,7 +1055,7 @@
         "geschaeftsmodell": 72,
         "qualitaet": 80
       },
-      "rank": 15,
+      "rank": 16,
       "directive": "Übergib die Menschen-Checkliste und terminiere die Clubbesuche.",
       "feedback": "Konkreter Leipzig-Plan mit Clubs und Bands, sinnvolle Kennzahlen. Launchbereit.",
       "pivots": 0,
@@ -1019,72 +1098,6 @@
         "Pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste."
-      }
-    },
-    {
-      "id": "f03",
-      "founder": "Aylin",
-      "background": "Lehrerin und EdTech-Fan",
-      "field": "Bildung & Lernen",
-      "name": "FeedbackFuchs",
-      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "recherchiert: Fachverband Deutsch (Landesverband NW) und QUA-LiS-Fachtage als Zugang zu Fachschaften",
-      "score": 744,
-      "scores": {
-        "problem": 76,
-        "markt": 68,
-        "umsetzbarkeit": 78,
-        "geschaeftsmodell": 70,
-        "qualitaet": 80
-      },
-      "rank": 16,
-      "directive": "Übergib die Menschen-Checkliste und schreibe das Datenschutzkonzept fertig.",
-      "feedback": "Datenschutzfreigabe realistisch eingeplant, Einzelnutzer als zweites Standbein klug. Launchbereit.",
-      "pivots": 0,
-      "landing_page": "startups/f03/",
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 7,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 14,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 21,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 28,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 35,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 42,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung).",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: KI-Kosten je Aufsatz ca. 1–3 Cent (Schätzung), Klassensatz unter 1 €. Einzelpreis 6,90 €/Monat (Schuljahr 59 €), Schullizenz ab Jahr 2: 4 € je Deutschlehrkraft/Monat, mind. 290 €/Jahr. Größtes Risiko: Länder rollen 2026 telli (FWU) kostenlos aus; FeedbackFuchs muss als Spezialwerkzeug (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen) neben telli bestehen oder als Baustein dort andocken. Break-even 4.000 €/Monat bei ca. 680 Einzelnutzern oder 120 Schulen.",
-        "Pitch": "Pitch: Positionierung neben telli – telli ist der allgemeine KI-Chat der Länder, FeedbackFuchs das Spezialwerkzeug für Aufsatzkorrektur (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen, keine Noten). Ziel: als Baustein/Integration neben telli. Schulpilot: 3 Schulen (Gymnasium, Gesamtschule, Realschule) in einem Bundesland, je 5 Deutschlehrkräfte, 8 Wochen, Messung Korrekturzeit je Aufsatz (Ziel −30 %), Zufriedenheit, Schülerverständnis. Kostenlos im Pilot, danach Schullizenz 290 €/Jahr. Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Pilotschulen in einem Bundesland über Fachschaftsleitungen Deutsch, Medienberatung und Lehrkräfte-Netzwerke; Datenschutzfreigabe: Datenschutzkonzept + AV-Vertrag an Schulleitung, behördlichen Datenschutzbeauftragten und Schulträger (4–8 Wochen einplanen), pseudonymisierte Texte. Zeitplan: Woche 1–4 Gespräche (Ziel 6 Schulen), Woche 5–10 Freigaben, Woche 11–13 Pilotstart mit 15 Lehrkräften; parallel Einzelnutzer-Abo 6,90 € über Lehrkräfte-Communities (Ziel 100 Einzelnutzer). Abbruch: keine Freigabe bis Woche 12 → nur Einzelnutzer-Modell. Menschen-Checkliste."
       }
     },
     {
@@ -1428,10 +1441,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:56:38+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:56:44+00:00",
       "text": "Lauf 44 startet mit Felix, Nina, David"
     },
@@ -1546,39 +1555,13 @@
     {
       "time": "2026-12-17T17:40:00+00:00",
       "text": "Lauf 51 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T17:44:35+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:52:18+00:00",
-      "who": "f11",
-      "kind": "schreibt",
-      "text": "Landingpage Bin ich betroffen? mit Versicherer-Kontakt"
-    },
-    {
-      "time": "2026-12-17T16:52:18+00:00",
-      "who": "f12",
-      "kind": "schreibt",
-      "text": "Landingpage mit interaktiver Kontroll-Checkliste"
-    },
-    {
-      "time": "2026-12-17T16:52:18+00:00",
-      "who": "f13",
-      "kind": "schreibt",
-      "text": "Landingpage mit Praxis-Rechner und Pilotanmeldung"
-    },
-    {
-      "time": "2026-12-17T16:52:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar: ehrlicher Check ohne erfundene Verfahren, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:52:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Checkliste interaktiv und bodenständig, freigegeben"
-    },
     {
       "time": "2026-12-17T16:52:19+00:00",
       "who": "superagent",
@@ -2034,6 +2017,36 @@
       "kind": "recherchiert",
       "text": "Fachverband Deutsch (Landesverband NW) und QUA-LiS-Fachtage als Zugang zu Fachschaften",
       "source": "https://fachverband-deutsch.de"
+    },
+    {
+      "time": "2026-12-17T17:44:06+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "Alle Unterlagen auf AIS.chat umstellen, Abgrenzung bleibt: Feedback ohne Noten"
+    },
+    {
+      "time": "2026-12-17T17:44:06+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:44:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: echte Bochum-Daten und harte Schwellen – stärkste Gesprächsvorbereitung"
+    },
+    {
+      "time": "2026-12-17T17:44:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: Verordnungs-Argument ist neu und belegt, Marktgröße weiter geschätzt"
+    },
+    {
+      "time": "2026-12-17T17:44:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: AIS.chat-Fund wichtig, private Zahlungsbereitschaft bleibt Kernrisiko"
     }
   ]
 }
