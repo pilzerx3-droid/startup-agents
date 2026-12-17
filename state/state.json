@@ -870,7 +870,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Unser Preis 39–59 € liegt genau beim üblichen Trainingsbeitrag – Praxen kennen das Verkaufen schon",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -2027,24 +2027,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:38:00+00:00",
-      "who": "f18",
-      "kind": "schreibt",
-      "text": "Preistest 30 Familien 19 vs. 34 € und Gutscheinkanal geplant"
-    },
-    {
-      "time": "2026-12-17T16:38:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: zwei Kanäle sauber gerechnet, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:38:13+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Preistest-Design gut, 19 € trägt nicht, freigegeben"
-    },
     {
       "time": "2026-12-17T16:38:13+00:00",
       "who": "superagent",
@@ -3250,6 +3232,26 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: Marktzahl verifiziert, Ackerchef-Konkurrenz ehrlich adressiert"
+    },
+    {
+      "time": "2026-12-17T17:56:03+00:00",
+      "who": "f13",
+      "kind": "liest",
+      "text": "Branchenreport Physiotherapie 2026 (ETL ADVISION, 500 Praxen): 86,8 % bieten Selbstzahler-Leistungen, betreutes Training Ø 54,82 €/Monat",
+      "source": "https://www.iww.de/pp/perspektiven/marktforschung-branchenreport-physiotherapie-2026-selbstzahler-treiben-das-wachstum-f175132"
+    },
+    {
+      "time": "2026-12-17T17:56:03+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "Physitrack vermarktet Heimübungs-Software aktiv auf Deutsch – Wettbewerber im Kanal",
+      "source": "https://www.physitrack.com/de/insights/heimuebungsprogramm-software-vergleich"
+    },
+    {
+      "time": "2026-12-17T17:56:03+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Unser Preis 39–59 € liegt genau beim üblichen Trainingsbeitrag – Praxen kennen das Verkaufen schon"
     }
   ]
 }
