@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:57:57+00:00",
-  "running": false,
-  "round": 45,
+  "updated_at": "2026-12-17T16:57:59+00:00",
+  "running": true,
+  "round": 46,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f14",
+    "f15",
+    "f16"
+  ],
   "superagent": {
     "summary": "Lauf 45: Elif, Paul und Hannah schließen den Launch-Plan ab. AnspruchKlar hat einen harten Abbruchpunkt im Monat 6.",
     "directives": [
@@ -993,7 +997,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: 5 Leipziger Clubs persönlich besuchen, 3 Bands je Club für Schwellenkonzerte gewinnen.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 748,
       "scores": {
         "problem": 76,
@@ -1118,7 +1122,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: 3 Versicherungsbüros ansprechen, Förderantrag 100xDigital mit einem Pilotverein prüfen.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 708,
       "scores": {
         "problem": 72,
@@ -1178,7 +1182,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: Beitrag in r/gamedev und Game-Jam-Discords, 30 Beta-Studios.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 704,
       "scores": {
         "problem": 70,
@@ -1353,10 +1357,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:51:16+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:51:19+00:00",
       "text": "Lauf 38 startet mit Elif, Paul, Hannah"
     },
@@ -1471,6 +1471,10 @@
     {
       "time": "2026-12-17T16:57:57+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:57:59+00:00",
+      "text": "Lauf 46 startet mit Ben, Clara, Luca"
     }
   ],
   "thoughts": [
