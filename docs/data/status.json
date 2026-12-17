@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:49:37+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:49:41+00:00",
+  "running": false,
   "round": 78,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 77,
-    "founder_tasks": 230,
+    "runs": 78,
+    "founder_tasks": 233,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
     "directives": [
       "Vor Livegang: Formulardienst und Impressum anbinden."
     ],
-    "updated_at": "2026-12-17T19:49:35+00:00"
+    "updated_at": "2026-12-17T19:49:41+00:00"
   },
   "startups": [
     {
@@ -286,28 +282,24 @@
       "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Landingpage verbessern",
-      "deepen_count": 3,
+      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
+      "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
-      "score": 828,
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "score": 832,
       "scores": {
         "problem": 84,
         "markt": 76,
-        "umsetzbarkeit": 86,
+        "umsetzbarkeit": 87,
         "geschaeftsmodell": 80,
-        "qualitaet": 88
+        "qualitaet": 89
       },
       "rank": 4,
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 1700 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "pivots": 0,
       "landing_page": "startups/f20/",
       "history": [
-        {
-          "round": 6,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
         {
           "round": 13,
           "event": "Phase freigegeben: Idee & Problem"
@@ -343,6 +335,10 @@
         {
           "round": 71,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 78,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
       "summaries": {
@@ -355,7 +351,8 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Anfragen von Endkunden (Name, Adresse, Verbrauch, Fotos), AGB-Kernpunkte. Top-Risiken: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026)); Auftragsverarbeitung (Art. 28 DSGVO); Keine technischen Zusagen (BGB, UWG). Anwältin prüft: KI-Kennzeichnung, AV-Vertrag.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 550 Betriebe in Monat 36, Umsatz ca. 99000 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 1700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 550 Betriebe in Monat 36, Umsatz ca. 99000 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 1700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Antwortet da ein Roboter meinen Kunden?“) und Passt-zu-mir-Check ergänzt."
       }
     },
     {
@@ -605,6 +602,88 @@
       }
     },
     {
+      "id": "f21",
+      "founder": "Ida",
+      "background": "Data Scientist",
+      "field": "KI-Werkzeuge für Nischen",
+      "name": "KanzleiKompass",
+      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
+      "deepen_count": 4,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "score": 804,
+      "scores": {
+        "problem": 82,
+        "markt": 72,
+        "umsetzbarkeit": 83,
+        "geschaeftsmodell": 76,
+        "qualitaet": 89
+      },
+      "rank": 8,
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "pivots": 0,
+      "landing_page": "startups/f21/",
+      "history": [
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 20,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 27,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 34,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 41,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 48,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 57,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 71,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 78,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
+        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 320 Kanzleien in Monat 36, Umsatz ca. 58438 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 2500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit der Verschwiegenheitspflicht vereinbar?“) und Passt-zu-mir-Check ergänzt."
+      }
+    },
+    {
       "id": "f09",
       "founder": "Nina",
       "background": "Immobilienmaklerin",
@@ -625,7 +704,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 89
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
       "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "pivots": 0,
@@ -684,87 +763,6 @@
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt."
-      }
-    },
-    {
-      "id": "f21",
-      "founder": "Ida",
-      "background": "Data Scientist",
-      "field": "KI-Werkzeuge für Nischen",
-      "name": "KanzleiKompass",
-      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Landingpage verbessern",
-      "deepen_count": 3,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
-      "score": 800,
-      "scores": {
-        "problem": 82,
-        "markt": 72,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 76,
-        "qualitaet": 88
-      },
-      "rank": 9,
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 2500 €. Annahmen sauber gekennzeichnet.",
-      "pivots": 0,
-      "landing_page": "startups/f21/",
-      "history": [
-        {
-          "round": 6,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 20,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 27,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 34,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 41,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 48,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 57,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 64,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 71,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
-        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
-        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 320 Kanzleien in Monat 36, Umsatz ca. 58438 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 2500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule."
       }
     },
     {
@@ -1350,28 +1348,24 @@
       "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und löst am Vorabend Ersatz oder Fahrgemeinschaften aus – als Add-on für Dienstplan-Software.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Landingpage verbessern",
-      "deepen_count": 3,
+      "phase_name": "Vertiefung: Markt- und Wettbewerbs-Update",
+      "deepen_count": 4,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
-      "score": 760,
+      "current_activity": "Nächste Vertiefung: Markt-Update.",
+      "score": 764,
       "scores": {
         "problem": 76,
         "markt": 68,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 70,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 17,
-      "directive": "Verbessere die Landingpage: Nutzen mit Zahlen, FAQ zu Einwänden, Preise klar.",
-      "feedback": "Nachvollziehbarer Plan mit Break-even in Monat 22 und Finanzierungsbedarf von ca. 41900 €. Annahmen sauber gekennzeichnet.",
+      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
+      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
       "pivots": 1,
       "landing_page": "startups/f19/",
       "history": [
-        {
-          "round": 19,
-          "event": "Pivot: 'TicketPilot' verworfen"
-        },
         {
           "round": 26,
           "event": "Phase freigegeben: Idee & Problem"
@@ -1407,6 +1401,10 @@
         {
           "round": 71,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 78,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
       "summaries": {
@@ -1419,7 +1417,8 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage.",
         "Vertiefung: Kundengespräche vorbereiten": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pendelstrecken (Wohnort-Bezug), Dienstbeginne, Telefonnummern von Mitarbeitenden, AGB-Kernpunkte. Top-Risiken: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG); Freiwilligkeit (§ 26 Abs. 2 BDSG); Open Data (Lizenz der Datenquelle). Anwältin prüft: Muster-Betriebsvereinbarung.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 800 Standorte (über Partner) in Monat 36, Umsatz ca. 20000 €/Monat; Break-even inkl. Gehalt Monat 22; Finanzierungsbedarf ca. 41900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule."
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 800 Standorte (über Partner) in Monat 36, Umsatz ca. 20000 €/Monat; Break-even inkl. Gehalt Monat 22; Finanzierungsbedarf ca. 41900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt."
       }
     },
     {
@@ -1753,10 +1752,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:44:21+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:44:23+00:00",
       "text": "Lauf 64 startet mit Yasmin, Max, Ida"
     },
@@ -1871,81 +1866,13 @@
     {
       "time": "2026-12-17T19:49:37+00:00",
       "text": "Lauf 78 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T19:49:41+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f21",
-      "kind": "denkt",
-      "text": "Annahmen: 170 € je Kanzleien, 1 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:58+00:00",
-      "who": "f21",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "f21",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 8"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchichtStart: Nachvollziehbarer Plan mit Break-even in Monat 22 und Finanzierungsbedarf von ca. 41900 €. Annahmen sauber gek"
-    },
-    {
-      "time": "2026-12-17T19:46:59+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: Nachvollziehbarer Plan mit Break-even in Monat 7 und Finanzierungsbedarf von ca. 1700 €. Annahmen sauber geken"
-    },
-    {
-      "time": "2026-12-17T19:47:00+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 2500 €. Annahmen sauber geken"
-    },
-    {
-      "time": "2026-12-17T19:49:00+00:00",
-      "who": "f01",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
-    {
-      "time": "2026-12-17T19:49:00+00:00",
-      "who": "f01",
-      "kind": "schreibt",
-      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
-    },
-    {
-      "time": "2026-12-17T19:49:00+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
-    },
-    {
-      "time": "2026-12-17T19:49:01+00:00",
-      "who": "f02",
-      "kind": "liest",
-      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
-    },
     {
       "time": "2026-12-17T19:49:01+00:00",
       "who": "f02",
@@ -2353,6 +2280,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "TechPate: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:39+00:00",
+      "who": "f19",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:39+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:39+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:39+00:00",
+      "who": "f20",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:40+00:00",
+      "who": "f20",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:40+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:40+00:00",
+      "who": "f21",
+      "kind": "liest",
+      "text": "Lese meine Landingpage und die Fragen aus den Kundengesprächen"
+    },
+    {
+      "time": "2026-12-17T19:49:40+00:00",
+      "who": "f21",
+      "kind": "schreibt",
+      "text": "Ergänze FAQ zu Preis und Haupteinwand, Passt-zu-mir-Check und SEO-Metadaten"
+    },
+    {
+      "time": "2026-12-17T19:49:40+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Landingpage v2 fertig: FAQ, Passt-Check, SEO"
+    },
+    {
+      "time": "2026-12-17T19:49:41+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:41+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
+    },
+    {
+      "time": "2026-12-17T19:49:41+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular"
     }
   ]
 }
