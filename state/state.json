@@ -307,7 +307,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "entscheidet: Favorit: CRA-Compliance für kleine Softwarehersteller, nicht der x-te KI-Coding-Assistent",
+      "current_activity": "fertig: Experten-Dossier Entwickler-Tools abgegeben",
       "summaries": {},
       "score": null,
       "rank": 10,
@@ -704,6 +704,30 @@
       "who": "f10",
       "kind": "entscheidet",
       "text": "Favorit: CRA-Compliance für kleine Softwarehersteller, nicht der x-te KI-Coding-Assistent"
+    },
+    {
+      "time": "2026-12-17T15:54:34+00:00",
+      "who": "f10",
+      "kind": "fertig",
+      "text": "Experten-Dossier Entwickler-Tools abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:54:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge (Felix): echter Margen-Schmerz, aber zahlungsschwache Zielgruppe in der Krise"
+    },
+    {
+      "time": "2026-12-17T15:54:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht (Nina): großer Markt, Nebenkostenabrechnung ist ein jährlicher Pflichtschmerz"
+    },
+    {
+      "time": "2026-12-17T15:54:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready (David): harte Fristen erzeugen Kaufdruck, starkes Timing"
     }
   ]
 }
