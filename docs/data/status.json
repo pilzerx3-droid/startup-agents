@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:23:12+00:00",
+  "updated_at": "2026-12-17T16:23:22+00:00",
   "running": true,
   "round": 18,
   "phases": [
@@ -617,7 +617,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Preise PlaytestCloud und Discord-Feedback-Bots; Zahl kleiner Studios in DACH.",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -827,7 +827,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Welche Digitalangebote machen Landessportbünde Vereinen heute?",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -907,7 +907,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
+      "current_activity": "recherchiert: Gebühren von Eventim Light, Pretix, tixly und Zahlungsabwicklung mit Vorautorisierung.",
       "score": 64,
       "scores": {
         "problem": 6,
@@ -1060,24 +1060,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:09:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Elif: kluge RDG-sichere Wahl, Erlös noch Hypothese – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:09:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Paul: konkrete Pflichtenliste, klare Nische – freigegeben."
-    },
-    {
-      "time": "2026-12-17T16:09:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Hannah: beide Rechnungen gemacht, MDR plausibel umgangen – freigegeben."
-    },
     {
       "time": "2026-12-17T16:10:03+00:00",
       "who": "f14",
@@ -1553,6 +1535,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Hannah: Preise belegt, Positionierung geschärft – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:23:22+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Gebühren von Eventim Light, Pretix, tixly und Zahlungsabwicklung mit Vorautorisierung."
+    },
+    {
+      "time": "2026-12-17T16:23:22+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Welche Digitalangebote machen Landessportbünde Vereinen heute?"
+    },
+    {
+      "time": "2026-12-17T16:23:22+00:00",
+      "who": "f16",
+      "kind": "recherchiert",
+      "text": "Preise PlaytestCloud und Discord-Feedback-Bots; Zahl kleiner Studios in DACH."
     }
   ]
 }
