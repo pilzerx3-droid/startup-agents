@@ -1,5 +1,5 @@
 {
-  "round": 47,
+  "round": 48,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -1251,7 +1251,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Go-to-Market: 10 Pilotbetriebe, Großhändler-Gespräch mit Zielliste Krannich/BayWa r.e./Memodo.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -1311,7 +1311,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Go-to-Market: DStV-Landesverband-Webinar, 5 Pilotkanzleien.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -1852,9 +1852,16 @@
     {
       "time": "2026-12-17T16:59:19+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:59:22+00:00",
+      "text": "Lauf 48 startet mit Max, Ida"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f20",
+    "f21"
+  ],
   "session_start_round": 43,
   "thoughts": [
     {

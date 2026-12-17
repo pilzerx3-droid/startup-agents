@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:59:19+00:00",
-  "running": false,
-  "round": 47,
+  "updated_at": "2026-12-17T16:59:22+00:00",
+  "running": true,
+  "round": 48,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,10 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Lauf 47: Sarah und Emil schließen den Launch-Plan ab (Emil ehrlich: Weihnachten ist zu knapp, Plan B Muttertag). Yasmin hat den Pitch für SchichtStart mit Partnerangebot fertig.",
     "directives": [
@@ -233,7 +236,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: 10 Pilotbetriebe, Großhändler-Gespräch mit Zielliste Krannich/BayWa r.e./Memodo.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 804,
       "scores": {
         "problem": 82,
@@ -878,7 +881,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: DStV-Landesverband-Webinar, 5 Pilotkanzleien.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 760,
       "scores": {
         "problem": 78,
@@ -1383,10 +1386,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:55:16+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:55:19+00:00",
       "text": "Lauf 42 startet mit Jonas, Aylin, Tobias"
     },
@@ -1501,6 +1500,10 @@
     {
       "time": "2026-12-17T16:59:19+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:59:22+00:00",
+      "text": "Lauf 48 startet mit Max, Ida"
     }
   ],
   "thoughts": [
