@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:18:40+00:00",
+  "updated_at": "2026-12-17T16:19:05+00:00",
   "running": true,
   "round": 15,
   "phases": [
@@ -382,7 +382,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Belege, wie stark Größenhinweise Retouren senken; Shopify-Modeshops in DACH zählen.",
+      "current_activity": "fertig: Größenberatung wirkt bei den Großen; 3 Punkte bleiben Pilot-Hypothese.",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -422,7 +422,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "recherchiert: Welche Bewerbermanagement-Systeme haben schon Erinnerungen und Self-Service-Termine?",
+      "current_activity": "denkt: JOIN und Personio haben Interviewplanung und Team-Feedback schon. Meine Lücke wird schmaler.",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -1016,19 +1016,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:05:21+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "RetourRadar: Ursachen-Dashboard plus Fit-Hinweise, Ersparnis ca. 13–21 Tsd. € bei 1 Mio. € Shop (Schätzung)."
-    },
-    {
-      "time": "2026-12-17T16:05:21+00:00",
-      "who": "f07",
-      "kind": "entscheidet",
-      "text": "Tempo-Assistent gewinnt: Arbeitgeber zahlen für schnellere Zusagen, nicht für Leitfäden.",
-      "source": "https://www.stepstone.de/e-recruiting/hr-wissen/recruiting/time-to-hire-berechnen-durchschnitt"
-    },
-    {
       "time": "2026-12-17T16:05:49+00:00",
       "who": "f07",
       "kind": "fertig",
@@ -1511,6 +1498,19 @@
       "who": "f05",
       "kind": "fertig",
       "text": "Kein Bank-Zinsversprechen belegbar – Wertversprechen angepasst: echte statt Branchendaten."
+    },
+    {
+      "time": "2026-12-17T16:19:05+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "Größenberatung wirkt bei den Großen; 3 Punkte bleiben Pilot-Hypothese."
+    },
+    {
+      "time": "2026-12-17T16:19:05+00:00",
+      "who": "f07",
+      "kind": "denkt",
+      "text": "JOIN und Personio haben Interviewplanung und Team-Feedback schon. Meine Lücke wird schmaler.",
+      "source": "https://join.com/de/anwendungsfaelle/gemeinsam-einstellen"
     }
   ]
 }
