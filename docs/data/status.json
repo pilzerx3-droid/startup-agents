@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:53:55+00:00",
+  "updated_at": "2026-12-17T15:53:58+00:00",
   "running": true,
   "round": 2,
   "phases": [
@@ -312,7 +312,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "denkt: Mieter haben das größte Leid, aber private Kleinvermieter haben das Geld und den Verwaltungsfrust",
+      "current_activity": "fertig: Experten-Dossier Wohnen abgegeben",
       "score": null,
       "scores": {},
       "rank": 9,
@@ -334,7 +334,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Entwickler-Tools: Open-Source-Finanzierung, CRA, KI-Coding-Assistenten",
       "score": null,
       "scores": {},
       "rank": 10,
@@ -684,6 +684,24 @@
       "who": "f09",
       "kind": "denkt",
       "text": "Mieter haben das größte Leid, aber private Kleinvermieter haben das Geld und den Verwaltungsfrust"
+    },
+    {
+      "time": "2026-12-17T15:53:58+00:00",
+      "who": "f09",
+      "kind": "entscheidet",
+      "text": "Favorit: Verwaltungs-Assistent für private Kleinvermieter mit 1 bis 10 Wohnungen"
+    },
+    {
+      "time": "2026-12-17T15:53:58+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "Experten-Dossier Wohnen abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:53:58+00:00",
+      "who": "f10",
+      "kind": "recherchiert",
+      "text": "Entwickler-Tools: Open-Source-Finanzierung, CRA, KI-Coding-Assistenten"
     }
   ]
 }
