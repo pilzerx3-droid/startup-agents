@@ -1,5 +1,5 @@
 {
-  "round": 55,
+  "round": 56,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -1083,7 +1083,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
@@ -1148,7 +1148,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt.",
         "idee": "Sarah klärt Budgets: Arbeitgeber können Familienservices nach § 3 Nr. 34a EStG steuerfrei bezahlen und nutzen dafür heute Dienstleister wie pme Familienservice; daneben 50-€-Sachbezug und Kinderbetreuungszuschuss. Kaufprozess HR geschätzt 1–3 Monate im Mittelstand, 6–12 Monate im Konzern. Start daher mit Mittelständlern 50–500 MA. Preis 6 €/Elternteil/Monat.",
@@ -1213,7 +1213,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "summaries": {
         "expertise": "Experten-Dossier Generation 60+: Laut Bitkom 2026 sind drei Viertel der Senioren online, brauchen aber Unterstützung; die Bundesregierung (Studie digitale Teilhabe Älterer, Bundestagsdrucksache 2026) sieht Handlungsbedarf. Probleme: Behörden- und Bankprozesse nur noch digital, Betrug (Phishing, Schockanrufe), Einsamkeit bei Alleinlebenden, Kinder wohnen weit weg. Wettbewerber: Senioren-Smartphones, Volkshochschulen, Digitallotsen der Kommunen, Fernwartungs-Apps, Pflegeassistenz. Lücke: vertrauenswürdige Digital-Hilfe per Telefon/Video, die erwachsene Kinder buchen und bezahlen, mit Betrugsschutz. Fünf Problemfelder benannt.",
         "idee": "Emil rechnet das Abo vor: 34 €/Monat inkl. unbegrenzter Kurzhilfe und Betrugs-Check, durchschnittlich ~50 Min. Patenzeit (Schätzung) zu 22 €/h Vollkosten = 18 €; Marge ca. 40 % nach Zahlungs- und Toolkosten. Gedankentest mit 10 Familien: 6 passen, 2 brauchen Vor-Ort-Hilfe, 2 nutzen es zu viel – daher Fair-Use 2 h und Vor-Ort-Zusatz. Käufer sind die Kinder (40–60 J.), Nutzer die Eltern.",
@@ -2040,9 +2040,17 @@
     {
       "time": "2026-12-17T17:58:46+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:58:49+00:00",
+      "text": "Lauf 56 startet mit Luca, Sarah, Emil"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "session_start_round": 50,
   "thoughts": [
     {

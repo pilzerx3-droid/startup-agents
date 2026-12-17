@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:58:46+00:00",
-  "running": false,
-  "round": 55,
+  "updated_at": "2026-12-17T17:58:49+00:00",
+  "running": true,
+  "round": 56,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "superagent": {
     "summary": "Lauf 55: WeiterStark, FanKasse und FestFertig bereiten Gespräche vor, und bei allen drei verbessert die Recherche den Fit. WeiterStark findet mit dem Branchenreport Physiotherapie 2026 einen Beleg, dass fast alle Praxen schon Selbstzahler verkaufen. FanKasse trifft mit leeren, geblockten Terminen in Leipzig einen benannten Schmerz. FestFertig entdeckt Landratsämter als Zahler. Fünfzehn von 21 Gründern sind fertig vorbereitet.",
     "directives": [
@@ -817,7 +821,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -949,7 +953,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 764,
       "scores": {
         "problem": 78,
@@ -1444,7 +1448,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 704,
       "scores": {
         "problem": 70,
@@ -1500,10 +1504,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:57:57+00:00",
-      "text": "WeiterStark ist launchbereit!"
-    },
     {
       "time": "2026-12-17T16:57:57+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1619,6 +1619,10 @@
     {
       "time": "2026-12-17T17:58:46+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:58:49+00:00",
+      "text": "Lauf 56 startet mit Luca, Sarah, Emil"
     }
   ],
   "thoughts": [
