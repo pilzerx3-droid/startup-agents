@@ -1578,7 +1578,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Mit Slash-Befehl und Feedback-Formular brauche ich den Message Content Intent gar nicht; das senkt Plattform- und Datenschutzrisiko zugleich",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
@@ -2996,18 +2996,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:53:34+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:34+00:00",
-      "who": "f21",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:34+00:00",
       "who": "f21",
       "kind": "schreibt",
       "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
@@ -4209,6 +4197,18 @@
       "who": "f16",
       "kind": "denkt",
       "text": "Mit Slash-Befehl und Feedback-Formular brauche ich den Message Content Intent gar nicht; das senkt Plattform- und Datenschutzrisiko zugleich"
+    },
+    {
+      "time": "2026-12-17T22:58:26+00:00",
+      "who": "f16",
+      "kind": "entscheidet",
+      "text": "Slash-Befehl und Formular statt Mitlesen; KI nur mit Zero-Retention-Anbieter"
+    },
+    {
+      "time": "2026-12-17T22:58:26+00:00",
+      "who": "f16",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
