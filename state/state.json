@@ -263,7 +263,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "denkt: Pilot so messen, dass Saison und Sortiment die Zahlen nicht verfälschen.",
+      "current_activity": "fertig: A/B-Pilot auf Artikelebene, Break-even bei ca. 36 Shops.",
       "summaries": {
         "expertise": "Experten-Dossier E-Commerce & Logistik: Deutschland ist Retouren-Europameister, Rücksendungen auf Rekordniveau (ZDF), eine Retoure kostet Händler im Schnitt etwa 5–10 € (Uni Bamberg/Asdecker). Viele Händler kennen ihre Retourenkosten nicht (onlinemarktplatz.de), immer mehr verlangen Gebühren. Mode mit höchsten Quoten. Wettbewerber: Retourenportale (parcelLab, ReBound, Returnless), Shopsysteme, Fulfillment-Dienstleister. Lücken: Retourenkosten-Analyse und Ursachen-Erkennung für kleine Shops, Größenberatung, Wiederverkauf von B-Ware. Fünf Problemfelder benannt.",
         "idee": "Karim fokussiert auf Shopify-Modehändler. Durchgerechnet: Shop mit 1 Mio. € Umsatz und ~40 % Retourenquote trägt grob 60.000–90.000 € Retourenkosten jährlich (Schätzung). RetourRadar wertet Retourengründe je Artikel aus, gibt Händlern Fit-Hinweise für Produktseiten und warnt bei Problem-Artikeln. Ziel: 3–5 Prozentpunkte weniger Retouren; Preis 79–149 €/Monat.",
@@ -308,7 +308,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Hat JOIN eine offene Schnittstelle oder einen Partner-Marktplatz?",
+      "current_activity": "entscheidet: JOIN hat offene Integrationen (Make, Partnerprogramm). Ich werde Erweiterung statt Konkurrenz.",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -1189,19 +1189,6 @@
   ],
   "session_start_round": 15,
   "thoughts": [
-    {
-      "time": "2026-12-17T15:59:07+00:00",
-      "who": "f17",
-      "kind": "liest",
-      "text": "R+V-Umfrage Mental Load 2026 und ZDF-Bericht zu Familienstress",
-      "source": "https://www.zdfheute.de/politik/deutschland/familie-mental-load-stress-psychische-belastung-100.html"
-    },
-    {
-      "time": "2026-12-17T15:59:07+00:00",
-      "who": "f17",
-      "kind": "entscheidet",
-      "text": "Favorit: Arbeitgeber zahlen für Entlastung berufstätiger Eltern"
-    },
     {
       "time": "2026-12-17T15:59:08+00:00",
       "who": "f17",
@@ -2423,6 +2410,19 @@
       "who": "f05",
       "kind": "fertig",
       "text": "Ziel 10 h je Bericht, Break-even bei ca. 3 Berichten pro Monat."
+    },
+    {
+      "time": "2026-12-17T16:31:33+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "A/B-Pilot auf Artikelebene, Break-even bei ca. 36 Shops."
+    },
+    {
+      "time": "2026-12-17T16:31:33+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "JOIN hat offene Integrationen (Make, Partnerprogramm). Ich werde Erweiterung statt Konkurrenz.",
+      "source": "https://join.com/de/integrations"
     }
   ]
 }
