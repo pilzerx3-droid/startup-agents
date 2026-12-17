@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 80,
-    "founder_tasks": 239
+    "runs": 81,
+    "founder_tasks": 242
   },
   "startups": [
     {
@@ -564,7 +564,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -576,7 +576,8 @@
         "v-kunden": "Kundengespräche vorbereitet. Recherche: 61 % der Bewerbenden erwarten Rückmeldung binnen einer Woche (StepStone via IHK Lüneburg-Wolfsburg), DGFP betont Zusammenspiel HR/Fachbereich; JOIN nennt 2025/26 nur Job Studio als Neuheit, keine Freigabe-Funktion. Ehrlich: Abspringen wegen Wartezeit nur indirekt belegt. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/10 Fachabteilung als Engpass, 4/10 konkreter Verlust, 3/10 Pilot mit Folgepreis); sonst einstellen. 20 Kontakte: JOIN Partnerschaft/API, Make, Personio- und Recruitee-Marketplace, DGFP, KOFA, HWK Dortmund, IHK Bochum, bpa NRW, Logistikverbände. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bewerberdaten (Name, Stelle, Status), Telefonnummern von Fachabteilungen, AGB-Kernpunkte. Top-Risiken: Bewerberdaten (Art. 5, 17 DSGVO, § 26 BDSG); SMS-Dienst (Art. 44 DSGVO); Betriebsrat (§ 87 Abs. 1 Nr. 6 BetrVG). Anwältin prüft: Mitbestimmung bei der SLA-Ampel, AV-Vertrag.",
         "v-finanzen": "Finanzplan 36 Monate: 180 Betriebe in Monat 36, Umsatz ca. 11700 €/Monat; Break-even inkl. Gehalt Monat 19; Finanzierungsbedarf ca. 20000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Müssen unsere Abteilungsleiter ein neues Tool nutzen?“) und Passt-zu-mir-Check ergänzt."
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Müssen unsere Abteilungsleiter ein neues Tool nutzen?“) und Passt-zu-mir-Check ergänzt.",
+        "v-markt": "Markt-Update: Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber."
       },
       "score": 724,
       "rank": 19,
@@ -587,8 +588,8 @@
         "geschaeftsmodell": 62,
         "qualitaet": 85
       },
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber.",
       "landing_page": "startups/f07/",
       "history": [
         {
@@ -634,10 +635,14 @@
         {
           "round": 74,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 81,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
-      "last_round": 74,
-      "deepen_index": 4
+      "last_round": 81,
+      "deepen_index": 5
     },
     {
       "id": "f08",
@@ -650,7 +655,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
@@ -662,7 +667,8 @@
         "v-kunden": "Kundengespräche Köln vorbereitet. Recherche: Einkaufspreise springen in beide Richtungen (HOGAPAGE 05/2026: Eier +15 %, Kaffee +11 %, Butter −25 %), Gäste sparen (Forsa 58 %) – neues Argument: Alarm zeigt auch Gerichte, die günstiger wurden. 12-Fragen-Leitfaden mit Schwellen (8/12 kennen Marge pro Gericht nicht, 6/12 fotografieren wöchentlich, 5 Pilotzusagen, 3/12 ≥49 €); Plan B digitale Großhändler-Rechnungen. 20 Kontakte aus IHK-Köln-Liste: DEHOGA Nordrhein, IG Gastro, KölnBusiness, Zentrale Anlaufstelle Gastronomie, Branchengremium, METRO, ready2order, Gastro-Gründerpreis, Berater, Fachpresse. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Rechnungsdaten von Großhändlern, Rezepturen, Betriebsdaten; kaum personenbezogen, AGB-Kernpunkte. Top-Risiken: Preisvorschläge (BGB); Preisangabenverordnung (PAngV); Kassen-Schnittstelle (Partnerbedingungen). Anwältin prüft: AGB-Haftungsbegrenzung (gering riskant).",
         "v-finanzen": "Finanzplan 36 Monate: 400 Restaurants in Monat 36, Umsatz ca. 31488 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Köln/bundesweit), EXIST nur mit Hochschule.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Wie viel Arbeit macht das jede Woche?“) und Passt-zu-mir-Check ergänzt."
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Wie viel Arbeit macht das jede Woche?“) und Passt-zu-mir-Check ergänzt.",
+        "v-markt": "Markt-Update: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber)."
       },
       "score": 804,
       "rank": 7,
@@ -673,8 +679,8 @@
         "geschaeftsmodell": 78,
         "qualitaet": 87
       },
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber).",
       "landing_page": "startups/f08/",
       "history": [
         {
@@ -720,10 +726,14 @@
         {
           "round": 74,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 81,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
-      "last_round": 74,
-      "deepen_index": 4
+      "last_round": 81,
+      "deepen_index": 5
     },
     {
       "id": "f09",
@@ -736,7 +746,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Markt- und Wettbewerbs-Update",
+      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
@@ -748,7 +758,8 @@
         "v-kunden": "Kundengespräche vorbereitet. Recherche: Haus & Grund-Vermieterbefragung 2026 (24.000 Antworten) – 58 % vermieten 1–5 Einheiten, 59 % sind 60–79 Jahre, 29,5 % der Konflikte drehen sich um Betriebskosten, 90 % verwalten selbst. Konkrete Fristen als Vortragsaufhänger: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027. Folge: Gewinnung per Vortrag und Telefon statt App-Werbung. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (5/12 verpasste Frist, 7/12 Aufwand/Streit, 6/12 ≥49 €, 1/3 Ortsvereine sagt Vortrag zu). 20 Kontakte: drei NRW-Landesverbände, Ortsvereine Bochum/Dortmund/Essen, VHS, Verbraucherzentrale, Messdienstleister, Schornsteinfeger-Innung, Fachanwälte. Drei Anschreiben fertig.",
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel.",
         "v-finanzen": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt."
+        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt.",
+        "v-markt": "Markt-Update: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich."
       },
       "score": 800,
       "rank": 9,
@@ -759,8 +770,8 @@
         "geschaeftsmodell": 74,
         "qualitaet": 89
       },
-      "directive": "Markt-Update: aktuelle Wettbewerber und eine neue Zahl mit Quelle ergänzen.",
-      "feedback": "Seite beantwortet jetzt Preis und Haupteinwand direkt; der Passt-Check filtert die Zielgruppe vor dem Formular.",
+      "directive": "Marketing-Plan: erste 90 Tage mit Kanal, Budget und Zielzahl.",
+      "feedback": "Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich.",
       "landing_page": "startups/f09/",
       "history": [
         {
@@ -806,10 +817,14 @@
         {
           "round": 74,
           "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 81,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
         }
       ],
-      "last_round": 74,
-      "deepen_index": 4
+      "last_round": 81,
+      "deepen_index": 5
     },
     {
       "id": "f10",
@@ -1857,7 +1872,7 @@
     "directives": [
       "Neue Wettbewerber beobachten und Positionierung schärfen."
     ],
-    "updated_at": "2026-12-17T19:51:30+00:00"
+    "updated_at": "2026-12-17T19:51:37+00:00"
   },
   "log": [
     {
@@ -2623,87 +2638,15 @@
     {
       "time": "2026-12-17T19:51:32+00:00",
       "text": "Lauf 81 startet mit Sophie, Felix, Nina"
+    },
+    {
+      "time": "2026-12-17T19:51:37+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f07",
-    "f08",
-    "f09"
-  ],
+  "batch": [],
   "session_start_round": 78,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:46:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Nachvollziehbarer Plan mit Break-even in Monat 16 und Finanzierungsbedarf von ca. 2900 €. Annahmen sauber geke"
-    },
-    {
-      "time": "2026-12-17T19:46:19+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Nachvollziehbarer Plan mit Break-even in Monat 8 und Finanzierungsbedarf von ca. 600 €. Annahmen sauber gekenn"
-    },
-    {
-      "time": "2026-12-17T19:46:24+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Annahmen: 65 € je Betriebe, 3 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:24+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:25+00:00",
-      "who": "f07",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 19"
-    },
-    {
-      "time": "2026-12-17T19:46:25+00:00",
-      "who": "f07",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:25+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
-    {
-      "time": "2026-12-17T19:46:25+00:00",
-      "who": "f08",
-      "kind": "denkt",
-      "text": "Annahmen: 70 € je Restaurants, 2.5 % Abwanderung"
-    },
-    {
-      "time": "2026-12-17T19:46:26+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "36-Monats-Plan mit Halbjahreswerten"
-    },
-    {
-      "time": "2026-12-17T19:46:26+00:00",
-      "who": "f08",
-      "kind": "entscheidet",
-      "text": "Break-even Monat 8"
-    },
-    {
-      "time": "2026-12-17T19:46:26+00:00",
-      "who": "f08",
-      "kind": "recherchiert",
-      "text": "Förderung: Gründungszuschuss, KfW StartGeld, Köln/bundesweit"
-    },
-    {
-      "time": "2026-12-17T19:46:26+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Finanzplan und Förderübersicht fertig"
-    },
     {
       "time": "2026-12-17T19:46:26+00:00",
       "who": "f09",
@@ -3831,6 +3774,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Stu"
+    },
+    {
+      "time": "2026-12-17T19:51:34+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:35+00:00",
+      "who": "f07",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:35+00:00",
+      "who": "f07",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:35+00:00",
+      "who": "f08",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:35+00:00",
+      "who": "f08",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:35+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:35+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
+    },
+    {
+      "time": "2026-12-17T19:51:36+00:00",
+      "who": "f09",
+      "kind": "denkt",
+      "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
+    },
+    {
+      "time": "2026-12-17T19:51:36+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "Markt-Update mit Quellen fertig"
+    },
+    {
+      "time": "2026-12-17T19:51:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die inte"
+    },
+    {
+      "time": "2026-12-17T19:51:36+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verd"
+    },
+    {
+      "time": "2026-12-17T19:51:37+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/J"
     }
   ]
 }
