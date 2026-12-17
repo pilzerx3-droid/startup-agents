@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T17:55:08+00:00",
-  "running": false,
-  "round": 54,
+  "updated_at": "2026-12-17T17:55:11+00:00",
+  "running": true,
+  "round": 55,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f13",
+    "f14",
+    "f15"
+  ],
   "superagent": {
     "summary": "Lauf 54: CRA-Ready, AnspruchKlar und HofAkte bereiten Gespräche vor. CRA-Ready hat seit Start der Meldepflicht den stärksten Rückenwind (PwC: 50 % ohne Meldekanal) und schärft sein Einstiegspaket. HofAkte verifiziert endlich die Marktgröße, entdeckt aber mit dem LKP-Ackerchef einen Konkurrenten im eigenen Kanal und reagiert richtig mit Andocken. AnspruchKlar bestätigt die Lücke bei Versicherern, bleibt aber vom langen B2B-Vertrieb abhängig. Zwölf von 21 Gründern sind mit der Gesprächsvorbereitung fertig.",
     "directives": [
@@ -746,7 +750,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1081,7 +1085,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 748,
       "scores": {
         "problem": 76,
@@ -1292,7 +1296,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 712,
       "scores": {
         "problem": 72,
@@ -1487,10 +1491,6 @@
   "log": [
     {
       "time": "2026-12-17T16:57:57+00:00",
-      "text": "AnspruchKlar ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:57:57+00:00",
       "text": "HofAkte ist launchbereit!"
     },
     {
@@ -1604,6 +1604,10 @@
     {
       "time": "2026-12-17T17:55:08+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:55:11+00:00",
+      "text": "Lauf 55 startet mit Hannah, Ben, Clara"
     }
   ],
   "thoughts": [
