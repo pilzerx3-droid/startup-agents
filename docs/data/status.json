@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:46:44+00:00",
-  "running": false,
-  "round": 69,
+  "updated_at": "2026-12-17T19:46:46+00:00",
+  "running": true,
+  "round": 70,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "superagent": {
     "summary": "Vertiefung Finanzplan: Die B2B-Modelle mit hohem Kundenwert (CRA-Ready, AnfrageProfi, MeisterZeit) erreichen den Break-even am schnellsten; Modelle mit sehr kleinen Preisen brauchen viele Kunden.",
     "directives": [
@@ -1001,7 +1005,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 784,
       "scores": {
         "problem": 80,
@@ -1077,7 +1081,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 776,
       "scores": {
         "problem": 80,
@@ -1638,7 +1642,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 712,
       "scores": {
         "problem": 70,
@@ -1704,10 +1708,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T17:55:11+00:00",
-      "text": "Lauf 55 startet mit Hannah, Ben, Clara"
-    },
     {
       "time": "2026-12-17T17:58:46+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1823,6 +1823,10 @@
     {
       "time": "2026-12-17T19:46:44+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:46:46+00:00",
+      "text": "Lauf 70 startet mit Luca, Sarah, Emil"
     }
   ],
   "thoughts": [
