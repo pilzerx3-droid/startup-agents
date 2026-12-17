@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 99,
-    "founder_tasks": 296
+    "runs": 100,
+    "founder_tasks": 299
   },
   "startups": [
     {
@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Rechtstexte v2 mit AnFöVO-Prüfung abgegeben",
+      "current_activity": "Ich schreibe die Anfrage an das Sozialamt Bochum zur Zulässigkeit der Anbieterpauschale und trage die Antwort ein, sobald sie da ist.",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -28,23 +28,23 @@
         "mvp": "MVP: Landingpage mit funktionierendem Leistungs-Check (Pflegegrad, Pflegeform, bereits genutzter Entlastungsbetrag → Ansprüche in Euro: Entlastungsbetrag 1.572 €/Jahr, Pflegegeld, Entlastungsbudget 3.539 €, Pflegehilfsmittel 504 €, Wohnraumanpassung 4.180 €; Stand 2025, ohne Gewähr) und Vormerk-Formular für Anbieter in Essen, Bochum, Dortmund. Im Browser getestet. Formular zeigt Bestätigung; echter Versand braucht einen Formulardienst (Konto nötig). MVP-Plan: Concierge-Vermittlung per Hand für die ersten 200 Familien.",
         "launch": "90-Tage-Launchplan Bochum: Woche 1–4 Anbieter-Telefonakquise (Liste anerkannter Angebote, 40 Anrufe/Woche, Ziel 10 Anbieter), Woche 3–12 Familien über 3 Pflegestützpunkte, 15 Hausarztpraxen (Flyer + Wartezimmer-Plakat mit QR zum Check), lokale SEO 'Entlastungsbetrag Bochum'. Ziel 50 Familien in Bochum bis Tag 60, 100 Kunden (Familien mit Termin) bis Tag 90 inkl. Essen/Dortmund. Kennzahlen: Check→Kontakt 15 %, Kontakt→Termin 50 %, Nutzung Entlastungsbetrag binnen 8 Wochen 70 %. Rechtliches: Gewerbeanmeldung, Impressum, DSGVO (Gesundheitsdaten Art. 9!), AGB Anbieter, Klärung Vermittlungsgebühr mit Anerkennungsstelle. Menschen-Checkliste mit 10 Punkten für Lukas/Gründerin.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pflegegrad und Pflegesituation (Gesundheitsdaten, Art. 9 DSGVO), Kontaktdaten vo, AGB-Kernpunkte. Top-Risiken: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35); Anerkennung nach Landesrecht (AnFöVO NRW) (AnFöVO NRW, § 45a SGB XI); Pflegeberatung (§ 7a SGB XI). Anwältin prüft: Einwilligungstext Gesundheitsdaten, Anbieter-AGB (Vereinbarkeit mit § 45a SGB XI), Abgrenzung zur Pflegeberatung.",
+        "v-recht": "Rechtstexte v2 auf Basis der neuen AnFöVO NRW (Fassung ab 19.02.2026): Anbieterpreise müssen angemessen sein und Nebenkosten einschließen (§ 7 Abs. 6), mehrere Kreise setzen 39,50 €/h als Obergrenze. Deshalb wird unsere Anbietergebühr als Marketingpauschale ausgewiesen und vor dem Start schriftlich mit dem Sozialamt Bochum geklärt. Neu: konkreter Einwilligungstext für Pflegegrad (Art. 9 DSGVO), Datensparsamkeit im Check (anonym ohne Konto), Pflichtinfos aus dem Leistungskonzept (§ 7 Abs. 2) im Anbieterprofil, Nachbarschaftshilfe nach § 11 als eigene, gebührenfreie Kategorie. Sieben Risiken mit Quelle; vier Punkte für die Anwältin, Budget 800–1.500 € (Schätzung).",
         "v-finanzen": "Finanzplan 36 Monate: 220 zahlende Anbieter in Monat 36, Umsatz ca. 12100 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 16300 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
         "v-marketing": "Marketing-Plan: 11 zahlende zahlende Anbieter in 90 Tagen über Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund; Budget ca. 500 €."
       },
-      "score": 884,
+      "score": 880,
       "rank": 1,
       "scores": {
         "problem": 90,
         "markt": 84,
-        "umsetzbarkeit": 92,
-        "geschaeftsmodell": 82,
-        "qualitaet": 94
+        "umsetzbarkeit": 91,
+        "geschaeftsmodell": 80,
+        "qualitaet": 95
       },
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Anfrage an das Sozialamt Bochum zur Anbieterpauschale versandfertig schreiben und die tatsächliche Preisobergrenze in Bochum, Essen und Dortmund belegen.",
+      "feedback": "Starke Vertiefung: Die neue AnFöVO-Fassung vom 19.02.2026 und § 7 Abs. 6 (Preise inkl. Nebenkosten) sind der entscheidende Fund, ebenso § 11 Nachbarschaftshilfe als gebührenfreier Weg. Datensparsamer Check ohne Speicherung und konkreter Einwilligungstext inkl. Vollmachtsfrage sind praxistauglich. Die 39,50 €/h stammen aus dem Kreis Düren und sind nicht NRW-weit belegt; für Bochum gesondert prüfen.",
       "landing_page": "startups/f01/",
       "history": [
         {
@@ -102,10 +102,14 @@
         {
           "round": 93,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 100,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 93,
-      "deepen_index": 7
+      "last_round": 100,
+      "deepen_index": 8
     },
     {
       "id": "f02",
@@ -118,7 +122,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben, Provision gestrichen",
+      "current_activity": "Ich passe Pitch-Rechnung und Kanzlei-Landingpage an das provisionsfreie Partnermodell an und frage zwei Kanzleien, ob ihnen Mandantenrabatt plus Zeitersparnis reicht.",
       "summaries": {
         "expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
         "idee": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
@@ -128,23 +132,23 @@
         "mvp": "MVP: Kanzlei-Landingpage mit funktionierendem Rechner (Mandanten × Stunden × Stundensatz, Annahme 75 % Ersparnis; Beispiel 20 Mandanten → 30 h, 1.800 €/Monat, 96 € Provision) und Partneranmeldung. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Concierge – Belege der ersten 10 Praxen per Mail-Weiterleitung und Foto sammeln, Paket für Kanzlei halb manuell mit Dokumenten-KI erstellen.",
         "launch": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
+        "v-recht": "Rechtstexte v2 mit einer harten Korrektur: § 9 StBerG verbietet Steuerberatern, Gebührenanteile oder sonstige Vorteile für die Vermittlung von Aufträgen anzunehmen. Die geplante 20-%-Empfehlungsprovision an Kanzleien ist damit nicht nur riskant, sondern raus. Neues Partnermodell: kostenloser Kanzleizugang plus 3 Monate Rabatt für den Mandanten, keine Zahlung an die Kanzlei. Außerdem: Schweigepflicht-Logik nach § 203 StGB (gilt für Physios und Hebammen, nicht für Heilpraktiker), Patientendaten-Schwärzung bei Ausgangsrechnungen, GoBD-Fassung vom 14.07.2025 (XML der E-Rechnung ist das Original). Impressum, Datenschutz-Gliederung, AGB, 8 Risiken mit Quelle, 4 Prüfpunkte für die Anwältin.",
         "v-finanzen": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
         "v-marketing": "Marketing-Plan: 48 zahlende Praxen in 90 Tagen über Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache); Budget ca. 850 €."
       },
-      "score": 816,
+      "score": 814,
       "rank": 6,
       "scores": {
         "problem": 82,
         "markt": 74,
-        "umsetzbarkeit": 86,
-        "geschaeftsmodell": 78,
-        "qualitaet": 88
+        "umsetzbarkeit": 84,
+        "geschaeftsmodell": 74,
+        "qualitaet": 93
       },
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Pitch, Kanzlei-Landingpage und Finanzplan auf das provisionsfreie Modell umstellen und die Frage 'Reicht Zeitersparnis ohne Provision?' in die Kanzleigespräche aufnehmen; Anfrage an die Steuerberaterkammer zu § 9 und § 57 vorbereiten.",
+      "feedback": "Wichtige und ehrliche Korrektur: § 9 StBerG verbietet Vorteile für die Vermittlung von Aufträgen, die 20-%-Provision ist damit raus. Gut erkannt sind auch § 57 Abs. 4 StBerG für die eigene Rolle als Steuerberater, die § 203-Lücke bei Heilpraktikern und die GoBD-Fassung vom 14.07.2025 zur E-Rechnung. Schwäche: Der Kanzleikanal verliert seinen finanziellen Anreiz; Pitch und Finanzplan beruhen noch auf der Provision.",
       "landing_page": "startups/f02/",
       "history": [
         {
@@ -202,10 +206,14 @@
         {
           "round": 93,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 100,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 93,
-      "deepen_index": 7
+      "last_round": 100,
+      "deepen_index": 8
     },
     {
       "id": "f03",
@@ -218,7 +226,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere",
+      "current_activity": "Ich schreibe die einseitige Selbsteinschätzung nach Art. 6 Abs. 4 AI Act und baue die Schwärzung von Namen in den Demo-Upload ein.",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -228,23 +236,23 @@
         "mvp": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert.",
         "launch": "90-Tage-Plan: 3 Pilotschulen in einem Bundesland über Fachschaftsleitungen Deutsch, Medienberatung und Lehrkräfte-Netzwerke; Datenschutzfreigabe: Datenschutzkonzept + AV-Vertrag an Schulleitung, behördlichen Datenschutzbeauftragten und Schulträger (4–8 Wochen einplanen), pseudonymisierte Texte. Zeitplan: Woche 1–4 Gespräche (Ziel 6 Schulen), Woche 5–10 Freigaben, Woche 11–13 Pilotstart mit 15 Lehrkräften; parallel Einzelnutzer-Abo 6,90 € über Lehrkräfte-Communities (Ziel 100 Einzelnutzer). Abbruch: keine Freigabe bis Woche 12 → nur Einzelnutzer-Modell. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Fachgruppen Deutsch und Fortbildungen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Schülertexte (pseudonymisiert), Kontaktdaten der Lehrkräfte, Schulname, AGB-Kernpunkte. Top-Risiken: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder); KI-Verordnung (VO (EU) 2024/1689 Anhang III); Urheberrecht an Schülertexten (UrhG). Anwältin prüft: Einordnung nach KI-VO Anhang III, AV-Vertrag-Muster für Schulen.",
+        "v-recht": "Rechtstexte v2. Zwei Quellen schärfen das Produkt: Das Schulministerium NRW erlaubt KI-Korrekturhilfe nur, wenn keine personenbezogenen Schülerdaten übertragen werden und die Bewertungshoheit bei der Lehrkraft bleibt. Der AI Act stuft Bewertung von Lernergebnissen als hochriskant ein (Anhang III Nr. 3 b), nimmt aber vorbereitende Aufgaben aus (Art. 6 Abs. 3 d) – das muss dokumentiert und registriert werden (Art. 6 Abs. 4, Art. 49 Abs. 2). Neu daher: Namenserkennung und Schwärzung im Browser vor dem Upload, keine Notenfelder technisch möglich, Selbsteinschätzung nach Art. 6 Abs. 4. Impressum, Datenschutz-Gliederung, AGB, 8 Risiken, 4 Prüfpunkte.",
         "v-finanzen": "Finanzplan 36 Monate: 1500 Lehrkräfte-Lizenzen (Mix Einzel/Schule) in Monat 36, Umsatz ca. 7500 €/Monat; Break-even inkl. Gehalt Monat 28; Finanzierungsbedarf ca. 38000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
         "v-marketing": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
       },
-      "score": 772,
-      "rank": 15,
+      "score": 766,
+      "rank": 17,
       "scores": {
         "problem": 78,
-        "markt": 68,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 70,
-        "qualitaet": 88
+        "markt": 66,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 68,
+        "qualitaet": 91
       },
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Selbsteinschätzung nach Art. 6 Abs. 4 AI Act als einseitiges Dokument schreiben und mit einem Schul-Datenschutzbeauftragten klären, ob Lehrkräfte geschwärzte Aufsätze mit einer Einzellizenz verarbeiten dürfen.",
+      "feedback": "Solide: Die NRW-Vorgabe 'keine personenbezogenen Schülerdaten' und Art. 6 Abs. 3 lit. d AI Act führen zu klaren Produktentscheidungen (Schwärzung im Browser, kein Notenfeld, aktive Übernahme). Die offene Frage, ob Einzellizenzen ohne Schulvertrag zulässig sind, bedroht den Haupterlös in Jahr 1 und ist richtig benannt. Fristenstand des AI Act nicht geklärt.",
       "landing_page": "startups/f03/",
       "history": [
         {
@@ -302,10 +310,14 @@
         {
           "round": 93,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 100,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 93,
-      "deepen_index": 7
+      "last_round": 100,
+      "deepen_index": 8
     },
     {
       "id": "f04",
@@ -1335,7 +1347,7 @@
         "v-marketing": "Marketing-Plan: 5 zahlende Clubs in 90 Tagen über Clubs und Booker in Leipzig/Dresden; Budget ca. 900 €."
       },
       "score": 772,
-      "rank": 16,
+      "rank": 15,
       "scores": {
         "problem": 78,
         "markt": 64,
@@ -1835,7 +1847,7 @@
         "v-marketing": "Marketing-Plan: 25 zahlende Standorte in 90 Tagen über Einrichtungsleitungen Pflegeheime NRW (Direktansprache); Budget ca. 1100 €."
       },
       "score": 772,
-      "rank": 17,
+      "rank": 16,
       "scores": {
         "problem": 76,
         "markt": 68,
@@ -2117,17 +2129,15 @@
     }
   ],
   "superagent": {
-    "summary": "Runde 2 Kundengespräche: alle 21 haben eine versandfertige Erstnachricht und klare Bestätigungskriterien. Der nächste echte Fortschritt hängt an menschlichen Gesprächen.",
+    "summary": "Alle 21 Startups sind launchbereit und in der zweiten Vertiefungsrunde. Die Rechtstexte-Runde v2 liefert erstmals echte Primärquellen statt Vorlagen und deckt bei mehreren Teams Modellrisiken auf: KlarBeleg muss die Kanzlei-Provision wegen § 9 StBerG streichen, PflegeKompass muss die Anbietergebühr gegen die Preisregel der AnFöVO NRW absichern, FeedbackFuchs muss Schülernamen vor dem Upload entfernen. Das Ranking bleibt eng; den Ausschlag geben jetzt echte Gespräche und Behördenauskünfte, nicht weitere Dokumente.",
     "directives": [
-      "Echte Gespräche vor weiterer Dokumentenarbeit."
+      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde oder Kammer formulieren und versandfertig machen.",
+      "Primärquellen (Gesetz, Verordnung, Behördenmerkblatt) vor Sekundärquellen nutzen und mit Fassungsdatum zitieren.",
+      "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-17T19:55:10+00:00"
+    "updated_at": "2026-12-17T22:44:06+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:11:36+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:11:39+00:00",
       "text": "Lauf 12 startet mit Sarah, Emil, Yasmin"
@@ -2923,45 +2933,15 @@
     {
       "time": "2026-12-17T22:39:52+00:00",
       "text": "Lauf 100 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "session_start_round": 99,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:51:56+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:51:56+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Der direkte Wettbewerber ist BetaHub. Unser Unterschied muss der tägliche Kurzbericht mit zusammengefassten Do"
-    },
-    {
-      "time": "2026-12-17T19:51:56+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Endkunden-Apps sind zahlreich. Der Arbeitgeber-Kanal ist durch heynanny bestätigt. FamilyMind AI ist der nächs"
-    },
-    {
-      "time": "2026-12-17T19:51:56+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Kurse helfen beim Lernen, nicht beim akuten Problem. Unser Angebot „fester Ansprechpartner am Telefon“ bleibt "
-    },
-    {
-      "time": "2026-12-17T19:52:01+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
     {
       "time": "2026-12-17T19:52:01+00:00",
       "who": "f19",
@@ -4134,6 +4114,36 @@
       "who": "f03",
       "kind": "denkt",
       "text": "Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere"
+    },
+    {
+      "time": "2026-12-17T22:43:32+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "Namen werden im Browser geschwärzt; das Ausgabeformat bekommt kein Notenfeld"
+    },
+    {
+      "time": "2026-12-17T22:43:32+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: AnFöVO-Fund ist echt wertvoll, Bochumer Preisgrenze noch offen"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: § 9 StBerG kippt die Provision, ehrliche Korrektur, Kanal-Anreiz jetzt schwächer"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Schwärzung und kein Notenfeld passen zu NRW und AI Act, Einzellizenz rechtlich offen"
     }
   ]
 }

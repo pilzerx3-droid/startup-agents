@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T22:43:30+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T22:44:06+00:00",
+  "running": false,
   "round": 100,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 99,
-    "founder_tasks": 296,
+    "runs": 100,
+    "founder_tasks": 299,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Runde 2 Kundengespräche: alle 21 haben eine versandfertige Erstnachricht und klare Bestätigungskriterien. Der nächste echte Fortschritt hängt an menschlichen Gesprächen.",
+    "summary": "Alle 21 Startups sind launchbereit und in der zweiten Vertiefungsrunde. Die Rechtstexte-Runde v2 liefert erstmals echte Primärquellen statt Vorlagen und deckt bei mehreren Teams Modellrisiken auf: KlarBeleg muss die Kanzlei-Provision wegen § 9 StBerG streichen, PflegeKompass muss die Anbietergebühr gegen die Preisregel der AnFöVO NRW absichern, FeedbackFuchs muss Schülernamen vor dem Upload entfernen. Das Ranking bleibt eng; den Ausschlag geben jetzt echte Gespräche und Behördenauskünfte, nicht weitere Dokumente.",
     "directives": [
-      "Echte Gespräche vor weiterer Dokumentenarbeit."
+      "Jedes Rechtsrisiko, das das Erlösmodell betrifft, als konkrete Frage an Behörde oder Kammer formulieren und versandfertig machen.",
+      "Primärquellen (Gesetz, Verordnung, Behördenmerkblatt) vor Sekundärquellen nutzen und mit Fassungsdatum zitieren.",
+      "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-17T19:55:10+00:00"
+    "updated_at": "2026-12-17T22:44:06+00:00"
   },
   "startups": [
     {
@@ -40,28 +38,24 @@
       "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 mit AnFöVO-Prüfung abgegeben",
-      "score": 884,
+      "current_activity": "Ich schreibe die Anfrage an das Sozialamt Bochum zur Zulässigkeit der Anbieterpauschale und trage die Antwort ein, sobald sie da ist.",
+      "score": 880,
       "scores": {
         "problem": 90,
         "markt": 84,
-        "umsetzbarkeit": 92,
-        "geschaeftsmodell": 82,
-        "qualitaet": 94
+        "umsetzbarkeit": 91,
+        "geschaeftsmodell": 80,
+        "qualitaet": 95
       },
       "rank": 1,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Anfrage an das Sozialamt Bochum zur Anbieterpauschale versandfertig schreiben und die tatsächliche Preisobergrenze in Bochum, Essen und Dortmund belegen.",
+      "feedback": "Starke Vertiefung: Die neue AnFöVO-Fassung vom 19.02.2026 und § 7 Abs. 6 (Preise inkl. Nebenkosten) sind der entscheidende Fund, ebenso § 11 Nachbarschaftshilfe als gebührenfreier Weg. Datensparsamer Check ohne Speicherung und konkreter Einwilligungstext inkl. Vollmachtsfrage sind praxistauglich. Die 39,50 €/h stammen aus dem Kreis Düren und sind nicht NRW-weit belegt; für Bochum gesondert prüfen.",
       "pivots": 0,
       "landing_page": "startups/f01/",
       "history": [
-        {
-          "round": 27,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 34,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -97,6 +91,10 @@
         {
           "round": 93,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 100,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -108,7 +106,7 @@
         "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Leistungs-Check (Pflegegrad, Pflegeform, bereits genutzter Entlastungsbetrag → Ansprüche in Euro: Entlastungsbetrag 1.572 €/Jahr, Pflegegeld, Entlastungsbudget 3.539 €, Pflegehilfsmittel 504 €, Wohnraumanpassung 4.180 €; Stand 2025, ohne Gewähr) und Vormerk-Formular für Anbieter in Essen, Bochum, Dortmund. Im Browser getestet. Formular zeigt Bestätigung; echter Versand braucht einen Formulardienst (Konto nötig). MVP-Plan: Concierge-Vermittlung per Hand für die ersten 200 Familien.",
         "Go-to-Market & Launch-Plan": "90-Tage-Launchplan Bochum: Woche 1–4 Anbieter-Telefonakquise (Liste anerkannter Angebote, 40 Anrufe/Woche, Ziel 10 Anbieter), Woche 3–12 Familien über 3 Pflegestützpunkte, 15 Hausarztpraxen (Flyer + Wartezimmer-Plakat mit QR zum Check), lokale SEO 'Entlastungsbetrag Bochum'. Ziel 50 Familien in Bochum bis Tag 60, 100 Kunden (Familien mit Termin) bis Tag 90 inkl. Essen/Dortmund. Kennzahlen: Check→Kontakt 15 %, Kontakt→Termin 50 %, Nutzung Entlastungsbetrag binnen 8 Wochen 70 %. Rechtliches: Gewerbeanmeldung, Impressum, DSGVO (Gesundheitsdaten Art. 9!), AGB Anbieter, Klärung Vermittlungsgebühr mit Anerkennungsstelle. Menschen-Checkliste mit 10 Punkten für Lukas/Gründerin.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pflegegrad und Pflegesituation (Gesundheitsdaten, Art. 9 DSGVO), Kontaktdaten vo, AGB-Kernpunkte. Top-Risiken: Gesundheitsdaten (Art. 9 DSGVO) (DSGVO Art. 9, 35); Anerkennung nach Landesrecht (AnFöVO NRW) (AnFöVO NRW, § 45a SGB XI); Pflegeberatung (§ 7a SGB XI). Anwältin prüft: Einwilligungstext Gesundheitsdaten, Anbieter-AGB (Vereinbarkeit mit § 45a SGB XI), Abgrenzung zur Pflegeberatung.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 auf Basis der neuen AnFöVO NRW (Fassung ab 19.02.2026): Anbieterpreise müssen angemessen sein und Nebenkosten einschließen (§ 7 Abs. 6), mehrere Kreise setzen 39,50 €/h als Obergrenze. Deshalb wird unsere Anbietergebühr als Marketingpauschale ausgewiesen und vor dem Start schriftlich mit dem Sozialamt Bochum geklärt. Neu: konkreter Einwilligungstext für Pflegegrad (Art. 9 DSGVO), Datensparsamkeit im Check (anonym ohne Konto), Pflichtinfos aus dem Leistungskonzept (§ 7 Abs. 2) im Anbieterprofil, Nachbarschaftshilfe nach § 11 als eigene, gebührenfreie Kategorie. Sieben Risiken mit Quelle; vier Punkte für die Anwältin, Budget 800–1.500 € (Schätzung).",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 zahlende Anbieter in Monat 36, Umsatz ca. 12100 €/Monat; Break-even inkl. Gehalt Monat 18; Finanzierungsbedarf ca. 16300 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
@@ -460,28 +458,24 @@
       "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "fertig: Rechtstexte v2 abgegeben, Provision gestrichen",
-      "score": 816,
+      "current_activity": "Ich passe Pitch-Rechnung und Kanzlei-Landingpage an das provisionsfreie Partnermodell an und frage zwei Kanzleien, ob ihnen Mandantenrabatt plus Zeitersparnis reicht.",
+      "score": 814,
       "scores": {
         "problem": 82,
         "markt": 74,
-        "umsetzbarkeit": 86,
-        "geschaeftsmodell": 78,
-        "qualitaet": 88
+        "umsetzbarkeit": 84,
+        "geschaeftsmodell": 74,
+        "qualitaet": 93
       },
       "rank": 6,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
+      "directive": "Pitch, Kanzlei-Landingpage und Finanzplan auf das provisionsfreie Modell umstellen und die Frage 'Reicht Zeitersparnis ohne Provision?' in die Kanzleigespräche aufnehmen; Anfrage an die Steuerberaterkammer zu § 9 und § 57 vorbereiten.",
+      "feedback": "Wichtige und ehrliche Korrektur: § 9 StBerG verbietet Vorteile für die Vermittlung von Aufträgen, die 20-%-Provision ist damit raus. Gut erkannt sind auch § 57 Abs. 4 StBerG für die eigene Rolle als Steuerberater, die § 203-Lücke bei Heilpraktikern und die GoBD-Fassung vom 14.07.2025 zur E-Rechnung. Schwäche: Der Kanzleikanal verliert seinen finanziellen Anreiz; Pitch und Finanzplan beruhen noch auf der Provision.",
       "pivots": 0,
       "landing_page": "startups/f02/",
       "history": [
-        {
-          "round": 28,
-          "event": "Phase freigegeben: Pitch"
-        },
         {
           "round": 35,
           "event": "Phase freigegeben: MVP & Landingpage"
@@ -517,6 +511,10 @@
         {
           "round": 93,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 100,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -528,7 +526,7 @@
         "MVP & Landingpage": "MVP: Kanzlei-Landingpage mit funktionierendem Rechner (Mandanten × Stunden × Stundensatz, Annahme 75 % Ersparnis; Beispiel 20 Mandanten → 30 h, 1.800 €/Monat, 96 € Provision) und Partneranmeldung. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Concierge – Belege der ersten 10 Praxen per Mail-Weiterleitung und Foto sammeln, Paket für Kanzlei halb manuell mit Dokumenten-KI erstellen.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Partnerkanzleien mit Heilberufe-Schwerpunkt über Kanzlei-Suche (Spezialisierung Heilberufe/Gesundheitswesen), Fachverbände und LinkedIn; Woche 1–3: 30 Kanzleien anschreiben → 8 Gespräche → 3 Partner; Woche 4–8: je 5 Praxen onboarden (15); Woche 9–13: 40 zahlende Praxen. Kennzahlen: Vollständigkeit Monatspaket, Nachfragen der Kanzlei −50 %, Kündigungen. Abbruch: < 2 Partnerkanzleien bis Woche 6 oder < 10 zahlende Praxen bis Tag 90. Rechtliches: Gewerbe, Impressum, DSGVO inkl. AV-Vertrag mit Kanzlei, AGB, GoBD-Hinweis. Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Belege, Kontoumsätze, ggf. Patientennamen auf Rechnungen (Gesundheitsbezug!), Ko, AGB-Kernpunkte. Top-Risiken: Patientendaten auf Belegen (§ 203 StGB, Art. 9 DSGVO); GoBD (GoBD (BMF-Schreiben)); Steuerberatung (§§ 2, 5 StBerG). Anwältin prüft: Provisionsmodell mit Kanzleien (§ 9 StBerG), Verschwiegenheitsvereinbarung nach § 203 StGB, AV-Vertrag.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit einer harten Korrektur: § 9 StBerG verbietet Steuerberatern, Gebührenanteile oder sonstige Vorteile für die Vermittlung von Aufträgen anzunehmen. Die geplante 20-%-Empfehlungsprovision an Kanzleien ist damit nicht nur riskant, sondern raus. Neues Partnermodell: kostenloser Kanzleizugang plus 3 Monate Rabatt für den Mandanten, keine Zahlung an die Kanzlei. Außerdem: Schweigepflicht-Logik nach § 203 StGB (gilt für Physios und Hebammen, nicht für Heilpraktiker), Patientendaten-Schwärzung bei Ausgangsrechnungen, GoBD-Fassung vom 14.07.2025 (XML der E-Rechnung ist das Original). Impressum, Datenschutz-Gliederung, AGB, 8 Risiken mit Quelle, 4 Prüfpunkte für die Anwältin.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 900 Praxen in Monat 36, Umsatz ca. 20700 €/Monat; Break-even inkl. Gehalt Monat 14; Finanzierungsbedarf ca. 7000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
@@ -1208,90 +1206,6 @@
       }
     },
     {
-      "id": "f03",
-      "founder": "Aylin",
-      "background": "Lehrerin und EdTech-Fan",
-      "field": "Bildung & Lernen",
-      "name": "FeedbackFuchs",
-      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 7,
-      "progress_pct": 100,
-      "current_activity": "denkt: Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere",
-      "score": 772,
-      "scores": {
-        "problem": 78,
-        "markt": 68,
-        "umsetzbarkeit": 82,
-        "geschaeftsmodell": 70,
-        "qualitaet": 88
-      },
-      "rank": 15,
-      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
-      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
-      "pivots": 0,
-      "landing_page": "startups/f03/",
-      "history": [
-        {
-          "round": 28,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 35,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 42,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 51,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 58,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 65,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 72,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 79,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        },
-        {
-          "round": 86,
-          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
-        },
-        {
-          "round": 93,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung).",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: KI-Kosten je Aufsatz ca. 1–3 Cent (Schätzung), Klassensatz unter 1 €. Einzelpreis 6,90 €/Monat (Schuljahr 59 €), Schullizenz ab Jahr 2: 4 € je Deutschlehrkraft/Monat, mind. 290 €/Jahr. Größtes Risiko: Länder rollen 2026 telli (FWU) kostenlos aus; FeedbackFuchs muss als Spezialwerkzeug (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen) neben telli bestehen oder als Baustein dort andocken. Break-even 4.000 €/Monat bei ca. 680 Einzelnutzern oder 120 Schulen.",
-        "Pitch": "Pitch: Positionierung neben telli – telli ist der allgemeine KI-Chat der Länder, FeedbackFuchs das Spezialwerkzeug für Aufsatzkorrektur (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen, keine Noten). Ziel: als Baustein/Integration neben telli. Schulpilot: 3 Schulen (Gymnasium, Gesamtschule, Realschule) in einem Bundesland, je 5 Deutschlehrkräfte, 8 Wochen, Messung Korrekturzeit je Aufsatz (Ziel −30 %), Zufriedenheit, Schülerverständnis. Kostenlos im Pilot, danach Schullizenz 290 €/Jahr. Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Pilotschulen in einem Bundesland über Fachschaftsleitungen Deutsch, Medienberatung und Lehrkräfte-Netzwerke; Datenschutzfreigabe: Datenschutzkonzept + AV-Vertrag an Schulleitung, behördlichen Datenschutzbeauftragten und Schulträger (4–8 Wochen einplanen), pseudonymisierte Texte. Zeitplan: Woche 1–4 Gespräche (Ziel 6 Schulen), Woche 5–10 Freigaben, Woche 11–13 Pilotstart mit 15 Lehrkräften; parallel Einzelnutzer-Abo 6,90 € über Lehrkräfte-Communities (Ziel 100 Einzelnutzer). Abbruch: keine Freigabe bis Woche 12 → nur Einzelnutzer-Modell. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Fachgruppen Deutsch und Fortbildungen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Schülertexte (pseudonymisiert), Kontaktdaten der Lehrkräfte, Schulname, AGB-Kernpunkte. Top-Risiken: Schülerdaten (Art. 28 DSGVO, Schulgesetze der Länder); KI-Verordnung (VO (EU) 2024/1689 Anhang III); Urheberrecht an Schülertexten (UrhG). Anwältin prüft: Einordnung nach KI-VO Anhang III, AV-Vertrag-Muster für Schulen.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1500 Lehrkräfte-Lizenzen (Mix Einzel/Schule) in Monat 36, Umsatz ca. 7500 €/Monat; Break-even inkl. Gehalt Monat 28; Finanzierungsbedarf ca. 38000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
-      }
-    },
-    {
       "id": "f14",
       "founder": "Ben",
       "background": "Musiker und Content Creator",
@@ -1312,7 +1226,7 @@
         "geschaeftsmodell": 70,
         "qualitaet": 89
       },
-      "rank": 16,
+      "rank": 15,
       "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
       "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
@@ -1396,7 +1310,7 @@
         "geschaeftsmodell": 70,
         "qualitaet": 89
       },
-      "rank": 17,
+      "rank": 16,
       "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
       "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 1,
@@ -1457,6 +1371,90 @@
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 25 zahlende Standorte in 90 Tagen über Einrichtungsleitungen Pflegeheime NRW (Direktansprache); Budget ca. 1100 €."
+      }
+    },
+    {
+      "id": "f03",
+      "founder": "Aylin",
+      "background": "Lehrerin und EdTech-Fan",
+      "field": "Bildung & Lernen",
+      "name": "FeedbackFuchs",
+      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 8,
+      "progress_pct": 100,
+      "current_activity": "Ich schreibe die einseitige Selbsteinschätzung nach Art. 6 Abs. 4 AI Act und baue die Schwärzung von Namen in den Demo-Upload ein.",
+      "score": 766,
+      "scores": {
+        "problem": 78,
+        "markt": 66,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 68,
+        "qualitaet": 91
+      },
+      "rank": 17,
+      "directive": "Selbsteinschätzung nach Art. 6 Abs. 4 AI Act als einseitiges Dokument schreiben und mit einem Schul-Datenschutzbeauftragten klären, ob Lehrkräfte geschwärzte Aufsätze mit einer Einzellizenz verarbeiten dürfen.",
+      "feedback": "Solide: Die NRW-Vorgabe 'keine personenbezogenen Schülerdaten' und Art. 6 Abs. 3 lit. d AI Act führen zu klaren Produktentscheidungen (Schwärzung im Browser, kein Notenfeld, aktive Übernahme). Die offene Frage, ob Einzellizenzen ohne Schulvertrag zulässig sind, bedroht den Haupterlös in Jahr 1 und ist richtig benannt. Fristenstand des AI Act nicht geklärt.",
+      "pivots": 0,
+      "landing_page": "startups/f03/",
+      "history": [
+        {
+          "round": 35,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 42,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 51,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 58,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 65,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 72,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 79,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 86,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 93,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 100,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: 5 Wettbewerber verglichen (fobizz, SchulKI, to-teach.ai, MagicSchool AI, ChatGPT direkt). Mehrere haben Korrekturhilfen mit Notenvorschlägen; Mühlhoff/netzpolitik 2026 kritisieren deren Bewertungen als unzuverlässig – FeedbackFuchs grenzt sich mit Kriterien-Feedback ohne Note ab. Belege für private Zahlung: Einzellizenzen für Lehrkräfte bei fobizz und to-teach, Lehrkräfte kaufen privat Material auf eduki/Lehrermarktplatz. Zielgruppe ca. 70–90 Tsd. Deutschlehrkräfte Sek I/II (Schätzung).",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: KI-Kosten je Aufsatz ca. 1–3 Cent (Schätzung), Klassensatz unter 1 €. Einzelpreis 6,90 €/Monat (Schuljahr 59 €), Schullizenz ab Jahr 2: 4 € je Deutschlehrkraft/Monat, mind. 290 €/Jahr. Größtes Risiko: Länder rollen 2026 telli (FWU) kostenlos aus; FeedbackFuchs muss als Spezialwerkzeug (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen) neben telli bestehen oder als Baustein dort andocken. Break-even 4.000 €/Monat bei ca. 680 Einzelnutzern oder 120 Schulen.",
+        "Pitch": "Pitch: Positionierung neben telli – telli ist der allgemeine KI-Chat der Länder, FeedbackFuchs das Spezialwerkzeug für Aufsatzkorrektur (Kriterienraster je Textsorte, Randkommentare, Schüler-Feedbackbogen, keine Noten). Ziel: als Baustein/Integration neben telli. Schulpilot: 3 Schulen (Gymnasium, Gesamtschule, Realschule) in einem Bundesland, je 5 Deutschlehrkräfte, 8 Wochen, Messung Korrekturzeit je Aufsatz (Ziel −30 %), Zufriedenheit, Schülerverständnis. Kostenlos im Pilot, danach Schullizenz 290 €/Jahr. Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: 3 Pilotschulen in einem Bundesland über Fachschaftsleitungen Deutsch, Medienberatung und Lehrkräfte-Netzwerke; Datenschutzfreigabe: Datenschutzkonzept + AV-Vertrag an Schulleitung, behördlichen Datenschutzbeauftragten und Schulträger (4–8 Wochen einplanen), pseudonymisierte Texte. Zeitplan: Woche 1–4 Gespräche (Ziel 6 Schulen), Woche 5–10 Freigaben, Woche 11–13 Pilotstart mit 15 Lehrkräften; parallel Einzelnutzer-Abo 6,90 € über Lehrkräfte-Communities (Ziel 100 Einzelnutzer). Abbruch: keine Freigabe bis Woche 12 → nur Einzelnutzer-Modell. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Fachgruppen Deutsch und Fortbildungen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2. Zwei Quellen schärfen das Produkt: Das Schulministerium NRW erlaubt KI-Korrekturhilfe nur, wenn keine personenbezogenen Schülerdaten übertragen werden und die Bewertungshoheit bei der Lehrkraft bleibt. Der AI Act stuft Bewertung von Lernergebnissen als hochriskant ein (Anhang III Nr. 3 b), nimmt aber vorbereitende Aufgaben aus (Art. 6 Abs. 3 d) – das muss dokumentiert und registriert werden (Art. 6 Abs. 4, Art. 49 Abs. 2). Neu daher: Namenserkennung und Schwärzung im Browser vor dem Upload, keine Notenfelder technisch möglich, Selbsteinschätzung nach Art. 6 Abs. 4. Impressum, Datenschutz-Gliederung, AGB, 8 Risiken, 4 Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1500 Lehrkräfte-Lizenzen (Mix Einzel/Schule) in Monat 36, Umsatz ca. 7500 €/Monat; Break-even inkl. Gehalt Monat 28; Finanzierungsbedarf ca. 38000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
       }
     },
     {
@@ -1798,10 +1796,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:52:03+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:52:49+00:00",
       "text": "Lauf 86 startet mit Mara, Jonas, Aylin"
     },
@@ -1916,39 +1910,13 @@
     {
       "time": "2026-12-17T22:39:52+00:00",
       "text": "Lauf 100 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:54:38+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:38+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:38+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:38+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:43+00:00",
-      "who": "f07",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
     {
       "time": "2026-12-17T19:54:43+00:00",
       "who": "f07",
@@ -2401,6 +2369,36 @@
       "who": "f03",
       "kind": "denkt",
       "text": "Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere"
+    },
+    {
+      "time": "2026-12-17T22:43:32+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "Namen werden im Browser geschwärzt; das Ausgabeformat bekommt kein Notenfeld"
+    },
+    {
+      "time": "2026-12-17T22:43:32+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: AnFöVO-Fund ist echt wertvoll, Bochumer Preisgrenze noch offen"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: § 9 StBerG kippt die Provision, ehrliche Korrektur, Kanal-Anreiz jetzt schwächer"
+    },
+    {
+      "time": "2026-12-17T22:44:06+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Schwärzung und kein Notenfeld passen zu NRW und AI Act, Einzellizenz rechtlich offen"
     }
   ]
 }
