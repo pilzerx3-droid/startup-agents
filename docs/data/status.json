@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:17:54+00:00",
-  "running": false,
-  "round": 14,
+  "updated_at": "2026-12-17T16:17:57+00:00",
+  "running": true,
+  "round": 15,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f05",
+    "f06",
+    "f07"
+  ],
   "superagent": {
     "summary": "Lauf 14: Jonas, Aylin und Tobias haben ihre Marktanalysen abgeschlossen. Freigegeben, aber mehrere Kernzahlen sind noch Schätzungen hinter Bezahlschranken – vor dem Pitch verifizieren.",
     "directives": [
@@ -378,7 +382,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zahl der Shopify-Modeshops in DACH, Wettbewerber (Fit-Finder, ReturnGo, Easyfit) mit Preisen.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -418,7 +422,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Zielgruppengröße, ATS-Wettbewerber (Personio, rexx, Softgarden, JOIN) und ihre Lücke beim Tempo.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -778,7 +782,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Marktanalyse: Anzahl Zulieferer 20–250 MA, Bankpraxis (Sparkassen/Volksbanken), Wettbewerberpreise.",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 66,
       "scores": {
         "problem": 7,
@@ -889,10 +893,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T13:23:31+00:00",
-      "text": "Karim: Recherchiert E-Commerce & Logistik: Retouren, Versandkosten, Lager"
-    },
     {
       "time": "2026-12-17T13:23:54+00:00",
       "text": "Sophie: Recherchiert Personal & Recruiting: Fachkräftemangel, Bewerbungsprozesse, Onboarding"
@@ -1008,6 +1008,10 @@
     {
       "time": "2026-12-17T16:17:54+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:17:57+00:00",
+      "text": "Lauf 15 startet mit Lea, Karim, Sophie"
     }
   ],
   "thoughts": [
