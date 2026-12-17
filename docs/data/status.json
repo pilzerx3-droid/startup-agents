@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:59:47+00:00",
+  "updated_at": "2026-12-17T17:00:18+00:00",
   "running": false,
-  "round": 48,
+  "round": 49,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -13,18 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 48,
-    "founder_tasks": 147,
+    "runs": 49,
+    "founder_tasks": 148,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
   "batch": [],
   "superagent": {
-    "summary": "Lauf 48: Max und Ida schließen den Launch-Plan ab. Damit sind 20 von 21 Startups launchbereit; nur SchichtStart braucht noch zwei Phasen.",
+    "summary": "Lauf 49: Yasmin baut die Landingpage für SchichtStart. Danach fehlt nur noch der Launch-Plan.",
     "directives": [
-      "Launchbereite Startups: Menschen-Checkliste an Lukas übergeben."
+      "Interviews vor jedem Ausbau."
     ],
-    "updated_at": "2026-12-17T16:59:47+00:00"
+    "updated_at": "2026-12-17T17:00:18+00:00"
   },
   "startups": [
     {
@@ -1068,6 +1068,74 @@
       }
     },
     {
+      "id": "f19",
+      "founder": "Yasmin",
+      "background": "Reisebloggerin",
+      "field": "Reisen & Mobilität",
+      "name": "SchichtStart",
+      "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften – als Add-on für Dienstplan-Software.",
+      "status": "aktiv",
+      "phase_index": 6,
+      "phase_name": "Go-to-Market & Launch-Plan",
+      "progress_pct": 86,
+      "current_activity": "Go-to-Market: 10 Interviews führen (Entscheidungsregel), 1 Pilot-Einrichtung, Partneranfrage an Dienstplananbieter.",
+      "score": 724,
+      "scores": {
+        "problem": 74,
+        "markt": 66,
+        "umsetzbarkeit": 76,
+        "geschaeftsmodell": 68,
+        "qualitaet": 78
+      },
+      "rank": 17,
+      "directive": "Plane im Go-to-Market die 10 Interviews mit Terminen, 1 Pilot-Einrichtung und die Partneranfrage.",
+      "feedback": "Demo erklärt das Produkt in Sekunden, MVP mit offenen Daten günstig. Kernannahme weiter ungeprüft.",
+      "pivots": 1,
+      "landing_page": "startups/f19/",
+      "history": [
+        {
+          "round": 5,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 12,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 19,
+          "event": "Pivot: 'TicketPilot' verworfen"
+        },
+        {
+          "round": 26,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 33,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 40,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 47,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 49,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
+        "Marktanalyse & Wettbewerb": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
+        "Geschäftsmodell & Preise": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
+        "Pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden."
+      }
+    },
+    {
       "id": "f15",
       "founder": "Clara",
       "background": "Eventplanerin",
@@ -1087,7 +1155,7 @@
         "geschaeftsmodell": 66,
         "qualitaet": 78
       },
-      "rank": 17,
+      "rank": 18,
       "directive": "Übergib die Menschen-Checkliste und schreibe 10 Agenturen an.",
       "feedback": "Realistischer Plan, Abbruch im Monat 4 konsequent. Launchbereit.",
       "pivots": 0,
@@ -1152,7 +1220,7 @@
         "geschaeftsmodell": 64,
         "qualitaet": 78
       },
-      "rank": 18,
+      "rank": 19,
       "directive": "Übergib die Menschen-Checkliste und versende die JOIN-Anfrage.",
       "feedback": "Abbruchkriterien konsequent angewendet; Erfolg hängt an JOIN. Launchbereit mit Vorbehalt.",
       "pivots": 0,
@@ -1217,7 +1285,7 @@
         "geschaeftsmodell": 64,
         "qualitaet": 78
       },
-      "rank": 19,
+      "rank": 20,
       "directive": "Übergib die Menschen-Checkliste und stelle den Bot fertig.",
       "feedback": "Community-Plan realistisch, internationale Steuerfragen (OSS) erkannt. Launchbereit.",
       "pivots": 0,
@@ -1260,69 +1328,6 @@
         "Pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
         "MVP & Landingpage": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Bot fertigstellen und bei Discord verifizieren (unter 100 Server keine Verifizierung nötig); Woche 3 r/gamedev-Beitrag (Regeln zu Eigenwerbung beachten, im Feedback-/Showcase-Thread) + r/IndieDev mit GIF; Woche 3–8 Bot in 3 Game-Jam-Discords kostenlos; Wochenziele 10/20/30 Beta-Studios bis Woche 4/6/8; Woche 9–13 Umwandlung, Ziel 10 zahlende. Erste 100 Kunden nach top.gg-Listing bis Monat 9. Abbruch: < 15 Beta-Studios bis Woche 8 oder < 5 zahlende. Menschen-Checkliste."
-      }
-    },
-    {
-      "id": "f19",
-      "founder": "Yasmin",
-      "background": "Reisebloggerin",
-      "field": "Reisen & Mobilität",
-      "name": "SchichtStart",
-      "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und organisiert Ersatz oder Fahrgemeinschaften – als Add-on für Dienstplan-Software.",
-      "status": "aktiv",
-      "phase_index": 5,
-      "phase_name": "MVP & Landingpage",
-      "progress_pct": 71,
-      "current_activity": "Landingpage für Dienstplananbieter und Einrichtungen bauen.",
-      "score": 716,
-      "scores": {
-        "problem": 72,
-        "markt": 66,
-        "umsetzbarkeit": 74,
-        "geschaeftsmodell": 68,
-        "qualitaet": 78
-      },
-      "rank": 20,
-      "directive": "Baue die Landingpage mit Demo (Zugausfall → Vorwarnung) und getrennten Formularen für Dienstplananbieter und Einrichtungen.",
-      "feedback": "Partnerangebot konkret und attraktiv für Anbieter; Entscheidungsregel sauber. Interviews bleiben die Voraussetzung.",
-      "pivots": 1,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 5,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 12,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 19,
-          "event": "Pivot: 'TicketPilot' verworfen"
-        },
-        {
-          "round": 26,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 33,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 40,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 47,
-          "event": "Phase freigegeben: Pitch"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
-        "Marktanalyse & Wettbewerb": "Ehrlich: Die 10 Interviews mit Pflegedienstleitungen sind noch nicht geführt (keine Kontakte aus der Arbeitsumgebung möglich); Leitfaden und Rekrutierungsplan stehen, Messgröße verkehrsbedingte Ausfälle je 100 Schichten. Desk-Research: Wettbewerber mit Einspringer-/Tauschfunktion: ordio (Schichtplanung inkl. Gesundheitswesen), CrewLinQ (Einspringer-Pool Pflege, Sozialer Innovationspreis ConSozial 2025), MEP24web, clockin, Dienstplan-KI-Angebote. Keiner nutzt Verkehrs-Echtzeitdaten. Risiko: Funktion als Add-on dieser Anbieter statt eigenes Produkt. Vorläufige Schätzung 5–15 % der kurzfristigen Frühschichtausfälle verkehrsbedingt (unbestätigt).",
-        "Geschäftsmodell & Preise": "Zwei Wege gerechnet. A eigenes Produkt: 99 €/Standort/Monat, CAC ca. 800 € (Direktvertrieb an Einrichtungen), Break-even ca. 40 Standorte, 12 Monate realistisch 25 Standorte ≈ 30 T€ ARR – hoher Vertriebsaufwand. B Add-on für Dienstplananbieter (ordio, CrewLinQ, MEP24web): Lizenz 0,50–1 € je Mitarbeitendem/Monat oder 25 €/Standort, Anbieter vertreibt; CAC nahe null, aber 1–2 Partner nötig, 6–9 Monate Verhandlung; bei 1 Partner mit 300 Standorten ≈ 90 T€ ARR. Entscheidung vorläufig B. Interview-Entscheidungsregel: ab ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Interviews weitermachen; < 5 % in der Mehrheit → Projekt einstellen oder neuer Pivot.",
-        "Pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€."
       }
     },
     {
@@ -1392,14 +1397,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:55:58+00:00",
-      "text": "MeisterZeit ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:55:58+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:56:01+00:00",
       "text": "Lauf 43 startet mit Lea, Karim, Sophie"
@@ -1511,21 +1508,17 @@
     {
       "time": "2026-12-17T16:59:47+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T17:00:03+00:00",
+      "text": "Lauf 49 startet mit Yasmin"
+    },
+    {
+      "time": "2026-12-17T17:00:18+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "f04",
-      "kind": "schreibt",
-      "text": "Landingpage mit Demo-Bildstrecke und Pilotanmeldung"
-    },
-    {
-      "time": "2026-12-17T16:48:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Kanzlei-Rechner funktioniert, freigegeben"
-    },
     {
       "time": "2026-12-17T16:48:50+00:00",
       "who": "superagent",
@@ -1993,6 +1986,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: Webinar und Pilot sauber, launchbereit"
+    },
+    {
+      "time": "2026-12-17T17:00:17+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Landingpage mit Zugausfall-Demo und Formular für Anbieter und Einrichtungen"
+    },
+    {
+      "time": "2026-12-17T17:00:18+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Demo verständlich, MVP einfach, freigegeben"
     }
   ]
 }
