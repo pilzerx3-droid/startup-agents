@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:30:34+00:00",
+  "updated_at": "2026-12-17T16:30:43+00:00",
   "running": true,
   "round": 22,
   "phases": [
@@ -422,7 +422,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
+      "current_activity": "denkt: Pilot so messen, dass Saison und Sortiment die Zahlen nicht verfälschen.",
       "score": 72,
       "scores": {
         "problem": 8,
@@ -602,7 +602,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
+      "current_activity": "denkt: Wie viele Stunden kostet mich ein VSME-Bericht wirklich? Und was frage ich Bankberater?",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -782,7 +782,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
+      "current_activity": "recherchiert: Hat JOIN eine offene Schnittstelle oder einen Partner-Marktplatz?",
       "score": 64,
       "scores": {
         "problem": 6,
@@ -1112,25 +1112,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:16:05+00:00",
-      "who": "f04",
-      "kind": "recherchiert",
-      "text": "Wie viele Malerbetriebe gibt es, und wie viele arbeiten ohne Software?"
-    },
-    {
-      "time": "2026-12-17T16:16:48+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "Quellen gefunden (BFB-Statistik 2025, IWW Branchenreport Physio 2026), Zahlen dort nicht frei lesbar – ich kennzeichne Schätzungen.",
-      "source": "https://www.iww.de/pp/perspektiven/marktforschung-branchenreport-physiotherapie-2026-selbstzahler-treiben-das-wachstum-f175132"
-    },
-    {
-      "time": "2026-12-17T16:16:48+00:00",
-      "who": "f02",
-      "kind": "fertig",
-      "text": "Zielgruppe ca. 110–135 Tsd. (Schätzung), Steuerberater-Kanal identifiziert."
-    },
     {
       "time": "2026-12-17T16:17:19+00:00",
       "who": "f03",
@@ -1601,6 +1582,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Tobias: sehr gute Unit Economics, Großhändler-Kanal konkret – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:30:43+00:00",
+      "who": "f05",
+      "kind": "denkt",
+      "text": "Wie viele Stunden kostet mich ein VSME-Bericht wirklich? Und was frage ich Bankberater?"
+    },
+    {
+      "time": "2026-12-17T16:30:43+00:00",
+      "who": "f06",
+      "kind": "denkt",
+      "text": "Pilot so messen, dass Saison und Sortiment die Zahlen nicht verfälschen."
+    },
+    {
+      "time": "2026-12-17T16:30:43+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "Hat JOIN eine offene Schnittstelle oder einen Partner-Marktplatz?"
     }
   ]
 }
