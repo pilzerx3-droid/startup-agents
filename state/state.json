@@ -330,7 +330,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Ein Angebot ist bindend; liest die KI eine Wandfläche falsch, haftet der Maler zum genannten Preis. Standard muss 'Abrechnung nach Aufmaß' sein",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt.",
         "idee": "Idee: MeisterZeit für Maler- und Lackiererbetriebe mit 1–5 Beschäftigten ohne Handwerkersoftware. Ablauf: Fotos plus Sprachnachricht mit Maßen an eine WhatsApp-Nummer, KI erstellt Positionen nach betriebseigener Preisliste, Inhaber prüft per Link und schickt PDF-Angebot an den Kunden. Abgrenzung: Hero, Das Programm, Synatos, Plancraft haben KI-Angebote bereits eingebaut (Handwerksblatt, heise), richten sich aber an Betriebe, die eine Komplettsoftware nutzen. Viele Kleinstbetriebe schreiben Angebote noch in Word; ein Zimmerer berichtet von 3 Stunden pro Angebot (DHZ). Preis-Idee 29–49 €/Monat. Erweiterbar auf weitere Gewerke.",
@@ -2948,18 +2948,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:52:02+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Markt-Update mit Quellen fertig"
-    },
-    {
-      "time": "2026-12-17T19:52:02+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Suche aktuelle Nachrichten und neue Wettbewerber (Stand Dezember 2026)"
-    },
-    {
-      "time": "2026-12-17T19:52:02+00:00",
       "who": "f21",
       "kind": "denkt",
       "text": "Prüfe, was sich seit der Marktanalyse geändert hat"
@@ -4149,6 +4137,18 @@
       "who": "f04",
       "kind": "denkt",
       "text": "Ein Angebot ist bindend; liest die KI eine Wandfläche falsch, haftet der Maler zum genannten Preis. Standard muss 'Abrechnung nach Aufmaß' sein"
+    },
+    {
+      "time": "2026-12-17T22:45:14+00:00",
+      "who": "f04",
+      "kind": "entscheidet",
+      "text": "Standard wird 'Angebot nach Aufmaß', Widerrufsbelehrung wird automatisch eingefügt"
+    },
+    {
+      "time": "2026-12-17T22:45:14+00:00",
+      "who": "f04",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
