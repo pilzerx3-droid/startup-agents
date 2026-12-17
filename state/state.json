@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "recherchiert: Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
+      "current_activity": "fertig: Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -1922,25 +1922,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:25:55+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "NAVIT vergleicht schon 9 Deutschlandticket-Anbieter für Firmen. Mein Markt ist voller als gedacht.",
-      "source": "https://www.navit.com/blog-de/beste-anbieter-deutschlandticket"
-    },
-    {
-      "time": "2026-12-17T16:26:25+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Keine tragfähige Lücke gefunden – ich empfehle einen Pivot."
-    },
-    {
-      "time": "2026-12-17T16:26:25+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Sarah: Steuerhebel fällt weitgehend weg, Kanal Benefit-Plattformen klug – freigegeben."
-    },
-    {
       "time": "2026-12-17T16:26:25+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -3127,6 +3108,24 @@
       "kind": "recherchiert",
       "text": "Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
       "source": "https://www.pflegewegweiser-nrw.de"
+    },
+    {
+      "time": "2026-12-17T17:41:43+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Zwei Leitfäden: 7 Fragen für Familien, 5 für Anbieter – Zahlungsbereitschaft liegt beim Anbieter"
+    },
+    {
+      "time": "2026-12-17T17:41:43+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Kontaktliste mit 20 Organisationen und drei Anschreiben"
+    },
+    {
+      "time": "2026-12-17T17:41:51+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:40:58+00:00",
+  "updated_at": "2026-12-17T17:41:51+00:00",
   "running": true,
   "round": 51,
   "phases": [
@@ -43,7 +43,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "recherchiert: Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
+      "current_activity": "fertig: Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben",
       "score": 860,
       "scores": {
         "problem": 90,
@@ -1550,24 +1550,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Musterbericht und Festpreis klar, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:49:53+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Rechner überzeugt, MVP ohne App clever, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:49:54+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Ampel-Demo gut, JOIN-Anfrage noch offen, freigegeben"
-    },
-    {
       "time": "2026-12-17T16:51:15+00:00",
       "who": "f08",
       "kind": "schreibt",
@@ -2030,6 +2012,24 @@
       "kind": "recherchiert",
       "text": "Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
       "source": "https://www.pflegewegweiser-nrw.de"
+    },
+    {
+      "time": "2026-12-17T17:41:43+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Zwei Leitfäden: 7 Fragen für Familien, 5 für Anbieter – Zahlungsbereitschaft liegt beim Anbieter"
+    },
+    {
+      "time": "2026-12-17T17:41:43+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Kontaktliste mit 20 Organisationen und drei Anschreiben"
+    },
+    {
+      "time": "2026-12-17T17:41:51+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Gesprächsleitfaden, 20 Kontakte und 3 Anschreiben abgegeben"
     }
   ]
 }
