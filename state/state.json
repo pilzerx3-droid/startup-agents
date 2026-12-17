@@ -495,7 +495,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Eventbranche: Firmenevents, Vereinsfeste, Ticketing, Planung",
+      "current_activity": "fertig: Experten-Dossier Events abgegeben",
       "summaries": {},
       "score": null,
       "rank": 15,
@@ -517,7 +517,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "liest: game-Verband und Studie zur Games-Branche 2026",
       "summaries": {},
       "score": null,
       "rank": 16,
@@ -945,6 +945,32 @@
       "who": "f14",
       "kind": "fertig",
       "text": "Experten-Dossier Creator Economy abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:57:34+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Abschlussbericht Hessen: Entbürokratisierung im Ehrenamt",
+      "source": "https://miteinander-in-hessen.de/wp-content/uploads/2026/04/Abschlussbericht_Modellprojekt-%E2%80%9EGemeinsam-Verein.fachen-%E2%80%93-Entbuerokratisierung-im-Ehrenamt.pdf"
+    },
+    {
+      "time": "2026-12-17T15:57:34+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Favorit: Vereinsfeste ohne Papierkrieg, Genehmigungen und Helferplanung in einem"
+    },
+    {
+      "time": "2026-12-17T15:57:35+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Experten-Dossier Events abgegeben"
+    },
+    {
+      "time": "2026-12-17T15:57:35+00:00",
+      "who": "f16",
+      "kind": "liest",
+      "text": "game-Verband und Studie zur Games-Branche 2026",
+      "source": "https://background.tagesspiegel.de/digitalisierung-und-ki/monitoring/mehr-unternehmen-weniger-beschaeftigte-deutsche-games-branche-erholt-sich-nur-langsam"
     }
   ]
 }
