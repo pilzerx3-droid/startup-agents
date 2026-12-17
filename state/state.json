@@ -368,7 +368,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Verbraucherrecht: Fluggastrechte, Kündigungen, Legal-Tech-Markt, Rechtsdienstleistungsgesetz",
+      "current_activity": "fertig: Experten-Dossier Recht abgegeben",
       "summaries": {},
       "score": null,
       "rank": 11,
@@ -786,6 +786,25 @@
       "who": "f12",
       "kind": "recherchiert",
       "text": "Landwirtschaft: Bürokratie, Direktvermarktung, Hofnachfolge"
+    },
+    {
+      "time": "2026-12-17T15:55:49+00:00",
+      "who": "f11",
+      "kind": "liest",
+      "text": "vzbv-Gutachten zu Legal Tech und Regelungsvorhaben 2026",
+      "source": "https://www.vzbv.de/sites/default/files/2024-02/23-12-02_vzbv_Gutachten_Legal-Tech.pdf"
+    },
+    {
+      "time": "2026-12-17T15:55:50+00:00",
+      "who": "f11",
+      "kind": "entscheidet",
+      "text": "Favorit: Verbraucher bei Abhilfeklagen und Sammelverfahren an ihre Ansprüche bringen"
+    },
+    {
+      "time": "2026-12-17T15:55:50+00:00",
+      "who": "f11",
+      "kind": "fertig",
+      "text": "Experten-Dossier Recht abgegeben"
     }
   ]
 }
