@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:10:04+00:00",
+  "updated_at": "2026-12-17T16:10:35+00:00",
   "running": true,
   "round": 11,
   "phases": [
@@ -737,7 +737,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "recherchiert: Welche Fan-Funding-Plattformen für Konzerte sind gescheitert, und warum?",
+      "current_activity": "fertig: FanKasse: Club-Slots statt Kampagnen, Start Leipzig.",
       "score": 60,
       "scores": {
         "problem": 6,
@@ -772,7 +772,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "recherchiert: Zahlen Versicherer oder Sportbünde für Vereinssoftware? Suche Beispiele.",
+      "current_activity": "entscheidet: Partner statt Einzelverein: Sportversicherungsbüros der Landessportbünde verteilen den Fest-Planer an Vereine.",
       "score": 58,
       "scores": {
         "problem": 7,
@@ -951,25 +951,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:59:08+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Experten-Dossier Familie abgegeben"
-    },
-    {
-      "time": "2026-12-17T15:59:10+00:00",
-      "who": "f18",
-      "kind": "liest",
-      "text": "Bitkom 2026: Drei Viertel der Senioren sind online",
-      "source": "https://www.bitkom.org/Presse/Presseinformation/Drei-Viertel-der-Senioren-online"
-    },
-    {
-      "time": "2026-12-17T15:59:10+00:00",
-      "who": "f18",
-      "kind": "entscheidet",
-      "text": "Favorit: Digital-Hilfe auf Abruf, die von Kindern bezahlt wird"
-    },
     {
       "time": "2026-12-17T15:59:11+00:00",
       "who": "f18",
@@ -1446,6 +1427,26 @@
       "who": "f16",
       "kind": "recherchiert",
       "text": "Welche deutschen Indie-Studios testen öffentlich auf Discord und Steam?"
+    },
+    {
+      "time": "2026-12-17T16:10:34+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Songkick Detour scheiterte an Mindestmengen und Kartenzahlung vorab. Ich drehe es um: Club garantiert, Fans buchen Kontingent.",
+      "source": "https://www.hypebot.com/songkick-music-concert-crowdfunding-tycho-detour.md"
+    },
+    {
+      "time": "2026-12-17T16:10:34+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "FanKasse: Club-Slots statt Kampagnen, Start Leipzig."
+    },
+    {
+      "time": "2026-12-17T16:10:35+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Partner statt Einzelverein: Sportversicherungsbüros der Landessportbünde verteilen den Fest-Planer an Vereine.",
+      "source": "https://www.arag.de/vereinsversicherung/sportversicherung/hessen/"
     }
   ]
 }

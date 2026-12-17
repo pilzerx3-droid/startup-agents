@@ -538,7 +538,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Welche Fan-Funding-Plattformen für Konzerte sind gescheitert, und warum?",
+      "current_activity": "fertig: FanKasse: Club-Slots statt Kampagnen, Start Leipzig.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt."
       },
@@ -573,7 +573,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Zahlen Versicherer oder Sportbünde für Vereinssoftware? Suche Beispiele.",
+      "current_activity": "entscheidet: Partner statt Einzelverein: Sportversicherungsbüros der Landessportbünde verteilen den Fest-Planer an Vereine.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt."
       },
@@ -1751,6 +1751,26 @@
       "who": "f16",
       "kind": "recherchiert",
       "text": "Welche deutschen Indie-Studios testen öffentlich auf Discord und Steam?"
+    },
+    {
+      "time": "2026-12-17T16:10:34+00:00",
+      "who": "f14",
+      "kind": "entscheidet",
+      "text": "Songkick Detour scheiterte an Mindestmengen und Kartenzahlung vorab. Ich drehe es um: Club garantiert, Fans buchen Kontingent.",
+      "source": "https://www.hypebot.com/songkick-music-concert-crowdfunding-tycho-detour.md"
+    },
+    {
+      "time": "2026-12-17T16:10:34+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "FanKasse: Club-Slots statt Kampagnen, Start Leipzig."
+    },
+    {
+      "time": "2026-12-17T16:10:35+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Partner statt Einzelverein: Sportversicherungsbüros der Landessportbünde verteilen den Fest-Planer an Vereine.",
+      "source": "https://www.arag.de/vereinsversicherung/sportversicherung/hessen/"
     }
   ]
 }
