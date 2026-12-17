@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:34:49+00:00",
-  "running": false,
-  "round": 23,
+  "updated_at": "2026-12-17T16:34:52+00:00",
+  "running": true,
+  "round": 24,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f11",
+    "f12",
+    "f13"
+  ],
   "superagent": {
     "summary": "Lauf 23: Felix, Nina und David schließen das Geschäftsmodell ab. CRA-Ready zeigt die stärksten Unit Economics im Paket, VermieterLeicht hat den Preis an den Markt angepasst.",
     "directives": [
@@ -388,7 +392,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: 29/49 €, Vertrieb über LKV-Berater/Maschinenringe, CAC und Einrichtungsaufwand rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 74,
       "scores": {
         "problem": 7,
@@ -628,7 +632,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Preis neu kalibrieren (z. B. 9 € je verkauftem Programm statt Flatrate), CAC über Physio-Fortbildungen/Verbände rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -943,7 +947,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Erlös neu gewichten – Kanzleivermittlung für Einzelansprüche und B2B-Reichweite für Verbände; Kosten SEO-Content; Break-even prüfen, ggf. Pivot-Option offenhalten.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 62,
       "scores": {
         "problem": 7,
@@ -1016,10 +1020,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:07:58+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:08:00+00:00",
       "text": "Lauf 10 startet mit Elif, Paul, Hannah"
@@ -1135,6 +1135,10 @@
     {
       "time": "2026-12-17T16:34:49+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:34:52+00:00",
+      "text": "Lauf 24 startet mit Elif, Paul, Hannah"
     }
   ],
   "thoughts": [
