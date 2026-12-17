@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:26:29+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:26:47+00:00",
+  "running": false,
   "round": 20,
   "phases": [
     "Einarbeitung & Expertise",
@@ -926,12 +926,12 @@
       "founder": "Yasmin",
       "background": "Reisebloggerin",
       "field": "Reisen & Mobilität",
-      "name": null,
+      "name": "Arbeitstitel: neue Idee",
       "one_liner": null,
       "status": "aktiv",
-      "phase_index": 0,
-      "phase_name": "Einarbeitung & Expertise",
-      "progress_pct": 0,
+      "phase_index": 1,
+      "phase_name": "Idee & Problem",
+      "progress_pct": 14,
       "current_activity": "Pivot: sucht eine neue Idee",
       "score": null,
       "scores": {},
@@ -954,7 +954,9 @@
           "event": "Pivot: 'TicketPilot' verworfen"
         }
       ],
-      "summaries": {}
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt."
+      }
     }
   ],
   "log": [

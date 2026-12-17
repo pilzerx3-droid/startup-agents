@@ -142,6 +142,12 @@ def apply_evaluation(state, evaluation, results, batch_ids):
         if review_item.pivot and pivots < MAX_PIVOTS_PER_RUN and s["phase_index"] < 5:
             pivots += 1
             fresh = new_startup(s["id"], s["founder"], s["background"], s["field"])
+            # Das Experten-Dossier bleibt gültig: Neustart in der Ideenphase.
+            first_key = config.PHASES[0]["key"]
+            if s["phase_index"] > 0 and first_key in s.get("summaries", {}):
+                fresh["phase_index"] = 1
+                fresh["summaries"] = {first_key: s["summaries"][first_key]}
+                fresh["startup_name"] = "Arbeitstitel: neue Idee"
             fresh.update({
                 "pivots": s["pivots"] + 1,
                 "history": s["history"] + [
