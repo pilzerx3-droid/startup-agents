@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 38,
-    "founder_tasks": 118
+    "runs": 39,
+    "founder_tasks": 121
   },
   "startups": [
     {
@@ -148,7 +148,7 @@
         "mvp": "MVP: Landingpage mit Demo-Aufsatz (Erörterung Kl. 9, vorher/nachher mit drei Kriterien-Kommentaren), klarer telli-Abgrenzung und Anmeldung für Pilotschulen. Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Pilot mit einem einfachen Web-Formular (Textsorte wählen, Text einfügen, Vorschläge erhalten) auf Basis eines KI-Modells mit festen Kriterienrastern; Texte pseudonymisiert."
       },
       "score": 744,
-      "rank": 13,
+      "rank": 14,
       "scores": {
         "problem": 76,
         "markt": 68,
@@ -388,7 +388,7 @@
         "mvp": "MVP: Landingpage mit SLA-Ampel-Demo (Tabelle mit grün/gelb/rot nach Wartezeit), SMS-Beispiel und Warteliste für JOIN-Kunden. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). Anfrage an JOIN-Partnerprogramm als Text vorbereitet, noch nicht versendet (kein Absenderkonto). MVP-Ansatz: Make-Szenario JOIN → SMS-Dienst → Statusrückschreibung, erst für 3 Pilotbetriebe."
       },
       "score": 700,
-      "rank": 17,
+      "rank": 19,
       "scores": {
         "problem": 72,
         "markt": 62,
@@ -628,7 +628,7 @@
         "mvp": "MVP: Landingpage mit 'Bin ich betroffen?'-Check (Kategorie Datenleck/Preiserhöhung/Bankgebühren/Produkt + Kundenstatus → Hinweis auf mögliche Verfahren und Verweis auf Verbandsklageregister; bewusst ohne erfundene konkrete Verfahren), Versicherer-Nutzen und Kontaktformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Verfahrensdatenbank als Tabelle aus dem Register, Klick-Prototyp für Versicherer-Demo."
       },
       "score": 680,
-      "rank": 19,
+      "rank": 20,
       "scores": {
         "problem": 66,
         "markt": 60,
@@ -794,30 +794,31 @@
       "field": "Creator Economy & Medien",
       "startup_name": "FanKasse",
       "one_liner": "Lokale Fan-Vorverkäufe für kleine Bands: Fans reservieren ohne Vorkasse, der Club bestätigt ab 60 % Auslastung – als Modul auf pretix.",
-      "phase_index": 5,
+      "phase_index": 6,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: MVP & Landingpage",
+      "current_activity": "Go-to-Market: 5 Leipziger Clubs persönlich besuchen, 3 Bands je Club für Schwellenkonzerte gewinnen.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
         "markt": "Marktanalyse: Ticketing für kleine Veranstalter ist günstig und umkämpft (pretix gebührenbasiert im niedrigen Prozentbereich, Eventim Light, tixly, Ticket Tailor, Ticket Fairy); FanKasse darf daher kein weiteres Ticketing sein, sondern ein Slot-/Schwellen-Modul, das an pretix andocken kann. Zahlung: Kartenvorautorisierungen verfallen meist nach ca. 7 Tagen – Lösung: Reservierung ohne Zahlung, Kaufaufforderung bei Schwellenerreichen mit 48-h-Frist, oder SEPA-Lastschrift-Mandat. Leipzig: Clubszene über LiveKomm/Clubkataster erfassbar.",
         "modell": "Pilot 5 Leipziger Clubs (150–400 Plätze), je 4 Schwellen-Konzerte/Monat. Gebühr 1,00 € je bestätigtem Ticket (Fan) + 0 € für Club im Pilot. Annahme Abbruchquote: 35 % der Konzerte erreichen die 60 %-Schwelle nicht (Schätzung); bei Reservierung ohne Zahlung zusätzlich 20 % No-Show der Reservierer. Pilot ergibt ca. 13 bestätigte Konzerte/Monat × ca. 140 Tickets ≈ 1.800 € Monatsumsatz. Kosten pretix-Hosting ca. 50 €/Monat. Ab 30 Clubs trägt es eine Person (ca. 10 T€/Monat, Schätzung). LTV/CAC je Club ca. 10.",
-        "pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€."
+        "pitch": "Pitch mit Leipziger Pilotclub-Zielliste (naTo, Ilses Erika, Moritzbastei – nicht kontaktiert); Monatsrechnung Pilotclub 250 Plätze: 4 Schwellenkonzerte, 3 bestätigt (25 % Abbruch), Ø 170 Tickets → 510 € FanKasse-Gebühren, für Club vermiedene Leerabende ca. 1 × 600 € Kosten (Schätzung). 5-Club-Pilot ca. 1.800 €/Monat. Ask 25 T€.",
+        "mvp": "MVP: Landingpage mit interaktivem Schwellen-Fortschrittsbalken (Demo-Konzert 96/150, Reservieren-Knopf, Meldung bei Schwelle), Nutzen für Clubs/Bands/Fans und gemeinsamer Anmeldung mit Auswahl Club oder Band. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: pretix mit Reservierung ohne Zahlung und manueller Bestätigung je Konzert für den 5-Club-Pilot."
       },
-      "score": 716,
-      "rank": 16,
+      "score": 748,
+      "rank": 12,
       "scores": {
-        "problem": 72,
-        "markt": 64,
-        "umsetzbarkeit": 76,
-        "geschaeftsmodell": 70,
-        "qualitaet": 76
+        "problem": 76,
+        "markt": 66,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 72,
+        "qualitaet": 80
       },
-      "directive": "Baue die Landingpage mit Schwellen-Fortschrittsbalken als Demo und getrennter Anmeldung für Clubs und Bands.",
-      "feedback": "Monatsrechnung konkret, Pilotclubs ehrlich als nicht kontaktiert markiert. Umsatz je Club klein; Wachstum braucht viele Städte.",
-      "landing_page": null,
+      "directive": "Plane im Go-to-Market 5 Clubbesuche in Leipzig und 15 Bands mit Wochenzielen.",
+      "feedback": "Schwellen-Demo erklärt das Konzept in Sekunden; Anmeldung trennt Clubs und Bands.",
+      "landing_page": "startups/f14/",
       "history": [
         {
           "round": 4,
@@ -838,9 +839,13 @@
         {
           "round": 32,
           "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 39,
+          "event": "Phase freigegeben: MVP & Landingpage"
         }
       ],
-      "last_round": 32
+      "last_round": 39
     },
     {
       "id": "f15",
@@ -849,30 +854,31 @@
       "field": "Events & Freizeit",
       "startup_name": "FestFertig",
       "one_liner": "Der geführte Fest-Planer für Vereine: Genehmigungen, Versicherung, GEMA, Helferschichten und Kasse in einer Checkliste – bezahlt von Versicherungsbüros und Kommunen.",
-      "phase_index": 5,
+      "phase_index": 6,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: MVP & Landingpage",
+      "current_activity": "Go-to-Market: 3 Versicherungsbüros ansprechen, Förderantrag 100xDigital mit einem Pilotverein prüfen.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
         "markt": "Marktanalyse: Landessportbünde sind digital aktiv, aber als Vermittler, nicht Käufer – LSB Niedersachsen, Hessen und ein weiterer LSB betreiben gemeinsam ein Vergleichsportal für Vereinssoftware (2025/2026), bieten KI-Workshops, Förderprogramme Digitalisierung und VIBSS-Vereinsberatung. Chance: FestFertig ins Vergleichsportal und in Förderprogramme bringen; Lizenzkauf durch LSB unwahrscheinlicher als gedacht. Brücke: Pilotkommune. Wettbewerb: Vereinssoftware (easyVerein, ClubDesk, SportMember, kostenlose Lösungen), DFB Digitales Vereinsheim.",
         "modell": "Kommunen-Lizenz 1.200–3.000 €/Jahr je Gemeinde (nach Einwohnern), Versicherungsbüro-Lizenz 900 €/Jahr als Kundenbindungs-Tool. Break-even (Gründerin 2.500 €/Monat + 300 € Kosten): ca. 20 Kommunen oder Mix 12 Kommunen + 10 Büros. Förderprogramme: Deutsche Stiftung für Engagement und Ehrenamt (DSEE) und Landesförderung Ehrenamt-Digitalisierung als Anschubfinanzierung, nicht als Dauerzahlung. Freistaaten-Ehrenamtskarten-Partner möglich. 12 Monate: 8 Kommunen + 6 Büros ≈ 20 T€ ARR (Schätzung).",
-        "pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€."
+        "pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
+        "mvp": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner."
       },
-      "score": 688,
-      "rank": 18,
+      "score": 708,
+      "rank": 17,
       "scores": {
-        "problem": 70,
+        "problem": 72,
         "markt": 62,
-        "umsetzbarkeit": 72,
+        "umsetzbarkeit": 76,
         "geschaeftsmodell": 66,
-        "qualitaet": 74
+        "qualitaet": 78
       },
-      "directive": "Baue die Landingpage mit Fest-Checkliste als Demo und Formular für Versicherungsbüros.",
-      "feedback": "Versicherungsbüros als schneller Zahler sinnvoll, Förderprogramme jetzt konkret benannt. Zahlungsbereitschaft der Büros ist ungetestet.",
-      "landing_page": null,
+      "directive": "Plane im Go-to-Market 3 Versicherungsbüro-Gespräche mit Abbruchkriterium (kein zahlendes Büro bis Monat 4).",
+      "feedback": "Checkliste spricht Ehrenamtliche an. Ob Versicherungsbüros zahlen, ist ungetestet.",
+      "landing_page": "startups/f15/",
       "history": [
         {
           "round": 4,
@@ -893,9 +899,13 @@
         {
           "round": 32,
           "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 39,
+          "event": "Phase freigegeben: MVP & Landingpage"
         }
       ],
-      "last_round": 32
+      "last_round": 39
     },
     {
       "id": "f16",
@@ -904,30 +914,31 @@
       "field": "Gaming & Communities",
       "startup_name": "PlaytestHub",
       "one_liner": "Ein Discord-Bot für kleine Spieleteams: sammelt Playtest-Feedback, fasst Doppelungen zusammen und liefert jeden Morgen eine sortierte Top-Liste.",
-      "phase_index": 5,
+      "phase_index": 6,
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: MVP & Landingpage",
+      "current_activity": "Go-to-Market: Beitrag in r/gamedev und Game-Jam-Discords, 30 Beta-Studios.",
       "summaries": {
         "expertise": "Experten-Dossier Gaming & Communities: Rund 39 Mio. Menschen spielen in Deutschland, doch heimische Studios profitieren kaum vom Markt (mobiflip), die Beschäftigung sinkt, kleine Firmen geben auf (CIO, ingenieur.de zur gamescom 2026). Games-Förderung des Bundes stockte zeitweise, Verbände fordern Verlässlichkeit. Indie-Erfolg hängt an Wunschlisten auf Steam, Discord-Community und Playtests. Wettbewerber: Discord selbst, Steam Playtest, PlaytestCloud, Agenturen, Bots. Lücke: einfaches Werkzeug, das Playtest-Feedback aus Discord strukturiert und Community-Arbeit für 2–10-Personen-Studios automatisiert. Fünf Problemfelder benannt.",
         "idee": "Luca definiert den kleinsten Nutzen: Feedback-Chaos aus Discord und Steam-Playtest in eine sortierte, deduplizierte Liste mit Häufigkeit und Zitaten verwandeln, Export nach Trello/Jira/GitHub. Fünf Gesprächskandidaten aus öffentlichen Playtests deutscher Studios (Wanderburg/Randwerk, Medieval Frontiers, Stormforge, Map Map, Kiosk-Simulator-Team) – noch nicht kontaktiert. Preis 19 €/Monat Indie, 49 € Studio.",
         "markt": "Marktanalyse: Laut game-Verband 2026 gibt es 956 Games-Unternehmen in Deutschland (mehr Firmen, weniger Beschäftigte); die meisten sind klein. DACH-Zielgruppe geschätzt 800–1.200 Studios, davon 300–500 mit aktiven Playtests pro Jahr – kleiner Markt, daher früh international (Englisch). Wettbewerber: PlaytestCloud (bezahlte Tester, Preise pro Session, eher Mobile/Publisher), Discord-eigene Features, Feedback-Bots und Formular-Tools, Steam Playtest (kostenlos). Lücke: Auswertung des Feedbacks, nicht Rekrutierung.",
         "modell": "Weltweit ca. 15–25 Tsd. aktive Indie-Studios mit 2–10 Leuten auf Discord (Schätzung aus Steam-Releases ca. 18–19 Tsd./Jahr). Preis 15 $/Monat je Server. Ziel 1 Person ernährt (ca. 4.000 $/Monat netto) = ca. 300 zahlende Server – bei 2 % Conversion 15 Tsd. Installationen nötig. Nur Indie: knapp machbar. Erweiterung auf Discord-Communities allgemein (Open-Source-Projekte, Creator-Server, SaaS-Communities) vervielfacht Markt. Entscheidung: Kernnische Indie behalten, zweites Paket 'Community Feedback' mit gleichem Bot. 12 Monate: 180 zahlende Server ≈ 32 T$ ARR (Schätzung).",
-        "pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€."
+        "pitch": "Pitch: Abgrenzung zu Featurebase – Featurebase ist ein Feedback-Board mit Discord-Integration (Nutzer müssen aufs Board), PlaytestHub arbeitet im Discord selbst, versteht unstrukturierte Chat-Nachrichten, verknüpft Bugs mit Build-Versionen und liefert eine Morgenliste. Beta-Plan: 30 Studios über r/gamedev ('Feedback Friday', eigener Showcase-Post), r/IndieDev und itch.io-Jam-Discords, 4 Wochen kostenlos, danach 15 $/Monat. Ask 20 T€.",
+        "mvp": "MVP: englische Landingpage mit Beispiel-Morgenliste (Build 0.8.3, 47 Nachrichten → 3 Top-Bugs, 2 Top-Wünsche mit Anzahl), Nutzen (bleibt in Discord, versteht Chat, 15 $/Monat) und Beta-Anmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Bot liest Kanäle per Discord-API, tägliche Zusammenfassung per KI, zuerst für 5 Studios von Hand geprüft."
       },
-      "score": 680,
-      "rank": 20,
+      "score": 704,
+      "rank": 18,
       "scores": {
-        "problem": 66,
-        "markt": 58,
-        "umsetzbarkeit": 78,
+        "problem": 70,
+        "markt": 60,
+        "umsetzbarkeit": 80,
         "geschaeftsmodell": 64,
-        "qualitaet": 74
+        "qualitaet": 78
       },
-      "directive": "Baue die Landingpage auf Englisch mit Beispiel-Morgenliste und Beta-Anmeldung.",
-      "feedback": "Abgrenzung zu Featurebase klar, Beta-Plan realistisch. Nische bleibt klein.",
-      "landing_page": null,
+      "directive": "Plane im Go-to-Market den r/gamedev-Beitrag, Jam-Discords und 30 Beta-Studios mit Wochenzielen.",
+      "feedback": "Morgenliste macht den Nutzen konkret; englische Seite passend für den Markt.",
+      "landing_page": "startups/f16/",
       "history": [
         {
           "round": 4,
@@ -948,9 +959,13 @@
         {
           "round": 32,
           "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 39,
+          "event": "Phase freigegeben: MVP & Landingpage"
         }
       ],
-      "last_round": 32
+      "last_round": 39
     },
     {
       "id": "f17",
@@ -972,7 +987,7 @@
         "pitch": "Pitch mit Zielpartner pme Familienservice (großer Anbieter von Familienservices für Arbeitgeber; nicht kontaktiert) – FamilienZentrale als digitaler Baustein, 3 € je aktivem Elternteil. DSGVO-Konzept in einem Satz: Kita- und Schulmails werden nur nach Einwilligung beider Eltern in der EU verarbeitet, nach Termin-Extraktion gelöscht, der Arbeitgeber sieht nur Nutzungszahlen, keine Inhalte. Ask 35 T€; Break-even 1.000–1.500 Elternteile."
       },
       "score": 728,
-      "rank": 15,
+      "rank": 16,
       "scores": {
         "problem": 74,
         "markt": 70,
@@ -1027,7 +1042,7 @@
         "pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€."
       },
       "score": 752,
-      "rank": 12,
+      "rank": 13,
       "scores": {
         "problem": 78,
         "markt": 72,
@@ -1190,7 +1205,7 @@
         "pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€."
       },
       "score": 744,
-      "rank": 14,
+      "rank": 15,
       "scores": {
         "problem": 76,
         "markt": 70,
@@ -1227,11 +1242,11 @@
     }
   ],
   "superagent": {
-    "summary": "Lauf 38: Elif, Paul und Hannah liefern funktionierende Landingpages. WeiterStark und HofAkte haben die einfachsten MVPs ohne eigene App.",
+    "summary": "Lauf 39: Ben, Clara und Luca liefern funktionierende Landingpages. Alle drei haben klare Demos; die Zahlungsbereitschaft bleibt bei FestFertig und PlaytestHub die offene Frage.",
     "directives": [
       "Go-to-Market: erste 10 echte Gespräche planen, mit Wochenzielen und Abbruchkriterium."
     ],
-    "updated_at": "2026-12-17T16:52:19+00:00"
+    "updated_at": "2026-12-17T16:53:16+00:00"
   },
   "log": [
     {
@@ -1577,53 +1592,15 @@
     {
       "time": "2026-12-17T16:52:22+00:00",
       "text": "Lauf 39 startet mit Ben, Clara, Luca"
+    },
+    {
+      "time": "2026-12-17T16:53:16+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f14",
-    "f15",
-    "f16"
-  ],
+  "batch": [],
   "session_start_round": 36,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:14:46+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Markt NRW: ca. 0,9 Mrd. € ungenutzter Entlastungsbetrag (Schätzung), Wettbewerber gelistet."
-    },
-    {
-      "time": "2026-12-17T16:15:15+00:00",
-      "who": "f20",
-      "kind": "entscheidet",
-      "text": "Start mit PV- und Speicher-Installateuren: Nachfrage sinkt, jede Anfrage zählt mehr.",
-      "source": "https://www.solarserver.de/2026/03/20/zveh-fruehjahrkonjunkturumfrage-e-handwerk-zieht-sich-aus-photovoltaik-zurueck/"
-    },
-    {
-      "time": "2026-12-17T16:15:15+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "AnfrageProfi: Sofortantwort und Qualifizierung für PV-Installateure, 149 €/Monat."
-    },
-    {
-      "time": "2026-12-17T16:15:15+00:00",
-      "who": "f21",
-      "kind": "entscheidet",
-      "text": "Nischen-Workflow schlägt Schulung: Mandanten-Posteingang für Steuerkanzleien, KI-Kompetenznachweis inklusive.",
-      "source": "https://www.bstbk.de/downloads/bstbk/digitalisierung/BStBK_FAQ-KI_end.pdf"
-    },
-    {
-      "time": "2026-12-17T16:15:50+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "KanzleiKompass: KI-Posteingang für kleine Steuerkanzleien, 39 €/Platz."
-    },
-    {
-      "time": "2026-12-17T16:15:50+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Mara: NRW-Zahlen geliefert, Anbieterzahl fehlt noch – freigegeben, Phase 3 erreicht."
-    },
     {
       "time": "2026-12-17T16:15:51+00:00",
       "who": "superagent",
@@ -2799,6 +2776,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "WeiterStark: Praxis-Rechner überzeugend, MVP ohne App, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:53:14+00:00",
+      "who": "f14",
+      "kind": "schreibt",
+      "text": "Landingpage mit Schwellen-Fortschrittsbalken und Anmeldung für Clubs und Bands"
+    },
+    {
+      "time": "2026-12-17T16:53:15+00:00",
+      "who": "f15",
+      "kind": "schreibt",
+      "text": "Landingpage mit Fest-Checkliste und Formular für Versicherungsbüros"
+    },
+    {
+      "time": "2026-12-17T16:53:15+00:00",
+      "who": "f16",
+      "kind": "schreibt",
+      "text": "Englische Landingpage mit Beispiel-Morgenliste und Beta-Anmeldung"
+    },
+    {
+      "time": "2026-12-17T16:53:15+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: Schwellen-Demo macht Idee sofort klar, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:53:16+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: Checkliste nützlich, Zahler weiter ungetestet, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:53:16+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PlaytestHub: Morgenliste überzeugend, freigegeben"
     }
   ]
 }
