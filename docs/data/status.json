@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T22:57:25+00:00",
-  "running": false,
-  "round": 104,
+  "updated_at": "2026-12-17T22:57:27+00:00",
+  "running": true,
+  "round": 105,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 hat bei fünf Teams das Modell oder die Positionierung verändert. In diesem Paket muss WeiterStark sein Programm wegen der Heilpraktiker-Grenze als Prävention nach abgeschlossener Behandlung positionieren und mit 19 % USt rechnen, FanKasse veröffentlicht sein Plugin wegen der pretix-Lizenz offen, FestFertig gewinnt durch hohe Direktauftragsgrenzen einen leichteren Kommunenvertrieb. Ranking bleibt eng; Gespräche entscheiden.",
     "directives": [
@@ -1049,7 +1053,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 796,
       "scores": {
         "problem": 80,
@@ -1133,7 +1137,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1721,7 +1725,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 724,
       "scores": {
         "problem": 70,
@@ -1795,10 +1799,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:53:17+00:00",
-      "text": "Lauf 90 startet mit Hannah, Ben, Clara"
-    },
     {
       "time": "2026-12-17T19:53:22+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T22:57:25+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T22:57:27+00:00",
+      "text": "Lauf 105 startet mit Luca, Sarah, Emil"
     }
   ],
   "thoughts": [
