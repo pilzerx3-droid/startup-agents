@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:49:09+00:00",
-  "running": false,
-  "round": 73,
+  "updated_at": "2026-12-17T19:49:11+00:00",
+  "running": true,
+  "round": 74,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Vertiefung Landingpage v2: Alle Seiten haben jetzt SEO-Metadaten, FAQ mit strukturierten Daten und einen interaktiven Passt-Check.",
     "directives": [
@@ -528,7 +532,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 800,
       "scores": {
         "problem": 80,
@@ -854,7 +858,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 796,
       "scores": {
         "problem": 80,
@@ -1503,7 +1507,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 3,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Landingpage verbessern.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 720,
       "scores": {
         "problem": 72,
@@ -1737,10 +1741,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:43:46+00:00",
-      "text": "Lauf 59 startet mit Tobias, Lea, Karim"
-    },
-    {
       "time": "2026-12-17T19:43:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1855,6 +1855,10 @@
     {
       "time": "2026-12-17T19:49:09+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:49:11+00:00",
+      "text": "Lauf 74 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
