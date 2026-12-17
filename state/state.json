@@ -1,5 +1,5 @@
 {
-  "round": 6,
+  "round": 7,
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
@@ -58,7 +58,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Prüft, in welcher Berufsnische die Lücke am größten ist",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "summaries": {
         "expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt."
       },
@@ -93,7 +93,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Vergleicht Zahlungsbereitschaft von Eltern, Schulen und Schulträgern",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt."
       },
@@ -128,7 +128,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Spricht gedanklich mit Betrieben über den größten Zeitfresser",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "summaries": {
         "expertise": "Experten-Dossier Handwerk: rund 1 Mio. Betriebe, meist unter 10 Beschäftigte, volle Auftragsbücher aber Fachkräftemangel und Nachfolgeprobleme. Größte Zeitfresser laut ZDH/Bitkom: Bürokratie, Angebotserstellung, Dokumentation, E-Rechnung (ZDH: mehr Aufwand als Entlastung). Handwerkersoftware (Hero, Craftnote, ToolTime, Plancraft, Taifun) ist verbreitet, aber oft komplex. Lücken: Angebote aus Fotos/Sprachnotizen, Aufmaß und Baustellendoku per Sprache, Nachfolgebörse. Fünf Problemfelder benannt."
       },
@@ -837,9 +837,17 @@
     {
       "time": "2026-12-17T16:01:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:01:39+00:00",
+      "text": "Lauf 7 startet mit Jonas, Aylin, Tobias"
     }
   ],
-  "batch": [],
+  "batch": [
+    "f02",
+    "f03",
+    "f04"
+  ],
   "session_start_round": 1,
   "thoughts": [
     {

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:01:36+00:00",
-  "running": false,
-  "round": 6,
+  "updated_at": "2026-12-17T16:01:39+00:00",
+  "running": true,
+  "round": 7,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f02",
+    "f03",
+    "f04"
+  ],
   "superagent": {
     "summary": "Paket 6: Max und Ida haben ihre Einarbeitung abgeschlossen; damit haben alle 21 Gründer ein Experten-Dossier. Mara hat als erste die Ideenphase bestanden: PflegeKompass verbindet einen belegten Geldwert für Familien mit zahlenden Anbietern und klaren RDG-Leitplanken. Max hat einen direkten Umsatzhebel und Vertriebserfahrung. Idas Schulungsidee trifft eine echte Pflicht, steht aber in starkem Wettbewerb.",
     "directives": [
@@ -255,7 +259,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Spricht gedanklich mit Betrieben über den größten Zeitfresser",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 70,
       "scores": {
         "problem": 8,
@@ -500,7 +504,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Prüft, in welcher Berufsnische die Lücke am größten ist",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 62,
       "scores": {
         "problem": 7,
@@ -710,7 +714,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Vergleicht Zahlungsbereitschaft von Eltern, Schulen und Schulträgern",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": 56,
       "scores": {
         "problem": 7,
@@ -850,6 +854,10 @@
     {
       "time": "2026-12-17T16:01:36+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:01:39+00:00",
+      "text": "Lauf 7 startet mit Jonas, Aylin, Tobias"
     }
   ],
   "thoughts": [
