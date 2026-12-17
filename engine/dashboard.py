@@ -19,7 +19,8 @@ def export(state, running=False):
             "one_liner": s["one_liner"],
             "status": s["status"],
             "phase_index": s["phase_index"],
-            "phase_name": "Launchbereit" if s["status"] == "launchbereit" else config.PHASES[idx]["name"],
+            "phase_name": config.current_phase(s)["name"] if s["status"] == "launchbereit" else config.PHASES[idx]["name"],
+            "deepen_count": s.get("deepen_index", 0),
             "progress_pct": progress_pct(s),
             "current_activity": s["current_activity"],
             "score": s["score"],
@@ -31,7 +32,7 @@ def export(state, running=False):
             "landing_page": s["landing_page"],
             "history": s["history"][-10:],
             "summaries": {
-                p["name"]: s["summaries"][p["key"]] for p in config.PHASES if p["key"] in s["summaries"]
+                p["name"]: s["summaries"][p["key"]] for p in config.PHASES + config.DEEPEN_PHASES if p["key"] in s["summaries"]
             },
         })
     startups.sort(key=lambda x: (x["rank"] is None, x["rank"] or 0))

@@ -31,11 +31,18 @@ def schema_text(model):
     return json.dumps(model.model_json_schema(), ensure_ascii=False, indent=1)
 
 
+def working_statuses(state):
+    """Solange es aktive Gründer gibt, arbeiten nur sie. Sind alle launchbereit, vertiefen sie."""
+    if any(s["status"] == "aktiv" for s in state.startups):
+        return ("aktiv",)
+    return ("launchbereit",)
+
+
 def pick_batch(state):
     start = state.data.get("session_start_round")
     active = [
         s for s in state.startups
-        if s["status"] == "aktiv" and (start is None or (s["last_round"] or 0) <= start)
+        if s["status"] in working_statuses(state) and (start is None or (s["last_round"] or 0) <= start)
     ]
     # Wer am längsten nicht dran war, kommt zuerst.
     active.sort(key=lambda s: (s["last_round"] is not None, s["last_round"] or 0, s["id"]))
@@ -51,7 +58,7 @@ def prepare():
         state.log(f"Unterbrochenes Paket {', '.join(state.data['batch'])} wird neu gestartet")
     batch = pick_batch(state)
     if not batch:
-        if any(s["status"] == "aktiv" for s in state.startups):
+        if state.startups:
             print("SITZUNG FERTIG: Jeder aktive Gründer war in dieser Sitzung einmal dran.")
             return
         state.log("Keine aktiven Startups mehr: alle sind launchbereit.")
@@ -63,7 +70,7 @@ def prepare():
     os.makedirs(BRIEFINGS_DIR, exist_ok=True)
     os.makedirs(RESULTS_DIR, exist_ok=True)
     for s in batch:
-        phase = config.PHASES[s["phase_index"]]
+        phase = config.current_phase(s)
         s["current_activity"] = f"Arbeitet an: {phase['name']}"
         schema = founder.schema_for(s)
         with open(os.path.join(BRIEFINGS_DIR, f"{s['id']}.md"), "w", encoding="utf-8") as f:
@@ -131,7 +138,7 @@ def apply_evaluation(state, evaluation, results, batch_ids):
     pivots = 0
     for review_item in evaluation.reviews:
         s = by_id.get(review_item.id)
-        if not s or s["id"] not in batch_ids or s["status"] != "aktiv":
+        if not s or s["id"] not in batch_ids or s["status"] not in ("aktiv", "launchbereit"):
             continue
         s["scores"] = review_item.scores.model_dump()
         s["score"] = superagent.total_score(review_item.scores)
@@ -163,8 +170,14 @@ def apply_evaluation(state, evaluation, results, batch_ids):
             s.update(fresh)
             continue
 
-        phase = config.PHASES[s["phase_index"]]
-        if res and review_item.approve_phase:
+        phase = config.current_phase(s)
+        if res and review_item.approve_phase and s["status"] == "launchbereit":
+            s["summaries"][phase["key"]] = res["summary"]
+            s["history"].append({"round": state.data["round"], "event": f"Vertiefung freigegeben: {phase['name']}"})
+            s["deepen_index"] = s.get("deepen_index", 0) + 1
+            s["attempts"] = 0
+            s["current_activity"] = res["next_activity"]
+        elif res and review_item.approve_phase:
             s["summaries"][phase["key"]] = res["summary"]
             s["history"].append({"round": state.data["round"], "event": f"Phase freigegeben: {phase['name']}"})
             s["phase_index"] += 1
@@ -243,8 +256,10 @@ def session_start():
             if s["id"] in state.data["batch"]:
                 s["last_round"] = min(s["last_round"] or 0, state.data["round"])
     state.save()
-    active = sum(s["status"] == "aktiv" for s in state.startups)
-    print(f"Sitzung beginnt nach Lauf {state.data['round']}: {active} aktive Gründer.")
+    statuses = working_statuses(state)
+    active = sum(s["status"] in statuses for s in state.startups)
+    mode = "aktive Gründer" if statuses == ("aktiv",) else "launchbereite Gründer in der Vertiefung"
+    print(f"Sitzung beginnt nach Lauf {state.data['round']}: {active} {mode}.")
 
 
 def mark(fid, text):

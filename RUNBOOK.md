@@ -10,6 +10,11 @@ ist alles gespeichert und gepusht; endet die Sitzung wegen des Limits, geht höc
 laufende Paket verloren und es wird in der nächsten Sitzung zuerst erledigt.
 Gründlichkeit geht vor Tempo: lieber tiefer recherchieren als Schritte abkürzen.
 
+**Vertiefung:** Sind alle Startups launchbereit, bearbeiten sie reihum Vertiefungsaufgaben
+(Kundengespräche vorbereiten, Rechtstexte, Finanzplan und Förderung, Landingpage verbessern,
+Markt-Update, Marketing-Inhalte). Der Ablauf ist derselbe; das Briefing nennt die Aufgabe.
+Der Fortschritt bleibt bei 100 %, der Score kann sich ändern. Keine Pivots in der Vertiefung.
+
 0. Einmal zu Beginn der Sitzung: `pip install -q pydantic` (falls nötig), dann
    `python run_round.py session-start`.
 1. `python run_round.py prepare`. Meldet es **SITZUNG FERTIG**, weiter mit Schritt 8. Sonst

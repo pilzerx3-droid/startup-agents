@@ -84,5 +84,5 @@ class State:
 
 def progress_pct(startup):
     """Fortschritt bis Launch in Prozent: freigegebene Phasen / alle Phasen."""
-    done = len(startup["summaries"])
+    done = sum(1 for p in config.PHASES if p["key"] in startup["summaries"])
     return round(100 * done / config.NUM_PHASES)

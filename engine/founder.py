@@ -28,7 +28,7 @@ Kennzeichnung als Schätzung. Schreibe auf Deutsch."""
 
 
 def build_prompt(startup):
-    phase = config.PHASES[startup["phase_index"]]
+    phase = config.current_phase(startup)
     parts = []
     if startup["startup_name"]:
         parts.append(f"Dein Startup: {startup['startup_name']} – {startup['one_liner']}")
@@ -37,6 +37,9 @@ def build_prompt(startup):
         for p in config.PHASES:
             if p["key"] in startup["summaries"]:
                 parts.append(f"- {p['name']}: {startup['summaries'][p['key']]}")
+        for p in config.DEEPEN_PHASES:
+            if p["key"] in startup["summaries"]:
+                parts.append(f"- {p['name']} (letzter Stand): {startup['summaries'][p['key']]}")
     if startup["directive"]:
         parts.append(f"Anweisung des Superagents: {startup['directive']}")
     if startup["feedback"] and startup["attempts"] > 0:
@@ -46,8 +49,9 @@ def build_prompt(startup):
 
 
 def schema_for(startup):
-    phase = config.PHASES[startup["phase_index"]]
-    return MvpPhaseResult if phase["key"] == config.LANDING_PHASE else PhaseResult
+    phase = config.current_phase(startup)
+    landing = phase["key"] == config.LANDING_PHASE or phase.get("landing")
+    return MvpPhaseResult if landing else PhaseResult
 
 
 def briefing(startup):
@@ -57,10 +61,14 @@ def briefing(startup):
 
 def store(startup, result):
     """Speichert ein Phasenergebnis und gibt die Daten für den Superagent zurück."""
-    phase = config.PHASES[startup["phase_index"]]
+    phase = config.current_phase(startup)
     folder = os.path.join(config.STARTUP_DIR, startup["id"])
     os.makedirs(folder, exist_ok=True)
-    doc_path = os.path.join(folder, f"{startup['phase_index'] + 1:02d}-{phase['key']}.md")
+    if startup.get("status") == "launchbereit":
+        name = f"v{startup.get('deepen_index', 0) + 1:02d}-{phase['key'][2:]}.md"
+    else:
+        name = f"{startup['phase_index'] + 1:02d}-{phase['key']}.md"
+    doc_path = os.path.join(folder, name)
     with open(doc_path, "w", encoding="utf-8") as f:
         f.write(f"# {result.startup_name}: {phase['name']}\n\n{result.document_markdown}\n")
 

@@ -65,6 +65,64 @@ PHASES = [
 NUM_PHASES = len(PHASES)
 LANDING_PHASE = "mvp"
 
+# Vertiefung nach dem Launch-Plan: launchbereite Startups arbeiten diese Aufgaben reihum ab
+# (danach beginnt die Runde von vorn, mit neuem Wissen). Fortschritt bleibt bei 100 %.
+DEEPEN_PHASES = [
+    {
+        "key": "v-kunden",
+        "name": "Vertiefung: Kundengespräche vorbereiten",
+        "task": "Bereite echte Kundengespräche vor: Interviewleitfaden (10–12 Fragen, die "
+        "Zahlungsbereitschaft und Problemstärke prüfen), eine Liste von 20 konkreten Zielkontakten "
+        "als Organisationen oder Rollen mit öffentlicher Quelle (keine Privatpersonen, nichts "
+        "erfinden) und 3 fertige Anschreiben (E-Mail, LinkedIn, Telefon-Leitfaden).",
+    },
+    {
+        "key": "v-recht",
+        "name": "Vertiefung: Rechtstexte und Risiken",
+        "task": "Erstelle Entwürfe bzw. Gliederungen für Impressum, Datenschutzerklärung und AGB "
+        "passend zu deinem Produkt, liste alle rechtlichen Risiken (z. B. DSGVO, Berufsrecht, "
+        "Haftung, Branchenregeln) mit Quelle und markiere klar, was eine Anwältin prüfen muss.",
+    },
+    {
+        "key": "v-finanzen",
+        "name": "Vertiefung: Finanzplan und Förderung",
+        "task": "Rechne einen Finanzplan über 36 Monate (Kunden, Umsatz, Kosten, Liquidität, "
+        "Break-even) mit klar gekennzeichneten Annahmen und recherchiere passende "
+        "Förderprogramme und Finanzierungswege (z. B. Gründungszuschuss, EXIST, Landesprogramme) "
+        "mit Quellen und Voraussetzungen.",
+    },
+    {
+        "key": "v-landing",
+        "name": "Vertiefung: Landingpage verbessern",
+        "task": "Verbessere deine Landingpage: klarere Headline, Nutzen mit Zahlen, Preise, "
+        "FAQ mit den 5 häufigsten Einwänden, Vertrauenselemente ohne erfundene Kundenstimmen, "
+        "Suchbegriffe (SEO) und ein funktionierendes interaktives Element. Gib die vollständige "
+        "neue Seite ab und beschreibe im Dokument, was du geändert hast und warum.",
+        "landing": True,
+    },
+    {
+        "key": "v-markt",
+        "name": "Vertiefung: Markt- und Wettbewerbs-Update",
+        "task": "Recherchiere neu: was hat sich bei Wettbewerbern, Preisen, Gesetzen und Trends "
+        "geändert? Prüfe deine wichtigsten Annahmen gegen neue Quellen und passe Strategie, "
+        "Preise oder Zielgruppe an, wo nötig. Nenne alle Quellen.",
+    },
+    {
+        "key": "v-marketing",
+        "name": "Vertiefung: Marketing-Inhalte",
+        "task": "Erstelle fertige Marketing-Inhalte für den Start: 5 Social-Media-Beiträge für "
+        "den passenden Kanal, 1 Blogartikel (ca. 600 Wörter) zu einer echten Kundenfrage und "
+        "eine E-Mail-Sequenz mit 3 Mails für Wartelisten-Kontakte. Keine erfundenen Zahlen.",
+    },
+]
+
+
+def current_phase(startup):
+    """Die Aufgabe, an der ein Startup gerade arbeitet (Hauptphase oder Vertiefung)."""
+    if startup.get("status") == "launchbereit":
+        return DEEPEN_PHASES[startup.get("deepen_index", 0) % len(DEEPEN_PHASES)]
+    return PHASES[min(startup["phase_index"], NUM_PHASES - 1)]
+
 # Pfade
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_FILE = os.path.join(ROOT, "state", "state.json")

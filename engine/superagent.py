@@ -41,7 +41,7 @@ def briefing(state, batch_ids, round_results):
     """Aufgabe für Claude in der Rolle des Superagents: bewertet die Gründer dieses Laufs."""
     items = []
     for s in state.startups:
-        phase = config.PHASES[min(s["phase_index"], config.NUM_PHASES - 1)]
+        phase = config.current_phase(s)
         item = {
             "id": s["id"],
             "gruender": f"{s['founder']} ({s['field']})",
