@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T16:42:21+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T16:43:13+00:00",
+  "running": false,
   "round": 31,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 30,
-    "founder_tasks": 94,
+    "runs": 31,
+    "founder_tasks": 97,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f11",
-    "f12",
-    "f13"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 30: Felix, Nina und David schließen den Pitch ab. CRA-Ready hat mit den gesetzlichen Fristen den stärksten Dringlichkeitshebel im Portfolio.",
+    "summary": "Lauf 31: Elif, Paul und Hannah schließen den Pitch ab. WeiterStark zeigt einen klaren Praxisgewinn, HofAkte einen bodenständigen Pilot, AnspruchKlar bleibt das schwächste Erlösmodell.",
     "directives": [
       "MVP-Phase: Landingpage mit genau einer Handlungsaufforderung und funktionierendem Formular."
     ],
-    "updated_at": "2026-12-17T16:42:18+00:00"
+    "updated_at": "2026-12-17T16:43:13+00:00"
   },
   "startups": [
     {
@@ -412,6 +408,61 @@
       }
     },
     {
+      "id": "f13",
+      "founder": "Hannah",
+      "background": "Physiotherapeutin und Läuferin",
+      "field": "Sport & Fitness",
+      "name": "WeiterStark",
+      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit Praxis-Rechner und Pilotanmeldung bauen.",
+      "score": 768,
+      "scores": {
+        "problem": 78,
+        "markt": 72,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 76,
+        "qualitaet": 78
+      },
+      "rank": 8,
+      "directive": "Baue die Landingpage mit Praxis-Rechner (Patienten, Quote, Preis) und Pilotanmeldung.",
+      "feedback": "Beispielpraxis überzeugt; die Kaufquote von 5 % ist die kritische Annahme, Pilot misst sie.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 3,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 10,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
+        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine.",
+        "Pitch": "Pitch mit Beispielpraxis 4 Therapeuten: ca. 320 Rezept-Patienten/Monat, 5 % kaufen Programm à 49 € → 16 Programme, Praxis-Erlös 784 €, WeiterStark-Gebühr 144 €, Netto für Praxis 640 €/Monat ≈ 7.700 €/Jahr. 5 Pilotpraxen über Physio-Deutschland-Landesverband bzw. IFK-Regionalgruppen, 8 Wochen, Messung Verkaufsquote (Ziel ≥ 3 %) und Programmabschluss (Ziel ≥ 60 %). Ask 30 T€."
+      }
+    },
+    {
       "id": "f08",
       "founder": "Felix",
       "background": "Hobbykoch und Food-Blogger",
@@ -431,7 +482,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 78
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Baue die Landingpage mit Margen-Rechner (Zutat, alter/neuer Preis, Gericht) und Warteliste.",
       "feedback": "Restaurantrechnung macht den Nutzen greifbar; ready2order ehrlich als 'noch nicht angefragt' markiert.",
       "pivots": 0,
@@ -467,6 +518,61 @@
       }
     },
     {
+      "id": "f12",
+      "founder": "Paul",
+      "background": "Landwirt der dritten Generation",
+      "field": "Landwirtschaft & Regionales",
+      "name": "HofAkte",
+      "one_liner": "Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS – vertrieben über Maschinenringe.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage mit interaktiver Kontroll-Checkliste und Anmeldung für Maschinenringe bauen.",
+      "score": 760,
+      "scores": {
+        "problem": 76,
+        "markt": 70,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 76,
+        "qualitaet": 78
+      },
+      "rank": 10,
+      "directive": "Baue die Landingpage mit interaktiver Kontroll-Checkliste und Anmeldung für Maschinenringe und Betriebe.",
+      "feedback": "Pilot über KBM und Maschinenring bodenständig und realistisch, Checkliste macht das Produkt greifbar.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 3,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 10,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Bayern hat die meisten Milchviehhalter Deutschlands, Größenordnung gut 20.000 Betriebe mit durchschnittlich unter 60 Kühen (LfL-Statistik Milchwirtschaft 2024, LKV-Jahresbericht MLP 2025; genaue Werte zu verifizieren); Strukturwandel stark (top agrar: −36 % Milchbauern in rund zehn Jahren). Zielsegment 40–150 Kühe geschätzt 8–11 Tsd. Betriebe. Wettbewerber: 365FarmNet (Basis kostenlos, Bausteine kostenpflichtig), LfL-Programme (kostenlos, Einzelanwendungen), Herdenmanagement (LKV-Programme, Melktechnik-Software), Berater/Maschinenringe. Lücke: übergreifender Kontroll-Ordner und Fristen.",
+        "Geschäftsmodell & Preise": "Zahlen aus LfL-Statistik Milchwirtschaft 2024 und LKV-Situationsberichten als Quellen eingetragen (genaue Werte im PDF zu verifizieren, Download aus dem Container gesperrt; Schätzung ca. 22–23 Tsd. Milchviehbetriebe, Ø ca. 50–55 Kühe). Preis 19 €/Monat bzw. 190 €/Jahr. Partnermodell: LKV-Berater und Maschinenringe empfehlen, 25 % Umsatzbeteiligung im 1. Jahr; CAC ca. 50 € statt ca. 150 € direkt. LTV ca. 600 €. 12 Monate: 400 Betriebe, ca. 75 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit Pilot-Maschinenring: Auswahl über das Kuratorium Bayerischer Maschinen- und Betriebshilfsringe (KBM), Zielregion Oberbayern/Allgäu mit hoher Milchviehdichte; 30 Betriebe im Winter 2027, Einrichtung vor Ort durch Ring-Mitarbeiter. Kontroll-Checkliste als Bild: Tierarzneimittel-Nachweise, Bestandsregister/HIT, Düngebedarfsermittlung, Stoffstrombilanz, Melkhygiene, Futtermittel-Belege, Pflanzenschutz-Sachkunde. Preis 190 €/Jahr. Ask 30 T€."
+      }
+    },
+    {
       "id": "f09",
       "founder": "Nina",
       "background": "Immobilienmaklerin",
@@ -486,7 +592,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 78
       },
-      "rank": 9,
+      "rank": 11,
       "directive": "Baue die Landingpage mit Pflichten-Check und Warteliste für Ortsvereins-Mitglieder.",
       "feedback": "Pilot mit Ortsverein realistisch und günstig; Landesverband-Schritt sinnvoll. Wettbewerb über Preis bleibt eng.",
       "pivots": 0,
@@ -519,106 +625,6 @@
         "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
         "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
         "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€."
-      }
-    },
-    {
-      "id": "f12",
-      "founder": "Paul",
-      "background": "Landwirt der dritten Generation",
-      "field": "Landwirtschaft & Regionales",
-      "name": "HofAkte",
-      "one_liner": "Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS – vertrieben über LKV und Maschinenringe.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 744,
-      "scores": {
-        "problem": 74,
-        "markt": 70,
-        "umsetzbarkeit": 78,
-        "geschaeftsmodell": 76,
-        "qualitaet": 74
-      },
-      "rank": 10,
-      "directive": "Nenne im Pitch einen Pilot-Maschinenring in Bayern und zeige die Kontroll-Checkliste als Bild.",
-      "feedback": "Partnermodell mit Maschinenringen sehr passend zur Zielgruppe, LTV/CAC ca. 8. Die LfL-Zahlen sind nur Schätzungen, weil der Download gesperrt war.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 3,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Bayern hat die meisten Milchviehhalter Deutschlands, Größenordnung gut 20.000 Betriebe mit durchschnittlich unter 60 Kühen (LfL-Statistik Milchwirtschaft 2024, LKV-Jahresbericht MLP 2025; genaue Werte zu verifizieren); Strukturwandel stark (top agrar: −36 % Milchbauern in rund zehn Jahren). Zielsegment 40–150 Kühe geschätzt 8–11 Tsd. Betriebe. Wettbewerber: 365FarmNet (Basis kostenlos, Bausteine kostenpflichtig), LfL-Programme (kostenlos, Einzelanwendungen), Herdenmanagement (LKV-Programme, Melktechnik-Software), Berater/Maschinenringe. Lücke: übergreifender Kontroll-Ordner und Fristen.",
-        "Geschäftsmodell & Preise": "Zahlen aus LfL-Statistik Milchwirtschaft 2024 und LKV-Situationsberichten als Quellen eingetragen (genaue Werte im PDF zu verifizieren, Download aus dem Container gesperrt; Schätzung ca. 22–23 Tsd. Milchviehbetriebe, Ø ca. 50–55 Kühe). Preis 19 €/Monat bzw. 190 €/Jahr. Partnermodell: LKV-Berater und Maschinenringe empfehlen, 25 % Umsatzbeteiligung im 1. Jahr; CAC ca. 50 € statt ca. 150 € direkt. LTV ca. 600 €. 12 Monate: 400 Betriebe, ca. 75 T€ ARR (Schätzung)."
-      }
-    },
-    {
-      "id": "f13",
-      "founder": "Hannah",
-      "background": "Physiotherapeutin und Läuferin",
-      "field": "Sport & Fitness",
-      "name": "WeiterStark",
-      "one_liner": "Physio-Praxen verkaufen Patienten nach dem Rezept ein betreutes 8-Wochen-Übungsprogramm per App – die Praxis zahlt nur je verkauftem Programm.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 740,
-      "scores": {
-        "problem": 74,
-        "markt": 70,
-        "umsetzbarkeit": 78,
-        "geschaeftsmodell": 74,
-        "qualitaet": 74
-      },
-      "rank": 11,
-      "directive": "Zeige im Pitch eine Beispielpraxis mit 4 Therapeuten und plane 5 Pilotpraxen mit Messung der Verkaufsquote.",
-      "feedback": "Erfolgsbasiertes Modell senkt die Hürde gegen Physitrack deutlich. Annahme 8 Programme pro Monat ist der kritische Hebel und muss im Pilot gemessen werden.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 3,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Physitrack kostet laut Preisseite 18,99 $ pro Therapeut/Monat, MedBridge rechnet teils pro Programm (US-Fokus, Remote Therapeutic Monitoring). Beide sind Übungs-Tools, keine fertigen Selbstzahler-Programme mit Verkaufsmaterial. Selbstzahler wachsen (IWW Branchenreport Physiotherapie 2026). Physio-Praxen in DE ca. 35–45 Tsd. (Schätzung). WeiterStark positioniert sich als Selbstzahler-Programm-Baukasten; Praxis-Flatrate 79 € muss gegen 19 $/Therapeut gerechtfertigt werden – über Umsatz der Praxis, nicht Funktionen.",
-        "Geschäftsmodell & Preise": "Erfolgsbasiertes Modell: keine Grundgebühr, 9 € je verkauftem Programm (Patient zahlt 39–59 € Selbstzahlerpreis an die Praxis). Onboarding-Kosten je Praxis ca. 180 € (Schulung online, Material, Telefon). Break-even je Praxis nach 20 Programmen; Ziel 8 Programme/Monat je aktiver Praxis. Vergleich Physitrack 18,99 $/Therapeut. 12 Monate: 60 aktive Praxen, ca. 52 T€ Umsatz (Schätzung). Risiko: Praxen ohne Verkaufsroutine."
       }
     },
     {
@@ -932,6 +938,61 @@
       }
     },
     {
+      "id": "f11",
+      "founder": "Elif",
+      "background": "Juristin mit Fokus auf Verbraucherrecht",
+      "field": "Recht & Verwaltung",
+      "name": "AnspruchKlar",
+      "one_liner": "Sammelklagen-Finder: führt Betroffene in 5 Minuten zur Anmeldung im Verbandsklageregister – als White-Label-Modul für Rechtsschutzversicherer und Verbraucherzentralen.",
+      "status": "aktiv",
+      "phase_index": 5,
+      "phase_name": "MVP & Landingpage",
+      "progress_pct": 71,
+      "current_activity": "Landingpage 'Bin ich betroffen?' mit Verfahrensliste und Kontaktformular für Versicherer bauen.",
+      "score": 672,
+      "scores": {
+        "problem": 66,
+        "markt": 60,
+        "umsetzbarkeit": 72,
+        "geschaeftsmodell": 64,
+        "qualitaet": 74
+      },
+      "rank": 18,
+      "directive": "Baue die Landingpage 'Bin ich betroffen?' mit Verfahrensauswahl und einem Kontaktformular für Versicherer.",
+      "feedback": "Versicherer als erster Kunde ist die richtige Wahl; die Ersparnis je Fall ist Schätzung und braucht Bestätigung durch einen Versicherer.",
+      "pivots": 0,
+      "landing_page": null,
+      "history": [
+        {
+          "round": 3,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 10,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 17,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 24,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 31,
+          "event": "Phase freigegeben: Pitch"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Laufende Verfahren werden im Verbandsklageregister des Bundesamts für Justiz und auf verbraucherzentrale.de/verfahren gelistet; seit 2023 eine überschaubare Zahl von Abhilfe- und Musterverfahren (Schätzung niedrige zweistellige Zahl, Register zu zählen), aber mit teils Hunderttausenden Betroffenen. § 4 VDuG erlaubt Drittfinanzierung, begrenzt den Anteil des Finanzierers jedoch (max. 10 % der Leistung) – das schwächt das Prozessfinanzierer-Erlösmodell deutlich. Kandidaten: Foris, Legial, Omni Bridgeway, Nivalion (nicht bestätigt). Wettbewerber/Ersatz: Verbraucherzentralen-Seiten, test.de, Anwaltskanzleien mit Sammelklage-Landingpages, Ratgeberportale (advocado).",
+        "Geschäftsmodell & Preise": "Beide Varianten gerechnet. B2C mit Kanzleiwerbung trägt nicht: wenige Verfahren (niedrig zweistellig), Kanzleien dürfen bei Abhilfeklagen kaum verdienen, § 4 VDuG deckelt Finanzierer bei 10 %; Erlös ca. 1–2 € je Anmeldung, Konkurrenz durch Gratisseiten (verbraucherzentrale.de, cksaksens Action Center). Entscheidung: B2B-Lizenz. White-Label-Anmeldeassistent für 16 Verbraucherzentralen (je ca. 6–12 T€/Jahr) und für Rechtsschutzversicherer als Kundenservice (ca. 15–30 T€/Jahr). 12 Monate: 2 Verbraucherzentralen + 1 Versicherer → ca. 40 T€ ARR (Schätzung). Langer Vertriebszyklus öffentlicher Träger ist Hauptrisiko.",
+        "Pitch": "Pitch mit Rechtsschutzversicherern als erstem Kunden (schnellere Entscheidung als öffentliche Träger): Zielliste ARAG, ROLAND Rechtsschutz, ADVOCARD (nicht kontaktiert). Nutzen: Versicherte mit Massenschäden (Datenlecks, Preiserhöhungen) werden ins kostenlose Verbandsverfahren gelotst statt teurer Einzelklagen – geschätzt 300–800 € gesparte Kosten je vermiedenem Einzelfall. Preis 15–30 T€/Jahr. Verbraucherzentralen als zweiter Schritt. Ask 40 T€ inkl. Förderung."
+      }
+    },
+    {
       "id": "f15",
       "founder": "Clara",
       "background": "Eventplanerin",
@@ -951,7 +1012,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 70
       },
-      "rank": 18,
+      "rank": 19,
       "directive": "Konzentriere den Pitch auf Versicherungsbüros als schnellen Zahler und nenne ein konkretes DSEE-Programm.",
       "feedback": "Zahlerlogik schlüssig, aber Break-even spät und abhängig von Kommunen-Vergabe. Förderung als Anschub realistisch eingeordnet.",
       "pivots": 0,
@@ -1001,7 +1062,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 72
       },
-      "rank": 19,
+      "rank": 20,
       "directive": "Zeige im Pitch Abgrenzung zu Featurebase und plane 30 Beta-Studios über r/gamedev.",
       "feedback": "Ehrliche Rechnung: Indie-Nische allein ernährt kaum eine Person. Zweites Paket ist vernünftig, Wettbewerb Canny/Featurebase beachten.",
       "pivots": 0,
@@ -1051,7 +1112,7 @@
         "geschaeftsmodell": 62,
         "qualitaet": 72
       },
-      "rank": 20,
+      "rank": 21,
       "directive": "Miss in der Marktanalyse den Anteil verkehrsbedingter Ausfälle über 10 Interviews mit Pflegedienstleitungen und prüfe Dienstplan-Apps mit Einspringer-Börse.",
       "feedback": "Neue Idee mit klarem Zahler und echtem Schmerz (Einspringen). Offen ist, wie groß der verkehrsbedingte Anteil ist; ohne diese Zahl bleibt das Potenzial unsicher.",
       "pivots": 1,
@@ -1078,63 +1139,9 @@
         "Einarbeitung & Expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "Idee & Problem": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind."
       }
-    },
-    {
-      "id": "f11",
-      "founder": "Elif",
-      "background": "Juristin mit Fokus auf Verbraucherrecht",
-      "field": "Recht & Verwaltung",
-      "name": "AnspruchKlar",
-      "one_liner": "Sammelklagen-Finder: führt Betroffene in 5 Minuten zur Anmeldung im Verbandsklageregister – als White-Label-Modul für Verbraucherzentralen und Rechtsschutzversicherer.",
-      "status": "aktiv",
-      "phase_index": 4,
-      "phase_name": "Pitch",
-      "progress_pct": 57,
-      "current_activity": "Arbeitet an: Pitch",
-      "score": 656,
-      "scores": {
-        "problem": 64,
-        "markt": 58,
-        "umsetzbarkeit": 70,
-        "geschaeftsmodell": 62,
-        "qualitaet": 74
-      },
-      "rank": 21,
-      "directive": "Prüfe im Pitch zuerst den Rechtsschutzversicherer als Kunden (schnellere Entscheidung) und nenne zwei konkrete Versicherer.",
-      "feedback": "Ehrliche Rechnung: B2C trägt nicht, B2B mit Verbraucherzentralen und Rechtsschutzversicherern ist plausibel, aber Vertriebszyklus lang und Kundenzahl klein. Potenzial begrenzt.",
-      "pivots": 0,
-      "landing_page": null,
-      "history": [
-        {
-          "round": 3,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 10,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 17,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 24,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Recht & Verwaltung: Legal-Tech-Inkasso (Fluggastrechte, Mietpreisbremse, Diesel) ist seit der BGH-Entscheidung zu wenigermiete.de etabliert, Regulierung wird aber verschärft (Regelungsvorhaben 2026, vzbv-Stellungnahmen, „Schleichweg Inkasso“-Debatte). Die neue Verbands-Abhilfeklage (VDuG seit 2023) ermöglicht Sammelverfahren, doch Verbraucher müssen sich aktiv ins Klageregister eintragen und tun es selten. RDG begrenzt, was ohne Anwalts- oder Inkassozulassung erlaubt ist. Wettbewerber: Flightright, EUclaim, Verbraucherzentralen, Rechtsschutzversicherer. Lücke: Anspruchs-Finder, der Verbraucher über laufende Sammelklagen und Fristen informiert. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Elif wählt einen Lotsen für Verbands-Abhilfeklagen statt eigenem Inkasso: Verbraucher prüfen per Fragebogen, ob sie betroffen sind, und bekommen eine geführte Anleitung zur eigenen Anmeldung beim Bundesamt für Justiz. Keine Rechtsdienstleistung im Einzelfall. Erlös: Werbe- und Reichweitenpartnerschaften mit Verbänden und Prozessfinanzierern, Affiliate zu Anwaltskanzleien bei Einzelfällen, Premium-Erinnerungsdienst.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Laufende Verfahren werden im Verbandsklageregister des Bundesamts für Justiz und auf verbraucherzentrale.de/verfahren gelistet; seit 2023 eine überschaubare Zahl von Abhilfe- und Musterverfahren (Schätzung niedrige zweistellige Zahl, Register zu zählen), aber mit teils Hunderttausenden Betroffenen. § 4 VDuG erlaubt Drittfinanzierung, begrenzt den Anteil des Finanzierers jedoch (max. 10 % der Leistung) – das schwächt das Prozessfinanzierer-Erlösmodell deutlich. Kandidaten: Foris, Legial, Omni Bridgeway, Nivalion (nicht bestätigt). Wettbewerber/Ersatz: Verbraucherzentralen-Seiten, test.de, Anwaltskanzleien mit Sammelklage-Landingpages, Ratgeberportale (advocado).",
-        "Geschäftsmodell & Preise": "Beide Varianten gerechnet. B2C mit Kanzleiwerbung trägt nicht: wenige Verfahren (niedrig zweistellig), Kanzleien dürfen bei Abhilfeklagen kaum verdienen, § 4 VDuG deckelt Finanzierer bei 10 %; Erlös ca. 1–2 € je Anmeldung, Konkurrenz durch Gratisseiten (verbraucherzentrale.de, cksaksens Action Center). Entscheidung: B2B-Lizenz. White-Label-Anmeldeassistent für 16 Verbraucherzentralen (je ca. 6–12 T€/Jahr) und für Rechtsschutzversicherer als Kundenservice (ca. 15–30 T€/Jahr). 12 Monate: 2 Verbraucherzentralen + 1 Versicherer → ca. 40 T€ ARR (Schätzung). Langer Vertriebszyklus öffentlicher Träger ist Hauptrisiko."
-      }
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:21:29+00:00",
-      "text": "Lauf 17 startet mit Elif, Paul, Hannah"
-    },
     {
       "time": "2026-12-17T16:23:10+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1250,46 +1257,13 @@
     {
       "time": "2026-12-17T16:42:21+00:00",
       "text": "Lauf 31 startet mit Elif, Paul, Hannah"
+    },
+    {
+      "time": "2026-12-17T16:43:13+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:26:59+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Was kann DATEV-KI heute im Posteingang? Wie viele Kanzleien sind klein?"
-    },
-    {
-      "time": "2026-12-17T16:27:39+00:00",
-      "who": "f01",
-      "kind": "denkt",
-      "text": "Statt Provision je Stunde: monatliche Software-Gebühr für Anbieter. Rechtlich sauberer und planbarer.",
-      "source": "https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflege-zu-hause/alltagshilfe-in-nrw-was-pflegebeduerftige-wissen-sollten-117094"
-    },
-    {
-      "time": "2026-12-17T16:27:39+00:00",
-      "who": "f01",
-      "kind": "fertig",
-      "text": "Festgebühr statt Provision, Break-even bei ca. 50 Anbietern im Ruhrgebiet."
-    },
-    {
-      "time": "2026-12-17T16:28:04+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Leads kosten Betriebe Tausende im Monat – Sofortantwort rechnet sich."
-    },
-    {
-      "time": "2026-12-17T16:28:38+00:00",
-      "who": "f21",
-      "kind": "fertig",
-      "text": "Lücke im Mail-Posteingang, DATEV größtes Risiko – Marktplatz-Partnerschaft."
-    },
-    {
-      "time": "2026-12-17T16:28:38+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Mara: Rechtsrisiko klug umgangen, Break-even ehrlich – freigegeben, Phase 4 erreicht."
-    },
     {
       "time": "2026-12-17T16:28:38+00:00",
       "who": "superagent",
@@ -1736,6 +1710,42 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "CRA-Ready: Fristen als starker Dringlichkeitshebel, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:43:11+00:00",
+      "who": "f11",
+      "kind": "schreibt",
+      "text": "Pitch für Rechtsschutzversicherer als ersten Kunden"
+    },
+    {
+      "time": "2026-12-17T16:43:11+00:00",
+      "who": "f12",
+      "kind": "schreibt",
+      "text": "Pitch mit Pilot-Maschinenring über KBM und Kontroll-Checkliste"
+    },
+    {
+      "time": "2026-12-17T16:43:11+00:00",
+      "who": "f13",
+      "kind": "schreibt",
+      "text": "Pitch mit Beispielpraxis 4 Therapeuten und 5 Pilotpraxen"
+    },
+    {
+      "time": "2026-12-17T16:43:12+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: Versicherer-Fokus sinnvoll, Potenzial begrenzt, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:43:12+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: Pilot und Checkliste konkret, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:43:12+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: Praxisrechnung überzeugend, freigegeben"
     }
   ]
 }
