@@ -642,7 +642,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "denkt: Entgelttransparenz: Frist 7.6.2026, deutsches Gesetz unsicher; als optionales Gehaltsfeld vorbereiten statt als Pflicht verkaufen",
+      "current_activity": "fertig: Rechtstexte v2 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -2959,18 +2959,6 @@
   "session_start_round": 99,
   "thoughts": [
     {
-      "time": "2026-12-17T19:52:59+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:52:59+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
       "time": "2026-12-17T19:53:00+00:00",
       "who": "f05",
       "kind": "schreibt",
@@ -4164,6 +4152,18 @@
       "who": "f07",
       "kind": "denkt",
       "text": "Entgelttransparenz: Frist 7.6.2026, deutsches Gesetz unsicher; als optionales Gehaltsfeld vorbereiten statt als Pflicht verkaufen"
+    },
+    {
+      "time": "2026-12-17T22:48:26+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Auto-Löschung nach 6 Monaten, neutrale Absagegründe, Ampel nur je Stelle"
+    },
+    {
+      "time": "2026-12-17T22:48:26+00:00",
+      "who": "f07",
+      "kind": "fertig",
+      "text": "Rechtstexte v2 abgegeben"
     }
   ]
 }
