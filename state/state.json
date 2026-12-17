@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 63,
-    "founder_tasks": 188
+    "runs": 64,
+    "founder_tasks": 191
   },
   "startups": [
     {
@@ -639,7 +639,7 @@
         "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel."
       },
       "score": 792,
-      "rank": 8,
+      "rank": 9,
       "scores": {
         "problem": 80,
         "markt": 72,
@@ -1386,7 +1386,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -1395,19 +1395,20 @@
         "pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
         "mvp": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
         "launch": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage.",
-        "v-kunden": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig."
+        "v-kunden": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pendelstrecken (Wohnort-Bezug), Dienstbeginne, Telefonnummern von Mitarbeitenden, AGB-Kernpunkte. Top-Risiken: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG); Freiwilligkeit (§ 26 Abs. 2 BDSG); Open Data (Lizenz der Datenquelle). Anwältin prüft: Muster-Betriebsvereinbarung."
       },
-      "score": 752,
+      "score": 756,
       "rank": 17,
       "scores": {
         "problem": 76,
         "markt": 68,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 70,
-        "qualitaet": 84
+        "qualitaet": 85
       },
-      "directive": "Zwei Verbandskontakte bis zum nächsten Lauf mit konkreter Gesprächszusage belegen.",
-      "feedback": "Leitfaden und Hypothesen sind klar, die Anschreiben passen zur Zielgruppe. Schwachstelle bleibt der Zugang zu Schichtleitern: Verbands- und Kammerwege brauchen eine konkrete Zusage.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Mitbestimmung ist richtig erkannt und mit § 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f19/",
       "history": [
         {
@@ -1449,10 +1450,14 @@
         {
           "round": 57,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 57,
-      "deepen_index": 1
+      "last_round": 64,
+      "deepen_index": 2
     },
     {
       "id": "f20",
@@ -1465,7 +1470,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -1474,19 +1479,20 @@
         "pitch": "Pitch mit Zielpartner PV-Großhändler (Zielliste: Krannich Solar, BayWa r.e. Solar Trade, Memodo – nicht kontaktiert); Deal 3 Monate gratis für Installateure, 20 % Umsatzbeteiligung. Beispiel-Anfrage: Hausbesitzer 'PV mit Speicher, Einfamilienhaus' → Antwort in 4 Minuten mit 4 Rückfragen (Dachausrichtung/Fotos, Jahresverbrauch, Wallbox, Zeitfenster) und 3 Terminvorschlägen. Preis 149/249 €. Ask 40 T€; 120 Betriebe in 12 Monaten.",
         "mvp": "MVP: Landingpage mit Beispiel-Anfrage (19:42) und Antwort (19:46, 4 Rückfragen + 3 Terminvorschläge, ohne Preiszusagen) plus Postfach-Zusammenfassung, Preis 149 €, Pilot 3 Monate gratis, Pilotanmeldung mit Großhändler-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Mail-Weiterleitung an AnfrageProfi, KI-Entwurf, in den ersten 2 Wochen Freigabe durch den Betrieb vor Versand.",
         "launch": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste.",
-        "v-kunden": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig."
+        "v-kunden": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Anfragen von Endkunden (Name, Adresse, Verbrauch, Fotos), AGB-Kernpunkte. Top-Risiken: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026)); Auftragsverarbeitung (Art. 28 DSGVO); Keine technischen Zusagen (BGB, UWG). Anwältin prüft: KI-Kennzeichnung, AV-Vertrag."
       },
-      "score": 820,
+      "score": 824,
       "rank": 4,
       "scores": {
         "problem": 84,
         "markt": 76,
-        "umsetzbarkeit": 84,
+        "umsetzbarkeit": 85,
         "geschaeftsmodell": 80,
-        "qualitaet": 86
+        "qualitaet": 87
       },
-      "directive": "Die ersten 5 Gespräche führen und Zahlungsbereitschaft direkt abfragen.",
-      "feedback": "Sehr gut fokussiert: Hypothesen mit harten Schwellen, Zielkontakte sauber mit Quellen, Anschreiben sofort einsetzbar.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko KI-Transparenz ist richtig erkannt und mit KI-VO Art. 50 (ab 2.8.2026) belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f20/",
       "history": [
         {
@@ -1520,10 +1526,14 @@
         {
           "round": 57,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 57,
-      "deepen_index": 1
+      "last_round": 64,
+      "deepen_index": 2
     },
     {
       "id": "f21",
@@ -1536,7 +1546,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -1545,19 +1555,20 @@
         "pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
         "mvp": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
         "launch": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
-        "v-kunden": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben."
+        "v-kunden": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben.",
+        "v-recht": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette."
       },
-      "score": 792,
-      "rank": 9,
+      "score": 796,
+      "rank": 8,
       "scores": {
         "problem": 82,
         "markt": 72,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 76,
-        "qualitaet": 86
+        "qualitaet": 87
       },
-      "directive": "Landesverband Westfalen-Lippe anfragen und die Tool-Verzeichnis-Vorlage als Gesprächsgeschenk nutzen.",
-      "feedback": "Starke Recherche: DATEV Copilot kostenlos, aber ohne Posteingang-Sortierung, schärft die Positionierung. Die DStV-Muster-KI-Richtlinie als Türöffner ist klug. Dokument leicht über der Wortgrenze.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Berufsgeheimnis ist richtig erkannt und mit § 62a StBerG, § 203 StGB belegt. Texte sind Entwürfe, keine Prüfung.",
       "landing_page": "startups/f21/",
       "history": [
         {
@@ -1591,10 +1602,14 @@
         {
           "round": 57,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
-      "last_round": 57,
-      "deepen_index": 1
+      "last_round": 64,
+      "deepen_index": 2
     }
   ],
   "superagent": {
@@ -1602,7 +1617,7 @@
     "directives": [
       "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T19:44:21+00:00"
+    "updated_at": "2026-12-17T19:44:28+00:00"
   },
   "log": [
     {
@@ -2232,129 +2247,15 @@
     {
       "time": "2026-12-17T19:44:23+00:00",
       "text": "Lauf 64 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "session_start_round": 57,
   "thoughts": [
-    {
-      "time": "2026-12-17T17:44:34+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: echte Bochum-Daten und harte Schwellen – stärkste Gesprächsvorbereitung"
-    },
-    {
-      "time": "2026-12-17T17:44:34+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: Verordnungs-Argument ist neu und belegt, Marktgröße weiter geschätzt"
-    },
-    {
-      "time": "2026-12-17T17:44:35+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: AIS.chat-Fund wichtig, private Zahlungsbereitschaft bleibt Kernrisiko"
-    },
-    {
-      "time": "2026-12-17T17:45:36+00:00",
-      "who": "f04",
-      "kind": "liest",
-      "text": "MEGA eG: über 5.600 Maler-Mitglieder, 120 Standorte; VFG-Verbund mit ca. 40 Großhändlern",
-      "source": "https://www.mega.de"
-    },
-    {
-      "time": "2026-12-17T17:45:36+00:00",
-      "who": "f04",
-      "kind": "liest",
-      "text": "DHZ: Offenbacher Malerbetrieb nutzt KI-Assistenten für Angebote – Wettbewerb wächst",
-      "source": "https://www.deutsche-handwerks-zeitung.de/?p=384013"
-    },
-    {
-      "time": "2026-12-17T17:45:47+00:00",
-      "who": "f04",
-      "kind": "entscheidet",
-      "text": "Gespräche an der Großhandelstheke; VFG als zweiter Weg, falls MEGA absagt"
-    },
-    {
-      "time": "2026-12-17T17:45:47+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T17:46:39+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "KfW-Mittelstandspanel: 37 % der Firmen ab 50 Beschäftigten werden im Kreditgespräch auf Nachhaltigkeit angesprochen",
-      "source": "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_876736.html"
-    },
-    {
-      "time": "2026-12-17T17:46:39+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "DIHK (Okt. 2026): Freiwilliger Standard VS bis 1.000 Mitarbeiter, Value-Chain-Cap ab 2027",
-      "source": "https://www.dihk.de/de/newsroom/nachhaltigkeitsberichterstattung-leicht-er-gemacht-ein-freiwilliger-standard-fuer-kmu-186166"
-    },
-    {
-      "time": "2026-12-17T17:46:39+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Ab 2027 dürfen Großkunden weniger fragen – Bankgespräch wird wichtigster Auslöser, Fragebogen-Druck sinkt"
-    },
-    {
-      "time": "2026-12-17T17:46:49+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Leitfaden, Kontakte und Anschreiben abgegeben"
-    },
-    {
-      "time": "2026-12-17T17:47:40+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "EHI Retourenmanagement 2026: 67,8 % der Modehändler über 20 % Quote, über ein Viertel kennt Kosten je Retoure nicht",
-      "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
-    },
-    {
-      "time": "2026-12-17T17:47:40+00:00",
-      "who": "f06",
-      "kind": "recherchiert",
-      "text": "Shopify-Agenturen DE: Latori (Asphaltgold), tante-e (Premier), eBakery, ecom flow, NICCOS",
-      "source": "https://www.drweb.de/shopify-agentur-vergleich/"
-    },
-    {
-      "time": "2026-12-17T17:47:48+00:00",
-      "who": "f06",
-      "kind": "entscheidet",
-      "text": "Pitch-Rechnung bekommt ein vorsichtiges Szenario mit 8 € je Retoure; Plan B: einmaliges Audit für 490 €"
-    },
-    {
-      "time": "2026-12-17T17:47:48+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Gesprächsunterlagen abgegeben"
-    },
-    {
-      "time": "2026-12-17T17:48:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: belegte Kanäle MEGA und VFG, Theken-Gespräche sind realistisch"
-    },
-    {
-      "time": "2026-12-17T17:48:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: VS und Value-Chain-Cap sauber eingeordnet, Bankauslöser bleibt unbewiesen"
-    },
-    {
-      "time": "2026-12-17T17:48:04+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: ehrliche Kostenkorrektur nach EHI, Modell wird etwas schwächer"
-    },
     {
       "time": "2026-12-17T17:49:00+00:00",
       "who": "f07",
@@ -3476,6 +3377,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "TechPate: Saubere Risikoliste; das Hauptrisiko Fernzugriff ist richtig erkannt und mit DSGVO, § 202a StGB belegt. Texte "
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Verkehrs-Frühwarnung als Modul für Dienstplan-Software geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG)"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "entscheidet",
+      "text": "Umgang: Erfassung von Pendelwegen kann als Überwachung gelten → Betriebsvereinbarung"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für KI-Antwortassistent für Anfragen von Solarinstallateuren geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Größtes Risiko: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026))"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "entscheidet",
+      "text": "Umgang: Endkunden müssen erkennen können, dass sie mit KI interagieren, wenn automatisiert geantwo"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f21",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für KI-Posteingang für Steuerkanzleien geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Berufsgeheimnis (§ 62a StBerG, § 203 StGB)"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "entscheidet",
+      "text": "Umgang: Dienstleister muss nach § 62a StBerG zur Verschwiegenheit verpflichtet werden; § 203 StGB"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Saubere Risikoliste; das Hauptrisiko Mitbestimmung ist richtig erkannt und mit § 87 Abs. 1 Nr. 6 BetrVG; kirch"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Saubere Risikoliste; das Hauptrisiko KI-Transparenz ist richtig erkannt und mit KI-VO Art. 50 (ab 2.8.2026) be"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: Saubere Risikoliste; das Hauptrisiko Berufsgeheimnis ist richtig erkannt und mit § 62a StBerG, § 203 StGB bele"
     }
   ]
 }

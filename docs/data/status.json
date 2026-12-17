@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:44:23+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:44:28+00:00",
+  "running": false,
   "round": 64,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 63,
-    "founder_tasks": 188,
+    "runs": 64,
+    "founder_tasks": 191,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Vertiefung Rechtstexte: Gesundheitsdaten (PflegeKompass, WeiterStark), Berufsgeheimnis (KlarBeleg, KanzleiKompass) und Mitbestimmung (SchichtStart, SchnellZusage) sind die schwersten Rechtsfragen im Portfolio.",
     "directives": [
       "Vor dem Start jede Rechtsfrage mit 'Anwältin prüft' wirklich prüfen lassen."
     ],
-    "updated_at": "2026-12-17T19:44:21+00:00"
+    "updated_at": "2026-12-17T19:44:28+00:00"
   },
   "startups": [
     {
@@ -268,21 +264,21 @@
       "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 820,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 824,
       "scores": {
         "problem": 84,
         "markt": 76,
-        "umsetzbarkeit": 84,
+        "umsetzbarkeit": 85,
         "geschaeftsmodell": 80,
-        "qualitaet": 86
+        "qualitaet": 87
       },
       "rank": 4,
-      "directive": "Die ersten 5 Gespräche führen und Zahlungsbereitschaft direkt abfragen.",
-      "feedback": "Sehr gut fokussiert: Hypothesen mit harten Schwellen, Zielkontakte sauber mit Quellen, Anschreiben sofort einsetzbar.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko KI-Transparenz ist richtig erkannt und mit KI-VO Art. 50 (ab 2.8.2026) belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
       "landing_page": "startups/f20/",
       "history": [
@@ -317,6 +313,10 @@
         {
           "round": 57,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -327,7 +327,8 @@
         "Pitch": "Pitch mit Zielpartner PV-Großhändler (Zielliste: Krannich Solar, BayWa r.e. Solar Trade, Memodo – nicht kontaktiert); Deal 3 Monate gratis für Installateure, 20 % Umsatzbeteiligung. Beispiel-Anfrage: Hausbesitzer 'PV mit Speicher, Einfamilienhaus' → Antwort in 4 Minuten mit 4 Rückfragen (Dachausrichtung/Fotos, Jahresverbrauch, Wallbox, Zeitfenster) und 3 Terminvorschlägen. Preis 149/249 €. Ask 40 T€; 120 Betriebe in 12 Monaten.",
         "MVP & Landingpage": "MVP: Landingpage mit Beispiel-Anfrage (19:42) und Antwort (19:46, 4 Rückfragen + 3 Terminvorschläge, ohne Preiszusagen) plus Postfach-Zusammenfassung, Preis 149 €, Pilot 3 Monate gratis, Pilotanmeldung mit Großhändler-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Mail-Weiterleitung an AnfrageProfi, KI-Entwurf, in den ersten 2 Wochen Freigabe durch den Betrieb vor Versand.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet mit ehrlicher Marktkorrektur: BSW Q1 2026 – Eigenheim-PV −21 %, Gewerbedach −33 %, Heimspeicher stagnieren, Gewerbespeicher +42 %; ZVEH: Anteil E-Betriebe mit PV sinkt auf 52,1 %. Die Annahme 'Installateure ertrinken in Anfragen' gilt weniger; Gespräche sollen klären, ob jede Anfrage mehr zählt oder kein Engpass besteht. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/12 >24 h Antwortzeit, 7/12 >15 min Rückfragen, 4/12 akzeptieren 149 € oder Preis pro Termin, 10 Piloten aus 40 Kontakten); Plan B Fokus Gewerbespeicher/Kombi-Anfragen. 20 Kontakte: Krannich, BayWa r.e., Memodo, BSW, ZVEH, FEH NRW, Elektro-Innungen, EnergieAgentur.NRW. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Anfragen von Endkunden (Name, Adresse, Verbrauch, Fotos), AGB-Kernpunkte. Top-Risiken: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026)); Auftragsverarbeitung (Art. 28 DSGVO); Keine technischen Zusagen (BGB, UWG). Anwältin prüft: KI-Kennzeichnung, AV-Vertrag."
       }
     },
     {
@@ -559,6 +560,82 @@
       }
     },
     {
+      "id": "f21",
+      "founder": "Ida",
+      "background": "Data Scientist",
+      "field": "KI-Werkzeuge für Nischen",
+      "name": "KanzleiKompass",
+      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
+      "progress_pct": 100,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 796,
+      "scores": {
+        "problem": 82,
+        "markt": 72,
+        "umsetzbarkeit": 81,
+        "geschaeftsmodell": 76,
+        "qualitaet": 87
+      },
+      "rank": 8,
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Berufsgeheimnis ist richtig erkannt und mit § 62a StBerG, § 203 StGB belegt. Texte sind Entwürfe, keine Prüfung.",
+      "pivots": 0,
+      "landing_page": "startups/f21/",
+      "history": [
+        {
+          "round": 6,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 13,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 20,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 27,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 34,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 41,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 48,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 57,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
+        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Mandantenmails mit Steuer- und Finanzdaten (Berufsgeheimnis), AGB-Kernpunkte. Top-Risiken: Berufsgeheimnis (§ 62a StBerG, § 203 StGB); LLM-Anbieter (Art. 28 DSGVO); KI-Kompetenz (KI-VO Art. 4). Anwältin prüft: Vertrag nach § 62a StBerG, Unterauftragsverarbeiter-Kette."
+      }
+    },
+    {
       "id": "f09",
       "founder": "Nina",
       "background": "Immobilienmaklerin",
@@ -579,7 +656,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 87
       },
-      "rank": 8,
+      "rank": 9,
       "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
       "feedback": "Saubere Risikoliste; das Hauptrisiko Rechtsdienstleistungsgesetz ist richtig erkannt und mit §§ 2, 3 RDG belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 0,
@@ -632,77 +709,6 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Haus & Grund-Vermieterbefragung 2026 (24.000 Antworten) – 58 % vermieten 1–5 Einheiten, 59 % sind 60–79 Jahre, 29,5 % der Konflikte drehen sich um Betriebskosten, 90 % verwalten selbst. Konkrete Fristen als Vortragsaufhänger: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027. Folge: Gewinnung per Vortrag und Telefon statt App-Werbung. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (5/12 verpasste Frist, 7/12 Aufwand/Streit, 6/12 ≥49 €, 1/3 Ortsvereine sagt Vortrag zu). 20 Kontakte: drei NRW-Landesverbände, Ortsvereine Bochum/Dortmund/Essen, VHS, Verbraucherzentrale, Messdienstleister, Schornsteinfeger-Innung, Fachanwälte. Drei Anschreiben fertig.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Objektdaten, Mieternamen in Abrechnungen, Kontaktdaten Vermieter, AGB-Kernpunkte. Top-Risiken: Rechtsdienstleistungsgesetz (§§ 2, 3 RDG); Mieterdaten (Art. 28 DSGVO); Haftung bei falschen Fristen (BGB). Anwältin prüft: RDG-Grenze beim Einzelcheck, Haftungsklausel."
-      }
-    },
-    {
-      "id": "f21",
-      "founder": "Ida",
-      "background": "Data Scientist",
-      "field": "KI-Werkzeuge für Nischen",
-      "name": "KanzleiKompass",
-      "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
-      "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 792,
-      "scores": {
-        "problem": 82,
-        "markt": 72,
-        "umsetzbarkeit": 80,
-        "geschaeftsmodell": 76,
-        "qualitaet": 86
-      },
-      "rank": 9,
-      "directive": "Landesverband Westfalen-Lippe anfragen und die Tool-Verzeichnis-Vorlage als Gesprächsgeschenk nutzen.",
-      "feedback": "Starke Recherche: DATEV Copilot kostenlos, aber ohne Posteingang-Sortierung, schärft die Positionierung. Die DStV-Muster-KI-Richtlinie als Türöffner ist klug. Dokument leicht über der Wortgrenze.",
-      "pivots": 0,
-      "landing_page": "startups/f21/",
-      "history": [
-        {
-          "round": 6,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 13,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 20,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 27,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 34,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 41,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 48,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 57,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
-        "Geschäftsmodell & Preise": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
-        "Pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Gesprächsunterlagen für 10 Kanzleiinterviews stehen: Leitfaden mit 12 Fragen entlang Posteingang, Belegnachforderung, Fristen und Berufsrecht. Wichtigste Neuerung: DATEV Copilot ist seit Mai 2026 kostenlos und schreibt Mailentwürfe, sortiert aber den Posteingang nicht – genau dort setzen wir an. Die DStV-Muster-KI-Richtlinie (04/2026) verlangt Tool-Verzeichnis, AVV und Prüfung nach § 62a StBerG; wir liefern dafür eine fertige Vorlage. Vier Hypothesen mit klaren Schwellen (u. a. 6 von 10 sortieren täglich >30 Min., 3 Pilotkanzleien). 20 Zielkontakte von DStV und Landesverbänden bis DATEV-Marktplatz, dazu drei Anschreiben."
       }
     },
     {
@@ -1246,28 +1252,24 @@
       "one_liner": "Ausfall-Frühwarnung für Pflegeheime und Logistiklager: erkennt Zugausfälle auf den Pendelwegen der Frühschicht und löst am Vorabend Ersatz oder Fahrgemeinschaften aus – als Add-on für Dienstplan-Software.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Rechtstexte und Risiken",
-      "deepen_count": 1,
+      "phase_name": "Vertiefung: Finanzplan und Förderung",
+      "deepen_count": 2,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
-      "score": 752,
+      "current_activity": "Nächste Vertiefung: Finanzplan über 36 Monate und Förderprogramme.",
+      "score": 756,
       "scores": {
         "problem": 76,
         "markt": 68,
-        "umsetzbarkeit": 78,
+        "umsetzbarkeit": 79,
         "geschaeftsmodell": 70,
-        "qualitaet": 84
+        "qualitaet": 85
       },
       "rank": 17,
-      "directive": "Zwei Verbandskontakte bis zum nächsten Lauf mit konkreter Gesprächszusage belegen.",
-      "feedback": "Leitfaden und Hypothesen sind klar, die Anschreiben passen zur Zielgruppe. Schwachstelle bleibt der Zugang zu Schichtleitern: Verbands- und Kammerwege brauchen eine konkrete Zusage.",
+      "directive": "Rechne im Finanzplan 36 Monate mit den Rechtskosten und prüfe passende Förderprogramme.",
+      "feedback": "Saubere Risikoliste; das Hauptrisiko Mitbestimmung ist richtig erkannt und mit § 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG belegt. Texte sind Entwürfe, keine Prüfung.",
       "pivots": 1,
       "landing_page": "startups/f19/",
       "history": [
-        {
-          "round": 5,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
         {
           "round": 12,
           "event": "Phase freigegeben: Idee & Problem"
@@ -1303,6 +1305,10 @@
         {
           "round": 57,
           "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 64,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
         }
       ],
       "summaries": {
@@ -1313,7 +1319,8 @@
         "Pitch": "Pitch: 60-Sekunden-Pitch, 10 Folien, Partnerangebot an einen Dienstplananbieter (Zielliste ordio, CrewLinQ, MEP24web; nicht kontaktiert): SchichtStart liefert Verkehrs-Frühwarnung als Modul, Partner verkauft für ca. 49 €/Standort, SchichtStart erhält 25 €; Pilot mit 3 gemeinsamen Kunden. Interview-Entscheidungsregel als Folie: weiter bei ≥ 5 % verkehrsbedingten Frühschichtausfällen in ≥ 6 von 10 Einrichtungen. Ask 20 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit Demo-Ablauf (4:45 Zugausfall → 4:46 betroffene Pflegekräfte → 4:47 Alternativroute/Mitfahrt und Vorwarnung an Schichtleitung; fiktive Daten), Nutzen für Dienstplananbieter und Einrichtungen, Formular mit Auswahl Anbieter/Pflege/Logistik. Getestet. Formular zeigt Bestätigung, sendet aber noch nicht. MVP-Ansatz: Skript prüft ab 4:00 GTFS-Realtime gegen eine Tabelle mit freiwillig gemeldeten Pendelstrecken und schickt SMS – Pilot mit 1 Einrichtung, 15 Mitarbeitenden.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage.",
-        "Vertiefung: Kundengespräche vorbereiten": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig."
+        "Vertiefung: Kundengespräche vorbereiten": "Interviews vorbereitet. Recherche: SPNV NRW Q1 2026 – nur 83,8 % der Zugleistung erbracht, viele Ausfälle baustellenbedingt und damit vorher bekannt; keine Tageszeit-Daten. CrewLinQ bietet bereits Ein-Klick-Einspringen in über 100 Einrichtungen – SchichtStart liefert nur die Vorabend-Warnung, die dort Einspring-Aufrufe auslöst (stärkt Add-on-Weg). 12-Fragen-Leitfaden mit unveränderter Entscheidungsregel (≥5 % verkehrsbedingte Frühschichtausfälle in 6/10 Interviews, sonst einstellen) plus Nutzungs-Stopp-Signal. 20 Kontakte: CrewLinQ, ordio, MEP24web, mobil.nrw, VRR, bpa NRW, Diakonie/Caritas/AWO, 7 Pflegeheime, 3 Lager, ConSozial. Drei Anschreiben fertig.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Pendelstrecken (Wohnort-Bezug), Dienstbeginne, Telefonnummern von Mitarbeitenden, AGB-Kernpunkte. Top-Risiken: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG); Freiwilligkeit (§ 26 Abs. 2 BDSG); Open Data (Lizenz der Datenquelle). Anwältin prüft: Muster-Betriebsvereinbarung."
       }
     },
     {
@@ -1623,10 +1630,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T17:00:21+00:00",
-      "text": "Lauf 50 startet mit Yasmin"
-    },
-    {
       "time": "2026-12-17T17:00:36+00:00",
       "text": "SchichtStart ist launchbereit!"
     },
@@ -1741,117 +1744,13 @@
     {
       "time": "2026-12-17T19:44:23+00:00",
       "text": "Lauf 64 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Shopify-Analyse-App für Retouren und Größenhinweise geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Auftragsverarbeitung (Art. 28 DSGVO)"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "entscheidet",
-      "text": "Umgang: RetourRadar verarbeitet Endkundendaten im Auftrag der Shops → AV-Vertrag Pflicht, Datenmin"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:50+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Saubere Risikoliste; das Hauptrisiko Fotos aus Wohnungen ist richtig erkannt und mit DSGVO Art. 5, 6 belegt. T"
-    },
-    {
-      "time": "2026-12-17T19:43:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Saubere Risikoliste; das Hauptrisiko Haftung für Kennzahlen ist richtig erkannt und mit BGB § 634 ff., § 280 b"
-    },
-    {
-      "time": "2026-12-17T19:43:51+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Saubere Risikoliste; das Hauptrisiko Auftragsverarbeitung ist richtig erkannt und mit Art. 28 DSGVO belegt. Te"
-    },
-    {
-      "time": "2026-12-17T19:43:55+00:00",
-      "who": "f07",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für SMS-Add-on für Bewerbermanagement geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:55+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Bewerberdaten (Art. 5, 17 DSGVO, § 26 BDSG)"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f07",
-      "kind": "entscheidet",
-      "text": "Umgang: Weitergabe an Fachabteilung per SMS nur mit minimalen Daten (Link statt Inhalt), Löschfris"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f08",
-      "kind": "recherchiert",
-      "text": "Rechtsgrundlagen für Margenalarm-App für Restaurants geprüft"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f08",
-      "kind": "denkt",
-      "text": "Größtes Risiko: Preisvorschläge (BGB)"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f08",
-      "kind": "entscheidet",
-      "text": "Umgang: Empfehlung, keine Garantie; Wirt entscheidet"
-    },
-    {
-      "time": "2026-12-17T19:43:56+00:00",
-      "who": "f08",
-      "kind": "schreibt",
-      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
-    },
-    {
-      "time": "2026-12-17T19:43:57+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
-    },
     {
       "time": "2026-12-17T19:43:57+00:00",
       "who": "f09",
@@ -2223,6 +2122,114 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "TechPate: Saubere Risikoliste; das Hauptrisiko Fernzugriff ist richtig erkannt und mit DSGVO, § 202a StGB belegt. Texte "
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für Verkehrs-Frühwarnung als Modul für Dienstplan-Software geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Mitbestimmung (§ 87 Abs. 1 Nr. 6 BetrVG; kirchliche Träger: MAVO/MVG)"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "entscheidet",
+      "text": "Umgang: Erfassung von Pendelwegen kann als Überwachung gelten → Betriebsvereinbarung"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:25+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für KI-Antwortassistent für Anfragen von Solarinstallateuren geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Größtes Risiko: KI-Transparenz (KI-VO Art. 50 (ab 2.8.2026))"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "entscheidet",
+      "text": "Umgang: Endkunden müssen erkennen können, dass sie mit KI interagieren, wenn automatisiert geantwo"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:26+00:00",
+      "who": "f21",
+      "kind": "recherchiert",
+      "text": "Rechtsgrundlagen für KI-Posteingang für Steuerkanzleien geprüft"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "Größtes Risiko: Berufsgeheimnis (§ 62a StBerG, § 203 StGB)"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "entscheidet",
+      "text": "Umgang: Dienstleister muss nach § 62a StBerG zur Verschwiegenheit verpflichtet werden; § 203 StGB"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "schreibt",
+      "text": "Impressum-Entwurf, Datenschutz-Gliederung, AGB-Kernpunkte"
+    },
+    {
+      "time": "2026-12-17T19:44:27+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Rechtstexte-Entwürfe und Risikoliste fertig"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: Saubere Risikoliste; das Hauptrisiko Mitbestimmung ist richtig erkannt und mit § 87 Abs. 1 Nr. 6 BetrVG; kirch"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Saubere Risikoliste; das Hauptrisiko KI-Transparenz ist richtig erkannt und mit KI-VO Art. 50 (ab 2.8.2026) be"
+    },
+    {
+      "time": "2026-12-17T19:44:28+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: Saubere Risikoliste; das Hauptrisiko Berufsgeheimnis ist richtig erkannt und mit § 62a StBerG, § 203 StGB bele"
     }
   ]
 }
