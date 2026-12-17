@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FamilienZentrale – Familien-Organisation als Benefit</title><style>:root{--c:#a63d5c;--l:#f8ebf0}*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#1d2522;line-height:1.55;background:#fbfcfb}
+header{background:var(--c);color:#fff;padding:56px 20px 64px}.w{max-width:960px;margin:0 auto}h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px}
+header p{font-size:19px;max-width:660px;opacity:.95}.btn{display:inline-block;background:#fff;color:var(--c);padding:14px 22px;border-radius:10px;font-weight:700;text-decoration:none;margin-top:10px;border:0;font-size:16px;cursor:pointer}
+.go{background:var(--c);color:#fff}section{padding:48px 20px}h2{font-size:28px;margin:0 0 18px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #dde4e2;border-radius:14px;padding:20px}.card b{color:var(--c)}.box{background:var(--l);border-radius:16px;padding:24px}
+label{display:block;font-weight:600;margin:12px 0 6px}select,input,textarea{width:100%;padding:12px;border:1px solid #c3cfcb;border-radius:8px;font-size:16px;background:#fff;font-family:inherit}
+table{width:100%;border-collapse:collapse;background:#fff}td,th{padding:10px 12px;border-bottom:1px solid #e6eeea;text-align:left}.big{font-size:22px;font-weight:700;color:var(--c)}
+.note{font-size:13px;color:#5b6763}footer{padding:30px 20px;color:#5b6763;font-size:14px;border-top:1px solid #e3e9e6}.ok{border-left:4px solid var(--c);background:#fff;padding:12px 14px;margin-top:12px;display:none}
+.mark{background:#fff3c4;padding:0 3px;border-radius:3px}.cm{font-size:14px;color:var(--c);border-left:3px solid var(--c);padding-left:8px;margin:6px 0}</style></head><body>
+<header><div class="w"><h1>Kita und Schule organisiert – für berufstätige Eltern.</h1><p>FamilienZentrale macht aus Kita- und Schulmails Termine und Aufgaben für beide Eltern und warnt vor Betreuungslücken. Als Benefit vom Arbeitgeber.</p><a class="btn" href="#form">Demo anfragen</a></div></header><section><div class="w"><h2>Aus einer Kitamail werden Termine</h2><div class="grid">
+<div class="card"><b>Vorher: Mail der Kita</b><p>„Liebe Eltern, am Freitag, 14.3., bleibt die Kita wegen Teamfortbildung geschlossen. Bitte denken Sie an Wechselkleidung und melden Sie Ihr Kind bis 7.3. für den Ausflug zum Bauernhof am 21.3. an (5 € Beitrag).“</p></div>
+<div class="card"><b>Nachher: FamilienZentrale</b>
+<p class="cm">📅 Fr 14.3. Kita geschlossen → ⚠️ Betreuung fehlt – wer übernimmt? (an beide Eltern)</p>
+<p class="cm">✅ Bis 7.3.: Anmeldung Ausflug + 5 € (Aufgabe: Mama)</p>
+<p class="cm">📅 Fr 21.3. Ausflug Bauernhof</p>
+<p class="cm">🧦 Wechselkleidung mitgeben (Erinnerung Mo früh)</p></div></div></div></section>
+<section><div class="w box"><h2>Für Arbeitgeber</h2><p>Weniger spontane Fehltage, ein Benefit, den Eltern wirklich nutzen. 6 € pro Elternteil und Monat, ab 10 Lizenzen.</p>
+<p class="note">Datenschutz: Mails werden nur nach Einwilligung in der EU verarbeitet und nach der Termin-Erkennung gelöscht. Arbeitgeber sehen nur anonyme Nutzungszahlen.</p></div></section>
+<section id="form"><div class="w"><h2>Demo für HR anfragen</h2><form class="card" onsubmit="event.preventDefault();document.getElementById('ok').style.display='block'"><label for="f">Unternehmen</label><input id="f" type="text" required><label for="e">E-Mail</label><input id="e" type="email" required><label for="m">Mitarbeitende</label><input id="m" type="number" ><label for="r">Ihre Rolle</label><input id="r" type="text" required><button class="btn go" type="submit">Demo anfragen</button><div class="ok" id="ok">Danke! Ihre Vormerkung ist notiert. Wir melden uns vor dem Pilotstart persönlich.</div></form></div></section>
+<footer><div class="w">FamilienZentrale – Projekt in Gründung. Impressum und Datenschutz folgen vor dem öffentlichen Start.</div></footer><script></script></body></html>
