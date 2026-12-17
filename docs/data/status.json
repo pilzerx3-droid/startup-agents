@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:02:50+00:00",
+  "updated_at": "2026-12-17T23:03:55+00:00",
   "running": true,
   "round": 106,
   "phases": [
@@ -717,7 +717,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
+      "current_activity": "denkt: Mein Posteingang wertet konkrete Mandantenmails aus; nach IWW-Auffassung braucht die Kanzlei dann Mandanteneinwilligung. Ich liefere die Einwilligungsklausel gleich mit",
       "score": 808,
       "scores": {
         "problem": 82,
@@ -1922,30 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:50:31+00:00",
-      "who": "f09",
-      "kind": "entscheidet",
-      "text": "Jede Regel bekommt Status und Gültigkeitsdatum; keine menschliche Einzelprüfung von Abrechnungen"
-    },
-    {
-      "time": "2026-12-17T22:50:31+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:50:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Löschfristen und AGG sauber als Funktionen, Geschäftsmodell bleibt knapp"
-    },
-    {
-      "time": "2026-12-17T22:50:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Steuersatz-Logik und Kartellgrenze überzeugen"
-    },
-    {
       "time": "2026-12-17T22:50:49+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2411,6 +2387,31 @@
       "who": "f20",
       "kind": "fertig",
       "text": "Rechtstexte v2 abgegeben"
+    },
+    {
+      "time": "2026-12-17T23:02:59+00:00",
+      "who": "f21",
+      "kind": "liest",
+      "text": "Eigene Tabelle v1: § 62a StBerG und KI-Kompetenz als Stichworte"
+    },
+    {
+      "time": "2026-12-17T23:02:59+00:00",
+      "who": "f21",
+      "kind": "recherchiert",
+      "text": "Was die Bundessteuerberaterkammer zum KI-Einsatz in Kanzleien vorgibt und was § 62a StBerG genau verlangt"
+    },
+    {
+      "time": "2026-12-17T23:03:55+00:00",
+      "who": "f21",
+      "kind": "liest",
+      "text": "§ 62a StBerG: Textform, Verschwiegenheit mit Strafbelehrung, Unterauftragnehmer, Ausland nur bei vergleichbarem Schutz; bei Einzelmandat Einwilligung des Mandanten",
+      "source": "https://www.deubner-steuern.de/themen/digitalisierung-steuerberatung/ki/62a-stberg.html"
+    },
+    {
+      "time": "2026-12-17T23:03:55+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "Mein Posteingang wertet konkrete Mandantenmails aus; nach IWW-Auffassung braucht die Kanzlei dann Mandanteneinwilligung. Ich liefere die Einwilligungsklausel gleich mit"
     }
   ]
 }
