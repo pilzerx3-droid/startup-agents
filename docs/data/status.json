@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:32:00+00:00",
-  "running": false,
-  "round": 22,
+  "updated_at": "2026-12-17T16:32:07+00:00",
+  "running": true,
+  "round": 23,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f08",
+    "f09",
+    "f10"
+  ],
   "superagent": {
     "summary": "Lauf 22: Lea, Karim und Sophie haben die Geschäftsmodelle abgeschlossen. Karims Pilotdesign ist das beste im Portfolio. Alle freigegeben.",
     "directives": [
@@ -238,7 +242,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: 49/89 €-Pakete, Kosten Rechnungserkennung pro Beleg, Partnerprovision Kassenanbieter, CAC rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -283,7 +287,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Paketpreise, Kanzlei-Provision, CAC über IHK-Veranstaltungen und Verbände (ZVEI, Bitkom, Silicon Saxony) rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 74,
       "scores": {
         "problem": 8,
@@ -568,7 +572,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Preis senken auf 3 €/Wohnung oder Jahrespaket 49 €, Partnerschaft Haus & Grund-Vereine, CAC rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 72,
       "scores": {
         "problem": 7,
@@ -1002,10 +1006,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:05:59+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T16:06:06+00:00",
       "text": "Lauf 9 startet mit Felix, Nina, David"
     },
@@ -1120,6 +1120,10 @@
     {
       "time": "2026-12-17T16:32:00+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:32:07+00:00",
+      "text": "Lauf 23 startet mit Felix, Nina, David"
     }
   ],
   "thoughts": [
