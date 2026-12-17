@@ -298,7 +298,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Suche Belege zu Wareneinsatzquoten und Preissteigerungen im Großhandel für Restaurants.",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt."
       },
@@ -333,7 +333,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Vergleiche Vermietet.de, Objego und Immocloud: Preise, Funktionen, Lücken.",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt."
       },
@@ -368,7 +368,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Prüfe CRA-Produktklassen und suche kleine deutsche Softwarehersteller als Beispielkunden.",
       "summaries": {
         "expertise": "Experten-Dossier Entwickler-Tools: KI-Coding-Tools sind Standard, aber das Vertrauen sinkt (Stack-Overflow-Survey: Mehrheit nutzt KI, fast die Hälfte misstraut der Genauigkeit, „fast richtiger“ Code kostet Zeit). Der Markt für KI-Assistenten ist von Großen besetzt. Neue Pflicht: Der EU Cyber Resilience Act verlangt ab 11.9.2026 Schwachstellenmeldungen, ab 11.12.2027 volle Anforderungen inkl. SBOM, Updates, CE-Kennzeichnung. KMU sind laut Fachleuten überfordert (über 200 Prüfpunkte), zwei Drittel der Open-Source-Community kennen den CRA kaum. Lücke: geführte, günstige CRA-Compliance für Kleinhersteller. Fünf Problemfelder benannt."
       },
@@ -1538,6 +1538,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Sophie: saubere Begründung, AI-Act-Abgrenzung stark – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:06:16+00:00",
+      "who": "f08",
+      "kind": "recherchiert",
+      "text": "Suche Belege zu Wareneinsatzquoten und Preissteigerungen im Großhandel für Restaurants."
+    },
+    {
+      "time": "2026-12-17T16:06:16+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Vergleiche Vermietet.de, Objego und Immocloud: Preise, Funktionen, Lücken."
+    },
+    {
+      "time": "2026-12-17T16:06:16+00:00",
+      "who": "f10",
+      "kind": "recherchiert",
+      "text": "Prüfe CRA-Produktklassen und suche kleine deutsche Softwarehersteller als Beispielkunden."
     }
   ]
 }
