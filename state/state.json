@@ -1000,7 +1000,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "denkt: Landratsämter machen Präsenz-Schulungen – ein digitaler Planer wäre deren Nachbereitung",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
@@ -2027,24 +2027,6 @@
   ],
   "session_start_round": 50,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:39:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnfrageProfi: KI-Kosten vernachlässigbar, Großhändlerdeal stark, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:39:20+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KanzleiKompass: DStV-Kanal gut, DATEV-Bedingungen offen, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:40:18+00:00",
-      "who": "f02",
-      "kind": "schreibt",
-      "text": "Pitch um Kanzlei-Partnerprogramm mit Beispielrechnung einer Kanzlei"
-    },
     {
       "time": "2026-12-17T16:40:18+00:00",
       "who": "f03",
@@ -3254,6 +3236,26 @@
       "who": "f14",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:58:21+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Landratsamt Donau-Ries 'How To Vereinsfeste' (04/2026): Meldung 1 Woche, ab 200 Gäste 4 Wochen, Sanitätsdienst ca. 12–17 €/h",
+      "source": "https://www.donau-ries.de/files/regionalportal/Ehrenamt/Fortbildungen/2026-04-14%20How%20To%20Vereinsfeste.pdf"
+    },
+    {
+      "time": "2026-12-17T17:58:21+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "ARAG nutzt eine Veranstaltungs-Checkliste als Werbung für Ausfallversicherung – Versicherer sehen den Wert",
+      "source": "https://www.arag.de/vereinsversicherung/veranstaltungsplanung-checkliste/"
+    },
+    {
+      "time": "2026-12-17T17:58:21+00:00",
+      "who": "f15",
+      "kind": "denkt",
+      "text": "Landratsämter machen Präsenz-Schulungen – ein digitaler Planer wäre deren Nachbereitung"
     }
   ]
 }
