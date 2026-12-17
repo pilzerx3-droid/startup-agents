@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:42:51+00:00",
+  "updated_at": "2026-12-17T17:43:00+00:00",
   "running": true,
   "round": 51,
   "phases": [
@@ -307,7 +307,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "recherchiert: Kanzleien mit Heilberufe-Schwerpunkt: ETL Gesundheitswesen, Ecovis KSO, Rödl",
+      "current_activity": "fertig: Leitfaden, Kontaktliste und Anschreiben abgegeben",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -1550,18 +1550,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:51:15+00:00",
-      "who": "f10",
-      "kind": "schreibt",
-      "text": "Landingpage mit CRA-Betroffenheitscheck und Erstgespräch-Formular"
-    },
-    {
-      "time": "2026-12-17T16:51:16+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Rechner zeigt Nutzen sofort, freigegeben"
-    },
-    {
       "time": "2026-12-17T16:51:16+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2032,6 +2020,18 @@
       "kind": "recherchiert",
       "text": "Kanzleien mit Heilberufe-Schwerpunkt: ETL Gesundheitswesen, Ecovis KSO, Rödl",
       "source": "https://www.etl.de/branchen/gesundheitswesen/"
+    },
+    {
+      "time": "2026-12-17T17:43:00+00:00",
+      "who": "f02",
+      "kind": "entscheidet",
+      "text": "Gespräche zuerst mit Kanzleien, Praxen über deren Empfehlung – Verordnungs-Zuordnung als Kaufargument testen"
+    },
+    {
+      "time": "2026-12-17T17:43:00+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Leitfaden, Kontaktliste und Anschreiben abgegeben"
     }
   ]
 }
