@@ -778,7 +778,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "denkt: Solar-Installateure: hoher Auftragswert, viele Anfragen, wenig Zeit – Startbranche prüfen.",
+      "current_activity": "fertig: AnfrageProfi: Sofortantwort und Qualifizierung für PV-Installateure, 149 €/Monat.",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt."
       },
@@ -813,7 +813,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "denkt: Schulung oder Nischen-Workflow? Prüfe Steuerkanzleien als Branche.",
+      "current_activity": "entscheidet: Nischen-Workflow schlägt Schulung: Mandanten-Posteingang für Steuerkanzleien, KI-Kompetenznachweis inklusive.",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt."
       },
@@ -1953,6 +1953,26 @@
       "who": "f01",
       "kind": "fertig",
       "text": "Markt NRW: ca. 0,9 Mrd. € ungenutzter Entlastungsbetrag (Schätzung), Wettbewerber gelistet."
+    },
+    {
+      "time": "2026-12-17T16:15:15+00:00",
+      "who": "f20",
+      "kind": "entscheidet",
+      "text": "Start mit PV- und Speicher-Installateuren: Nachfrage sinkt, jede Anfrage zählt mehr.",
+      "source": "https://www.solarserver.de/2026/03/20/zveh-fruehjahrkonjunkturumfrage-e-handwerk-zieht-sich-aus-photovoltaik-zurueck/"
+    },
+    {
+      "time": "2026-12-17T16:15:15+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "AnfrageProfi: Sofortantwort und Qualifizierung für PV-Installateure, 149 €/Monat."
+    },
+    {
+      "time": "2026-12-17T16:15:15+00:00",
+      "who": "f21",
+      "kind": "entscheidet",
+      "text": "Nischen-Workflow schlägt Schulung: Mandanten-Posteingang für Steuerkanzleien, KI-Kompetenznachweis inklusive.",
+      "source": "https://www.bstbk.de/downloads/bstbk/digitalisierung/BStBK_FAQ-KI_end.pdf"
     }
   ]
 }
