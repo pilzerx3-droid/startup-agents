@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:43:00+00:00",
+  "updated_at": "2026-12-17T17:43:58+00:00",
   "running": true,
   "round": 51,
   "phases": [
@@ -1033,7 +1033,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Fachverband Deutsch (Landesverband NW) und QUA-LiS-Fachtage als Zugang zu Fachschaften",
       "score": 744,
       "scores": {
         "problem": 76,
@@ -1550,18 +1550,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T16:51:16+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "VermieterLeicht: Pflichten-Check hilfreich, Rechtsprüfung nötig, freigegeben"
-    },
-    {
-      "time": "2026-12-17T16:51:16+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: Betroffenheitscheck und Fristen stark, freigegeben"
-    },
-    {
       "time": "2026-12-17T16:52:18+00:00",
       "who": "f11",
       "kind": "schreibt",
@@ -2032,6 +2020,20 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Leitfaden, Kontaktliste und Anschreiben abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:43:57+00:00",
+      "who": "f03",
+      "kind": "liest",
+      "text": "Schulministerium NRW: telli heißt seit 18.05.2026 AIS.chat – keine Korrekturfunktion genannt",
+      "source": "https://www.schulministerium.nrw/18052026-umbenennung-des-laendergemeinsamen-ki-chatbotstelli-wird-aischat"
+    },
+    {
+      "time": "2026-12-17T17:43:58+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Fachverband Deutsch (Landesverband NW) und QUA-LiS-Fachtage als Zugang zu Fachschaften",
+      "source": "https://fachverband-deutsch.de"
     }
   ]
 }

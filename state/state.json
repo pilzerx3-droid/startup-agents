@@ -148,7 +148,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Fachverband Deutsch (Landesverband NW) und QUA-LiS-Fachtage als Zugang zu Fachschaften",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -1922,19 +1922,6 @@
   "session_start_round": 50,
   "thoughts": [
     {
-      "time": "2026-12-17T16:26:59+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Was kann DATEV-KI heute im Posteingang? Wie viele Kanzleien sind klein?"
-    },
-    {
-      "time": "2026-12-17T16:27:39+00:00",
-      "who": "f01",
-      "kind": "denkt",
-      "text": "Statt Provision je Stunde: monatliche Software-Gebühr für Anbieter. Rechtlich sauberer und planbarer.",
-      "source": "https://www.verbraucherzentrale.nrw/wissen/gesundheit-pflege/pflege-zu-hause/alltagshilfe-in-nrw-was-pflegebeduerftige-wissen-sollten-117094"
-    },
-    {
       "time": "2026-12-17T16:27:39+00:00",
       "who": "f01",
       "kind": "fertig",
@@ -3128,6 +3115,20 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Leitfaden, Kontaktliste und Anschreiben abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:43:57+00:00",
+      "who": "f03",
+      "kind": "liest",
+      "text": "Schulministerium NRW: telli heißt seit 18.05.2026 AIS.chat – keine Korrekturfunktion genannt",
+      "source": "https://www.schulministerium.nrw/18052026-umbenennung-des-laendergemeinsamen-ki-chatbotstelli-wird-aischat"
+    },
+    {
+      "time": "2026-12-17T17:43:58+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "Fachverband Deutsch (Landesverband NW) und QUA-LiS-Fachtage als Zugang zu Fachschaften",
+      "source": "https://fachverband-deutsch.de"
     }
   ]
 }
