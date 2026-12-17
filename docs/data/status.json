@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T22:50:50+00:00",
-  "running": false,
-  "round": 102,
+  "updated_at": "2026-12-17T22:50:52+00:00",
+  "running": true,
+  "round": 103,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit; die Rechtstexte-Runde v2 bringt bei jedem Team neue, belegte Produktregeln. In diesem Paket zeigt VermieterLeicht mit der heute beschlossenen Mietrechtsreform den Wert eines Pflichten-Lotsen, TellerMarge ergänzt Steuersatz-Logik und eine Kartellgrenze, SchnellZusage macht aus AGG und Löschfristen konkrete Funktionen. Ranking bleibt eng; echte Gespräche entscheiden.",
     "directives": [
@@ -125,7 +129,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 872,
       "scores": {
         "problem": 90,
@@ -965,7 +969,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 796,
       "scores": {
         "problem": 80,
@@ -1637,7 +1641,7 @@
       "phase_name": "Vertiefung: Rechtstexte und Risiken",
       "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
+      "current_activity": "Arbeitet an: Vertiefung: Rechtstexte und Risiken",
       "score": 724,
       "scores": {
         "problem": 70,
@@ -1796,10 +1800,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:53:04+00:00",
-      "text": "Lauf 88 startet mit Sophie, Felix, Nina"
-    },
-    {
       "time": "2026-12-17T19:53:08+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T22:50:50+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T22:50:52+00:00",
+      "text": "Lauf 103 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
