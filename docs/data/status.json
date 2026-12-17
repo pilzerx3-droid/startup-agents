@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:15:51+00:00",
-  "running": false,
-  "round": 13,
+  "updated_at": "2026-12-17T16:15:53+00:00",
+  "running": true,
+  "round": 14,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f02",
+    "f03",
+    "f04"
+  ],
   "superagent": {
     "summary": "Lauf 13: Mara schließt die Marktanalyse mit NRW-Zahlen ab, Max und Ida haben überzeugende Nischen gewählt. Alle freigegeben.",
     "directives": [
@@ -83,7 +87,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Rechnet die Zahl der Malerbetriebe ohne Software",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 76,
       "scores": {
         "problem": 8,
@@ -443,7 +447,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Rechnet Marktgröße nach Berufsgruppen und Steuerberater-Kanal",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 70,
       "scores": {
         "problem": 7,
@@ -803,7 +807,7 @@
       "phase_index": 2,
       "phase_name": "Marktanalyse & Wettbewerb",
       "progress_pct": 29,
-      "current_activity": "Prüft Konkurrenzangebote und Preisniveau für Lehrkräfte",
+      "current_activity": "Arbeitet an: Marktanalyse & Wettbewerb",
       "score": 64,
       "scores": {
         "problem": 7,
@@ -874,10 +878,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T13:22:45+00:00",
-      "text": "Tobias: Recherchiert Handwerk & KMU: Fachkräftemangel, Angebote, Nachfolge"
-    },
     {
       "time": "2026-12-17T13:23:08+00:00",
       "text": "Lea: Recherchiert Klima & Nachhaltigkeit: CO2-Berichtspflichten, Energie, Kreislaufwirtschaft"
@@ -993,6 +993,10 @@
     {
       "time": "2026-12-17T16:15:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:15:53+00:00",
+      "text": "Lauf 14 startet mit Jonas, Aylin, Tobias"
     }
   ],
   "thoughts": [
