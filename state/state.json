@@ -658,7 +658,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Wie viel geben Arbeitgeber für Familien-Benefits aus, und wie lange kauft HR?",
+      "current_activity": "fertig: FamilienZentrale: Benefit für Mittelständler, 6 €/Elternteil.",
       "summaries": {
         "expertise": "Experten-Dossier Familie & Alltag: Mental Load ist laut ZDF, R+V-Umfrage 2026 und Studien weit verbreitet, besonders bei Müttern; Betreuungslücken (Kita-Ausfälle, Ferien, Krankheit) und Termin-Chaos sind Hauptstressoren. Arbeitgeber spüren die Folgen (onlinemarketing.de: Belastung von Eltern nicht länger ignorieren). Wettbewerber: Familienkalender-Apps (Cozi, FamCal, TimeTree), Notion-Vorlagen, Familienservice-Dienstleister für Firmen (pme, Elternzeit-Beratung). Lücke: Organisationsassistent, der Termine, Fristen und Aufgaben aus Kita- und Schulmails extrahiert und fair verteilt, verkauft über Arbeitgeber als Benefit. Fünf Problemfelder benannt."
       },
@@ -728,7 +728,7 @@
       "attempts": 0,
       "status": "aktiv",
       "pivots": 0,
-      "current_activity": "recherchiert: Wie hoch ist die Entschädigung für Deutschlandticket-Inhaber wirklich?",
+      "current_activity": "entscheidet: Nur 1,50 € pro Verspätung ab 60 Min., Auszahlung erst ab 4 € – zu klein. Ich wechsle zu Jobticket für Arbeitgeber.",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt."
       },
@@ -1849,6 +1849,26 @@
       "who": "f19",
       "kind": "recherchiert",
       "text": "Wie hoch ist die Entschädigung für Deutschlandticket-Inhaber wirklich?"
+    },
+    {
+      "time": "2026-12-17T16:12:29+00:00",
+      "who": "f17",
+      "kind": "entscheidet",
+      "text": "Arbeitgeber zahlen: Familienservice ist nach § 3 Nr. 34a EStG steuerfrei – das ist mein Hebel.",
+      "source": "https://www.ihk.de/stuttgart/serviceleiste/fachkraeftesicherung/vereinbarkeit/betrieblich-unterstuetzte-kinderbetreuung-679156"
+    },
+    {
+      "time": "2026-12-17T16:12:30+00:00",
+      "who": "f17",
+      "kind": "fertig",
+      "text": "FamilienZentrale: Benefit für Mittelständler, 6 €/Elternteil."
+    },
+    {
+      "time": "2026-12-17T16:12:30+00:00",
+      "who": "f19",
+      "kind": "entscheidet",
+      "text": "Nur 1,50 € pro Verspätung ab 60 Min., Auszahlung erst ab 4 € – zu klein. Ich wechsle zu Jobticket für Arbeitgeber.",
+      "source": "https://www.bahn.de/faq/deutschlandticket-verspaetung-erstattung"
     }
   ]
 }
