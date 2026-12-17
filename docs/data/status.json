@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:46:39+00:00",
+  "updated_at": "2026-12-17T17:46:49+00:00",
   "running": true,
   "round": 52,
   "phases": [
@@ -583,7 +583,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "denkt: Ab 2027 dürfen Großkunden weniger fragen – Bankgespräch wird wichtigster Auslöser, Fragebogen-Druck sinkt",
+      "current_activity": "fertig: Leitfaden, Kontakte und Anschreiben abgegeben",
       "score": 780,
       "scores": {
         "problem": 80,
@@ -1568,12 +1568,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T16:54:10+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "HR-Landingpage mit Kitamail-Beispiel und Demo-Anfrage"
-    },
-    {
-      "time": "2026-12-17T16:54:10+00:00",
       "who": "f18",
       "kind": "schreibt",
       "text": "Landingpage mit Betrugs-Check oben, Gutschein-Warteliste und Abo-Anfrage"
@@ -2055,6 +2049,12 @@
       "who": "f05",
       "kind": "denkt",
       "text": "Ab 2027 dürfen Großkunden weniger fragen – Bankgespräch wird wichtigster Auslöser, Fragebogen-Druck sinkt"
+    },
+    {
+      "time": "2026-12-17T17:46:49+00:00",
+      "who": "f05",
+      "kind": "fertig",
+      "text": "Leitfaden, Kontakte und Anschreiben abgegeben"
     }
   ]
 }
