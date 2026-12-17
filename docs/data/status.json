@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:54:51+00:00",
-  "running": false,
-  "round": 96,
+  "updated_at": "2026-12-17T19:54:54+00:00",
+  "running": true,
+  "round": 97,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f13",
+    "f14",
+    "f15"
+  ],
   "superagent": {
     "summary": "Runde 2 Kundengespräche: alle 21 haben eine versandfertige Erstnachricht und klare Bestätigungskriterien. Der nächste echte Fortschritt hängt an menschlichen Gesprächen.",
     "directives": [
@@ -375,7 +379,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 820,
       "scores": {
         "problem": 80,
@@ -1299,7 +1303,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 772,
       "scores": {
         "problem": 78,
@@ -1467,7 +1471,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 6,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Kundengespräche (Runde 2).",
+      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
       "score": 744,
       "scores": {
         "problem": 74,
@@ -1794,10 +1798,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:51:39+00:00",
-      "text": "Lauf 82 startet mit David, Elif, Paul"
-    },
-    {
       "time": "2026-12-17T19:51:43+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1912,6 +1912,10 @@
     {
       "time": "2026-12-17T19:54:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:54:54+00:00",
+      "text": "Lauf 97 startet mit Hannah, Ben, Clara"
     }
   ],
   "thoughts": [
