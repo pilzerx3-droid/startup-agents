@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T19:54:34+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T19:54:38+00:00",
+  "running": false,
   "round": 94,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,22 +13,18 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 93,
-    "founder_tasks": 278,
+    "runs": 94,
+    "founder_tasks": 281,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f04",
-    "f05",
-    "f06"
-  ],
+  "batch": [],
   "superagent": {
     "summary": "Runde 2 Kundengespräche: alle 21 haben eine versandfertige Erstnachricht und klare Bestätigungskriterien. Der nächste echte Fortschritt hängt an menschlichen Gesprächen.",
     "directives": [
       "Echte Gespräche vor weiterer Dokumentenarbeit."
     ],
-    "updated_at": "2026-12-17T19:54:32+00:00"
+    "updated_at": "2026-12-17T19:54:38+00:00"
   },
   "startups": [
     {
@@ -208,10 +204,10 @@
       "one_liner": "MeisterZeit macht aus Fotos und einer Sprachnachricht per WhatsApp in wenigen Minuten ein fertiges Angebot für kleine Malerbetriebe – ohne neue Software.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 6,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "score": 856,
       "scores": {
         "problem": 86,
@@ -221,15 +217,11 @@
         "qualitaet": 90
       },
       "rank": 3,
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Maler-Innungen und Großhändler-Theken) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
       "landing_page": "startups/f04/",
       "history": [
-        {
-          "round": 21,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
         {
           "round": 28,
           "event": "Phase freigegeben: Pitch"
@@ -265,6 +257,10 @@
         {
           "round": 87,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 94,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -275,7 +271,7 @@
         "Pitch": "Pitch mit Demo-Folge: Maler schickt 3 Fotos + 40-Sekunden-Sprachnachricht → MeisterZeit fragt 2 Rückfragen (Deckenhöhe, Farbe) → Angebot als PDF mit Positionen nach Betriebs-Preisliste in ca. 4 Minuten → Maler gibt mit 'OK' frei. Großhändler-Pilot: ein Farbengroßhändler (Ziel MEGA eG-Niederlassung oder regional), 20 Betriebe, 3 Monate gratis, Erfolgsmaß Zeit je Angebot (Ziel unter 10 statt 45 Minuten) und Übergang ins Abo (Ziel 50 %). Preis 39 €/Monat, Break-even 115 Betriebe. Ask 35 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit Demo-Bildstrecke (5 Schritte, 08:12–08:17: Sprachnachricht → Rückfrage → Angebot → OK), Pilotangebot über Farbengroßhändler und Pilotanmeldung (Betrieb, E-Mail, WhatsApp-Nummer, Großhändler). Getestet. Formulare zeigen eine Bestätigung, senden aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Wizard of Oz – WhatsApp-Business-Nummer, Sprachnachricht wird per KI transkribiert, Tobias erstellt mit Vorlage und Preisliste das Angebot, Ziel unter 10 Minuten.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: 1 Farbengroßhändler-Niederlassung (Zielliste MEGA eG, regionale Händler), Theken-Aktion an 4 Vormittagen (Demo am Tablet, Aufsteller mit QR, Gratis-Pilot), Wochenziele: W1–2 Niederlassung gewinnen, W3–4 Theken-Aktion → 12 Betriebe, W5–6 → 20 Betriebe, W7–13 Nutzung ≥ 5 Angebote/Betrieb, ab Monat 4 zahlend (Ziel 10). Kennzahlen: Zeit bis Angebot < 10 min, Auftragsquote, Wechsel ins Abo 50 %. Abbruch: < 8 Betriebe nach Theken-Aktion. Rechtliches inkl. WhatsApp-Business-API, AV-Vertrag. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet: 12-Fragen-Leitfaden für Maler (Zeit je Angebot, liegen gelassene Anfragen, Software-Historie, Demo, Preis 39 €) plus Großhändler-Fragen; Schwellen 8/12 ≥30 min je Angebot, 6/12 sagen Gratis-Test mit Folgepreis zu, 1/4 Großhändler gibt Theken-Termin. Recherche: MEGA eG mit über 5.600 Malern an 120+ Standorten, VFG-Verbund mit ca. 40 Großhändlern/220 Verkaufsstellen als Plan B; DHZ zeigt, dass Malerbetriebe bereits KI-Assistenten für Angebote nutzen. 20 Kontakte: MEGA, VFG, Brillux, Innungen Bochum/Dortmund, HWK Dortmund, Fachmedien. E-Mail, LinkedIn, Theken-Leitfaden fertig.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Maler-Innungen und Großhändler-Theken, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Fotos aus Kundenwohnungen, Sprachnachrichten, Kunden- und Betriebsdaten, AGB-Kernpunkte. Top-Risiken: Fotos aus Wohnungen (DSGVO Art. 5, 6); WhatsApp Business API (Art. 44 ff. DSGVO); Haftung für Angebotsfehler (BGB §§ 305 ff.). Anwältin prüft: Haftungsbegrenzung, Drittlandtransfer WhatsApp.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 600 Malerbetriebe in Monat 36, Umsatz ca. 23400 €/Monat; Break-even inkl. Gehalt Monat 12; Finanzierungsbedarf ca. 4900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Muss ich dafür eine neue App lernen?“) und Passt-zu-mir-Check ergänzt.",
@@ -796,10 +792,10 @@
       "one_liner": "Der 9-Tage-Basisbericht nach dem freiwilligen EU-Standard (VS, ehem. VSME) für Zulieferer mit 20–250 Mitarbeitern – fertig für Bank- und Kundenanfragen, ab 1.490 €.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 6,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "score": 800,
       "scores": {
         "problem": 78,
@@ -809,15 +805,11 @@
         "qualitaet": 90
       },
       "rank": 10,
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Einkaufsabteilungen großer Kunden (Zulieferer-Programm)) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
       "landing_page": "startups/f05/",
       "history": [
-        {
-          "round": 22,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
         {
           "round": 29,
           "event": "Phase freigegeben: Pitch"
@@ -853,6 +845,10 @@
         {
           "round": 87,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 94,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -863,7 +859,7 @@
         "Pitch": "Pitch mit Musterbericht-Ausschnitt (VSME Basismodul B3 Energie & Treibhausgase: Strom 410 MWh, davon 35 % erneuerbar, Scope 1 120 t CO2e, Scope 2 marktbasiert 95 t; B8 Belegschaft) und Validierungsplan: 5 Bankberater-Interviews (Sparkassen/Volksbanken, Firmenkunden) mit Leitfaden; Erfolg = mindestens 3 von 5 bestätigen, dass VSME-Basismodul ihren ESG-Fragebogen abdeckt, und 1 Berater empfiehlt Pilotkunden. Festpreis 1.490 €, Break-even 4 Berichte/Monat. Ask 25 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit Musterbericht-Vorschau (B3 Energie/THG, fiktiv), 9-Tage-Ablauf, Festpreis 1.490 €/Folgejahr 690 €/Fragebogen-Service 190 € und Erstgespräch-Formular (Unternehmen, Anlass). Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: erster Bericht als Dienstleistung mit Tabellenvorlage und Emissionsfaktoren (UBA/BAFA), Zeit je Bericht messen (Ziel 10–12 h).",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anfragen an 10 Firmenkundenberater (Sparkassen/Volksbanken der Region, LinkedIn + Filialtelefon) → 5 Interviews in Woche 3–5 (Leitfaden); Ziel 2 Pilotkunden über Empfehlung bis Woche 8, Berichte bis Woche 10; parallel 2 IHK-Veranstaltungen. Erste 100 Kunden: realistisch 20 Berichte im 1. Jahr (Kapazität 12/Monat). Kennzahlen: Interviews mit Zustimmung ≥ 3/5, Lieferzeit 9 Tage, Stunden je Bericht ≤ 12. Abbruch: < 3 von 5 Bankern sehen Nutzen → Fokus Fragebogen-Service. Rechtliches inkl. Berufshaftpflicht, keine Prüfungsleistung. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet und Annahmen aktualisiert: Der freiwillige Standard heißt jetzt VS (DIHK, Okt. 2026), gilt bis 1.000 Beschäftigte, Value-Chain-Cap ab 2027 begrenzt Kundenanfragen – das Bankgespräch wird der wichtigere Auslöser. KfW-Panel: 37 % der Mittelständler ab 50 Beschäftigten werden im Kreditgespräch auf Nachhaltigkeit angesprochen. 12-Fragen-Leitfaden (5 Bank, 7 Zulieferer) mit Schwellen 3/5 Banker, 4/8 Zulieferer akzeptieren 1.490 €. 20 Kontakte: Sparkassen/Volksbank Ruhr, DSGV, KfW Research, fünf IHKs mit VS-Webinaren, DRSC, Effizienz-Agentur NRW, NRW.BANK, Metall-Unternehmerverband. Drei Anschreiben fertig.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Einkaufsabteilungen großer Kunden (Zulieferer-Programm), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Unternehmensdaten (Energie, Personal-Kennzahlen aggregiert), Kontaktdaten, AGB-Kernpunkte. Top-Risiken: Haftung für Kennzahlen (BGB § 634 ff., § 280); Greenwashing (UWG § 5, RL (EU) 2024/825); Personaldaten (DSGVO Art. 5). Anwältin prüft: Vertragsmuster mit Haftungsbegrenzung, Abgrenzung zu Prüfungsleistungen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 90 Berichtskunden (Folgejahr 690 €) in Monat 36, Umsatz ca. 11043 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 2900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist der VS-Standard für uns Pflicht?“) und Passt-zu-mir-Check ergänzt.",
@@ -880,10 +876,10 @@
       "one_liner": "Retouren-Ursachenanalyse und Größenhinweise für Shopify-Modehändler mit 0,5–5 Mio. € Umsatz – zeigt, welche Artikel wegen Passform zurückkommen, und senkt die Quote.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 6,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 7,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "Nächste Vertiefung: Recht (Aktualisierung).",
       "score": 800,
       "scores": {
         "problem": 80,
@@ -893,15 +889,11 @@
         "qualitaet": 88
       },
       "rank": 11,
-      "directive": "Nächste Runde: Gesprächsleitfaden mit den Ergebnissen aus Markt-Update schärfen.",
-      "feedback": "Klarer Hauptkanal (Shopify App Store) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht.",
+      "directive": "Ohne echte Gespräche keine weiteren Annahmen: Ergebnisse eintragen, sobald vorhanden.",
+      "feedback": "Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräche selbst stehen noch aus.",
       "pivots": 0,
       "landing_page": "startups/f06/",
       "history": [
-        {
-          "round": 22,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
         {
           "round": 29,
           "event": "Phase freigegeben: Pitch"
@@ -937,6 +929,10 @@
         {
           "round": 87,
           "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 94,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
         }
       ],
       "summaries": {
@@ -947,7 +943,7 @@
         "Pitch": "Pitch: Beispielrechnung 1-Mio.-Shop – Ø Warenkorb 70 €, ca. 14.300 Bestellungen/Jahr, Retourenquote 40 % → 5.700 Retouren à ca. 15 € Prozesskosten ≈ 86 T€/Jahr; 30 % Passformretouren auf Problemartikeln, Fit-Hinweis senkt diese um 20 % (Annahme) → ca. 340 Retouren weniger, ≈ 5 T€ Kosten plus gerettete Marge ≈ 9–10 T€/Jahr gegenüber 1,8 T€ Abo (Pro 149 €). Pilotdesign: 3 Shops, Problemartikel zufällig halbiert, 8 Wochen, Retourenquote je Artikel, Kontrollgruppe gegen Saison. Ask 30 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Retouren-Rechner (Umsatz, Warenkorb, Quote → Retouren/Jahr und Einsparung; Beispiel 1 Mio. € → 5.714 Retouren, ca. 9.600 € Einsparung; Annahmen gekennzeichnet), 3-Schritte-Erklärung und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Analyse per CSV-Export aus Shopify statt App, Fit-Hinweise per Theme-Snippet manuell eingebaut.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 Kontakt zu 10 Shopify-Agenturen mit Modefokus (Shopify-Partnerverzeichnis) → 3 Agenturpartner mit 15 % Provision; Woche 3–5 3 Pilotshops, Woche 5–13 A/B-Pilot 8 Wochen; parallel Shopify-App-Review vorbereiten. Erste 100 Kunden nach App-Store-Start (Monat 6–12). Kennzahlen: ≥ 15 % weniger Passformretouren, Conversion stabil, Agentur-Empfehlungen. Abbruch: Pilot < 10 % Reduktion → Produkt auf reine Analyse umstellen oder einstellen. Menschen-Checkliste inkl. Shopify-Partnerkonto.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. EHI Retourenmanagement 2026: 67,8 % der Modehändler über 20 % Quote, Kosten je Retoure meist unter 10 €, über ein Viertel kennt die Kosten nicht – unsere 15-€-Annahme wird oberes Szenario, 8 € kommt als vorsichtiges dazu. 12-Fragen-Leitfaden für Händler plus Agentur-Fragen; Schwellen 7/10 kennen Top-Artikel aber nicht den Grund, 4/10 zahlen ≥79 €, 2/4 Agenturen bringen Pilotshops; Plan B: Audit für 490 €. 20 Kontakte: Latori, tante-e, eBakery, ecom flow, NICCOS u. a. Agenturen, EHI, Uni Bamberg, Händlerbund, bevh, Fachpresse. Drei Anschreiben fertig.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Shopify App Store, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte: Impressum-Entwurf (§ 5 DDG), Datenschutz-Gliederung für Bestell- und Retourendaten mit Kundendaten der Shops (Auftragsverarbeitung), AGB-Kernpunkte. Top-Risiken: Auftragsverarbeitung (Art. 28 DSGVO); Shopify-Bedingungen (Shopify Partner Terms); Irreführende Größenhinweise (UWG § 5). Anwältin prüft: AV-Vertrag, AGB auf Shopify-Bedingungen abstimmen.",
         "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 220 Shops in Monat 36, Umsatz ca. 33000 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 600 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt.",
@@ -1798,10 +1794,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:51:23+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
-    {
       "time": "2026-12-17T19:51:25+00:00",
       "text": "Lauf 80 startet mit Tobias, Lea, Karim"
     },
@@ -1916,81 +1908,13 @@
     {
       "time": "2026-12-17T19:54:34+00:00",
       "text": "Lauf 94 startet mit Tobias, Lea, Karim"
+    },
+    {
+      "time": "2026-12-17T19:54:38+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f05",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:00+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:01+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Klarer Hauptkanal (Maler-Innungen und Großhändler-Theken) und messbare Zielzahl; realistisch, wenn der Formula"
-    },
-    {
-      "time": "2026-12-17T19:53:01+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Klarer Hauptkanal (Einkaufsabteilungen großer Kunden (Zulieferer-Programm)) und messbare Zielzahl; realistisch"
-    },
-    {
-      "time": "2026-12-17T19:53:01+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Klarer Hauptkanal (Shopify App Store) und messbare Zielzahl; realistisch, wenn der Formulardienst vorher steht"
-    },
-    {
-      "time": "2026-12-17T19:53:06+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
-    {
-      "time": "2026-12-17T19:53:06+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Plane die ersten 90 Tage mit Zielzahl und Budget"
-    },
-    {
-      "time": "2026-12-17T19:53:06+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Marketing-Plan 90 Tage fertig"
-    },
-    {
-      "time": "2026-12-17T19:53:06+00:00",
-      "who": "f08",
-      "kind": "denkt",
-      "text": "Welcher Kanal erreicht meine Zielgruppe am günstigsten?"
-    },
     {
       "time": "2026-12-17T19:53:06+00:00",
       "who": "f08",
@@ -2398,6 +2322,78 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FeedbackFuchs: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:54:36+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:54:36+00:00",
+      "who": "f04",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:54:37+00:00",
+      "who": "f04",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:54:37+00:00",
+      "who": "f05",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:54:37+00:00",
+      "who": "f05",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:54:37+00:00",
+      "who": "f05",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:54:37+00:00",
+      "who": "f06",
+      "kind": "liest",
+      "text": "Lese Markt-Update und Marketing-Plan"
+    },
+    {
+      "time": "2026-12-17T19:54:37+00:00",
+      "who": "f06",
+      "kind": "schreibt",
+      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
+    },
+    {
+      "time": "2026-12-17T19:54:38+00:00",
+      "who": "f06",
+      "kind": "fertig",
+      "text": "Leitfaden v2 und Erstnachricht fertig"
+    },
+    {
+      "time": "2026-12-17T19:54:38+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "MeisterZeit: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:54:38+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "GrünAntwort: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
+    },
+    {
+      "time": "2026-12-17T19:54:38+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "RetourRadar: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
     }
   ]
 }
