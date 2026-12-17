@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T17:51:10+00:00",
-  "running": true,
+  "updated_at": "2026-12-17T17:51:35+00:00",
+  "running": false,
   "round": 53,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,24 +13,20 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 52,
-    "founder_tasks": 155,
+    "runs": 53,
+    "founder_tasks": 158,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f07",
-    "f08",
-    "f09"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Lauf 52: Drei weitere Gründer bereiten Kundengespräche vor, und die Recherche verändert Annahmen. GrünAntwort muss auf den neuen freiwilligen Standard (VS) und den Value-Chain-Cap ab 2027 reagieren; das stärkt den Bank-Auslöser und schwächt den Kunden-Fragebogen. RetourRadar korrigiert seine Kostenannahme nach der EHI-Studie nach unten. MeisterZeit hat mit MEGA eG und VFG zwei konkrete Vertriebswege. Spitze bleiben PflegeKompass, CRA-Ready und MeisterZeit.",
+    "summary": "Lauf 53: SchnellZusage, TellerMarge und VermieterLeicht bereiten Gespräche vor. VermieterLeicht hat mit der Haus & Grund-Befragung 2026 die beste Datenbasis dieses Laufs und passt den Kanal an die ältere Zielgruppe an. TellerMarge findet mit schwankenden Einkaufspreisen ein neues Argument. SchnellZusage bleibt das schwächste Modell, ehrlich mit klarem Abbruchkriterium. Neun von 21 Gründern haben die Gesprächsvorbereitung jetzt abgeschlossen.",
     "directives": [
-      "Alle: Annahmen aus Pitch und Modell an neue Quellen anpassen, auch wenn die Zahlen schlechter werden.",
-      "Alle: Erfolgsschwellen und Plan B vor dem ersten Gespräch festlegen.",
+      "Alle: Zielgruppe nach Alter und Kanal prüfen; wer telefoniert lieber, wer liest Mails?",
+      "Alle: Abbruchkriterien sichtbar halten und nach 10 Gesprächen anwenden.",
       "Alle: Menschen-Checklisten an Lukas übergeben; Top-Startups zuerst starten."
     ],
-    "updated_at": "2026-12-17T17:48:04+00:00"
+    "updated_at": "2026-12-17T17:51:35+00:00"
   },
   "startups": [
     {
@@ -379,6 +375,148 @@
       }
     },
     {
+      "id": "f08",
+      "founder": "Felix",
+      "background": "Hobbykoch und Food-Blogger",
+      "field": "Essen & Gastronomie",
+      "name": "TellerMarge",
+      "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht unter die Zielmarge rutscht – mit Preisvorschlag.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich erstelle die Liste mit 60 Kölner Restaurants und frage DEHOGA Nordrhein nach einem Vortrag.",
+      "score": 792,
+      "scores": {
+        "problem": 80,
+        "markt": 74,
+        "umsetzbarkeit": 80,
+        "geschaeftsmodell": 78,
+        "qualitaet": 84
+      },
+      "rank": 6,
+      "directive": "Liste mit 60 Kölner Restaurants erstellen, DEHOGA Nordrhein und IG Gastro anfragen, erste 5 Besuche machen.",
+      "feedback": "Gute lokale Vorbereitung mit IHK-Köln-Anlaufstellen und einer klugen Produktidee aus der Recherche: Alarm auch für günstiger gewordene Gerichte. Leitfaden ist alltagsnah (Besuchszeiten, Rechnungsformat, Kasse). Risiko: Ob Inhaber:innen wöchentlich Rechnungen fotografieren, ist der Knackpunkt; Plan B über digitale Großhändler-Rechnungen ist richtig.",
+      "pivots": 0,
+      "landing_page": "startups/f08/",
+      "history": [
+        {
+          "round": 2,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 9,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 16,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 23,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 30,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 37,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 44,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 53,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Kassen-Schnittstellen geklärt – ready2order hat eine öffentlich dokumentierte API, Lightspeed Restaurant bietet API und Integrationsmarktplatz (Apicbase, FoodNotify, ordio sind integriert), orderbird öffnet Daten vor allem über Partner. Wettbewerber: Apicbase und gastronovi (umfassende Warenwirtschaft, Preise auf Anfrage, Größenordnung 100–300+ €/Monat), FoodNotify, meez (USA, Rezeptkalkulation ab ca. 15–40 $/Monat). Lücke: einfacher Alarm aus Rechnungsfotos für kleine Betriebe unter 89 €/Monat. Zielgruppe ca. 70 Tsd. Speiserestaurants (Schätzung, Destatis/DEHOGA zu verifizieren).",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Erkennungskosten je Rechnung ca. 1–4 Cent (Dokumenten-KI), bei 60 Rechnungen/Monat unter 3 €. Preise 49 € (Basis) / 89 € (mit Kassenanbindung) + optional 149 € Einrichtung. Partnermodell ready2order: Integration über öffentliche API, Listung als Integrationspartner, 20 % Empfehlungsprovision an ready2order-Vertriebspartner bzw. Co-Marketing; ready2order hat ein Affiliate-Programm. CAC: Direkt 150–250 €, über Kassenpartner/Gastro-Berater ca. 100 €. Break-even bei ca. 70 Restaurants.",
+        "Pitch": "Pitch mit Beispielrechnung 40-Plätze-Restaurant: Umsatz ca. 600 T€/Jahr, Wareneinsatz 30 % = 180 T€; Preissteigerungen bei 5 Hauptzutaten unbemerkt 3 Monate → ca. 2–4 T€ Margenverlust/Jahr; mit TellerMarge Preisanpassung nach 2 Wochen → ca. 3 T€ gerettet bei 588–1.068 €/Jahr Kosten. Erstpartner: ready2order (öffentliche API, Affiliate-Programm; Listung angestrebt, noch nicht angefragt). Ask 30 T€; Break-even 70 Restaurants.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Margen-Rechner (Gericht, Verkaufspreis, Zutat, Menge, alter/neuer Einkaufspreis, Ziel-Marge → Marge vorher/nachher, Warnung und Preisvorschlag; Beispiel Lachs 24→29 €/kg: Marge 73→69 %, Vorschlag 24,40 statt 23,50 €) und Warteliste mit Kassensystem-Abfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: 5 Restaurants schicken Rechnungsfotos per WhatsApp, Felix pflegt Rezepturen in einer Tabelle und schickt wöchentlich den Margenalarm.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan in einer Stadt (Köln, hohe Restaurantdichte): Woche 1–2 Liste 60 inhabergeführte Restaurants, Besuch nachmittags 14–17 Uhr + Gespräche am Großmarkt; Woche 3–4 5 Pilotrestaurants (Concierge, kostenlos 6 Wochen); Woche 5–10 wöchentlicher Margenalarm; Woche 11–13 Umwandlung, Ziel 4 zahlende, dann Empfehlungen + ready2order-Anfrage. Erste 100 Kunden bis Monat 9 über Kassenpartner. Kennzahlen: Preisanpassungen je Betrieb, gerettete Marge, Zahlungsbereitschaft. Abbruch: < 3 von 5 passen Preise an oder < 2 zahlen. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Köln vorbereitet. Recherche: Einkaufspreise springen in beide Richtungen (HOGAPAGE 05/2026: Eier +15 %, Kaffee +11 %, Butter −25 %), Gäste sparen (Forsa 58 %) – neues Argument: Alarm zeigt auch Gerichte, die günstiger wurden. 12-Fragen-Leitfaden mit Schwellen (8/12 kennen Marge pro Gericht nicht, 6/12 fotografieren wöchentlich, 5 Pilotzusagen, 3/12 ≥49 €); Plan B digitale Großhändler-Rechnungen. 20 Kontakte aus IHK-Köln-Liste: DEHOGA Nordrhein, IG Gastro, KölnBusiness, Zentrale Anlaufstelle Gastronomie, Branchengremium, METRO, ready2order, Gastro-Gründerpreis, Berater, Fachpresse. Drei Anschreiben fertig."
+      }
+    },
+    {
+      "id": "f09",
+      "founder": "Nina",
+      "background": "Immobilienmaklerin",
+      "field": "Wohnen & Immobilien",
+      "name": "VermieterLeicht",
+      "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich schreibe 3 Haus & Grund-Ortsvereine mit dem Vortragsangebot an.",
+      "score": 788,
+      "scores": {
+        "problem": 80,
+        "markt": 72,
+        "umsetzbarkeit": 82,
+        "geschaeftsmodell": 74,
+        "qualitaet": 86
+      },
+      "rank": 7,
+      "directive": "3 Ortsvereine mit dem Vortragsangebot anschreiben und die Vorlagen von einer Fachanwältin prüfen lassen.",
+      "feedback": "Sehr gut: Vermieterbefragung 2026 liefert harte Zahlen (58 % mit 1–5 Einheiten, 29,5 % Betriebskosten-Konflikte, 59 % über 60), und die Gründerin zieht die richtige Folgerung für Kanal und Ansprache. Fristen Ende 2026 und 30.09.2027 sind echte Vortragsaufhänger. Kleine Schwäche: Die genauen Ortsvereine in Bochum/Dortmund/Essen sind noch nicht verifiziert.",
+      "pivots": 0,
+      "landing_page": "startups/f09/",
+      "history": [
+        {
+          "round": 2,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 9,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 16,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 23,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 30,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 37,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 44,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 53,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
+        "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
+        "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Pflichten-Check (Wohnungen, Heizungsart, Warmwasser-Großanlage, Neuvermietung → Liste der Pflichten: Nebenkostenfrist § 556 BGB, Rauchmelder, HeizkostenV, CO2-Kostenaufteilung, Legionellenprüfung, Energieausweis, Mietpreisbremse, Kappungsgrenze; allgemeine Übersicht, keine Einzelfallberatung) und Warteliste mit Ortsvereins-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig).",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: Haus & Grund-Vermieterbefragung 2026 (24.000 Antworten) – 58 % vermieten 1–5 Einheiten, 59 % sind 60–79 Jahre, 29,5 % der Konflikte drehen sich um Betriebskosten, 90 % verwalten selbst. Konkrete Fristen als Vortragsaufhänger: fernablesbare Zähler bis Ende 2026, Heizungsprüfung bis 30.09.2027. Folge: Gewinnung per Vortrag und Telefon statt App-Werbung. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (5/12 verpasste Frist, 7/12 Aufwand/Streit, 6/12 ≥49 €, 1/3 Ortsvereine sagt Vortrag zu). 20 Kontakte: drei NRW-Landesverbände, Ortsvereine Bochum/Dortmund/Essen, VHS, Verbraucherzentrale, Messdienstleister, Schornsteinfeger-Innung, Fachanwälte. Drei Anschreiben fertig."
+      }
+    },
+    {
       "id": "f05",
       "founder": "Lea",
       "background": "Nachhaltigkeitsberaterin",
@@ -399,7 +537,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 86
       },
-      "rank": 6,
+      "rank": 8,
       "directive": "Landingpage auf VS umstellen und die 10 Bankberater-Anfragen verschicken; nach 5 Gesprächen auswerten.",
       "feedback": "Sehr gut recherchiert: VS statt VSME, Value-Chain-Cap ab 2027 und KfW-Panel-Zahlen (37 % ab 50 Beschäftigten) sind belegt und werden ehrlich in ihre Folgen übersetzt. Leitfaden trennt Banken und Zulieferer, Schwellen und Plan B sind klar. Risiko: Der Cap kann die Nachfrage aus Kundenanfragen senken; das Geschäft hängt stärker an Bankempfehlungen, die noch unbewiesen sind.",
       "pivots": 0,
@@ -470,7 +608,7 @@
         "geschaeftsmodell": 74,
         "qualitaet": 84
       },
-      "rank": 7,
+      "rank": 9,
       "directive": "Shopify-Partnerkonto anlegen, Pitch-Rechnung mit 8-€-Szenario neu rechnen und 4 Agenturen anschreiben.",
       "feedback": "Ehrliche Korrektur: EHI 2026 zeigt Kosten je Retoure meist unter 10 €, die 15-€-Annahme wird zum oberen Szenario. Leitfaden prüft gut, ob Händler den Grund ihrer Retouren kennen. Agenturliste ist konkret, aber keine Agentur ist nachweislich modespezialisiert. Plan B (Audit 490 €) ist sinnvoll. Geschäftsmodell wird durch niedrigere Kosten je Retoure schwächer.",
       "pivots": 0,
@@ -521,72 +659,6 @@
       }
     },
     {
-      "id": "f08",
-      "founder": "Felix",
-      "background": "Hobbykoch und Food-Blogger",
-      "field": "Essen & Gastronomie",
-      "name": "TellerMarge",
-      "one_liner": "Margenalarm für inhabergeführte Restaurants: Großhandelsrechnungen fotografieren, und TellerMarge meldet, welches Gericht unter die Zielmarge rutscht – mit Preisvorschlag.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
-      "score": 784,
-      "scores": {
-        "problem": 80,
-        "markt": 74,
-        "umsetzbarkeit": 80,
-        "geschaeftsmodell": 78,
-        "qualitaet": 80
-      },
-      "rank": 8,
-      "directive": "Übergib die Menschen-Checkliste und erstelle die Restaurantliste.",
-      "feedback": "Konkreter Stadtpilot mit Besuchsplan, klare Abbruchregel. Launchbereit.",
-      "pivots": 0,
-      "landing_page": "startups/f08/",
-      "history": [
-        {
-          "round": 2,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 9,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 16,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 23,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 30,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 37,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 44,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Kassen-Schnittstellen geklärt – ready2order hat eine öffentlich dokumentierte API, Lightspeed Restaurant bietet API und Integrationsmarktplatz (Apicbase, FoodNotify, ordio sind integriert), orderbird öffnet Daten vor allem über Partner. Wettbewerber: Apicbase und gastronovi (umfassende Warenwirtschaft, Preise auf Anfrage, Größenordnung 100–300+ €/Monat), FoodNotify, meez (USA, Rezeptkalkulation ab ca. 15–40 $/Monat). Lücke: einfacher Alarm aus Rechnungsfotos für kleine Betriebe unter 89 €/Monat. Zielgruppe ca. 70 Tsd. Speiserestaurants (Schätzung, Destatis/DEHOGA zu verifizieren).",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Erkennungskosten je Rechnung ca. 1–4 Cent (Dokumenten-KI), bei 60 Rechnungen/Monat unter 3 €. Preise 49 € (Basis) / 89 € (mit Kassenanbindung) + optional 149 € Einrichtung. Partnermodell ready2order: Integration über öffentliche API, Listung als Integrationspartner, 20 % Empfehlungsprovision an ready2order-Vertriebspartner bzw. Co-Marketing; ready2order hat ein Affiliate-Programm. CAC: Direkt 150–250 €, über Kassenpartner/Gastro-Berater ca. 100 €. Break-even bei ca. 70 Restaurants.",
-        "Pitch": "Pitch mit Beispielrechnung 40-Plätze-Restaurant: Umsatz ca. 600 T€/Jahr, Wareneinsatz 30 % = 180 T€; Preissteigerungen bei 5 Hauptzutaten unbemerkt 3 Monate → ca. 2–4 T€ Margenverlust/Jahr; mit TellerMarge Preisanpassung nach 2 Wochen → ca. 3 T€ gerettet bei 588–1.068 €/Jahr Kosten. Erstpartner: ready2order (öffentliche API, Affiliate-Programm; Listung angestrebt, noch nicht angefragt). Ask 30 T€; Break-even 70 Restaurants.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Margen-Rechner (Gericht, Verkaufspreis, Zutat, Menge, alter/neuer Einkaufspreis, Ziel-Marge → Marge vorher/nachher, Warnung und Preisvorschlag; Beispiel Lachs 24→29 €/kg: Marge 73→69 %, Vorschlag 24,40 statt 23,50 €) und Warteliste mit Kassensystem-Abfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: 5 Restaurants schicken Rechnungsfotos per WhatsApp, Felix pflegt Rezepturen in einer Tabelle und schickt wöchentlich den Margenalarm.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan in einer Stadt (Köln, hohe Restaurantdichte): Woche 1–2 Liste 60 inhabergeführte Restaurants, Besuch nachmittags 14–17 Uhr + Gespräche am Großmarkt; Woche 3–4 5 Pilotrestaurants (Concierge, kostenlos 6 Wochen); Woche 5–10 wöchentlicher Margenalarm; Woche 11–13 Umwandlung, Ziel 4 zahlende, dann Empfehlungen + ready2order-Anfrage. Erste 100 Kunden bis Monat 9 über Kassenpartner. Kennzahlen: Preisanpassungen je Betrieb, gerettete Marge, Zahlungsbereitschaft. Abbruch: < 3 von 5 passen Preise an oder < 2 zahlen. Menschen-Checkliste."
-      }
-    },
-    {
       "id": "f12",
       "founder": "Paul",
       "background": "Landwirt der dritten Generation",
@@ -607,7 +679,7 @@
         "geschaeftsmodell": 78,
         "qualitaet": 80
       },
-      "rank": 9,
+      "rank": 10,
       "directive": "Übergib die Menschen-Checkliste und schreibe das KBM an.",
       "feedback": "Winterplan passt zum Arbeitsrhythmus der Betriebe, Einrichtung vor Ort realistisch. Launchbereit.",
       "pivots": 0,
@@ -673,7 +745,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 80
       },
-      "rank": 10,
+      "rank": 11,
       "directive": "Übergib die Menschen-Checkliste und starte die Videoproduktion.",
       "feedback": "Saubere Messung der Kaufquote, rechtliche Punkte (MDR, HWG) erkannt. Launchbereit.",
       "pivots": 0,
@@ -739,7 +811,7 @@
         "geschaeftsmodell": 76,
         "qualitaet": 82
       },
-      "rank": 11,
+      "rank": 12,
       "directive": "Übergib die Menschen-Checkliste; entscheide bis 21.12., ob Variante A möglich ist.",
       "feedback": "Ehrliche Einschätzung, dass Weihnachten zu knapp ist; Plan B mit Budget und Ziel konkret. Launchbereit.",
       "pivots": 0,
@@ -782,72 +854,6 @@
         "Pitch": "Pitch: Deckungsbeitrag bei 34 € ca. 17 €/Monat (50 %) nach Paten-Personalkosten ca. 15 € und Tools ca. 2 €. Erster Test: Weihnachts-Gutscheinaktion 'TechPate schenken' (3 Monate, 99 €) ab Mitte Dezember online, Ziel 40 Gutscheine, Messung Einlösequote und Übergang ins Abo (Ziel 40 %). Preistest 19 vs. 34 € folgt im Januar. Ask 40 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit Betrugs-Check als erstem Nutzenargument (Enkeltrick-SMS-Beispiel), Leistungen (fester Pate, Fernzugriff mit Zustimmung und nie beim Online-Banking, 34 €), Gutscheinangebot 3 Monate 99 € und kombiniertem Formular Gutschein-Warteliste/Abo-Anfrage. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Emil ist selbst erster Pate für 10 Familien, Telefon + Fernwartungstool, Protokoll je Anruf.",
         "Go-to-Market & Launch-Plan": "Ehrlich: Weihnachten 2026 ist in 7 Tagen; ohne Gewerbe und Zahlungsdienst ist die Aktion kaum noch machbar. Plan: falls Menschen-Checkliste bis 21.12. erledigt, Last-Minute-PDF-Gutschein (Budget 150 € Facebook-Anzeigen an Kinder 35–60, Facebook-Gruppen, Freundeskreis) Ziel 15 statt 40; sonst Plan B Muttertag/Vatertag 2027 mit Ziel 40 Gutscheinen (Budget 400 €: 250 € Anzeigen, 150 € Karten für 2 Apotheken). 90 Tage: 10 Familien-Pilot ab Januar, Preistest 19/34 €. Abbruch: < 10 Gutscheine oder < 30 % Übergang ins Abo. Menschen-Checkliste."
-      }
-    },
-    {
-      "id": "f09",
-      "founder": "Nina",
-      "background": "Immobilienmaklerin",
-      "field": "Wohnen & Immobilien",
-      "name": "VermieterLeicht",
-      "one_liner": "Der Pflichten-Lotse für private Vermieter mit 1–10 Wohnungen: Pflichtenkalender, Nebenkosten-Check und Vorlagen – ab 49 € im Jahr.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "denkt: Fristen Ende 2026 und September 2027 sind der perfekte Vortragsaufhänger für Ortsvereine",
-      "score": 768,
-      "scores": {
-        "problem": 78,
-        "markt": 72,
-        "umsetzbarkeit": 80,
-        "geschaeftsmodell": 74,
-        "qualitaet": 80
-      },
-      "rank": 12,
-      "directive": "Übergib die Menschen-Checkliste und schreibe 3 Ortsvereine an.",
-      "feedback": "Vortragsplan passt zur Zielgruppe, Rechtsprüfung eingeplant. Launchbereit.",
-      "pivots": 0,
-      "landing_page": "startups/f09/",
-      "history": [
-        {
-          "round": 2,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 9,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 16,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 23,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 30,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 37,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 44,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: RDG-Grenze geklärt – nach BGH I ZR 113/20 (Smartlaw, 2021) ist ein Generator/Prüfsystem ohne individuelle Prüfung eines konkreten Einzelfalls durch einen Menschen keine Rechtsdienstleistung; Pflichtenkalender und regelbasierter Nebenkosten-Check sind damit gestaltbar, individuelle Einzelfallauskunft nicht. Wettbewerberpreise je Einheit: Objego (Free + Plus/Premium, wenige €/Einheit), Immocloud (ab ca. 1–3 €/Einheit), Vermietet.de (Basis kostenlos, Premium ca. 5–10 €/Monat). VermieterLeicht mit 6 €/Wohnung liegt darüber – braucht klaren Zusatznutzen. Zielgruppe: ca. 3–4 Mio. private Kleinvermieter (Schätzung Haus & Grund/Destatis).",
-        "Geschäftsmodell & Preise": "Neuer Preis: Start 49 €/Jahr (bis 5 Wohnungen), Plus 89 €/Jahr (bis 10) statt 6 €/Wohnung/Monat; damit im Preisband von Objego/Immocloud, Zusatznutzen Nebenkosten-Check. Kanal Haus & Grund-Vorteilspartner (Württemberg-Liste 2026 als Vorbild): 20 % Mitgliederrabatt, CAC ca. 15 € statt ca. 45 € über Ads (Schätzung). Bruttomarge ca. 85 %, LTV ca. 150 € bei 3 Jahren Bindung (Schätzung). 12 Monate: 900 zahlende Kunden, ca. 50 T€ ARR, Kosten gedeckt ab ca. 900, Gründerinnengehalt ab ca. 1.300 Kunden (Monat 16–18).",
-        "Pitch": "Pitch: Pilot mit einem Haus & Grund-Ortsverein in NRW (Ziel 80 Mitglieder in 3 Monaten über Vortrag 'Was ändert sich 2027 für Vermieter' und Mitgliederrabatt 20 %). Danach Gespräch mit Landesverband Haus & Grund Rheinland Westfalen bzw. Westfalen über Vorteilspartnerliste. Kernbotschaft: Ergänzung, keine Konkurrenz zur Rechtsberatung des Vereins. Preis 49/89 €/Jahr. Ask 25 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit funktionierendem Pflichten-Check (Wohnungen, Heizungsart, Warmwasser-Großanlage, Neuvermietung → Liste der Pflichten: Nebenkostenfrist § 556 BGB, Rauchmelder, HeizkostenV, CO2-Kostenaufteilung, Legionellenprüfung, Energieausweis, Mietpreisbremse, Kappungsgrenze; allgemeine Übersicht, keine Einzelfallberatung) und Warteliste mit Ortsvereins-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig).",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung."
       }
     },
     {
@@ -1194,6 +1200,77 @@
       }
     },
     {
+      "id": "f07",
+      "founder": "Sophie",
+      "background": "HR-Managerin in einem Mittelständler",
+      "field": "Personal & Recruiting",
+      "name": "SchnellZusage",
+      "one_liner": "Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Rechtstexte und Risiken",
+      "deepen_count": 1,
+      "progress_pct": 100,
+      "current_activity": "Ich sende die JOIN-Partneranfrage ab und vereinbare die ersten 5 Betriebsgespräche.",
+      "score": 712,
+      "scores": {
+        "problem": 72,
+        "markt": 62,
+        "umsetzbarkeit": 78,
+        "geschaeftsmodell": 62,
+        "qualitaet": 82
+      },
+      "rank": 18,
+      "directive": "JOIN-Partneranfrage absenden und 5 Betriebsgespräche führen; nach 5 Gesprächen Zwischenstand zu H2 (konkrete Verluste) melden.",
+      "feedback": "Solide und ehrlich: StepStone-Erwartung von einer Woche und DGFP-Befund sind belegt, die Lücke bei JOIN ist geprüft, und es wird offen gesagt, dass Abspringen nur indirekt belegt ist. Vier Hypothesen mit Schwellen und klarem Einstellkriterium. Schwäche bleibt das Geschäftsmodell: Es hängt an einer JOIN-Partnerschaft, die noch nicht existiert.",
+      "pivots": 0,
+      "landing_page": "startups/f07/",
+      "history": [
+        {
+          "round": 1,
+          "event": "Phase freigegeben: Einarbeitung & Expertise"
+        },
+        {
+          "round": 8,
+          "event": "Phase freigegeben: Idee & Problem"
+        },
+        {
+          "round": 15,
+          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
+        },
+        {
+          "round": 22,
+          "event": "Phase freigegeben: Geschäftsmodell & Preise"
+        },
+        {
+          "round": 29,
+          "event": "Phase freigegeben: Pitch"
+        },
+        {
+          "round": 36,
+          "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 43,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 53,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Ehrlicher Befund – JOIN (Gemeinsam einstellen, Interviewplanung), Personio Recruiting, softgarden und Recruitee haben Team-Feedback, Interviewplanung und Erinnerungen bereits; Terminbuchungstools (meetergo, Koalendar) decken Self-Scheduling ab. Verbleibende Lücke: Betriebe ohne ATS (Postfach-Recruiting) und Fachabteilungen ohne Login (Meister, Schichtleitung) mit SMS/Teams-Ein-Klick-Entscheidung plus SLA-Ampel. Lücke kleiner als gedacht; Fokus auf Betriebe ohne ATS oder mit JOIN-Free.",
+        "Geschäftsmodell & Preise": "Geschäftsmodell: Entscheidung für Erweiterung statt Konkurrenz. JOIN hat eine Integrationsseite, Partnerprogramm und Make-Anbindung; SchnellZusage wird Add-on (JOIN, später Personio-Marktplatz) plus Postfach-Modus für Betriebe ohne ATS. Preise 49 € (Postfach, bis 10 Stellen) / 79 € (ATS-Add-on). CAC ca. 200–300 €. Break-even bei ca. 65 Kunden; Zahlen tragen knapp – Gesamturteil: mittleres Potenzial, abhängig von JOIN-Partnerschaft.",
+        "Pitch": "Pitch: JOIN-Partnerschaft als Hebel – Listung auf der JOIN-Integrationsseite, Co-Marketing an JOIN-Kunden, Umsetzung über Make/API; Ziel 40 Kunden über JOIN in 9 Monaten. Abbruchkriterien: (1) keine JOIN-Listung oder Co-Marketing-Zusage bis Monat 4, (2) weniger als 15 zahlende Kunden bis Monat 6, (3) Antwortzeit-Verbesserung im Pilot unter 30 %, (4) JOIN baut gleiche Funktion selbst. Dann Einstellung oder Wechsel zu Personio-Marktplatz. Preis 49/79 €, Break-even 65 Kunden. Ask 20 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit SLA-Ampel-Demo (Tabelle mit grün/gelb/rot nach Wartezeit), SMS-Beispiel und Warteliste für JOIN-Kunden. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). Anfrage an JOIN-Partnerprogramm als Text vorbereitet, noch nicht versendet (kein Absenderkonto). MVP-Ansatz: Make-Szenario JOIN → SMS-Dienst → Statusrückschreibung, erst für 3 Pilotbetriebe.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1 JOIN-Partneranfrage versenden (Entwurf liegt vor), Woche 1–4 3 Pilotbetriebe aus Warteliste/regionalen KMU (Handwerk, Logistik), Woche 4–12 Pilot mit Messung Zeit bis Rückmeldung. Abbruchkriterien angewendet: Monat 4 ohne JOIN-Listung → Personio-Marktplatz prüfen; < 15 zahlende Kunden bis Monat 6 oder < 30 % Verbesserung → einstellen. Erste 100 Kunden nur mit JOIN-Kanal realistisch. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche vorbereitet. Recherche: 61 % der Bewerbenden erwarten Rückmeldung binnen einer Woche (StepStone via IHK Lüneburg-Wolfsburg), DGFP betont Zusammenspiel HR/Fachbereich; JOIN nennt 2025/26 nur Job Studio als Neuheit, keine Freigabe-Funktion. Ehrlich: Abspringen wegen Wartezeit nur indirekt belegt. 12-Fragen-Leitfaden mit vier Hypothesen und Schwellen (6/10 Fachabteilung als Engpass, 4/10 konkreter Verlust, 3/10 Pilot mit Folgepreis); sonst einstellen. 20 Kontakte: JOIN Partnerschaft/API, Make, Personio- und Recruitee-Marketplace, DGFP, KOFA, HWK Dortmund, IHK Bochum, bpa NRW, Logistikverbände. Drei Anschreiben fertig."
+      }
+    },
+    {
       "id": "f15",
       "founder": "Clara",
       "background": "Eventplanerin",
@@ -1214,7 +1291,7 @@
         "geschaeftsmodell": 66,
         "qualitaet": 78
       },
-      "rank": 18,
+      "rank": 19,
       "directive": "Übergib die Menschen-Checkliste und schreibe 10 Agenturen an.",
       "feedback": "Realistischer Plan, Abbruch im Monat 4 konsequent. Launchbereit.",
       "pivots": 0,
@@ -1257,72 +1334,6 @@
         "Pitch": "Pitch fokussiert auf Versicherungsbüros als schnellen Zahler (900 €/Jahr, Entscheidung beim Büroinhaber, Nutzen: Kontaktanlass und Cross-Selling Veranstaltungshaftpflicht). Förderung: DSEE-Programm 100xDigital (Förderrunde, über Paritätischen angekündigt) für Vereine/Partner, NRW-Programm '2.000 x 1.000 Euro' für digitales Ehrenamt, Hessen 'Ehrenamt digitalisiert'. Pilot: 3 Versicherungsbüros, je 20 Vereine. Ask 25 T€.",
         "MVP & Landingpage": "MVP: Landingpage mit interaktiver 10-Schritte-Fest-Checkliste (Genehmigung, Ausschank-Gestattung, GEMA, Haftpflicht, Helfer, Hygiene, Kasse, Sanitätsdienst, Abbau; Zähler), Nutzen für Versicherungsbüros (900 €/Jahr) und Anfrageformular. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Checkliste als geteiltes Dokument mit Vorlagen je Gemeinde, ein Versicherungsbüro als Pilotpartner.",
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste."
-      }
-    },
-    {
-      "id": "f07",
-      "founder": "Sophie",
-      "background": "HR-Managerin in einem Mittelständler",
-      "field": "Personal & Recruiting",
-      "name": "SchnellZusage",
-      "one_liner": "Tempo-Add-on für Betriebe mit JOIN oder ohne Bewerbermanagement: Fachabteilung entscheidet per SMS mit einem Klick, SLA-Ampel zeigt, wo Bewerbungen liegen bleiben.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Kundengespräche vorbereiten",
-      "deepen_count": 0,
-      "progress_pct": 100,
-      "current_activity": "fertig: Gesprächsunterlagen abgegeben",
-      "score": 704,
-      "scores": {
-        "problem": 72,
-        "markt": 62,
-        "umsetzbarkeit": 76,
-        "geschaeftsmodell": 64,
-        "qualitaet": 78
-      },
-      "rank": 19,
-      "directive": "Übergib die Menschen-Checkliste und versende die JOIN-Anfrage.",
-      "feedback": "Abbruchkriterien konsequent angewendet; Erfolg hängt an JOIN. Launchbereit mit Vorbehalt.",
-      "pivots": 0,
-      "landing_page": "startups/f07/",
-      "history": [
-        {
-          "round": 1,
-          "event": "Phase freigegeben: Einarbeitung & Expertise"
-        },
-        {
-          "round": 8,
-          "event": "Phase freigegeben: Idee & Problem"
-        },
-        {
-          "round": 15,
-          "event": "Phase freigegeben: Marktanalyse & Wettbewerb"
-        },
-        {
-          "round": 22,
-          "event": "Phase freigegeben: Geschäftsmodell & Preise"
-        },
-        {
-          "round": 29,
-          "event": "Phase freigegeben: Pitch"
-        },
-        {
-          "round": 36,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 43,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Ehrlicher Befund – JOIN (Gemeinsam einstellen, Interviewplanung), Personio Recruiting, softgarden und Recruitee haben Team-Feedback, Interviewplanung und Erinnerungen bereits; Terminbuchungstools (meetergo, Koalendar) decken Self-Scheduling ab. Verbleibende Lücke: Betriebe ohne ATS (Postfach-Recruiting) und Fachabteilungen ohne Login (Meister, Schichtleitung) mit SMS/Teams-Ein-Klick-Entscheidung plus SLA-Ampel. Lücke kleiner als gedacht; Fokus auf Betriebe ohne ATS oder mit JOIN-Free.",
-        "Geschäftsmodell & Preise": "Geschäftsmodell: Entscheidung für Erweiterung statt Konkurrenz. JOIN hat eine Integrationsseite, Partnerprogramm und Make-Anbindung; SchnellZusage wird Add-on (JOIN, später Personio-Marktplatz) plus Postfach-Modus für Betriebe ohne ATS. Preise 49 € (Postfach, bis 10 Stellen) / 79 € (ATS-Add-on). CAC ca. 200–300 €. Break-even bei ca. 65 Kunden; Zahlen tragen knapp – Gesamturteil: mittleres Potenzial, abhängig von JOIN-Partnerschaft.",
-        "Pitch": "Pitch: JOIN-Partnerschaft als Hebel – Listung auf der JOIN-Integrationsseite, Co-Marketing an JOIN-Kunden, Umsetzung über Make/API; Ziel 40 Kunden über JOIN in 9 Monaten. Abbruchkriterien: (1) keine JOIN-Listung oder Co-Marketing-Zusage bis Monat 4, (2) weniger als 15 zahlende Kunden bis Monat 6, (3) Antwortzeit-Verbesserung im Pilot unter 30 %, (4) JOIN baut gleiche Funktion selbst. Dann Einstellung oder Wechsel zu Personio-Marktplatz. Preis 49/79 €, Break-even 65 Kunden. Ask 20 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit SLA-Ampel-Demo (Tabelle mit grün/gelb/rot nach Wartezeit), SMS-Beispiel und Warteliste für JOIN-Kunden. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). Anfrage an JOIN-Partnerprogramm als Text vorbereitet, noch nicht versendet (kein Absenderkonto). MVP-Ansatz: Make-Szenario JOIN → SMS-Dienst → Statusrückschreibung, erst für 3 Pilotbetriebe.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1 JOIN-Partneranfrage versenden (Entwurf liegt vor), Woche 1–4 3 Pilotbetriebe aus Warteliste/regionalen KMU (Handwerk, Logistik), Woche 4–12 Pilot mit Messung Zeit bis Rückmeldung. Abbruchkriterien angewendet: Monat 4 ohne JOIN-Listung → Personio-Marktplatz prüfen; < 15 zahlende Kunden bis Monat 6 oder < 30 % Verbesserung → einstellen. Erste 100 Kunden nur mit JOIN-Kanal realistisch. Menschen-Checkliste."
       }
     },
     {
@@ -1461,10 +1472,6 @@
   "log": [
     {
       "time": "2026-12-17T16:57:21+00:00",
-      "text": "CRA-Ready ist launchbereit!"
-    },
-    {
-      "time": "2026-12-17T16:57:21+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
     {
@@ -1578,33 +1585,13 @@
     {
       "time": "2026-12-17T17:48:06+00:00",
       "text": "Lauf 53 startet mit Sophie, Felix, Nina"
+    },
+    {
+      "time": "2026-12-17T17:51:35+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T16:56:36+00:00",
-      "who": "f06",
-      "kind": "schreibt",
-      "text": "Go-to-Market: 3 Pilotshops über Shopify-Agenturen"
-    },
-    {
-      "time": "2026-12-17T16:56:36+00:00",
-      "who": "f07",
-      "kind": "schreibt",
-      "text": "Go-to-Market: JOIN-Kontakt, 3 Pilotbetriebe, Abbruchkriterien"
-    },
-    {
-      "time": "2026-12-17T16:56:37+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: Terminplan realistisch, launchbereit"
-    },
-    {
-      "time": "2026-12-17T16:56:37+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Agenturkanal und Pilot klar, launchbereit"
-    },
     {
       "time": "2026-12-17T16:56:37+00:00",
       "who": "superagent",
@@ -2078,6 +2065,30 @@
       "who": "f09",
       "kind": "denkt",
       "text": "Fristen Ende 2026 und September 2027 sind der perfekte Vortragsaufhänger für Ortsvereine"
+    },
+    {
+      "time": "2026-12-17T17:51:18+00:00",
+      "who": "f09",
+      "kind": "fertig",
+      "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T17:51:34+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: ehrlich und sauber, aber Modell hängt an JOIN"
+    },
+    {
+      "time": "2026-12-17T17:51:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: neues Argument aus Preisschwankungen, Foto-Disziplin bleibt Risiko"
+    },
+    {
+      "time": "2026-12-17T17:51:35+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: beste Datenbasis des Laufs, Kanal passt zur älteren Zielgruppe"
     }
   ]
 }
