@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:37:05+00:00",
-  "running": false,
-  "round": 25,
+  "updated_at": "2026-12-17T16:37:07+00:00",
+  "running": true,
+  "round": 26,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f17",
+    "f18",
+    "f19"
+  ],
   "superagent": {
     "summary": "Lauf 25: Ben rechnet die Leipziger Pilotökonomie mit 35 % Abbruchquote, Clara braucht Förderung bis zum Break-even, Luca erweitert PlaytestHub auf Community-Server.",
     "directives": [
@@ -928,7 +932,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Preis 6 € vs. Sachbezug-Budget, Partner für Betreuungsvermittlung, CAC über HR-Netzwerke und Benefit-Plattformen als Kanal rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -973,7 +977,7 @@
       "phase_index": 3,
       "phase_name": "Geschäftsmodell & Preise",
       "progress_pct": 43,
-      "current_activity": "Geschäftsmodell: Preis-Test 19/34 €, Paten-Auslastung, CAC über Anlass-Marketing (Banken, Verbraucherschutz-Kooperationen) rechnen.",
+      "current_activity": "Arbeitet an: Geschäftsmodell & Preise",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -1018,7 +1022,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Pivot: sucht eine neue Idee",
+      "current_activity": "Arbeitet an: Idee & Problem",
       "score": null,
       "scores": {},
       "rank": 21,
@@ -1046,10 +1050,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:11:36+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:11:39+00:00",
       "text": "Lauf 12 startet mit Sarah, Emil, Yasmin"
@@ -1165,6 +1165,10 @@
     {
       "time": "2026-12-17T16:37:05+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:37:07+00:00",
+      "text": "Lauf 26 startet mit Sarah, Emil, Yasmin"
     }
   ],
   "thoughts": [
