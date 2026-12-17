@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 47,
-    "founder_tasks": 145
+    "runs": 48,
+    "founder_tasks": 147
   },
   "startups": [
     {
@@ -1069,7 +1069,7 @@
         "launch": "90-Tage-Plan: Woche 1–2 Anfrage an pme Familienservice (Partnerschaft/Innovation) und 2 Benefit-Plattformen (Listung beantragen); Woche 2–6 1 Pilotarbeitgeber (Mittelstand 200–1.000 MA, HR über LinkedIn/IHK-Netzwerk) mit 20 Eltern; Woche 6–13 Pilot 8 Wochen. Wochenziele: 10 HR-Gespräche bis Woche 6. Erste 100 Kunden = 100 aktive Elternteile bis Monat 5 über Pilot + Plattform. Abbruch: Nutzung < 40 % nach 4 Wochen oder kein Partner bis Monat 6. Menschen-Checkliste inkl. AV-Vertrag."
       },
       "score": 764,
-      "rank": 13,
+      "rank": 14,
       "scores": {
         "problem": 78,
         "markt": 72,
@@ -1247,30 +1247,31 @@
       "field": "Vertrieb & Marketing für KMU",
       "startup_name": "AnfrageProfi",
       "one_liner": "Antwort-Assistent für Solar- und Speicher-Installateure: beantwortet jede Anfrage in 5 Minuten, stellt die richtigen Rückfragen und bucht den Vor-Ort-Termin – direkt im Postfach.",
-      "phase_index": 6,
+      "phase_index": 7,
       "attempts": 0,
-      "status": "aktiv",
+      "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
+      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
         "markt": "Marktanalyse: PV-Fachbetriebe in Deutschland geschätzt 10–15 Tsd. (E-Handwerk, SHK, reine Solarteure; ZVEH: Teil zieht sich zurück), Zielsegment 3–30 MA mit eigenem Lead-Einkauf ca. 4–6 Tsd. Lead-Preise: Portale (Leospardo, Aroundhome, solar.red u. a.) verkaufen PV-Anfragen; Marktberichte nennen Größenordnungen von ca. 30–150 € je geteiltem bzw. exklusivem Lead (Schätzung, Preise meist nur auf Anfrage). Bei 50 Leads/Monat à 80 € = 4.000 € Leadkosten – Verlust jeder dritten Anfrage durch langsame Antwort kostet mehr als AnfrageProfi. Wettbewerber: CRM (HubSpot, Pipedrive), Branchensoftware (Solarplanit, Reonic, Enerix-Partner-Tools), Chatbots; keiner arbeitet im bestehenden Postfach.",
         "modell": "KI-Kosten je Anfrage: ca. 3–6 Cent (2–4 Modellaufrufe à ca. 3.000 Token mit kleinem/mittlerem Modell, Schätzung); auch bei 300 Anfragen/Monat unter 20 €. Preis 149 €/Monat (bis 150 Anfragen), 249 € (unbegrenzt). Großhändler-Deal (z. B. PV-Großhändler mit Installateur-Netzwerk): Großhändler bietet AnfrageProfi seinen Installateuren 3 Monate gratis an und erhält 20 % Umsatzbeteiligung; CAC ca. 120 € statt ca. 600 € direkt. Bruttomarge ca. 90 %. 12 Monate: 120 Betriebe ≈ 230 T€ ARR (Schätzung).",
         "pitch": "Pitch mit Zielpartner PV-Großhändler (Zielliste: Krannich Solar, BayWa r.e. Solar Trade, Memodo – nicht kontaktiert); Deal 3 Monate gratis für Installateure, 20 % Umsatzbeteiligung. Beispiel-Anfrage: Hausbesitzer 'PV mit Speicher, Einfamilienhaus' → Antwort in 4 Minuten mit 4 Rückfragen (Dachausrichtung/Fotos, Jahresverbrauch, Wallbox, Zeitfenster) und 3 Terminvorschlägen. Preis 149/249 €. Ask 40 T€; 120 Betriebe in 12 Monaten.",
-        "mvp": "MVP: Landingpage mit Beispiel-Anfrage (19:42) und Antwort (19:46, 4 Rückfragen + 3 Terminvorschläge, ohne Preiszusagen) plus Postfach-Zusammenfassung, Preis 149 €, Pilot 3 Monate gratis, Pilotanmeldung mit Großhändler-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Mail-Weiterleitung an AnfrageProfi, KI-Entwurf, in den ersten 2 Wochen Freigabe durch den Betrieb vor Versand."
+        "mvp": "MVP: Landingpage mit Beispiel-Anfrage (19:42) und Antwort (19:46, 4 Rückfragen + 3 Terminvorschläge, ohne Preiszusagen) plus Postfach-Zusammenfassung, Preis 149 €, Pilot 3 Monate gratis, Pilotanmeldung mit Großhändler-Feld. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Mail-Weiterleitung an AnfrageProfi, KI-Entwurf, in den ersten 2 Wochen Freigabe durch den Betrieb vor Versand.",
+        "launch": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste."
       },
-      "score": 804,
+      "score": 816,
       "rank": 4,
       "scores": {
-        "problem": 82,
-        "markt": 76,
+        "problem": 84,
+        "markt": 78,
         "umsetzbarkeit": 82,
-        "geschaeftsmodell": 82,
+        "geschaeftsmodell": 84,
         "qualitaet": 80
       },
-      "directive": "Plane im Go-to-Market 10 Pilotbetriebe und das Großhändler-Gespräch mit Wochenzielen.",
-      "feedback": "Beispiel zeigt den Nutzen sofort, klare Grenze bei Preiszusagen.",
+      "directive": "Übergib die Menschen-Checkliste und sprich 40 Installateure an.",
+      "feedback": "Pilot und Großhändler parallel geplant, klare Kennzahlen. Launchbereit.",
       "landing_page": "startups/f20/",
       "history": [
         {
@@ -1296,9 +1297,13 @@
         {
           "round": 41,
           "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 48,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
         }
       ],
-      "last_round": 41
+      "last_round": 48
     },
     {
       "id": "f21",
@@ -1307,30 +1312,31 @@
       "field": "KI-Werkzeuge für Nischen",
       "startup_name": "KanzleiKompass",
       "one_liner": "KI-Posteingang für kleine Steuerkanzleien (1–15 Mitarbeitende): sortiert Mandantenmails, erkennt fehlende Belege und Fristen, schreibt Antwortentwürfe – berufsrechtskonform.",
-      "phase_index": 6,
+      "phase_index": 7,
       "attempts": 0,
-      "status": "aktiv",
+      "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
+      "current_activity": "Launchbereit: wartet auf menschliche Umsetzung",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
         "markt": "Marktanalyse: Laut BStBK-Berufsstatistik rund 100 Tsd. Steuerberater; die Mehrheit der Praxen sind Einzel- und Kleinpraxen (Größenordnung 40–50 Tsd. Kanzleien, genaue Werte in BStBK-Statistik 2025 zu verifizieren). DATEV baut KI stark aus (Jahrespressekonferenz 2026, DATEV magazin 2026/02 und /09, Copilot): Schwerpunkt Buchhaltung, Belege, Recherche, Textassistenz; ein vollständiger Mandanten-Mailpostfach-Assistent mit Zuordnung und Nachforderungslogik ist nach meiner Recherche noch nicht Standard, aber DATEV ist der größte Risikofaktor. Weitere Wettbewerber: taxandbytes-gelistete Tools, Clara (agentische KI), Microsoft Copilot.",
         "modell": "Preis 39 € je Mitarbeitendem/Monat, mind. 99 €. Kanal DStV-Landesverbände (Steuerberaterverbände): Kooperationspartner-Modell mit Mitgliederrabatt 15 % und Webinar-Auftritten; CAC ca. 400 € je Kanzlei vs. ca. 1.200 € direkt (Schätzung). DATEV-Marktplatz: Listung erfordert Partnerprogramm (DATEV-Marktplatz-Partner), technische Prüfung und Schnittstellen-Nutzung über DATEVconnect; Gebühren und Bedingungen nicht öffentlich – bei DATEV anzufragen. Risiko bleibt, dass DATEV eigene KI-Funktionen ausbaut. LTV ca. 6.000 € (36 Monate, Ø 170 €). 12 Monate: 60 Kanzleien ≈ 120 T€ ARR (Schätzung).",
         "pitch": "Pitch mit DATEV-Abgrenzungsfolie: DATEV = Buchhaltung, Steuerdaten, DMS; KanzleiKompass = Posteingang (Mails, fehlende Belege, Antwortentwürfe), ergänzt DATEV über Schnittstelle statt zu konkurrieren. Anfrage an DATEV-Marktplatz als Entwurf vorbereitet (Partnerprogramm, Gebühren, Prüfprozess, DATEVconnect-Zugang) – noch nicht versendet, weil kein Firmenkonto/Absender existiert. Preis 39 €/MA. Ask 45 T€.",
-        "mvp": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte."
+        "mvp": "MVP: Landingpage mit Posteingang vorher (40 ungelesene Mails) und nachher (6 Aufgaben: Frist Grundsteuer-Einspruch, Belege an DATEV, fehlende Tankquittungen mit Nachforderungsentwurf, Antwortentwurf, Terminvorschläge), Berufsrecht-Block (§ 62a StBerG, EU, kein Training, Art. 4 KI-VO) und Pilotanmeldung. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Kopie des Kanzlei-Postfachs (Weiterleitung), tägliche Aufgabenliste per Mail, keine Schreibrechte.",
+        "launch": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste."
       },
-      "score": 760,
-      "rank": 14,
+      "score": 768,
+      "rank": 13,
       "scores": {
         "problem": 78,
         "markt": 72,
-        "umsetzbarkeit": 76,
+        "umsetzbarkeit": 78,
         "geschaeftsmodell": 76,
-        "qualitaet": 78
+        "qualitaet": 80
       },
-      "directive": "Plane im Go-to-Market das DStV-Webinar und 5 Pilotkanzleien mit Wochenzielen.",
-      "feedback": "Vorher/Nachher zeigt konkret, was die Kanzlei spart; Berufsrecht sichtbar.",
+      "directive": "Übergib die Menschen-Checkliste und frage den DStV-Landesverband an.",
+      "feedback": "Webinar-Kanal und Pilot sauber, Berufsrecht vollständig. Launchbereit.",
       "landing_page": "startups/f21/",
       "history": [
         {
@@ -1356,17 +1362,21 @@
         {
           "round": 41,
           "event": "Phase freigegeben: MVP & Landingpage"
+        },
+        {
+          "round": 48,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
         }
       ],
-      "last_round": 41
+      "last_round": 48
     }
   ],
   "superagent": {
-    "summary": "Lauf 47: Sarah und Emil schließen den Launch-Plan ab (Emil ehrlich: Weihnachten ist zu knapp, Plan B Muttertag). Yasmin hat den Pitch für SchichtStart mit Partnerangebot fertig.",
+    "summary": "Lauf 48: Max und Ida schließen den Launch-Plan ab. Damit sind 20 von 21 Startups launchbereit; nur SchichtStart braucht noch zwei Phasen.",
     "directives": [
       "Launchbereite Startups: Menschen-Checkliste an Lukas übergeben."
     ],
-    "updated_at": "2026-12-17T16:59:19+00:00"
+    "updated_at": "2026-12-17T16:59:47+00:00"
   },
   "log": [
     {
@@ -1856,39 +1866,23 @@
     {
       "time": "2026-12-17T16:59:22+00:00",
       "text": "Lauf 48 startet mit Max, Ida"
+    },
+    {
+      "time": "2026-12-17T16:59:47+00:00",
+      "text": "AnfrageProfi ist launchbereit!"
+    },
+    {
+      "time": "2026-12-17T16:59:47+00:00",
+      "text": "KanzleiKompass ist launchbereit!"
+    },
+    {
+      "time": "2026-12-17T16:59:47+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "session_start_round": 43,
   "thoughts": [
-    {
-      "time": "2026-12-17T16:24:16+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "LSB vermitteln statt kaufen – Zahler: Versicherungsbüro und Kommunen."
-    },
-    {
-      "time": "2026-12-17T16:24:16+00:00",
-      "who": "f16",
-      "kind": "schreibt",
-      "text": "game-Verband 2026: 956 Games-Unternehmen in Deutschland, Beschäftigung sinkt – kleiner, aber klarer Markt.",
-      "source": "https://www.game.de/en/german-games-industry-employees-companies-2026/"
-    },
-    {
-      "time": "2026-12-17T16:24:46+00:00",
-      "who": "f16",
-      "kind": "fertig",
-      "text": "Lücke bestätigt, Markt klein – international und pausierbar denken."
-    },
-    {
-      "time": "2026-12-17T16:24:47+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "Ben: Zahlungsproblem elegant gelöst, Ticketing als Andockpunkt – freigegeben."
-    },
     {
       "time": "2026-12-17T16:24:47+00:00",
       "who": "superagent",
@@ -3069,6 +3063,30 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchichtStart: klares Partnerangebot, freigegeben"
+    },
+    {
+      "time": "2026-12-17T16:59:46+00:00",
+      "who": "f20",
+      "kind": "schreibt",
+      "text": "Go-to-Market: 10 Pilotbetriebe, Großhändler-Gespräch"
+    },
+    {
+      "time": "2026-12-17T16:59:46+00:00",
+      "who": "f21",
+      "kind": "schreibt",
+      "text": "Go-to-Market: DStV-Webinar, 5 Pilotkanzleien"
+    },
+    {
+      "time": "2026-12-17T16:59:46+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: Pilot und Großhändler parallel, launchbereit"
+    },
+    {
+      "time": "2026-12-17T16:59:47+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: Webinar und Pilot sauber, launchbereit"
     }
   ]
 }
