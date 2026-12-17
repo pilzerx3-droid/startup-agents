@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:59:49+00:00",
+  "updated_at": "2026-12-17T15:59:57+00:00",
   "running": true,
   "round": 6,
   "phases": [
@@ -709,7 +709,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: Vertrieb & Marketing für KMU: Lead-Generierung, CRM-Nutzung, Website-Anfragen",
       "score": null,
       "scores": {},
       "rank": 20,
@@ -731,7 +731,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "Arbeitet an: Einarbeitung & Expertise",
+      "current_activity": "recherchiert: KI-Werkzeuge für Nischen: Einsatz in KMU, EU-KI-Verordnung, Branchen ohne Lösungen",
       "score": null,
       "scores": {},
       "rank": 21,
@@ -1205,6 +1205,18 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "PendelGeld (Yasmin): Geldwert pro Fahrgast evtl. zu klein, Rechtslage prüfen"
+    },
+    {
+      "time": "2026-12-17T15:59:57+00:00",
+      "who": "f20",
+      "kind": "recherchiert",
+      "text": "Vertrieb & Marketing für KMU: Lead-Generierung, CRM-Nutzung, Website-Anfragen"
+    },
+    {
+      "time": "2026-12-17T15:59:57+00:00",
+      "who": "f21",
+      "kind": "recherchiert",
+      "text": "KI-Werkzeuge für Nischen: Einsatz in KMU, EU-KI-Verordnung, Branchen ohne Lösungen"
     }
   ]
 }
