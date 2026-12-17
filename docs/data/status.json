@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T19:53:15+00:00",
-  "running": false,
-  "round": 89,
+  "updated_at": "2026-12-17T19:53:17+00:00",
+  "running": true,
+  "round": 90,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f13",
+    "f14",
+    "f15"
+  ],
   "superagent": {
     "summary": "Marketing-Pläne: Alle 21 haben jetzt einen 90-Tage-Plan mit Hauptkanal, Zielzahl und Budget. Engpass bleibt überall der fehlende Formulardienst, den nur ein Mensch einrichten kann.",
     "directives": [
@@ -458,7 +462,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 816,
       "scores": {
         "problem": 80,
@@ -1294,7 +1298,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 768,
       "scores": {
         "problem": 78,
@@ -1460,7 +1464,7 @@
       "phase_name": "Vertiefung: Marketing-Inhalte",
       "deepen_count": 5,
       "progress_pct": 100,
-      "current_activity": "Nächste Vertiefung: Marketing-Plan.",
+      "current_activity": "Arbeitet an: Vertiefung: Marketing-Inhalte",
       "score": 740,
       "scores": {
         "problem": 74,
@@ -1785,10 +1789,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:49:18+00:00",
-      "text": "Lauf 75 startet mit David, Elif, Paul"
-    },
-    {
       "time": "2026-12-17T19:49:22+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1903,6 +1903,10 @@
     {
       "time": "2026-12-17T19:53:15+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T19:53:17+00:00",
+      "text": "Lauf 90 startet mit Hannah, Ben, Clara"
     }
   ],
   "thoughts": [
