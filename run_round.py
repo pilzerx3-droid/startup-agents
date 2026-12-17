@@ -32,7 +32,11 @@ def schema_text(model):
 
 
 def pick_batch(state):
-    active = [s for s in state.startups if s["status"] == "aktiv"]
+    start = state.data.get("session_start_round")
+    active = [
+        s for s in state.startups
+        if s["status"] == "aktiv" and (start is None or (s["last_round"] or 0) <= start)
+    ]
     # Wer am längsten nicht dran war, kommt zuerst.
     active.sort(key=lambda s: (s["last_round"] is not None, s["last_round"] or 0, s["id"]))
     return active[: config.BATCH_SIZE]
@@ -42,8 +46,14 @@ def prepare():
     if os.path.exists(BATCH_FILE):
         sys.exit("Es gibt schon einen offenen Lauf (work/batch.json). Erst 'apply' ausführen.")
     state = State.load()
+    if state.data.get("batch"):
+        # Die letzte Sitzung wurde mitten im Paket beendet (z. B. Nutzungslimit).
+        state.log(f"Unterbrochenes Paket {', '.join(state.data['batch'])} wird neu gestartet")
     batch = pick_batch(state)
     if not batch:
+        if any(s["status"] == "aktiv" for s in state.startups):
+            print("SITZUNG FERTIG: Jeder aktive Gründer war in dieser Sitzung einmal dran.")
+            return
         state.log("Keine aktiven Startups mehr: alle sind launchbereit.")
         state.save()
         dashboard.export(state)
@@ -217,6 +227,20 @@ def apply():
     print(f"Lauf {state.data['round']} gespeichert: {len(stored)} Ergebnisse.")
 
 
+def session_start():
+    """Markiert den Beginn einer Sitzung: ab jetzt kommt jeder aktive Gründer einmal dran."""
+    state = State.load()
+    state.data["session_start_round"] = state.data["round"]
+    if state.data.get("batch"):
+        # Unterbrochenes Paket der letzten Sitzung: diese Gründer zählen als noch nicht dran.
+        for s in state.startups:
+            if s["id"] in state.data["batch"]:
+                s["last_round"] = min(s["last_round"] or 0, state.data["round"])
+    state.save()
+    active = sum(s["status"] == "aktiv" for s in state.startups)
+    print(f"Sitzung beginnt nach Lauf {state.data['round']}: {active} aktive Gründer.")
+
+
 def mark(fid, text):
     """Setzt die Live-Aktivität eines Gründers (für das Dashboard), z. B. während der Arbeit."""
     state = State.load()
@@ -257,7 +281,8 @@ def status():
               f"{progress_pct(s):>3}% {s['status']}")
 
 
-COMMANDS = {"prepare": prepare, "review": review, "apply": apply, "status": status}
+COMMANDS = {"session-start": session_start, "prepare": prepare, "review": review,
+            "apply": apply, "status": status}
 
 if __name__ == "__main__":
     if len(sys.argv) == 4 and sys.argv[1] == "mark":

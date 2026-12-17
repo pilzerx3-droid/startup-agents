@@ -2,8 +2,9 @@
 import os
 
 # Die Agenten laufen über das Claude-Abo (geplante Claude-Code-Sitzung), nicht über die API.
-# Pro Lauf arbeitet nur ein Teil der Gründer, damit das Abo-Kontingent reicht.
-BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "7"))
+# Eine Sitzung arbeitet in kleinen Paketen (prepare -> Arbeit -> review -> apply) und speichert
+# nach jedem Paket. So geht beim Erreichen des 5-Stunden-Limits höchstens ein Paket verloren.
+BATCH_SIZE = int(os.environ.get("BATCH_SIZE", "3"))
 
 # Phasen bis zum Launch. Jede freigegebene Phase bringt gleich viel Fortschritt.
 PHASES = [

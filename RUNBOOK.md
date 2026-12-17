@@ -1,9 +1,18 @@
-# Runbook: ein Lauf der Startup-Agenten
+# Runbook: eine Sitzung der Startup-Agenten
 
 Diese Anleitung befolgt Claude in jeder geplanten Sitzung. Die Agenten laufen über das
 Claude-Abo; es gibt keinen API-Key und keine API-Kosten.
 
-1. `pip install -q pydantic` (falls nötig), dann `python run_round.py prepare`, danach
+**Ziel einer Sitzung:** das 5-Stunden-Nutzungsfenster des Abos möglichst voll ausnutzen.
+Arbeite deshalb Pakete von 3 Gründern (Schritte 1 bis 6) nacheinander ab, so lange, bis
+**jeder aktive Gründer einmal dran war** (bei 21 Gründern also 7 Pakete). Nach jedem Paket
+ist alles gespeichert und gepusht; endet die Sitzung wegen des Limits, geht höchstens das
+laufende Paket verloren und es wird in der nächsten Sitzung zuerst erledigt.
+Gründlichkeit geht vor Tempo: lieber tiefer recherchieren als Schritte abkürzen.
+
+0. Einmal zu Beginn der Sitzung: `pip install -q pydantic` (falls nötig), dann
+   `python run_round.py session-start`.
+1. `python run_round.py prepare`. Meldet es **SITZUNG FERTIG**, weiter mit Schritt 8. Sonst
    committen und pushen, damit das Dashboard den Start des Laufs zeigt.
    - Meldet es einen offenen Lauf, wurde der letzte nicht abgeschlossen: direkt mit Schritt 2
      für die Gründer weitermachen, deren `work/results/<id>.json` noch fehlt.
@@ -20,8 +29,9 @@ Claude-Abo; es gibt keinen API-Key und keine API-Kosten.
      Arten: liest, recherchiert, denkt, entscheidet, schreibt, bewertet, fertig. Nur echte
      Schritte festhalten, nichts erfinden. Nach jedem zweiten Gedanken pushen:
      `git add -A && git commit -qm "Live" && git push -q`.
-   - Länge: `document_markdown` etwa 400 bis 900 Wörter, die Landingpage ein vollständiges,
-     schlichtes HTML-Dokument. Nicht ausufern, damit das Abo-Kontingent reicht.
+   - Länge: `document_markdown` etwa 700 bis 1.200 Wörter, die Landingpage ein vollständiges,
+     ansprechendes HTML-Dokument.
+   - Recherche: mindestens 2 bis 3 Websuchen pro Gründer, wichtige Quellen auch öffnen und lesen.
    - Recherche im Web ist erlaubt und erwünscht, wenn sie die Analyse echter macht
      (z. B. echte Wettbewerber); Quellen dann im Dokument nennen.
 3. `python run_round.py review`.
@@ -31,7 +41,8 @@ Claude-Abo; es gibt keinen API-Key und keine API-Kosten.
 5. `python run_round.py apply`.
 6. Committen und pushen:
    `git add -A && git commit -m "Lauf <Nummer>" && git push`
-7. Kurze Abschlussmeldung: welche Startups bearbeitet wurden, was freigegeben wurde, Top 3
+7. Zurück zu Schritt 1 für das nächste Paket.
+8. Kurze Abschlussmeldung: wie viele Pakete geschafft wurden, was freigegeben wurde, Top 3
    des Rankings.
 
 Reicht das Kontingent nicht für alle Gründer, trotzdem `review` und `apply` ausführen: fehlende

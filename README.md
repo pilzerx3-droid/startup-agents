@@ -6,11 +6,11 @@ gibt Anweisungen und erstellt ein Live-Ranking mit Fortschritt bis zum Launch.
 ## So funktioniert es
 
 Die Agenten laufen über das **Claude-Abo** (geplante Claude-Code-Sitzungen), nicht über
-die kostenpflichtige API. Dreimal am Tag startet automatisch ein **Lauf** (siehe
+die kostenpflichtige API. Alle 5 Stunden startet automatisch eine **Sitzung** (siehe
 [RUNBOOK.md](RUNBOOK.md)):
 
-1. `run_round.py prepare` wählt 7 Gründer aus (wer am längsten nicht dran war) und schreibt
-   für jeden ein Briefing. So kommt jeder Gründer einmal pro Tag dran.
+1. `run_round.py prepare` wählt ein Paket von 3 Gründern (wer am längsten nicht dran war) und schreibt
+   für jeden ein Briefing. Eine Sitzung arbeitet Paket für Paket, bis jeder Gründer einmal dran war, und nutzt so das 5-Stunden-Fenster des Abos aus.
 2. Claude bearbeitet jedes Briefing in der Rolle des jeweiligen Gründers. Vor jedem Gründer
    wird die Live-Aktivität ins Dashboard gepusht.
 3. Claude bewertet als Superagent: Phase freigeben oder überarbeiten lassen, Anweisung für
