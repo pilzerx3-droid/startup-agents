@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:54:11+00:00",
-  "running": false,
-  "round": 40,
+  "updated_at": "2026-12-17T16:54:14+00:00",
+  "running": true,
+  "round": 41,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f20",
+    "f21"
+  ],
   "superagent": {
     "summary": "Lauf 40: Sarah und Emil liefern Landingpages, Yasmin entscheidet sich für SchichtStart als Add-on für Dienstplananbieter mit klarer Abbruchregel.",
     "directives": [
@@ -38,7 +42,7 @@
       "phase_index": 6,
       "phase_name": "Go-to-Market & Launch-Plan",
       "progress_pct": 86,
-      "current_activity": "Go-to-Market: Pflegestützpunkte und Hausärzte in Bochum als ersten Kanal, Anbieterliste der Anerkennungsstelle abtelefonieren.",
+      "current_activity": "Arbeitet an: Go-to-Market & Launch-Plan",
       "score": 840,
       "scores": {
         "problem": 88,
@@ -398,7 +402,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Beispiel-Anfrage/Antwort und Pilotanmeldung bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 788,
       "scores": {
         "problem": 80,
@@ -933,7 +937,7 @@
       "phase_index": 5,
       "phase_name": "MVP & Landingpage",
       "progress_pct": 71,
-      "current_activity": "Landingpage mit Posteingang-Demo und Pilotanmeldung für Kanzleien bauen.",
+      "current_activity": "Arbeitet an: MVP & Landingpage",
       "score": 744,
       "scores": {
         "problem": 76,
@@ -1278,10 +1282,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T16:37:07+00:00",
-      "text": "Lauf 26 startet mit Sarah, Emil, Yasmin"
-    },
-    {
       "time": "2026-12-17T16:38:13+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1396,6 +1396,10 @@
     {
       "time": "2026-12-17T16:54:11+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:54:14+00:00",
+      "text": "Lauf 41 startet mit Mara, Max, Ida"
     }
   ],
   "thoughts": [
