@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T15:53:58+00:00",
+  "updated_at": "2026-12-17T15:54:32+00:00",
   "running": true,
   "round": 2,
   "phases": [
@@ -334,7 +334,7 @@
       "phase_index": 0,
       "phase_name": "Einarbeitung & Expertise",
       "progress_pct": 0,
-      "current_activity": "recherchiert: Entwickler-Tools: Open-Source-Finanzierung, CRA, KI-Coding-Assistenten",
+      "current_activity": "entscheidet: Favorit: CRA-Compliance für kleine Softwarehersteller, nicht der x-te KI-Coding-Assistent",
       "score": null,
       "scores": {},
       "rank": 10,
@@ -702,6 +702,19 @@
       "who": "f10",
       "kind": "recherchiert",
       "text": "Entwickler-Tools: Open-Source-Finanzierung, CRA, KI-Coding-Assistenten"
+    },
+    {
+      "time": "2026-12-17T15:54:31+00:00",
+      "who": "f10",
+      "kind": "liest",
+      "text": "Kommissions-Leitlinien zum Cyber Resilience Act (Dez. 2026)",
+      "source": "https://www.heuking.de/de/news-events/newsletter-fachbeitraege/artikel/leitlinien-der-kommission-zum-cyber-resilience-act-was-hersteller-jetzt-wissen-muessen.html"
+    },
+    {
+      "time": "2026-12-17T15:54:32+00:00",
+      "who": "f10",
+      "kind": "entscheidet",
+      "text": "Favorit: CRA-Compliance für kleine Softwarehersteller, nicht der x-te KI-Coding-Assistent"
     }
   ]
 }
