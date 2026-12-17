@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:09:53+00:00",
+  "updated_at": "2026-12-17T16:10:04+00:00",
   "running": true,
   "round": 11,
   "phases": [
@@ -667,7 +667,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Welche deutschen Indie-Studios testen öffentlich auf Discord und Steam?",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -737,7 +737,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Welche Fan-Funding-Plattformen für Konzerte sind gescheitert, und warum?",
       "score": 60,
       "scores": {
         "problem": 6,
@@ -772,7 +772,7 @@
       "phase_index": 1,
       "phase_name": "Idee & Problem",
       "progress_pct": 14,
-      "current_activity": "Arbeitet an: Idee & Problem",
+      "current_activity": "recherchiert: Zahlen Versicherer oder Sportbünde für Vereinssoftware? Suche Beispiele.",
       "score": 58,
       "scores": {
         "problem": 7,
@@ -951,25 +951,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T15:58:19+00:00",
-      "who": "f18",
-      "kind": "recherchiert",
-      "text": "Generation 60+: Digitalisierung, Alleinleben, Pflegeprävention"
-    },
-    {
-      "time": "2026-12-17T15:59:07+00:00",
-      "who": "f17",
-      "kind": "liest",
-      "text": "R+V-Umfrage Mental Load 2026 und ZDF-Bericht zu Familienstress",
-      "source": "https://www.zdfheute.de/politik/deutschland/familie-mental-load-stress-psychische-belastung-100.html"
-    },
-    {
-      "time": "2026-12-17T15:59:07+00:00",
-      "who": "f17",
-      "kind": "entscheidet",
-      "text": "Favorit: Arbeitgeber zahlen für Entlastung berufstätiger Eltern"
-    },
     {
       "time": "2026-12-17T15:59:08+00:00",
       "who": "f17",
@@ -1447,6 +1428,24 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "Hannah: beide Rechnungen gemacht, MDR plausibel umgangen – freigegeben."
+    },
+    {
+      "time": "2026-12-17T16:10:03+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Welche Fan-Funding-Plattformen für Konzerte sind gescheitert, und warum?"
+    },
+    {
+      "time": "2026-12-17T16:10:03+00:00",
+      "who": "f15",
+      "kind": "recherchiert",
+      "text": "Zahlen Versicherer oder Sportbünde für Vereinssoftware? Suche Beispiele."
+    },
+    {
+      "time": "2026-12-17T16:10:04+00:00",
+      "who": "f16",
+      "kind": "recherchiert",
+      "text": "Welche deutschen Indie-Studios testen öffentlich auf Discord und Steam?"
     }
   ]
 }
