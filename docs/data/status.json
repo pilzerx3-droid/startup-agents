@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T16:39:21+00:00",
-  "running": false,
-  "round": 27,
+  "updated_at": "2026-12-17T16:39:23+00:00",
+  "running": true,
+  "round": 28,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f02",
+    "f03",
+    "f04"
+  ],
   "superagent": {
     "summary": "Lauf 27: Mara schließt als Erste den Pitch ab (Ruhrgebiet-Pilot mit klaren Erfolgskriterien). Max zeigt mit AnfrageProfi die beste Marge im Portfolio, Ida rechnet den DStV-Kanal.",
     "directives": [
@@ -841,7 +845,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Live-Demo WhatsApp → Angebot im Deck, Großhändler-Pilot in einer Region.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 78,
       "scores": {
         "problem": 8,
@@ -941,7 +945,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: 10 Folien mit Kanzlei-Partnerprogramm im Zentrum.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -991,7 +995,7 @@
       "phase_index": 4,
       "phase_name": "Pitch",
       "progress_pct": 57,
-      "current_activity": "Pitch: Positionierung neben telli, Pilot mit 3 Schulen, Preisblatt.",
+      "current_activity": "Arbeitet an: Pitch",
       "score": 68,
       "scores": {
         "problem": 7,
@@ -1082,10 +1086,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T16:15:51+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T16:15:53+00:00",
       "text": "Lauf 14 startet mit Jonas, Aylin, Tobias"
@@ -1201,6 +1201,10 @@
     {
       "time": "2026-12-17T16:39:21+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-17T16:39:23+00:00",
+      "text": "Lauf 28 startet mit Jonas, Aylin, Tobias"
     }
   ],
   "thoughts": [
