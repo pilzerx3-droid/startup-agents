@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:59:50+00:00",
+  "updated_at": "2026-12-17T18:00:43+00:00",
   "running": true,
   "round": 56,
   "phases": [
@@ -953,7 +953,7 @@
       "phase_name": "Vertiefung: Kundengespräche vorbereiten",
       "deepen_count": 0,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Kundengespräche vorbereiten",
+      "current_activity": "recherchiert: Unternehmensmonitor Familienfreundlichkeit 2026 (IW/BMBFSFJ) als Quelle für HR-Gespräche",
       "score": 764,
       "scores": {
         "problem": 78,
@@ -1627,20 +1627,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T17:40:58+00:00",
-      "who": "f01",
-      "kind": "liest",
-      "text": "Bericht Pflegeplanung Bochum 2024/25: 88 anerkannte Alltagshilfe-Anbieter, 62 % nur Pflegegeld",
-      "source": "https://www.bochum.de/C125830C0042AB74/vwContentByKey/W2D2QAS8457BOCMDE/$FILE/Bericht_Pflegeplanung_Bochum_2024_25.pdf"
-    },
-    {
-      "time": "2026-12-17T17:40:58+00:00",
-      "who": "f01",
-      "kind": "recherchiert",
-      "text": "Seniorenbüros Bochum und Alzheimer Gesellschaft Bochum im Pflegewegweiser NRW",
-      "source": "https://www.pflegewegweiser-nrw.de"
-    },
-    {
       "time": "2026-12-17T17:41:43+00:00",
       "who": "f01",
       "kind": "entscheidet",
@@ -2137,6 +2123,20 @@
       "who": "f16",
       "kind": "fertig",
       "text": "Gesprächsunterlagen abgegeben"
+    },
+    {
+      "time": "2026-12-17T18:00:43+00:00",
+      "who": "f17",
+      "kind": "liest",
+      "text": "R+V-Familienumfrage 2026: 78 % der Eltern müssen 'an alles denken', bei Müttern 89 %; 72 % fehlt passende Hilfe",
+      "source": "https://onlinemarketing.de/karriere/human-resources/studie-zeigt-arbeitgeberinnen-koennen-die-belastung-von-eltern-nicht-laenger-ignorieren"
+    },
+    {
+      "time": "2026-12-17T18:00:43+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "Unternehmensmonitor Familienfreundlichkeit 2026 (IW/BMBFSFJ) als Quelle für HR-Gespräche",
+      "source": "https://www.bmbfsfj.bund.de/Unternehmensmonitor-2026"
     }
   ]
 }
