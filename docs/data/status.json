@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:58:58+00:00",
-  "running": false,
-  "round": 113,
+  "updated_at": "2026-12-18T07:39:55+00:00",
+  "running": true,
+  "round": 114,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups haben die Finanzplan-Runde 2 abgeschlossen. Fast überall wurden die zu optimistischen Pläne aus Runde 1 korrigiert: Break-even verschiebt sich meist nach hinten, Finanzierungsbedarf steigt, und für jedes Startup gibt es nun ein vorsichtiges Szenario. Robust auch im vorsichtigen Fall sind vor allem PflegeKompass, CRA-Ready, TellerMarge und AnfrageProfi. Der nächste echte Fortschritt hängt nicht mehr an Dokumenten, sondern an Menschen: Anfragen an Behörden, Kammern und Partner versenden und erste Gespräche führen.",
     "directives": [
@@ -42,7 +46,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich suche das zuständige Gründungsnetzwerk für die Stipendium-Jury in Bochum und die Ansprechstellen bei den Sozialämtern Bochum und Essen.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 884,
       "scores": {
         "problem": 90,
@@ -882,7 +886,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich führe die ersten Kanzleigespräche mit der neuen Frage zur Zeitersparnis und zur Kanzlei-Lizenz.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 794,
       "scores": {
         "problem": 82,
@@ -1386,7 +1390,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich lege die Datenschutzfrage einer Schul-Datenschutzbeauftragten vor und prüfe, ob nach dem KI-Omnibus eine Registrierung nach Art. 49 Abs. 2 nötig bleibt.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 758,
       "scores": {
         "problem": 78,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:55:06+00:00",
-      "text": "Lauf 99 startet mit Yasmin, Max, Ida"
-    },
-    {
       "time": "2026-12-17T19:55:10+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T05:58:55+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T07:39:55+00:00",
+      "text": "Lauf 114 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
