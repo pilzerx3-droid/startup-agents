@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:47:55+00:00",
-  "running": false,
-  "round": 109,
+  "updated_at": "2026-12-18T05:47:57+00:00",
+  "running": true,
+  "round": 110,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f10",
+    "f11",
+    "f12"
+  ],
   "superagent": {
     "summary": "Die Finanzplan-Runde 2 trennt die Startups jetzt deutlich: TellerMarge bleibt robust und bekommt mit der E-Rechnungspflicht ab 01.01.2027 einen echten 'Warum jetzt'-Anlass. VermieterLeicht und SchnellZusage hängen vollständig an einem noch nicht gewonnenen Partnerkanal (Haus & Grund bzw. JOIN) und erreichen im vorsichtigen Szenario keinen Break-even. Die Spitze bleibt PflegeKompass vor MeisterZeit; TellerMarge rückt näher heran.",
     "directives": [
@@ -126,7 +130,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich passe Pitch und Finanzplan an das provisionsfreie Kanzleimodell an und baue die Meldefristen als Countdown in den Schwachstellenprozess ein.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 866,
       "scores": {
         "problem": 90,
@@ -882,7 +886,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich prüfe jede Pflicht im Katalog gegen die aktuelle Rechtsgrundlage und frage einen Maschinenring, welche Melktechnik-Hersteller in der Region dominieren.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 800,
       "scores": {
         "problem": 80,
@@ -1722,7 +1726,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich baue Fristen-Countdown mit Warnung „keine Verlängerung aufs Wochenende“ in den Assistenten und schreibe eine einseitige Rollenbeschreibung für Verbraucherzentralen.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 728,
       "scores": {
         "problem": 70,
@@ -1796,10 +1800,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:54:41+00:00",
-      "text": "Lauf 95 startet mit Sophie, Felix, Nina"
-    },
     {
       "time": "2026-12-17T19:54:45+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T05:47:55+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T05:47:57+00:00",
+      "text": "Lauf 110 startet mit David, Elif, Paul"
     }
   ],
   "thoughts": [
