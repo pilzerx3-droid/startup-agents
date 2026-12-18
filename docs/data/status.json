@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:39:21+00:00",
+  "updated_at": "2026-12-18T05:40:06+00:00",
   "running": true,
   "round": 107,
   "phases": [
@@ -465,7 +465,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "recherchiert: DATEV-Digitalisierungsumfrage Mai 2026: 43 % der Kanzleien nahezu papierlos, 54 % fehlt Zeit",
+      "current_activity": "fertig: Finanzplan v2 ohne Provision abgegeben",
       "score": 814,
       "scores": {
         "problem": 82,
@@ -1922,24 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:52:54+00:00",
-      "who": "f11",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:53:03+00:00",
-      "who": "f12",
-      "kind": "liest",
-      "text": "Eigene Tabelle v1: Behördendaten und Maschinenring-Provision"
-    },
-    {
-      "time": "2026-12-17T22:53:03+00:00",
-      "who": "f12",
-      "kind": "recherchiert",
-      "text": "Welche Dokumentationspflichten für Milchbetriebe 2026 weggefallen sind (Stoffstrombilanz, Bürokratieabbau)"
-    },
-    {
       "time": "2026-12-17T22:53:50+00:00",
       "who": "f12",
       "kind": "liest",
@@ -2414,6 +2396,24 @@
       "kind": "recherchiert",
       "text": "DATEV-Digitalisierungsumfrage Mai 2026: 43 % der Kanzleien nahezu papierlos, 54 % fehlt Zeit",
       "source": "https://www.datev.de/web/de/berufsgruppenuebergreifend/ueber-datev/das-unternehmen/datev-studien/datev-digitalisierungsumfrage"
+    },
+    {
+      "time": "2026-12-18T05:40:05+00:00",
+      "who": "f02",
+      "kind": "denkt",
+      "text": "Ohne Provision steigt der CAC und der Break-even rutscht von Monat 14 auf Monat 22"
+    },
+    {
+      "time": "2026-12-18T05:40:06+00:00",
+      "who": "f02",
+      "kind": "entscheidet",
+      "text": "Kanzlei-Lizenz als legale Alternative in Gespräche und Kammeranfrage aufnehmen"
+    },
+    {
+      "time": "2026-12-18T05:40:06+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Finanzplan v2 ohne Provision abgegeben"
     }
   ]
 }
