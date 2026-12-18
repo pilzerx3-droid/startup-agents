@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:37:59+00:00",
+  "updated_at": "2026-12-18T05:38:19+00:00",
   "running": true,
   "round": 107,
   "phases": [
@@ -45,7 +45,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "recherchiert: Preisobergrenze Dortmund: Sozialamt nennt keine Obergrenze, Anerkennung kostet 160–300 €",
+      "current_activity": "entscheidet: Zwei Szenarien rechnen: Basis mit Gründungsstipendium und vorsichtig ohne schnelles Wachstum",
       "score": 880,
       "scores": {
         "problem": 90,
@@ -1922,18 +1922,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:52:03+00:00",
-      "who": "f11",
-      "kind": "liest",
-      "text": "Eigene Tabelle v1: RDG und VDuG-Fristen nur allgemein"
-    },
-    {
-      "time": "2026-12-17T22:52:04+00:00",
-      "who": "f11",
-      "kind": "recherchiert",
-      "text": "Anmeldefrist zum Verbandsklageregister und Zahl laufender Abhilfeklagen 2026"
-    },
-    {
       "time": "2026-12-17T22:52:52+00:00",
       "who": "f11",
       "kind": "liest",
@@ -2413,6 +2401,18 @@
       "kind": "recherchiert",
       "text": "Preisobergrenze Dortmund: Sozialamt nennt keine Obergrenze, Anerkennung kostet 160–300 €",
       "source": "https://www.dortmund.de/services/anerkennung-von-angeboten-nach-der-anfoevo.html"
+    },
+    {
+      "time": "2026-12-18T05:38:19+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Die Obergrenze ist nirgends öffentlich belegt; das muss die Anfrage klären, nicht eine Annahme"
+    },
+    {
+      "time": "2026-12-18T05:38:19+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Zwei Szenarien rechnen: Basis mit Gründungsstipendium und vorsichtig ohne schnelles Wachstum"
     }
   ]
 }

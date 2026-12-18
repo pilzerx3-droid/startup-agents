@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "recherchiert: Preisobergrenze Dortmund: Sozialamt nennt keine Obergrenze, Anerkennung kostet 160–300 €",
+      "current_activity": "entscheidet: Zwei Szenarien rechnen: Basis mit Gründungsstipendium und vorsichtig ohne schnelles Wachstum",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -3019,18 +3019,6 @@
   "session_start_round": 106,
   "thoughts": [
     {
-      "time": "2026-12-17T19:54:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
-      "time": "2026-12-17T19:54:45+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
-    },
-    {
       "time": "2026-12-17T19:54:45+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -4240,6 +4228,18 @@
       "kind": "recherchiert",
       "text": "Preisobergrenze Dortmund: Sozialamt nennt keine Obergrenze, Anerkennung kostet 160–300 €",
       "source": "https://www.dortmund.de/services/anerkennung-von-angeboten-nach-der-anfoevo.html"
+    },
+    {
+      "time": "2026-12-18T05:38:19+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "Die Obergrenze ist nirgends öffentlich belegt; das muss die Anfrage klären, nicht eine Annahme"
+    },
+    {
+      "time": "2026-12-18T05:38:19+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Zwei Szenarien rechnen: Basis mit Gründungsstipendium und vorsichtig ohne schnelles Wachstum"
     }
   ]
 }
