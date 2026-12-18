@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 110,
-    "founder_tasks": 329
+    "runs": 111,
+    "founder_tasks": 332
   },
   "startups": [
     {
@@ -143,7 +143,7 @@
         "v-marketing": "Marketing-Plan: 48 zahlende Praxen in 90 Tagen über Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache); Budget ca. 850 €."
       },
       "score": 794,
-      "rank": 13,
+      "rank": 12,
       "scores": {
         "problem": 82,
         "markt": 72,
@@ -251,7 +251,7 @@
         "v-marketing": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
       },
       "score": 758,
-      "rank": 18,
+      "rank": 17,
       "scores": {
         "problem": 78,
         "markt": 64,
@@ -575,7 +575,7 @@
         "v-marketing": "Marketing-Plan: 10 zahlende Shops in 90 Tagen über Shopify App Store; Budget ca. 650 €."
       },
       "score": 798,
-      "rank": 11,
+      "rank": 10,
       "scores": {
         "problem": 80,
         "markt": 70,
@@ -899,7 +899,7 @@
         "v-marketing": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       },
       "score": 802,
-      "rank": 9,
+      "rank": 8,
       "scores": {
         "problem": 81,
         "markt": 71,
@@ -1223,7 +1223,7 @@
         "v-marketing": "Marketing-Plan: 100 zahlende Betriebe in 90 Tagen über Erzeugerringe und Molkerei-Rundbriefe in Bayern; Budget ca. 1500 €."
       },
       "score": 798,
-      "rank": 12,
+      "rank": 11,
       "scores": {
         "problem": 80,
         "markt": 70,
@@ -1314,7 +1314,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 abgegeben",
+      "current_activity": "Ich frage die ZPP, ob ein app-gestütztes 8-Wochen-Programm zertifizierbar ist, und führe zwei Praxisgespräche.",
       "summaries": {
         "expertise": "Experten-Dossier Sport & Fitness: Fitnessstudios verzeichnen Mitgliederrekorde (DSSV-Eckdaten 2026, Deloitte: Markt wächst trotz schwacher Wirtschaft), Trend zu Gesundheitstraining und älteren Mitgliedern. Gleichzeitig sind Rückenschmerzen Volkskrankheit, Physiotherapie hat lange Wartezeiten und begrenzte Rezepteinheiten; nach dem Rezept fehlt oft die Anschlussbetreuung. Wettbewerber: Studioketten, DiGA (z. B. Rücken-Apps), Online-Kurse, Physio-Praxen mit Selbstzahler-Angeboten. Lücke: strukturierte Brücke von der Physio ins eigenständige Training, gemeinsam mit Praxen. Fünf Problemfelder benannt.",
         "idee": "Hannah rechnet vor: Patient zahlt direkt höchstens 10–15 €/Monat (Selbstzahler-Konkurrenz Fitnessstudio, DiGA kostenlos auf Rezept). Besser: Praxis verkauft ein 8-Wochen-Anschlussprogramm für 39–59 € als Selbstzahlerleistung, WeiterStark bekommt 15 €/Patient bzw. 79 €/Monat Praxislizenz. MDR: Die App zeigt nur vom Therapeuten individuell zusammengestellte Übungen und erinnert, ohne eigene Diagnose oder Therapieempfehlung – damit als Dokumentations-/Kommunikationswerkzeug gedacht, Einordnung durch Regulatorik-Berater zu bestätigen.",
@@ -1325,22 +1325,22 @@
         "launch": "90-Tage-Plan: Woche 1–4 Videoproduktion (30 Übungen, Rücken/Knie/Schulter); Woche 2–5 Pilotpraxen über Physio-Deutschland-Landesverband und IFK-Regionalgruppen (Ziel 5); Woche 6 Schulung Rezeption; Woche 6–13 Messung Kaufquote (Ziel ≥ 3 %, Plan 5 %), Abschluss ≥ 60 %. Erste 100 Programme verkauft bis Woche 13 (5 Praxen × 20). Abbruch: Kaufquote < 2 % nach 6 Wochen → Preis/Leitfaden ändern, dann einstellen. Rechtliches: MDR-Abgrenzung prüfen, Heilmittelwerbegesetz. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Persönliche Demo in Physio-Praxen (eigene Region), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit einem Kernfund: Ohne sektorale Heilpraktikererlaubnis dürfen Physiotherapeuten Kranke nur auf ärztliche Verordnung behandeln; Präventionsangebote für Gesunde sind ohne Verordnung erlaubt (IWW Praxis Physiotherapie). Das 8-Wochen-Programm wird deshalb als Präventions- und Trainingsprogramm nach Abschluss der Behandlung positioniert, mit Eingangsfrage „Behandlung abgeschlossen, keine akuten Beschwerden“; Praxen mit sektoraler HP-Erlaubnis dürfen es therapeutisch nutzen. Umsatzsteuer: Selbstzahlerleistungen ohne Verordnung sind regelmäßig steuerpflichtig – Preise als Bruttopreise kalkulieren, Kleinunternehmerregelung mit Steuerbüro prüfen. Dazu MDR-Grenze, HWG, Art. 9 DSGVO, Impressum, Datenschutz, AGB, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 300 aktive Praxen in Monat 36, Umsatz ca. 21600 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 15000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: Pitch auf Bruttopreise umgestellt (49 € inkl. 19 % USt, Praxis behält nach 9 € Gebühr ca. 32 € statt 40 €). Unbelegte 8 Programme je Praxis auf 4 gesenkt: Basis 257 Praxen, 9.250 €/Monat, Break-even Monat 26 statt 16, Bedarf ca. 30.300 €; vorsichtig kein Break-even. Ehrliches Fazit: 9 € je Programm reichen nur bei deutlich mehr Verkäufen; Hebel sind höhere Gebühr oder ZPP-Zertifizierung (Physios dürfen zertifizierte Präventionskurse anbieten, Kassenzuschuss senkt Kaufhürde). Fragen an zwei Praxen und den Berufsverband (Präventionsgrenze, USt) formuliert.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das ein Medizinprodukt oder Kassenleistung?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Physitrack verkauft Software an Praxen. Wir verkaufen ein Selbstzahler-Produkt an Patienten, das der Praxis Umsatz bringt. Das ist das Unterscheidungsmerkmal.",
         "v-marketing": "Marketing-Plan: 15 zahlende aktive Praxen in 90 Tagen über Persönliche Demo in Physio-Praxen (eigene Region); Budget ca. 1100 €."
       },
-      "score": 810,
-      "rank": 8,
+      "score": 794,
+      "rank": 13,
       "scores": {
         "problem": 80,
-        "markt": 74,
+        "markt": 72,
         "umsetzbarkeit": 83,
-        "geschaeftsmodell": 75,
-        "qualitaet": 93
+        "geschaeftsmodell": 68,
+        "qualitaet": 94
       },
-      "directive": "Pitch-Rechnung auf Bruttopreise umstellen und in zwei Praxisgesprächen testen, ob Patientinnen ein Präventionsprogramm nach Abschluss kaufen; Berufsverband zur Präventions-Grenze anfragen.",
-      "feedback": "Wichtigster Fund der Runde für WeiterStark: Ohne sektorale HP-Erlaubnis dürfen Physios Kranke nur auf Verordnung behandeln. Die Präventions-Positionierung mit Eingangsfragen ist eine ehrliche, umsetzbare Antwort; die USt-Folge (19 % auf Selbstzahler ohne Verordnung) ist korrekt durchgerechnet. Der Pitch verliert etwas Zugkraft ('nach der Behandlung' statt 'nach dem Rezept'), die Marge pro Programm sinkt.",
+      "directive": "Variante mit 12 € bzw. 15 % des Patientenpreises durchrechnen, ZPP-Zertifizierbarkeit eines app-gestützten Programms klären und in zwei Praxisgesprächen die erwartete Zahl verkaufter Programme erfragen.",
+      "feedback": "Gute Runde: Bruttorechnung umgesetzt (Praxis behält ca. 32 € statt 40 €), unbelegte 8 Programme ehrlich halbiert, klares Fazit. Die ZPP-Zertifizierung ist ein belegter, potenziell starker Hebel. Schwäche: Das Modell trägt derzeit nicht, und die Gebührenhöhe von 9 € wird nur als Frage gestellt, nicht gerechnet.",
       "landing_page": "startups/f13/",
       "history": [
         {
@@ -1402,10 +1402,14 @@
         {
           "round": 104,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 111,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 104,
-      "deepen_index": 8
+      "last_round": 111,
+      "deepen_index": 9
     },
     {
       "id": "f14",
@@ -1418,7 +1422,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 abgegeben",
+      "current_activity": "Ich schicke die Anfrage an pretix und vereinbare den Reservierungstest mit zwei Leipziger Clubs.",
       "summaries": {
         "expertise": "Experten-Dossier Creator Economy & Medien: Creator sind wirtschaftlich relevant (YouTube beziffert deutschen BIP-Beitrag auf über 1 Mrd. €; Lexware-Whitepaper „unterschätzte Wirtschaftskraft“), aber die meisten verdienen wenig und hängen von Plattformen ab. Streaming-Studie 2025 im Auftrag der Kulturstaatsministerin: Musiker verdienen kaum mit Streaming. Trend 2026: Einnahmen diversifizieren (Mitgliedschaften, Direktverkauf, Live). Wettbewerber: Patreon, Steady, Ko-fi, Bandcamp, Linktree-Shops, Agenturen. Lücken: Lokales Fan-Funding für Konzerte, steuer- und abrechnungsfreundliche Tools, KSK-gerechte Einnahmeübersicht. Fünf Problemfelder benannt.",
         "idee": "Ben analysiert gescheiterte Vorgänger (Songkick Detour 2013–2015, ähnliche Fan-Funding-Gigs): Problem waren hohe Hürden (Vorauszahlung, Kampagnen-Logik), fehlende Club-Einbindung und zu wenig Frequenz. FanKasse startet in Leipzig mit 5 kleinen Clubs, die feste Termine als Slots anbieten; Fans reservieren kostenlos mit Karte, abgebucht wird erst bei Zusage. 1 € Servicegebühr je Ticket plus 5 % vom Club.",
@@ -1429,22 +1433,22 @@
         "launch": "90-Tage-Plan Leipzig: Woche 1–3 5 Clubbesuche (Booker, nachmittags; Zielliste naTo, Ilses Erika, Moritzbastei + 2 weitere), Woche 2–5 15 Bands über Proberaum-Aushänge, Leipziger Band-Facebook-Gruppen und Clubs; Woche 4 pretix einrichten; Woche 6–13 12 Schwellenkonzerte; Erste 100 Kunden = 100 bestätigte Tickets ab Woche 8, Ziel 1.500 Tickets bis Tag 90. Kennzahlen: Abbruchquote, No-Show, Club-Wiederholung. Abbruch: < 2 Clubs nach 5 Besuchen oder Abbruchquote > 50 %. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Clubs und Booker in Leipzig/Dresden, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit zwei technischen Rechtsfunden. (1) pretix-Lizenz: Eigene Plugins dürfen nur für eigene Veranstaltungen geschlossen bleiben; wer pretix für andere betreibt oder Plugins in SaaS-Umgebungen installiert, muss den Code unter pretix-kompatibler Lizenz offenlegen. FanKasse veröffentlicht das Schwellen-Plugin deshalb unter Apache 2.0 und verdient an Betrieb, Club-Netzwerk und Gebühr, nicht am Code. (2) Späteres Abbuchen gespeicherter Karten ist eine händlerinitiierte Zahlung: Bei der Reservierung braucht es starke Kundenauthentifizierung und klare Zustimmung zum späteren Einzug (Stripe „unscheduled“); verlangt die Bank bei Zusage erneut Bestätigung, bekommt der Fan 48 Stunden per Link. Dazu Veranstalter-/Vermittlerrolle, PAngV-Gesamtpreis, Widerrufsausschluss, Impressum, Datenschutz, AGB, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 80 Clubs in Monat 36, Umsatz ca. 28800 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Sachsen), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: Umsatz je Club von 360 € auf 200 € gesenkt (No-Show und Konzertzahl unbelegt), langsamere Club-Gewinnung wegen offener pretix-Frage. Basis: 45 Clubs nach 36 Monaten, 9.100 €/Monat, Break-even Monat 19 statt 8, Bedarf ca. 10.100 €; vorsichtig kein Break-even. Versandfertige Anfrage an pretix (Plugin auf pretix Hosted, Apache 2.0) und Testplan für zwei Leipziger Clubs (Zahlquote ≥ 75 %, Schwelle erreicht ≥ 60 %, sonst 3 € Anzahlung). Sachsen: Technologiegründungsstipendium nur für Hochschulnahe.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert, wenn das Konzert nicht stattfindet?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Die Not der Clubs ist belegt. Risikoarme Vorverkäufe passen genau dazu. Kontakt zur LiveKomm und zum Club-Euro als Partnerweg prüfen.",
         "v-marketing": "Marketing-Plan: 5 zahlende Clubs in 90 Tagen über Clubs und Booker in Leipzig/Dresden; Budget ca. 900 €."
       },
-      "score": 774,
-      "rank": 16,
+      "score": 754,
+      "rank": 18,
       "scores": {
-        "problem": 78,
-        "markt": 64,
-        "umsetzbarkeit": 85,
-        "geschaeftsmodell": 69,
-        "qualitaet": 91
+        "problem": 76,
+        "markt": 62,
+        "umsetzbarkeit": 82,
+        "geschaeftsmodell": 64,
+        "qualitaet": 93
       },
-      "directive": "Bei pretix anfragen, ob ein offizielles Plugin auf pretix Hosted möglich ist, und mit zwei Leipziger Clubs die Reservierungsquote ohne Vorkasse testen.",
-      "feedback": "Gut: pretix-Lizenz richtig gelesen und pragmatisch gelöst (Apache 2.0, Wert liegt im Netzwerk), Kartenbelastung als händlerinitiierte Zahlung mit Zustimmungstext und 48-h-Fallback durchdacht und als zusätzliche Ausfallquote in die Rechnung genommen. Das Kernrisiko bleibt die geringe Marge bei 1 € je Ticket.",
+      "directive": "pretix-Anfrage versenden, die Kosten für den Eigenbetrieb von pretix als Alternative beziffern und den Reservierungstest mit zwei Leipziger Clubs terminieren.",
+      "feedback": "Ehrliche Korrektur der zu optimistischen 360 € je Club, sauberer Testplan mit Schwellenwerten und versandfertige pretix-Anfrage. Sachsen-Förderung realistisch eingeordnet. Schwäche: Ohne pretix-Hosted-Plugin fehlen Betriebskosten im Plan; das vorsichtige Szenario trägt nicht.",
       "landing_page": "startups/f14/",
       "history": [
         {
@@ -1506,10 +1510,14 @@
         {
           "round": 104,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 111,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 104,
-      "deepen_index": 8
+      "last_round": 111,
+      "deepen_index": 9
     },
     {
       "id": "f15",
@@ -1522,7 +1530,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 und Gemeinde-Erstnachricht abgegeben",
+      "current_activity": "Ich schicke die Erstnachricht an Kirchdorf a. d. Amper, das Landratsamt Donau-Ries und eine dritte Gemeinde.",
       "summaries": {
         "expertise": "Experten-Dossier Events & Freizeit: Die Veranstaltungswirtschaft ist laut Strukturbericht 2026 ein großer, kleinteiliger Wirtschaftszweig. Für Laien-Veranstalter (rund 600.000 Vereine) sind Bürokratie und Helfermangel die größten Probleme: Genehmigungen, Ausschank, GEMA, Hygiene, Versicherung, Kassen. Hessisches Modellprojekt „Gemeinsam Verein.fachen“ (2026) und Ehrenamts-Dialoge bestätigen das. Wettbewerber: Vereinssoftware (easyVerein, ClubDesk), Helferplaner, Ticketing, Kommunen-Leitfäden. Lücke: geführte Fest-Checkliste mit Genehmigungen, Helferschichten und Kasse für Ehrenamtliche. Fünf Problemfelder benannt.",
         "idee": "Clara prüft zahlende Partner: Sportversicherungen laufen über Versicherungsbüros der Landessportbünde (ARAG ist in vielen Bundesländern Partner). Fest-Risiken (Haftpflicht, Veranstaltungsversicherung) sind deren Thema; ein Planer, der Vereine richtig absichert und Schäden vermeidet, passt in ihre Prävention. Zweiter Kanal: Kommunen mit Ehrenamtsförderung. Modell: Lizenz pro Verband/Kommune (z. B. 0,20–0,50 € je Verein und Monat oder Pauschale), für Vereine kostenlos; Einzelvereine ohne Partner zahlen 9 € pro Fest.",
@@ -1533,22 +1541,22 @@
         "launch": "90-Tage-Plan: Woche 1–3 10 Versicherungsagenturen mit Vereinskunden anschreiben (regional, Ausschließlichkeitsvertreter) → 3 Gespräche Woche 3–6; Woche 6–8 1 Pilotbüro mit 20 Vereinen (kostenlos bis Festsaison); parallel Förderantrag 100xDigital mit einem Pilotverein prüfen. Erste 100 Kunden = 100 Vereine über 5 Büros bis Monat 9. Abbruch: kein zahlendes Büro bis Monat 4 → Kommunen-Kanal allein testen oder einstellen. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Gemeinden und Ehrenamtsbüros, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit zwei Funden. (1) Vergabe: In Bayern dürfen Kommunen Liefer- und Dienstleistungen seit 1.1.2026 bis 100.000 € netto direkt vergeben (StMI-Übersicht); auch andere Länder und das Vergabebeschleunigungsgesetz (ab 1.7.2026) heben Grenzen an. Die Kommunenlizenz (1.200–3.000 €) ist damit ein einfacher Direktauftrag; Start deshalb in Bayern. (2) Versicherung: Erlaubnisfrei ist nur der Tippgeber, der Abschlussmöglichkeiten benennt oder Kontakte herstellt; wer auf einen Vertragsschluss hinarbeitet oder Produkte empfiehlt, vermittelt (§ 34d GewO). FestFertig zeigt deshalb nur, welche Risiken ein Fest hat, und verweist neutral auf das Versicherungsbüro des Landessportbunds – ohne Produkt, ohne Abschlussknopf, ohne abschlussabhängige Vergütung. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 80 Büros/Kommunen in Monat 36, Umsatz ca. 7200 €/Monat; Break-even inkl. Gehalt Monat 27; Finanzierungsbedarf ca. 38700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2 mit Start in Bayern (Direktvergabe bis 100.000 € netto seit 01.01.2026), Abwanderung 0,8 %, Gehalt erst ab Jahr 2: Basis 78 Kunden nach 36 Monaten, 9.700 €/Monat, Break-even Monat 18 statt 27, Bedarf nur ca. 2.000 € statt 38.700 €; vorsichtig Break-even Monat 31. Versandfertige Erstnachricht an drei bayerische Gemeinden mit Direktauftrag-Hinweis, lokalem Regel-Feld und kostenloser Testphase bis 30.06.2027. Förderung: Start?Zuschuss! Bayern als Priorität.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Genehmigung durch das Amt?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Die GEMA-Regeln unterscheiden sich jetzt je Bundesland. Das macht eine geführte Checkliste wertvoller. Länderregeln in FestFertig einbauen.",
         "v-marketing": "Marketing-Plan: 4 zahlende Büros/Kommunen in 90 Tagen über Gemeinden und Ehrenamtsbüros; Budget ca. 600 €."
       },
-      "score": 760,
-      "rank": 17,
+      "score": 780,
+      "rank": 15,
       "scores": {
-        "problem": 74,
-        "markt": 65,
-        "umsetzbarkeit": 83,
-        "geschaeftsmodell": 67,
-        "qualitaet": 91
+        "problem": 75,
+        "markt": 66,
+        "umsetzbarkeit": 84,
+        "geschaeftsmodell": 72,
+        "qualitaet": 93
       },
-      "directive": "Erstnachricht an drei bayerische Gemeinden mit Hinweis auf Direktauftrag und lokales Regel-Feld versandfertig machen.",
-      "feedback": "Klarer Fortschritt: Die bayerische Direktauftragsgrenze (100.000 € netto seit 1.1.2026) entkräftet die Vergabe-Hürde für Kommunen, Tippgeber-Grenze sauber aus der IHK-Quelle abgeleitet und mit fester, abschlussunabhängiger Lizenz umgesetzt. Offen bleibt die Zahlungsbereitschaft der Gemeinden, ehrlich benannt.",
+      "directive": "Die drei Erstnachrichten versenden lassen, Haushalts- und Entscheidungszeitpunkte der Gemeinden erfragen und eine Versicherungsbüro-Ansprache als zweiten Kanal vorbereiten.",
+      "feedback": "Deutliche Verbesserung: Mit Start in Bayern, niedriger Abwanderung und späterem Gehalt sinkt der Bedarf von 38.700 € auf ca. 2.000 €. Die Erstnachricht an Gemeinden ist konkret, nennt Direktvergabe und lokales Regel-Feld und hat echte Empfänger. Schwäche: Das Tempo von 2 bis 3 Kommunen pro Monat ist unbelegt; Kommunen entscheiden oft nur zum Haushaltsjahr.",
       "landing_page": "startups/f15/",
       "history": [
         {
@@ -1610,10 +1618,14 @@
         {
           "round": 104,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 111,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 104,
-      "deepen_index": 8
+      "last_round": 111,
+      "deepen_index": 9
     },
     {
       "id": "f16",
@@ -1851,7 +1863,7 @@
         "v-marketing": "Marketing-Plan: 62 zahlende Abos in 90 Tagen über Erwachsene Kinder 40–60 über Facebook/Instagram-Anzeigen; Budget ca. 1000 €."
       },
       "score": 802,
-      "rank": 10,
+      "rank": 9,
       "scores": {
         "problem": 81,
         "markt": 72,
@@ -1955,7 +1967,7 @@
         "v-marketing": "Marketing-Plan: 25 zahlende Standorte in 90 Tagen über Einrichtungsleitungen Pflegeheime NRW (Direktansprache); Budget ca. 1100 €."
       },
       "score": 776,
-      "rank": 15,
+      "rank": 16,
       "scores": {
         "problem": 76,
         "markt": 68,
@@ -2249,20 +2261,16 @@
     }
   ],
   "superagent": {
-    "summary": "Auch in diesem Paket fallen die Pläne nach der Korrektur realistischer, aber schwächer aus. CRA-Ready bleibt trotz Wegfall der Kanzleiprovision das stärkste Einzelmodell, weil die Meldepflicht seit 11.09.2026 auch Bestandsprodukte trifft und ein Kunde rund 380 € im Monat bringt. HofAkte bekommt mit Start?Zuschuss! Bayern einen passenden Finanzierungsweg; AnspruchKlar ist ehrlich als Nebenprojekt mit Rahmenvertrags-Chance eingeordnet. Ranking-Spitze: PflegeKompass, CRA-Ready, MeisterZeit.",
+    "summary": "Die Finanzplan-Runde 2 ist jetzt bei 15 von 21 Startups durch. Muster: Wo Runde 1 mit unbelegten Mengen rechnete (Programme je Praxis, Tickets je Club), fällt der Plan deutlich zurück; wo das Modell stabil zahlende Institutionen hat (Kommunen bei FestFertig), verbessert er sich. WeiterStark und FanKasse sind nur mit bestandenen Tests tragfähig. Spitze unverändert: PflegeKompass, CRA-Ready, MeisterZeit.",
     "directives": [
       "Jeder Finanzplan braucht ein Basis- und ein vorsichtiges Szenario; der Pitch nennt das vorsichtige.",
-      "Vermittlungsprovisionen an Berufsträger (Anwälte, Steuerberater) sind tabu; Partnermodelle ohne Geldfluss beschreiben.",
-      "Landesförderung passend zum geplanten Sitz wählen (NRW-Stipendium oder Start?Zuschuss! Bayern) und den Sitz im Plan festlegen.",
+      "Mengenannahmen (Verkäufe je Kunde, Tickets je Club) sind die gefährlichsten Zahlen: jede bekommt einen Test mit Schwellenwert.",
+      "Umsatzsteuer in Preisrechnungen für Endkunden immer brutto zeigen.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-18T05:50:24+00:00"
+    "updated_at": "2026-12-18T05:53:14+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:30:34+00:00",
-      "text": "Lauf 22 startet mit Lea, Karim, Sophie"
-    },
     {
       "time": "2026-12-17T16:32:00+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -3058,34 +3066,15 @@
     {
       "time": "2026-12-18T05:50:27+00:00",
       "text": "Lauf 111 startet mit Hannah, Ben, Clara"
+    },
+    {
+      "time": "2026-12-18T05:53:14+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f13",
-    "f14",
-    "f15"
-  ],
+  "batch": [],
   "session_start_round": 106,
   "thoughts": [
-    {
-      "time": "2026-12-17T22:43:29+00:00",
-      "who": "f03",
-      "kind": "liest",
-      "text": "Schulministerium NRW: keine personenbezogenen Schülerdaten übertragen, Bewertungshoheit bleibt bei der Lehrkraft",
-      "source": "https://www.schulministerium.nrw/node/26651"
-    },
-    {
-      "time": "2026-12-17T22:43:30+00:00",
-      "who": "f03",
-      "kind": "denkt",
-      "text": "Art. 6 Abs. 3 lit. d AI Act: vorbereitende Aufgabe ist nicht hochriskant, aber nur wenn ich das dokumentiere und registriere"
-    },
-    {
-      "time": "2026-12-17T22:43:32+00:00",
-      "who": "f03",
-      "kind": "entscheidet",
-      "text": "Namen werden im Browser geschwärzt; das Ausgabeformat bekommt kein Notenfeld"
-    },
     {
       "time": "2026-12-17T22:43:32+00:00",
       "who": "f03",
@@ -4306,6 +4295,24 @@
       "who": "f15",
       "kind": "fertig",
       "text": "Finanzplan v2 und Gemeinde-Erstnachricht abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:53:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "WeiterStark: ehrlich, Modell trägt nur mit höherer Gebühr oder ZPP-Zuschuss"
+    },
+    {
+      "time": "2026-12-18T05:53:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FanKasse: realistischer Plan, hängt an pretix und Zahlquote"
+    },
+    {
+      "time": "2026-12-18T05:53:13+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FestFertig: stabile Kommunenkunden machen den Plan deutlich besser"
     }
   ]
 }
