@@ -1962,7 +1962,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "liest: VRS: GTFS-RT-Istdaten nur nach unterzeichneter Nutzervereinbarung, Sollfahrplan unter DL-DE Zero 2.0",
+      "current_activity": "fertig: Finanzplan v2, Beschäftigten-Info und MAV-Kurzfassung abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -2074,7 +2074,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "recherchiert: BSW-Solar: Heim-PV im Q1 2026 minus 21 %, weitere Förderkürzungen ab 2027 geplant",
+      "current_activity": "fertig: Finanzplan v2 und Muster-Erstantwort abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -2178,7 +2178,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "liest: DATEV Copilot seit Mai 2026 in MyDATEV: schreibt E-Mails, sortiert aber keinen Posteingang",
+      "current_activity": "fertig: Finanzplan v2, Einwilligungsklausel und Kammeranfrage abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -3091,43 +3091,6 @@
   ],
   "session_start_round": 106,
   "thoughts": [
-    {
-      "time": "2026-12-17T22:46:15+00:00",
-      "who": "f05",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:46:23+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "Eigene Risiko-Tabelle v1: Shopify-Bedingungen nur als Stichwort"
-    },
-    {
-      "time": "2026-12-17T22:46:23+00:00",
-      "who": "f06",
-      "kind": "recherchiert",
-      "text": "Shopify App Store Pflichten für Datenschutz-Webhooks und Vernichtungsverbot für Textilien"
-    },
-    {
-      "time": "2026-12-17T22:47:05+00:00",
-      "who": "f06",
-      "kind": "liest",
-      "text": "Shopify: drei Pflicht-Webhooks, Löschung binnen 30 Tagen, Händlerdaten 48 h nach Deinstallation",
-      "source": "https://shopify.dev/docs/apps/build/compliance/privacy-law-compliance"
-    },
-    {
-      "time": "2026-12-17T22:47:05+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Vernichtungsverbot gilt erst für große Händler (ab 19.07.2026), mittlere ab 2030; meine Zielshops sind klein und ausgenommen. Kein Verkaufsargument"
-    },
-    {
-      "time": "2026-12-17T22:47:07+00:00",
-      "who": "f06",
-      "kind": "entscheidet",
-      "text": "Nur Artikel, Größe, Grund und gehashte IDs; Vernichtungsverbot raus aus dem Pitch"
-    },
     {
       "time": "2026-12-17T22:47:07+00:00",
       "who": "f06",
@@ -4333,6 +4296,42 @@
       "kind": "liest",
       "text": "DATEV Copilot seit Mai 2026 in MyDATEV: schreibt E-Mails, sortiert aber keinen Posteingang",
       "source": "https://www.datev.de/web/de/berufsgruppenuebergreifend/nachrichten/themen-im-fokus/ki-intelligent-nutzen/datev-copilot-das-kann-der-ki-assistent-heute"
+    },
+    {
+      "time": "2026-12-18T05:58:36+00:00",
+      "who": "f19",
+      "kind": "entscheidet",
+      "text": "Pilot in Köln/Bonn statt Ruhrgebiet: dort ist die Echtzeitquelle mit Vereinbarung belegt"
+    },
+    {
+      "time": "2026-12-18T05:58:36+00:00",
+      "who": "f19",
+      "kind": "fertig",
+      "text": "Finanzplan v2, Beschäftigten-Info und MAV-Kurzfassung abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:58:36+00:00",
+      "who": "f20",
+      "kind": "denkt",
+      "text": "Weniger Heim-PV heißt: jede Anfrage zählt mehr, aber mehr Installateure geben auf"
+    },
+    {
+      "time": "2026-12-18T05:58:36+00:00",
+      "who": "f20",
+      "kind": "fertig",
+      "text": "Finanzplan v2 und Muster-Erstantwort abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:58:37+00:00",
+      "who": "f21",
+      "kind": "denkt",
+      "text": "DATEV Copilot schreibt Mails, sortiert aber keinen Posteingang; Lücke besteht noch"
+    },
+    {
+      "time": "2026-12-18T05:58:37+00:00",
+      "who": "f21",
+      "kind": "fertig",
+      "text": "Finanzplan v2, Einwilligungsklausel und Kammeranfrage abgegeben"
     }
   ]
 }
