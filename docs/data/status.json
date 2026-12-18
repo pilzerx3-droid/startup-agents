@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:48:14+00:00",
+  "updated_at": "2026-12-18T07:48:33+00:00",
   "running": true,
   "round": 115,
   "phases": [
@@ -214,7 +214,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "liest: Superagent-Anweisung: zweiten Kanal (E-Mail oder Web-Upload) zeigen; Rechtsstand: Abrechnung nach Aufmaß statt Festpreis",
+      "current_activity": "entscheidet: Demo zeigt Kanalwahl WhatsApp, E-Mail oder Web-Upload und rechnet ein Angebot mit Abrechnung nach Aufmaß aus Raummaßen",
       "score": 852,
       "scores": {
         "problem": 86,
@@ -1924,24 +1924,6 @@
   "thoughts": [
     {
       "time": "2026-12-18T05:47:35+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Ohne JOIN-Listung trägt das Modell keine Vollzeitstelle; Aufpreis für Löschung/AGG testen"
-    },
-    {
-      "time": "2026-12-18T05:47:35+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Finanzplan v2 und Muster-Betriebsvereinbarung abgegeben"
-    },
-    {
-      "time": "2026-12-18T05:47:35+00:00",
-      "who": "f08",
-      "kind": "entscheidet",
-      "text": "XML statt Foto als Standardkanal, sobald Großhändler E-Rechnungen per Mail senden"
-    },
-    {
-      "time": "2026-12-18T05:47:35+00:00",
       "who": "f08",
       "kind": "fertig",
       "text": "Finanzplan v2 mit E-Rechnungs-Strategie abgegeben"
@@ -2417,6 +2399,26 @@
       "who": "f04",
       "kind": "liest",
       "text": "Superagent-Anweisung: zweiten Kanal (E-Mail oder Web-Upload) zeigen; Rechtsstand: Abrechnung nach Aufmaß statt Festpreis"
+    },
+    {
+      "time": "2026-12-18T07:48:33+00:00",
+      "who": "f04",
+      "kind": "recherchiert",
+      "text": "plancraft-Umfrage 2026 (1.026 Betriebe): 42 % verbringen mehr als die Hälfte der Arbeitszeit mit Büro, Angebote gehören zu den größten Zeitfressern",
+      "source": "https://www.handwerksblatt.de/betriebsfuehrung/umfrage-von-plancraft-jeder-dritte-handwerker-nutzt-bereits-taeglich-ki"
+    },
+    {
+      "time": "2026-12-18T07:48:33+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "Aroundhome 2026: Wandanstrich ca. 10–15 €/m², Decke 10–20 €/m², Verrechnungssatz 40–70 €/h – gute Vorgaben für die Demo",
+      "source": "https://www.aroundhome.de/maler/innenanstrich/kosten/"
+    },
+    {
+      "time": "2026-12-18T07:48:33+00:00",
+      "who": "f04",
+      "kind": "entscheidet",
+      "text": "Demo zeigt Kanalwahl WhatsApp, E-Mail oder Web-Upload und rechnet ein Angebot mit Abrechnung nach Aufmaß aus Raummaßen"
     }
   ]
 }
