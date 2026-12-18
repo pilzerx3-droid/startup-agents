@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: Preisobergrenze Dortmund: Sozialamt nennt keine Obergrenze, Anerkennung kostet 160–300 €",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -3020,18 +3020,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:54:44+00:00",
-      "who": "f09",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:54:44+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:54:44+00:00",
       "who": "superagent",
       "kind": "bewertet",
       "text": "SchnellZusage: Leitfaden testet jetzt Preis und Haupteinwand messbar; die Erstnachricht ist kurz und verkauft nicht. Gespräch"
@@ -4238,6 +4226,20 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: 62a-Paket ist starkes Verkaufsargument, Mandanteneinwilligung bremst Einführung"
+    },
+    {
+      "time": "2026-12-18T05:37:59+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "Neue Richtlinie Gründungsstipendium.NRW ab 01.10.2026: 1.200 €/Monat, max. 12 Monate",
+      "source": "https://recht.nrw.de/lrmb/verwaltungsvorschrift/01102026-richtlinie-ueber-die-gewaehrung-von-stipendien-zur-foerderung/"
+    },
+    {
+      "time": "2026-12-18T05:37:59+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Preisobergrenze Dortmund: Sozialamt nennt keine Obergrenze, Anerkennung kostet 160–300 €",
+      "source": "https://www.dortmund.de/services/anerkennung-von-angeboten-nach-der-anfoevo.html"
     }
   ]
 }
