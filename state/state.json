@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 108,
-    "founder_tasks": 323
+    "runs": 109,
+    "founder_tasks": 326
   },
   "startups": [
     {
@@ -467,7 +467,7 @@
         "v-marketing": "Marketing-Plan: 5 zahlende Berichtskunden in 90 Tagen über Einkaufsabteilungen großer Kunden (Zulieferer-Programm); Budget ca. 500 €."
       },
       "score": 816,
-      "rank": 5,
+      "rank": 6,
       "scores": {
         "problem": 80,
         "markt": 74,
@@ -666,7 +666,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 und Muster-Betriebsvereinbarung abgegeben",
+      "current_activity": "Ich frage JOIN nach der Partnerlistung und teste in fünf Gesprächen den Aufpreis für Auto-Löschung und AGG-Dokumentation.",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -677,22 +677,22 @@
         "launch": "90-Tage-Plan: Woche 1 JOIN-Partneranfrage versenden (Entwurf liegt vor), Woche 1–4 3 Pilotbetriebe aus Warteliste/regionalen KMU (Handwerk, Logistik), Woche 4–12 Pilot mit Messung Zeit bis Rückmeldung. Abbruchkriterien angewendet: Monat 4 ohne JOIN-Listung → Personio-Marktplatz prüfen; < 15 zahlende Kunden bis Monat 6 oder < 30 % Verbesserung → einstellen. Erste 100 Kunden nur mit JOIN-Kanal realistisch. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für JOIN-Marketplace/Partnerseite, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit konkreten Regeln statt Stichworten. Löschung: Bewerberdaten automatisch 6 Monate nach Absage (§ 15 Abs. 4 AGG 2 Monate + § 61b ArbGG 3 Monate + 1 Monat Abwicklung), Talentpool nur mit Einwilligung. SMS enthalten keine Bewerberdaten, nur Stelle, Kürzel und Link mit Login. Absagegrund-Feld als Pflicht (AGG-Dokumentation), aber nur aus neutralen Kategorien. SLA-Ampel misst Prozesse, nicht Personen; im Betrieb mit Betriebsrat Mustervereinbarung nach § 87 Abs. 1 Nr. 6 BetrVG. Entgelttransparenz-RL (Frist 7.6.2026): deutsches Gesetz unsicher, optionales Gehaltsspannen-Feld in der Eingangsbestätigung vorbereitet. Kein KI-Ranking, daher kein Hochrisiko nach AI Act Anhang III Nr. 4.",
-        "v-finanzen": "Finanzplan 36 Monate: 180 Betriebe in Monat 36, Umsatz ca. 11700 €/Monat; Break-even inkl. Gehalt Monat 19; Finanzierungsbedarf ca. 20000 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: SMS kosten 0,08–0,11 € je Nachricht, Marge sinkt auf ca. 80 %. Basis (mit JOIN-Listung): 148 Betriebe nach 36 Monaten, 9.600 €/Monat, Break-even Monat 24 statt 19, Bedarf ca. 26.400 €. Vorsichtig (ohne JOIN): kein Break-even. Ehrliches Fazit: schwächstes Modell, lohnt nur mit JOIN-Partnerschaft und Aufpreis für Auto-Löschung/AGG-Dokumentation (Gesprächsfrage formuliert). Einseitige Muster-Betriebsvereinbarung nach § 87 Abs. 1 Nr. 6 BetrVG fertig (keine Personenauswertung, Löschung nach 6 Monaten, SMS ohne Bewerberdaten).",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Müssen unsere Abteilungsleiter ein neues Tool nutzen?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Tellent spricht Bewerber an, wir die Fachabteilung. Abgrenzung auf der Seite klar machen: Engpass ist die interne Entscheidung, nicht der Kanal zum Bewerber.",
         "v-marketing": "Marketing-Plan: 10 zahlende Betriebe in 90 Tagen über JOIN-Marketplace/Partnerseite; Budget ca. 750 €."
       },
-      "score": 742,
+      "score": 730,
       "rank": 19,
       "scores": {
         "problem": 73,
-        "markt": 62,
-        "umsetzbarkeit": 83,
-        "geschaeftsmodell": 62,
-        "qualitaet": 91
+        "markt": 60,
+        "umsetzbarkeit": 81,
+        "geschaeftsmodell": 58,
+        "qualitaet": 93
       },
-      "directive": "Muster-Betriebsvereinbarung als einseitiges Dokument fertigstellen und in Gesprächen testen, ob Auto-Löschung und AGG-Dokumentation die Zahlungsbereitschaft erhöhen.",
-      "feedback": "Deutlich besser als v1: 6-Monats-Löschung aus § 15 Abs. 4 AGG und § 61b ArbGG hergeleitet und als Funktion gebaut, neutrale Absagekategorien statt SMS-Freitext, Ampel je Stelle plus Muster-Betriebsvereinbarung. Entgelttransparenz ehrlich als unsicher markiert. Das Grundproblem bleibt: schmale Zahlungsbereitschaft und knappes Geschäftsmodell.",
+      "directive": "JOIN-Partnerprogramm direkt anfragen (Bedingungen, Listungskosten, Zeitrahmen) und in fünf Gesprächen den Aufpreis von 20 € für Auto-Löschung und AGG-Dokumentation testen; E-Mail/Teams als günstige Standard-Benachrichtigung einplanen.",
+      "feedback": "Ehrliche Runde: SMS-Kosten mit Preisquelle eingerechnet, JOIN-Abhängigkeit als eigenes Szenario, klares Fazit 'schwächstes Modell'. Die einseitige Muster-Betriebsvereinbarung ist konkret und brauchbar. Schwäche: Ohne JOIN kein Break-even; das Modell steht und fällt mit einer Partnerschaft, für die es noch keinen Kontakt gibt.",
       "landing_page": "startups/f07/",
       "history": [
         {
@@ -754,10 +754,14 @@
         {
           "round": 102,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 109,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 102,
-      "deepen_index": 8
+      "last_round": 109,
+      "deepen_index": 9
     },
     {
       "id": "f08",
@@ -770,7 +774,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 mit E-Rechnungs-Strategie abgegeben",
+      "current_activity": "Ich frage zwei Wirte und den Gastro-Kundenservice eines Großhändlers, ob E-Rechnungen ab Januar als XML per E-Mail kommen.",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
@@ -781,22 +785,22 @@
         "launch": "90-Tage-Plan in einer Stadt (Köln, hohe Restaurantdichte): Woche 1–2 Liste 60 inhabergeführte Restaurants, Besuch nachmittags 14–17 Uhr + Gespräche am Großmarkt; Woche 3–4 5 Pilotrestaurants (Concierge, kostenlos 6 Wochen); Woche 5–10 wöchentlicher Margenalarm; Woche 11–13 Umwandlung, Ziel 4 zahlende, dann Empfehlungen + ready2order-Anfrage. Erste 100 Kunden bis Monat 9 über Kassenpartner. Kennzahlen: Preisanpassungen je Betrieb, gerettete Marge, Zahlungsbereitschaft. Abbruch: < 3 von 5 passen Preise an oder < 2 zahlen. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Persönlicher Besuch bei Restaurants in Köln (Nachmittag), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit drei Produktfolgen. (1) Seit 1.1.2026 gilt dauerhaft 7 % USt auf Speisen, 19 % auf Getränke: TellerMarge rechnet Wareneinsatz netto und schlägt Endpreise je Steuersatz vor; Menüs mit Getränk werden getrennt kalkuliert. (2) PAngV/IHK: Speisekarten brauchen Endpreise inkl. USt, keine „ab“- oder „ca.“-Preise; Vorschläge werden als runde Endpreise ausgegeben. (3) Kartellrecht: Preisvorschläge entstehen nur aus eigenen Kosten und Zielmarge, nie aus Preisen anderer Kunden, um algorithmische Preisabstimmung (Art. 101 AEUV, § 1 GWB) auszuschließen. Dazu E-Rechnungs-XML als genauere Quelle als Fotos. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 400 Restaurants in Monat 36, Umsatz ca. 31488 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Köln/bundesweit), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: Ab 01.01.2027 müssen Großhändler über 800.000 € Umsatz E-Rechnungen (XRechnung/ZUGFeRD) ausstellen; TellerMarge kann dann XML statt Fotos auslesen. Fragen an zwei Wirte und einen Großhändler formuliert. Demo mit getrennter 7/19-%-Kalkulation (Menü aufgeteilt). Basis mit höherer Abwanderung (3,5 %): 280 Restaurants nach 36 Monaten, 20.800 €/Monat, Break-even Monat 8, Kasse nie negativ; vorsichtig Break-even Monat 21, Tiefpunkt ca. -13.900 €. Gründungsstipendium.NRW (Köln) passt gut.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Wie viel Arbeit macht das jede Woche?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Warenwirtschaft ist für kleine Restaurants oft zu groß. Unser Fokus bleibt der eine Alarm „dieses Gericht verdient nichts mehr“. RechnungsWächter genauer prüfen (nächster Wettbewerber).",
         "v-marketing": "Marketing-Plan: 18 zahlende Restaurants in 90 Tagen über Persönlicher Besuch bei Restaurants in Köln (Nachmittag); Budget ca. 650 €."
       },
-      "score": 816,
-      "rank": 6,
+      "score": 834,
+      "rank": 5,
       "scores": {
-        "problem": 80,
-        "markt": 74,
-        "umsetzbarkeit": 85,
-        "geschaeftsmodell": 78,
-        "qualitaet": 91
+        "problem": 82,
+        "markt": 75,
+        "umsetzbarkeit": 87,
+        "geschaeftsmodell": 80,
+        "qualitaet": 93
       },
-      "directive": "Bei zwei Wirten und einem Großhändler klären, ob E-Rechnungen als XML ankommen, und die getrennte 7/19-%-Kalkulation in der Demo zeigen.",
-      "feedback": "Gut: 7 % auf Speisen seit 1.1.2026 korrekt in die Kalkulationslogik übersetzt, PAngV-Endpreise berücksichtigt, und die Kartellgrenze (keine Preise aus fremden Kundendaten) ist ein kluger, selten bedachter Punkt. E-Rechnungs-XML als Datenquelle ist sinnvoll, aber unbelegt, ob kleine Betriebe es bekommen.",
+      "directive": "Die Fragen an zwei Wirte und einen Großhändler-Kundenservice stellen und den Weiterleitungs-Kanal 'Rechnung an TellerMarge mailen' in Landingpage und Pitch als Kern zeigen.",
+      "feedback": "Sehr gute Runde: Die E-Rechnungspflicht ab 01.01.2027 für Lieferanten über 800.000 € ist ein belegter, starker Anlass und kann das Produkt genauer und billiger machen. Demo mit 7/19-%-Aufteilung erfüllt die Weisung. Abwanderung realistisch erhöht. Offen: ob Großhändler die XML per E-Mail senden oder nur im Portal anbieten.",
       "landing_page": "startups/f08/",
       "history": [
         {
@@ -858,10 +862,14 @@
         {
           "round": 102,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 109,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 102,
-      "deepen_index": 8
+      "last_round": 109,
+      "deepen_index": 9
     },
     {
       "id": "f09",
@@ -874,7 +882,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 und Vereins-Erstnachricht abgegeben",
+      "current_activity": "Ich schreibe die ersten Haus & Grund-Vereine an und verfolge die Bundesrat-Tagesordnung ab Januar.",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
@@ -885,22 +893,22 @@
         "launch": "90-Tage-Plan: Woche 1–3 drei Haus & Grund-Ortsvereine in NRW anschreiben, Vortrag 'Was ändert sich 2027 für Vermieter' anbieten; Woche 4 Rechtsprüfung der Inhalte; Woche 6 Vortrag (Ziel 60 Teilnehmende) + Mitgliederinfo → 80 Wartelisteneinträge bis Woche 8; Woche 9–13 Umwandlung 40 zahlende (39 €), Einzelchecks; Gespräch mit Landesverband vorbereiten. Erste 100 Kunden bis Monat 5 über 2 Ortsvereine. Abbruch: < 30 Einträge nach Vortrag. Menschen-Checkliste inkl. Rechtsprüfung.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Haus & Grund-Ortsvereine (Mitgliederrabatt), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit aktuellem Anlass: Der Bundestag hat am 17.12.2026 die Mietrechtsreform beschlossen (Indexmiete in Gebieten mit abgesenkter Kappungsgrenze nur zur Hälfte über 3 %, Möblierungszuschlag mit 10-%-Pauschale und Auskunftspflicht, Kurzzeitvermietung max. 6 bzw. 10 Monate, Schonfrist mit Ausnahme für Vermieter mit bis zu 3 Wohnungen). Bundesrat und Inkrafttreten stehen aus; der Pflichtenkalender bekommt dafür Regeln mit Gültigkeitsdatum. RDG-Grenze nach BGH Smartlaw (I ZR 113/20) präzisiert: fester Fragenbaum ja, menschliche Einzelfallprüfung nein; keine Werbung mit „wie vom Anwalt“. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 4500 Vermieter in Monat 36, Umsatz ca. 20250 €/Monat; Break-even inkl. Gehalt Monat 16; Finanzierungsbedarf ca. 12900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: CAC von unbelegten 15 € auf 25 € (vorsichtig 45 €) erhöht, Gehalt erst ab Jahr 2. Basis: ca. 3.100 Vermieter nach 36 Monaten, 14.200 €/Monat, Break-even Monat 19, Bedarf ca. 12.400 €; vorsichtig kein Break-even. Mietrechtsreform: Schlussabstimmung im Bundestag am 17.12.2026 angesetzt, Bundesrat-Termin und Inkrafttreten noch offen; Pflichtenkalender bekommt Regeln mit Datum 'ab Inkrafttreten'. Erstnachricht an Haus & Grund-Vereine mit Reform-Anlass und kostenloser Checkliste fertig. Test: 10 Vereine, weniger als 2 Zusagen = vorsichtiges Szenario.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das einen Anwalt oder Hausverwalter?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Abrechnungssoftware ist verbreitet; der Pflichtenkalender mit Erinnerungen ist unser Unterschied. Preis 49 €/Jahr liegt im unteren Marktbereich.",
         "v-marketing": "Marketing-Plan: 225 zahlende Vermieter in 90 Tagen über Haus & Grund-Ortsvereine (Mitgliederrabatt); Budget ca. 1000 €."
       },
-      "score": 812,
-      "rank": 8,
+      "score": 802,
+      "rank": 9,
       "scores": {
         "problem": 81,
-        "markt": 72,
+        "markt": 71,
         "umsetzbarkeit": 86,
-        "geschaeftsmodell": 74,
+        "geschaeftsmodell": 70,
         "qualitaet": 93
       },
-      "directive": "Bundesrat und Inkrafttreten verfolgen und die Reform als Anlass in die Erstnachricht an Haus & Grund-Vereine einbauen.",
-      "feedback": "Stark und tagesaktuell: Die am 17.12.2026 beschlossene Mietrechtsreform ist sauber zusammengefasst und direkt in Kalenderregeln mit Gültigkeitsdatum übersetzt. Die RDG-Grenze nach BGH Smartlaw ist präzise auf die eigenen Funktionen angewendet. Verbraucherrecht (Widerruf, Kündigungsbutton) ergänzt.",
+      "directive": "Erstnachricht an 10 Haus & Grund-Vereine vorbereiten (Liste mit Kontakt), den Einwand 'Konkurrenz zu unserer Beratung' im Leitfaden beantworten und die Bundesrat-Tagesordnung im Januar prüfen.",
+      "feedback": "Gut: Der unbelegte CAC von 15 € wurde ehrlich korrigiert, das Gehalt realistisch verschoben. Reform-Stand sauber mit Datum, offene Punkte (Bundesrat, Inkrafttreten) klar benannt. Die Erstnachricht an Haus & Grund-Vereine ist versandfertig. Schwäche: Haus & Grund kritisiert die Reform; ein Verein könnte das Angebot eher als Konkurrenz zur eigenen Beratung sehen.",
       "landing_page": "startups/f09/",
       "history": [
         {
@@ -962,10 +970,14 @@
         {
           "round": 102,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 109,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 102,
-      "deepen_index": 8
+      "last_round": 109,
+      "deepen_index": 9
     },
     {
       "id": "f10",
@@ -1307,7 +1319,7 @@
         "v-marketing": "Marketing-Plan: 15 zahlende aktive Praxen in 90 Tagen über Persönliche Demo in Physio-Praxen (eigene Region); Budget ca. 1100 €."
       },
       "score": 810,
-      "rank": 9,
+      "rank": 8,
       "scores": {
         "problem": 80,
         "markt": 74,
@@ -2225,20 +2237,16 @@
     }
   ],
   "superagent": {
-    "summary": "Die Finanzplan-Runde 2 korrigiert die zu optimistischen Pläne aus Runde 1 fast überall: Break-even verschiebt sich meist um 4 bis 8 Monate nach hinten, weil Plattformkosten (WhatsApp, Shopify), Lieferkosten und Preisdruck jetzt eingerechnet sind. MeisterZeit bleibt stark, trägt aber ein echtes Kanalrisiko; GrünAntwort gewinnt mit der rechtlich verankerten Wertschöpfungsketten-Regel ein starkes Verkaufsargument; RetourRadar muss seinen Preis gegen billige App-Store-Konkurrenz rechtfertigen. Die Spitze bleibt PflegeKompass vor MeisterZeit.",
+    "summary": "Die Finanzplan-Runde 2 trennt die Startups jetzt deutlich: TellerMarge bleibt robust und bekommt mit der E-Rechnungspflicht ab 01.01.2027 einen echten 'Warum jetzt'-Anlass. VermieterLeicht und SchnellZusage hängen vollständig an einem noch nicht gewonnenen Partnerkanal (Haus & Grund bzw. JOIN) und erreichen im vorsichtigen Szenario keinen Break-even. Die Spitze bleibt PflegeKompass vor MeisterZeit; TellerMarge rückt näher heran.",
     "directives": [
       "Jeder Finanzplan braucht ein Basis- und ein vorsichtiges Szenario; der Pitch nennt das vorsichtige.",
-      "Plattformgebühren (WhatsApp, Shopify, App Stores) mit aktueller Preisliste einrechnen.",
-      "Was automatisch nicht abrufbar ist (z. B. Originalbedingungen), als Aufgabe für einen Menschen markieren statt zu raten.",
+      "Wer von einem Partnerkanal abhängt, nennt ein Abbruchkriterium und einen Test mit Frist.",
+      "Neue Pflichten (E-Rechnung 2027, Mietrechtsreform) als Anlass in die Erstnachricht einbauen, aber nur mit belegtem Stand.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-18T05:45:10+00:00"
+    "updated_at": "2026-12-18T05:47:55+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:26:29+00:00",
-      "text": "Lauf 20 startet mit Mara, Max, Ida"
-    },
     {
       "time": "2026-12-17T16:28:39+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -3034,33 +3042,15 @@
     {
       "time": "2026-12-18T05:45:12+00:00",
       "text": "Lauf 109 startet mit Sophie, Felix, Nina"
+    },
+    {
+      "time": "2026-12-18T05:47:55+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f07",
-    "f08",
-    "f09"
-  ],
+  "batch": [],
   "session_start_round": 106,
   "thoughts": [
-    {
-      "time": "2026-12-17T19:55:09+00:00",
-      "who": "f19",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:55:09+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:55:09+00:00",
-      "who": "f20",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
     {
       "time": "2026-12-17T19:55:09+00:00",
       "who": "f20",
@@ -4278,6 +4268,24 @@
       "who": "f09",
       "kind": "fertig",
       "text": "Finanzplan v2 und Vereins-Erstnachricht abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:47:54+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchnellZusage: ehrlich, aber ohne JOIN kein tragfähiges Modell"
+    },
+    {
+      "time": "2026-12-18T05:47:55+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "TellerMarge: E-Rechnungspflicht 2027 ist ein starker, belegter Anlass"
+    },
+    {
+      "time": "2026-12-18T05:47:55+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "VermieterLeicht: CAC ehrlich korrigiert, hängt am Vereinskanal"
     }
   ]
 }
