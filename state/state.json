@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "entscheidet: Neue Headline rund um den Quartals-Verfall: Ab 2027 verfallen 393 € pro Quartal – Rechner zeigt Reste 2026 bis 30.6.2027 und Quartalsfristen",
+      "current_activity": "fertig: Landingpage v3 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -3104,18 +3104,6 @@
   "session_start_round": 113,
   "thoughts": [
     {
-      "time": "2026-12-17T22:48:26+00:00",
-      "who": "f07",
-      "kind": "entscheidet",
-      "text": "Auto-Löschung nach 6 Monaten, neutrale Absagegründe, Ampel nur je Stelle"
-    },
-    {
-      "time": "2026-12-17T22:48:26+00:00",
-      "who": "f07",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
       "time": "2026-12-17T22:48:34+00:00",
       "who": "f08",
       "kind": "liest",
@@ -4345,6 +4333,18 @@
       "who": "f01",
       "kind": "entscheidet",
       "text": "Neue Headline rund um den Quartals-Verfall: Ab 2027 verfallen 393 € pro Quartal – Rechner zeigt Reste 2026 bis 30.6.2027 und Quartalsfristen"
+    },
+    {
+      "time": "2026-12-18T07:43:38+00:00",
+      "who": "f01",
+      "kind": "schreibt",
+      "text": "Restbetrag-Rechner mit Quartalsfristen, Preisabschnitt, 5 Einwände im FAQ, SEO auf 'Entlastungsbetrag 2027'"
+    },
+    {
+      "time": "2026-12-18T07:43:38+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Landingpage v3 abgegeben"
     }
   ]
 }
