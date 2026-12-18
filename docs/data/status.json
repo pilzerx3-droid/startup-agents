@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:48:33+00:00",
+  "updated_at": "2026-12-18T07:49:50+00:00",
   "running": true,
   "round": 115,
   "phases": [
@@ -214,7 +214,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "entscheidet: Demo zeigt Kanalwahl WhatsApp, E-Mail oder Web-Upload und rechnet ein Angebot mit Abrechnung nach Aufmaß aus Raummaßen",
+      "current_activity": "fertig: Landingpage v3 abgegeben",
       "score": 852,
       "scores": {
         "problem": 86,
@@ -1923,18 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:47:35+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Finanzplan v2 mit E-Rechnungs-Strategie abgegeben"
-    },
-    {
-      "time": "2026-12-18T05:47:36+00:00",
-      "who": "f09",
-      "kind": "denkt",
-      "text": "Der CAC von 15 € über Haus & Grund ist unbelegt; ohne Vereinskanal kein Break-even"
-    },
-    {
       "time": "2026-12-18T05:47:36+00:00",
       "who": "f09",
       "kind": "fertig",
@@ -2419,6 +2407,18 @@
       "who": "f04",
       "kind": "entscheidet",
       "text": "Demo zeigt Kanalwahl WhatsApp, E-Mail oder Web-Upload und rechnet ein Angebot mit Abrechnung nach Aufmaß aus Raummaßen"
+    },
+    {
+      "time": "2026-12-18T07:49:50+00:00",
+      "who": "f04",
+      "kind": "schreibt",
+      "text": "Demo mit Kanalwahl und Angebotsvorschau, FAQ 'Was, wenn die KI falsch misst?'"
+    },
+    {
+      "time": "2026-12-18T07:49:50+00:00",
+      "who": "f04",
+      "kind": "fertig",
+      "text": "Landingpage v3 abgegeben"
     }
   ]
 }
