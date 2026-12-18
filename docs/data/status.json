@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T23:04:12+00:00",
-  "running": false,
-  "round": 106,
+  "updated_at": "2026-12-18T05:37:09+00:00",
+  "running": true,
+  "round": 107,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f01",
+    "f02",
+    "f03"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit und haben die Rechtstexte-Runde v2 abgeschlossen. Fast jedes Team hat aus Primärquellen eine konkrete Produkt- oder Modellregel gewonnen; sieben haben ein Verkaufs- oder Erlösargument ehrlich korrigiert (u. a. Provisionsverbote bei KlarBeleg und CRA-Ready, Steuerargument bei FamilienZentrale, Heilpraktiker-Grenze bei WeiterStark). Die Spitze bleibt PflegeKompass vor CRA-Ready und MeisterZeit; der nächste echte Fortschritt hängt an Gesprächen und Behördenauskünften, die Menschen führen müssen.",
     "directives": [
@@ -41,7 +45,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe die Anfrage an das Sozialamt Bochum zur Zulässigkeit der Anbieterpauschale und trage die Antwort ein, sobald sie da ist.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 880,
       "scores": {
         "problem": 90,
@@ -461,7 +465,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich passe Pitch-Rechnung und Kanzlei-Landingpage an das provisionsfreie Partnermodell an und frage zwei Kanzleien, ob ihnen Mandantenrabatt plus Zeitersparnis reicht.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 814,
       "scores": {
         "problem": 82,
@@ -1385,7 +1389,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe die einseitige Selbsteinschätzung nach Art. 6 Abs. 4 AI Act und baue die Schwärzung von Namen in den Demo-Upload ein.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 766,
       "scores": {
         "problem": 78,
@@ -1796,10 +1800,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:53:30+00:00",
-      "text": "Lauf 92 startet mit Yasmin, Max, Ida"
-    },
-    {
       "time": "2026-12-17T19:53:35+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1914,6 +1914,10 @@
     {
       "time": "2026-12-17T23:04:12+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T05:37:09+00:00",
+      "text": "Lauf 107 startet mit Mara, Jonas, Aylin"
     }
   ],
   "thoughts": [
