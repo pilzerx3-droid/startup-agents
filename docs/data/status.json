@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:41:27+00:00",
-  "running": false,
-  "round": 107,
+  "updated_at": "2026-12-18T05:41:29+00:00",
+  "running": true,
+  "round": 108,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f04",
+    "f05",
+    "f06"
+  ],
   "superagent": {
     "summary": "Die Finanzplan-Runde 2 hat begonnen und bringt mehr Ehrlichkeit als Runde 1. PflegeKompass bleibt dank des neu geregelten Gründungsstipendiums.NRW (1.200 €/Monat) solide finanzierbar und führt weiter. KlarBeleg Praxis zeigt nach dem Wegfall der Kanzlei-Provision, dass das Modell ohne Kanal-Anreiz deutlich schwächer ist; FeedbackFuchs erkennt, dass Einzellizenzen keine Vollzeitstelle tragen. Der nächste echte Fortschritt hängt weiter an Antworten von Behörden, Kammern und ersten Gesprächen.",
     "directives": [
@@ -210,7 +214,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich baue Aufmaß-Klausel und Widerrufsbaustein in das Demo-Angebot ein und frage zwei Malermeister, wie sie heute Angebote absichern.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 860,
       "scores": {
         "problem": 86,
@@ -714,7 +718,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich baue die Pflicht-Webhooks und die Datenminimierung in den CSV-Pilot ein und streiche das Vernichtungsverbot aus Pitch und Landingpage.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 804,
       "scores": {
         "problem": 80,
@@ -798,7 +802,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe die einseitige Formulierungshilfe „Was Sie mit Ihrem Bericht werben dürfen“ und prüfe den aktuellen Stand der delegierten VS-Fassung.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 802,
       "scores": {
         "problem": 78,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:54:27+00:00",
-      "text": "Lauf 93 startet mit Mara, Jonas, Aylin"
-    },
-    {
       "time": "2026-12-17T19:54:32+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T05:41:27+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T05:41:29+00:00",
+      "text": "Lauf 108 startet mit Tobias, Lea, Karim"
     }
   ],
   "thoughts": [
