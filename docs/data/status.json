@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:57:17+00:00",
+  "updated_at": "2026-12-18T07:57:39+00:00",
   "running": true,
   "round": 116,
   "phases": [
@@ -466,7 +466,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "entscheidet: Headline um den Mail-Kanal: 'Rechnung weiterleiten. Wir sagen, welches Gericht nichts mehr verdient.' Demo mit Preisschock-Knopf",
+      "current_activity": "fertig: Landingpage v3 abgegeben",
       "score": 834,
       "scores": {
         "problem": 82,
@@ -1923,18 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:52:55+00:00",
-      "who": "f15",
-      "kind": "entscheidet",
-      "text": "Gehalt erst ab Jahr 2; Kommunen kündigen selten, das trägt den Plan"
-    },
-    {
-      "time": "2026-12-18T05:52:55+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Finanzplan v2 und Gemeinde-Erstnachricht abgegeben"
-    },
-    {
       "time": "2026-12-18T05:53:13+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2420,6 +2408,18 @@
       "who": "f08",
       "kind": "entscheidet",
       "text": "Headline um den Mail-Kanal: 'Rechnung weiterleiten. Wir sagen, welches Gericht nichts mehr verdient.' Demo mit Preisschock-Knopf"
+    },
+    {
+      "time": "2026-12-18T07:57:39+00:00",
+      "who": "f08",
+      "kind": "schreibt",
+      "text": "Margen-Demo mit Weiterleitungsadresse und Preisschock-Knopf, FAQ 'Wir haben schon Warenwirtschaft'"
+    },
+    {
+      "time": "2026-12-18T07:57:39+00:00",
+      "who": "f08",
+      "kind": "fertig",
+      "text": "Landingpage v3 abgegeben"
     }
   ]
 }
