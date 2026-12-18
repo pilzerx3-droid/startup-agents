@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:53:16+00:00",
+  "updated_at": "2026-12-18T05:53:53+00:00",
   "running": true,
   "round": 112,
   "phases": [
@@ -718,7 +718,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "liest: Telekom Digital Home Service: 6,95–20,95 €/Monat mit Fernzugriff und Vor-Ort-Besuchen, auch ohne Telekom-Vertrag",
       "score": 802,
       "scores": {
         "problem": 81,
@@ -1138,7 +1138,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: pme hat mit pme @Work bereits eine eigene App für Arbeitgeberkunden",
       "score": 782,
       "scores": {
         "problem": 80,
@@ -1642,7 +1642,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "liest: Discord Premium Apps: Guild-Abos möglich, Auszahlung nur für Entwickler in USA, UK, EU",
       "score": 730,
       "scores": {
         "problem": 70,
@@ -1922,24 +1922,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T23:02:50+00:00",
-      "who": "f20",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T23:02:59+00:00",
-      "who": "f21",
-      "kind": "liest",
-      "text": "Eigene Tabelle v1: § 62a StBerG und KI-Kompetenz als Stichworte"
-    },
-    {
-      "time": "2026-12-17T23:02:59+00:00",
-      "who": "f21",
-      "kind": "recherchiert",
-      "text": "Was die Bundessteuerberaterkammer zum KI-Einsatz in Kanzleien vorgibt und was § 62a StBerG genau verlangt"
-    },
     {
       "time": "2026-12-17T23:03:55+00:00",
       "who": "f21",
@@ -2423,6 +2405,27 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FestFertig: stabile Kommunenkunden machen den Plan deutlich besser"
+    },
+    {
+      "time": "2026-12-18T05:53:52+00:00",
+      "who": "f16",
+      "kind": "liest",
+      "text": "Discord Premium Apps: Guild-Abos möglich, Auszahlung nur für Entwickler in USA, UK, EU",
+      "source": "https://support-dev.discord.com/hc/en-us/articles/17709085688727"
+    },
+    {
+      "time": "2026-12-18T05:53:53+00:00",
+      "who": "f17",
+      "kind": "recherchiert",
+      "text": "pme hat mit pme @Work bereits eine eigene App für Arbeitgeberkunden",
+      "source": "https://apps.apple.com/nz/app/pme-work/id1576565343"
+    },
+    {
+      "time": "2026-12-18T05:53:53+00:00",
+      "who": "f18",
+      "kind": "liest",
+      "text": "Telekom Digital Home Service: 6,95–20,95 €/Monat mit Fernzugriff und Vor-Ort-Besuchen, auch ohne Telekom-Vertrag",
+      "source": "https://www.dslweb.de/news/dsl/telekom-digital-home-service-tarife-fuer-all-inclusive-support-bei-wlan-cyber-sicherheit-und-updates.php"
     }
   ]
 }
