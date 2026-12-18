@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:43:38+00:00",
+  "updated_at": "2026-12-18T07:44:29+00:00",
   "running": true,
   "round": 114,
   "phases": [
@@ -886,7 +886,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "entscheidet: Seite richtet sich an Kanzleien: Headline 'Vollständige Belege Ihrer Heilberufe-Mandanten bis zum 5.', zwei Modelle: Mandant zahlt oder Kanzlei-Lizenz",
       "score": 794,
       "scores": {
         "problem": 82,
@@ -1923,32 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:42:55+00:00",
-      "who": "f04",
-      "kind": "fertig",
-      "text": "Finanzplan v2 mit Kanalrisiko abgegeben"
-    },
-    {
-      "time": "2026-12-18T05:44:00+00:00",
-      "who": "f05",
-      "kind": "liest",
-      "text": "Kommission: Konzerne dürfen von Zulieferern nicht mehr verlangen, als der VS abdeckt",
-      "source": "https://finance.ec.europa.eu/news/commission-adopts-revised-sustainability-reporting-standards-2026-07-03_en"
-    },
-    {
-      "time": "2026-12-18T05:44:00+00:00",
-      "who": "f05",
-      "kind": "recherchiert",
-      "text": "VO (EU) 2026/1560 seit 24.09.2026 in Kraft; BAFA-Transformationskonzept braucht Scope-1/2-Bilanz",
-      "source": "https://www.haufe.de/sustainability/umwelt/bafa-foerderung-transformationskonzept_575774_589860.html"
-    },
-    {
-      "time": "2026-12-18T05:44:03+00:00",
-      "who": "f05",
-      "kind": "denkt",
-      "text": "Mit Lieferkosten je Bericht ist der Plan dünn: Tiefpunkt nur knapp über null"
-    },
-    {
       "time": "2026-12-18T05:44:03+00:00",
       "who": "f05",
       "kind": "fertig",
@@ -2422,6 +2396,31 @@
       "who": "f01",
       "kind": "fertig",
       "text": "Landingpage v3 abgegeben"
+    },
+    {
+      "time": "2026-12-18T07:44:28+00:00",
+      "who": "f02",
+      "kind": "liest",
+      "text": "Superagent-Anweisung und Finanzplan v2: Provision ist wegen § 9 StBerG raus, Kanzlei-Lizenz 149 €/Monat als legale Alternative"
+    },
+    {
+      "time": "2026-12-18T07:44:28+00:00",
+      "who": "f02",
+      "kind": "recherchiert",
+      "text": "E-Rechnung bei Heilberufen: Empfangspflicht seit 2025 ohne Ausnahme, Heilbehandlungen nach § 4 Nr. 14 UStG von der Ausstellungspflicht ausgenommen",
+      "source": "https://kostenlose-erechnung.de/ratgeber/e-rechnung-arzt-physio-heilberufe/"
+    },
+    {
+      "time": "2026-12-18T07:44:28+00:00",
+      "who": "f02",
+      "kind": "denkt",
+      "text": "Der Rechner darf nur Zeit zeigen, keine Provision. Damit er ehrlich bleibt, wird die erwartete Ersparnis einstellbar (Standard 50 % statt 75 %)"
+    },
+    {
+      "time": "2026-12-18T07:44:29+00:00",
+      "who": "f02",
+      "kind": "entscheidet",
+      "text": "Seite richtet sich an Kanzleien: Headline 'Vollständige Belege Ihrer Heilberufe-Mandanten bis zum 5.', zwei Modelle: Mandant zahlt oder Kanzlei-Lizenz"
     }
   ]
 }
