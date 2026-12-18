@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:51:34+00:00",
+  "updated_at": "2026-12-18T05:52:55+00:00",
   "running": true,
   "round": 111,
   "phases": [
@@ -634,7 +634,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "recherchiert: ZPP: Physiotherapeuten dürfen zertifizierte Präventionskurse ohne Zusatzqualifikation anbieten",
+      "current_activity": "fertig: Finanzplan v2 abgegeben",
       "score": 810,
       "scores": {
         "problem": 80,
@@ -1306,7 +1306,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "recherchiert: Sachsen: Technologiegründungsstipendium nur für Hochschulnahe, F&E-Anteil mind. 15 %",
+      "current_activity": "fertig: Finanzplan v2 abgegeben",
       "score": 774,
       "scores": {
         "problem": 78,
@@ -1390,7 +1390,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "liest: Bayern: Kommunen dürfen seit 01.01.2026 bis 100.000 € netto direkt vergeben (aus Rechtstexte v2)",
+      "current_activity": "fertig: Finanzplan v2 und Gemeinde-Erstnachricht abgegeben",
       "score": 760,
       "scores": {
         "problem": 74,
@@ -1923,43 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T23:01:47+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "KDG gilt für alle katholischen Einrichtungen inkl. Caritas, eigene kirchliche Datenschutzgerichte",
-      "source": "https://www.dr-datenschutz.de/kirchliches-datenschutzgesetz-kdg-neue-gebote-der-katholischen-kirche/"
-    },
-    {
-      "time": "2026-12-17T23:01:47+00:00",
-      "who": "f19",
-      "kind": "denkt",
-      "text": "Ein großer Teil der Pflegeheime ist kirchlich; mein AV-Vertrag braucht eine DSGVO- und eine KDG/DSG-EKD-Fassung, und statt Betriebsrat sitzt dort die MAV"
-    },
-    {
-      "time": "2026-12-17T23:01:49+00:00",
-      "who": "f19",
-      "kind": "entscheidet",
-      "text": "Keine Wohnadressen, Arbeitgeber sieht nur ja/nein je Schicht; AV-Vertrag auch in kirchlicher Fassung"
-    },
-    {
-      "time": "2026-12-17T23:01:49+00:00",
-      "who": "f19",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T23:01:59+00:00",
-      "who": "f20",
-      "kind": "liest",
-      "text": "Eigene Tabelle v1: KI-Transparenz ab 2.8.2026 und Nachfass-Mails"
-    },
-    {
-      "time": "2026-12-17T23:01:59+00:00",
-      "who": "f20",
-      "kind": "recherchiert",
-      "text": "Gilt Art. 50 AI Act seit 2.8.2026 unverändert, oder hat der Digital Omnibus etwas verschoben?"
-    },
-    {
       "time": "2026-12-17T23:02:47+00:00",
       "who": "f20",
       "kind": "liest",
@@ -2425,6 +2388,42 @@
       "who": "f15",
       "kind": "liest",
       "text": "Bayern: Kommunen dürfen seit 01.01.2026 bis 100.000 € netto direkt vergeben (aus Rechtstexte v2)"
+    },
+    {
+      "time": "2026-12-18T05:52:54+00:00",
+      "who": "f13",
+      "kind": "denkt",
+      "text": "Bruttopreis: Praxis behält 32 € statt 40 €; 8 Programme pro Monat sind unbelegt"
+    },
+    {
+      "time": "2026-12-18T05:52:54+00:00",
+      "who": "f13",
+      "kind": "fertig",
+      "text": "Finanzplan v2 abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:52:54+00:00",
+      "who": "f14",
+      "kind": "denkt",
+      "text": "360 € je Club hängen an zwei unbelegten Annahmen; Basis jetzt 200 €"
+    },
+    {
+      "time": "2026-12-18T05:52:54+00:00",
+      "who": "f14",
+      "kind": "fertig",
+      "text": "Finanzplan v2 abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:52:55+00:00",
+      "who": "f15",
+      "kind": "entscheidet",
+      "text": "Gehalt erst ab Jahr 2; Kommunen kündigen selten, das trägt den Plan"
+    },
+    {
+      "time": "2026-12-18T05:52:55+00:00",
+      "who": "f15",
+      "kind": "fertig",
+      "text": "Finanzplan v2 und Gemeinde-Erstnachricht abgegeben"
     }
   ]
 }
