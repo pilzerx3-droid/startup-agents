@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 113,
-    "founder_tasks": 338
+    "runs": 114,
+    "founder_tasks": 341
   },
   "startups": [
     {
@@ -13,12 +13,12 @@
       "background": "Ex-Pflegekraft, kennt den Klinikalltag",
       "field": "Gesundheit & Pflege",
       "startup_name": "PflegeKompass",
-      "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert an Fristen und vermittelt anerkannte Alltagshelfer, die direkt mit der Kasse abrechnen.",
+      "one_liner": "PflegeKompass zeigt pflegenden Angehörigen, welche Pflegekassen-Leistungen ihnen zustehen, erinnert vor jedem Verfall an Fristen und vermittelt anerkannte Alltagshelfer im Ruhrgebiet, die direkt mit der Kasse abrechnen.",
       "phase_index": 7,
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Landingpage v3 abgegeben",
+      "current_activity": "Anbieter in Bochum mit dem neuen Quartals-Argument anrufen und die Sozialamt-Anfragen versenden lassen.",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -30,21 +30,21 @@
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 auf Basis der neuen AnFöVO NRW (Fassung ab 19.02.2026): Anbieterpreise müssen angemessen sein und Nebenkosten einschließen (§ 7 Abs. 6), mehrere Kreise setzen 39,50 €/h als Obergrenze. Deshalb wird unsere Anbietergebühr als Marketingpauschale ausgewiesen und vor dem Start schriftlich mit dem Sozialamt Bochum geklärt. Neu: konkreter Einwilligungstext für Pflegegrad (Art. 9 DSGVO), Datensparsamkeit im Check (anonym ohne Konto), Pflichtinfos aus dem Leistungskonzept (§ 7 Abs. 2) im Anbieterprofil, Nachbarschaftshilfe nach § 11 als eigene, gebührenfreie Kategorie. Sieben Risiken mit Quelle; vier Punkte für die Anwältin, Budget 800–1.500 € (Schätzung).",
         "v-finanzen": "Finanzplan v2: Gründungsstipendium.NRW ist seit 01.10.2026 neu geregelt (1.200 €/Monat, 12 Monate, Antrag vor Gewerbeanmeldung) und trägt Jahr 1. Basisszenario: 176 zahlende Anbieter nach 36 Monaten, ca. 11.900 €/Monat Umsatz, Break-even inkl. Gehalt in Monat 18, Kasse nie negativ. Vorsichtig: ca. 100 Anbieter, Break-even Monat 27, Tiefpunkt ca. -3.900 € (KfW-StartGeld als Puffer). Preisobergrenzen in Bochum/Essen/Dortmund sind öffentlich nicht belegt; versandfertige Anfrage an die Sozialämter zu Obergrenze und Marketingpauschale liegt bei.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ersetzt das die Pflegeberatung der Kasse?“) und Passt-zu-mir-Check ergänzt.",
+        "v-landing": "Landingpage v3 um die Pflegereform gebaut: Laut dem am 11.12.2026 im Bundestag beschlossenen PNOG gibt es ab 2027 den Entlastungsbetrag als 393 € pro Quartal ohne Übertrag; Reste aus 2026 gelten bis 30.06.2027. Neue Headline „Ab 2027 verfallen 393 € – jedes Quartal“, Kennzahlen im Hero, Restbetrag-Rechner mit Fristen und Stunden Hilfe, eigener Preisabschnitt (Familien 0 €, Anbieter 49 € + 19 €), 5 Einwände im FAQ, Vertrauen über amtliche Quellen statt Kundenstimmen, SEO auf „Entlastungsbetrag 2027“ mit Städtenamen. Risiko: Gesetz noch nicht verkündet.",
         "v-markt": "Markt-Update: Unser Vorteil bleibt der persönliche Restbetrag mit Fristerinnerung. Beträge jährlich gegen die Kassenseiten prüfen.",
         "v-marketing": "Marketing-Plan: 11 zahlende zahlende Anbieter in 90 Tagen über Pflegestützpunkte und Entlastungsanbieter in Essen/Bochum/Dortmund; Budget ca. 500 €."
       },
-      "score": 884,
+      "score": 888,
       "rank": 1,
       "scores": {
-        "problem": 90,
+        "problem": 92,
         "markt": 84,
         "umsetzbarkeit": 92,
         "geschaeftsmodell": 81,
         "qualitaet": 95
       },
-      "directive": "Zuständige Stellen in Bochum und Essen telefonisch ermitteln, Anfrage an alle drei Sozialämter versenden lassen und das Gründungsnetzwerk für die Stipendium-Jury in Bochum benennen.",
-      "feedback": "Starke Runde: Die Korrektur auf die neue Stipendien-Richtlinie (1.200 €/Monat, Antrag vor Gewerbeanmeldung) ist relevant und belegt. Zwei Szenarien, ehrliche Aussage, dass die 39,50-€-Obergrenze für Bochum nicht belegt ist, und eine versandfertige Anfrage an drei Sozialämter. Schwäche: 68 € je Anbieter hängt an einer Vermittlung pro Monat, die noch nicht gemessen ist; Stipendium ist Ermessensleistung und als einzige Brücke riskant.",
+      "directive": "Gesetzestext bzw. Bundesrat-Status des PNOG prüfen und Seite bei Verkündung bestätigen; Anbieter in Bochum mit dem Quartals-Argument anrufen und die drei Sozialamt-Anfragen versenden lassen.",
+      "feedback": "Stark: Die PNOG-Recherche verwandelt den Kernnutzen in einen akuten Schmerzpunkt (393 € pro Quartal ohne Übertrag, Reste 2026 bis 30.06.2027). Rechner korrekt nach BMG-Beträgen 2026, ehrlicher Umgang mit neuen PG-1-Fällen und dem offenen Gesetzgebungsverfahren. Preise und Gebührenlogik passen zur AnFöVO-Arbeit. Schwach: Sekundärquelle für die Details 2027 statt Gesetzestext; die 39,50 €/h sind eine Kreis-Obergrenze.",
       "landing_page": "startups/f01/",
       "history": [
         {
@@ -110,10 +110,14 @@
         {
           "round": 107,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 114,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 107,
-      "deepen_index": 9
+      "last_round": 114,
+      "deepen_index": 10
     },
     {
       "id": "f02",
@@ -121,12 +125,12 @@
       "background": "Steuerberater mit Faible für Automatisierung",
       "field": "Finanzen für Selbstständige",
       "startup_name": "KlarBeleg Praxis",
-      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker automatisch und übergibt ihrem Steuerberater jeden Monat ein vollständiges Paket.",
+      "one_liner": "KlarBeleg Praxis sammelt Belege und Einnahmen selbstständiger Physiotherapeuten, Hebammen und Heilpraktiker und übergibt der Steuerkanzlei jeden Monat bis zum 5. ein vollständiges, DATEV-taugliches Paket – ohne Provision, als Mandanten-Abo oder Kanzlei-Lizenz.",
       "phase_index": 7,
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Landingpage v3 abgegeben",
+      "current_activity": "Fünf Kanzleigespräche mit dem Rechner führen und die Frage „Reicht Zeitersparnis ohne Provision?“ beantworten lassen.",
       "summaries": {
         "expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
         "idee": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
@@ -138,21 +142,21 @@
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit einer harten Korrektur: § 9 StBerG verbietet Steuerberatern, Gebührenanteile oder sonstige Vorteile für die Vermittlung von Aufträgen anzunehmen. Die geplante 20-%-Empfehlungsprovision an Kanzleien ist damit nicht nur riskant, sondern raus. Neues Partnermodell: kostenloser Kanzleizugang plus 3 Monate Rabatt für den Mandanten, keine Zahlung an die Kanzlei. Außerdem: Schweigepflicht-Logik nach § 203 StGB (gilt für Physios und Hebammen, nicht für Heilpraktiker), Patientendaten-Schwärzung bei Ausgangsrechnungen, GoBD-Fassung vom 14.07.2025 (XML der E-Rechnung ist das Original). Impressum, Datenschutz-Gliederung, AGB, 8 Risiken mit Quelle, 4 Prüfpunkte für die Anwältin.",
         "v-finanzen": "Finanzplan v2 provisionsfrei (§ 9 StBerG verbietet Vermittlungsvorteile): ca. 21 € Umsatz je Praxis, CAC steigt von 60 auf 95 €. Basis: 565 Praxen nach 36 Monaten, 11.900 €/Monat, Break-even inkl. Gehalt Monat 22 statt 14, Finanzierungsbedarf ca. 24.700 € (mit Gründungszuschuss ca. 9.700 €). Vorsichtig: ca. 290 Praxen, kein Break-even. Ehrliches Fazit: eher Nebenerwerb mit Option. Neu: Kanzlei-Lizenz als legale Alternative, Gesprächsfrage 'Reicht Zeitersparnis ohne Provision?' und versandfertige Anfrage an die Steuerberaterkammer zu § 9 und § 57.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit DATEV kompatibel?“) und Passt-zu-mir-Check ergänzt.",
+        "v-landing": "Landingpage v3 provisionsfrei umgebaut, wie vom Superagent verlangt: Headline „Vollständige Belege Ihrer Heilberufe-Mandanten – jeden Monat bis zum 5.“, Zeitrechner ohne Provisionszeile mit einstellbarer Ersparnis (Standard 50 % statt 75 %) und Vergleich Mandanten-Abo vs. Kanzlei-Lizenz 149 €. Preise sichtbar (24/19 €, Kanzlei 0 € oder Lizenz), 5 Einwände im FAQ inkl. „Wir haben schon DATEV Unternehmen online“ und „Bekommt die Kanzlei Provision? Nein, § 9 StBerG“. Recherche: E-Rechnungs-Empfang seit 2025 auch für steuerfreie Praxen Pflicht, Heilbehandlungen von der Ausstellung ausgenommen.",
         "v-markt": "Markt-Update: Der Markt für Selbstbucher ist umkämpft. Unser Kanal über Steuerberater (Provision statt Endkunden-Werbung) wird dadurch wichtiger, nicht schwächer.",
         "v-marketing": "Marketing-Plan: 48 zahlende Praxen in 90 Tagen über Steuerberater mit Heilberufe-Schwerpunkt (Direktansprache); Budget ca. 850 €."
       },
-      "score": 794,
+      "score": 796,
       "rank": 11,
       "scores": {
         "problem": 82,
         "markt": 72,
         "umsetzbarkeit": 83,
         "geschaeftsmodell": 66,
-        "qualitaet": 94
+        "qualitaet": 95
       },
-      "directive": "Pitch und Kanzlei-Landingpage auf das provisionsfreie Modell und die Kanzlei-Lizenz umstellen; Rechner ohne Provisionszeile; die Frage 'Reicht Zeitersparnis ohne Provision?' als Kern der nächsten Kanzleigespräche.",
-      "feedback": "Vorbildlich ehrlich: Der Plan wurde konsequent auf das provisionsfreie Modell umgestellt, Break-even rutscht von Monat 14 auf 22, das vorsichtige Szenario erreicht keinen Break-even. Die Kanzlei-Lizenz als legale Alternative und die Kammer-Anfrage zu § 9 und § 57 sind brauchbar. Damit ist aber auch klar: Das Geschäftsmodell ist schwächer als gedacht und hängt an einer unbelegten Zeitersparnis-These.",
+      "directive": "Fünf Kanzleigespräche führen, den Rechner gemeinsam ausfüllen und dokumentieren, wie viele Stunden je Mandant genannt werden und ob jemand die Lizenz selbst kaufen würde.",
+      "feedback": "Anweisung sauber umgesetzt: Rechner ohne Provision, Ersparnis einstellbar und realistischer (50 % statt 75 %), Kanzlei-Lizenz mit Kammer-Vorbehalt sichtbar. Gute Selbstdisziplin, die unbelegte 54-%-Zahl aus dem Hero zu nehmen. Der DUO-Einwand ist der richtige. Das Geschäftsmodell bleibt ohne Provision schwach; die Seite kann das nicht lösen, nur testen.",
       "landing_page": "startups/f02/",
       "history": [
         {
@@ -218,10 +222,14 @@
         {
           "round": 107,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 114,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 107,
-      "deepen_index": 9
+      "last_round": 114,
+      "deepen_index": 10
     },
     {
       "id": "f03",
@@ -229,12 +237,12 @@
       "background": "Lehrerin und EdTech-Fan",
       "field": "Bildung & Lernen",
       "startup_name": "FeedbackFuchs",
-      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen, ohne dass die KI Noten vergibt.",
+      "one_liner": "FeedbackFuchs hilft Deutschlehrkräften der Sekundarstufe, Aufsätze schneller mit kriterienbasiertem Feedback zu versehen – Namen werden im Browser geschwärzt, die Note bleibt immer bei der Lehrkraft.",
       "phase_index": 7,
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "entscheidet: Interaktives Element: Schwärzungs-Demo direkt im Browser plus Zeitrechner. Headline stellt 'Note bleibt bei Ihnen' nach vorn",
+      "current_activity": "Drei Schulen bzw. einen Schulträger fragen, aus welchem Budget 290 € pro Jahr bezahlt würden.",
       "summaries": {
         "expertise": "Experten-Dossier Bildung: Deutschland hat zehntausende unbesetzte Lehrerstellen, Nachhilfe ist für viele Familien Regelfall und teuer, Bildungserfolg hängt stark vom Elternhaus ab. Startchancen-Programm bringt Geld an Brennpunktschulen. KI-Tutoren wachsen schnell, Schulen sind aber vorsichtig (Datenschutz, Lehrkräfte-Akzeptanz). Wettbewerber: GoStudent, Studienkreis, Schülerhilfe, simpleclub, Anton, Bettermarks. Lücken: lehrplangenaue Übung mit Lehrkraft-Dashboard, Elternkommunikation, Unterstützung für Lehrkräfte bei Korrektur und Differenzierung. Fünf Problemfelder benannt.",
         "idee": "Idee: FeedbackFuchs für Deutschlehrkräfte der Sekundarstufe. Lehrkraft lädt anonymisierte Aufsätze hoch, wählt ein Kriterienraster (z. B. Erörterung Klasse 9), erhält Entwürfe für Randkommentare und Rückmeldungen je Kriterium, entscheidet und bewertet selbst. Bewusst keine Notenvergabe (Bitkom 2026: 7 % der Lehrkräfte gaben ungeprüft KI-Noten; netzpolitik kritisiert Korrekturhilfen). Zahler: Lehrkräfte privat (ca. 6–9 €/Monat), später Schullizenzen. Wettbewerber fobizz, schulKI, Fiete: Differenzierung über Fachdidaktik Deutsch, Raster nach Bildungsplänen, Datensparsamkeit. Risiko: hoher Wettbewerb, Landesdatenschutz.",
@@ -246,21 +254,21 @@
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Fachgruppen Deutsch und Fortbildungen, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2. Zwei Quellen schärfen das Produkt: Das Schulministerium NRW erlaubt KI-Korrekturhilfe nur, wenn keine personenbezogenen Schülerdaten übertragen werden und die Bewertungshoheit bei der Lehrkraft bleibt. Der AI Act stuft Bewertung von Lernergebnissen als hochriskant ein (Anhang III Nr. 3 b), nimmt aber vorbereitende Aufgaben aus (Art. 6 Abs. 3 d) – das muss dokumentiert und registriert werden (Art. 6 Abs. 4, Art. 49 Abs. 2). Neu daher: Namenserkennung und Schwärzung im Browser vor dem Upload, keine Notenfelder technisch möglich, Selbsteinschätzung nach Art. 6 Abs. 4. Impressum, Datenschutz-Gliederung, AGB, 8 Risiken, 4 Prüfpunkte.",
         "v-finanzen": "Finanzplan v2 mit höherer Abwanderung und Teilzeitgehalt: Basis 1.143 Einzellizenzen nach 36 Monaten, ca. 5.900 €/Monat, Break-even inkl. Gehalt Monat 30, Bedarf ca. 14.100 €; vorsichtig kein Break-even. Fazit: Einzellizenzen tragen keine Vollzeitstelle, Schullizenzen ab Jahr 2 nötig. Digitalpakt 2.0 fördert Lizenzen/KI nicht direkt. KI-Omnibus verschiebt Hochrisiko-Pflichten auf 08/2028. Neu: einseitige Selbsteinschätzung nach Art. 6 Abs. 4 AI Act (vorbereitende Aufgabe, keine Noten) und Frage an Schul-Datenschutzbeauftragte zu geschwärzten Aufsätzen mit Einzellizenz.",
-        "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Bewertet die KI meine Schüler?“) und Passt-zu-mir-Check ergänzt.",
+        "v-landing": "Landingpage v3 stellt die Abgrenzung nach vorn: Headline „Aufsatz-Feedback in Minuten. Die Note bleibt bei Ihnen.“ Neu sind zwei interaktive Elemente: eine Schwärzungs-Demo, die Namen und Klassen lokal im Browser ersetzt, und ein Zeitrechner mit selbst eingetragenen Minuten (30 % nur als Pilotziel). Preise sichtbar (Pilot 0 €, 59 €/Schuljahr, Schullizenz ab 290 €), 5 Einwände im FAQ inkl. „Wir haben doch telli“. Recherche: telli ist in NRW seit 12/2025 kostenlos, verbietet aber personenbezogene Daten in Prompts – genau unsere Lücke.",
         "v-markt": "Markt-Update: Die Kritik richtet sich gegen KI, die bewertet. Unsere Linie „KI schlägt Feedback vor, die Note bleibt bei der Lehrkraft“ wird zum Verkaufsargument und sollte auf der Seite noch sichtbarer werden.",
         "v-marketing": "Marketing-Plan: 75 zahlende Lehrkräfte-Lizenzen in 90 Tagen über Fachgruppen Deutsch und Fortbildungen; Budget ca. 550 €."
       },
-      "score": 758,
+      "score": 768,
       "rank": 17,
       "scores": {
-        "problem": 78,
+        "problem": 80,
         "markt": 64,
-        "umsetzbarkeit": 80,
+        "umsetzbarkeit": 81,
         "geschaeftsmodell": 64,
-        "qualitaet": 93
+        "qualitaet": 95
       },
-      "directive": "Schullizenz-Pfad belegen: bei 3 Schulen bzw. einem Schulträger erfragen, aus welchem Budget (Lernmittel, Fortbildung, Landesprojekt) eine Lizenz von 290 €/Jahr bezahlt würde, und die Datenschutzfrage tatsächlich an eine:n Schul-DSB senden.",
-      "feedback": "Gute, ehrliche Runde: höhere Abwanderung, Teilzeitgehalt, klares Fazit, dass Einzellizenzen keine Vollzeitstelle tragen. Digitalpakt-2.0-Prüfung und KI-Omnibus (Hochrisiko-Pflichten ab 08/2028) sind relevante, belegte Updates. Die einseitige Selbsteinschätzung nach Art. 6 Abs. 4 erfüllt die Anweisung; die Frage an den Datenschutzbeauftragten ist präzise. Offen: ob Schulen überhaupt Budget für Schullizenzen haben.",
+      "directive": "Schullizenz-Pfad belegen: drei Schulen bzw. einen Schulträger nach dem Budgettopf für 290 € fragen und die DSB-Frage tatsächlich versenden lassen.",
+      "feedback": "Beste Idee dieser Runde: Die Schwärzungs-Demo macht das Datenschutzversprechen erlebbar und trifft genau die telli-Lücke (keine personenbezogenen Daten in Prompts). Headline mit klarer Abgrenzung, ehrlicher Zeitrechner ohne erfundene Studie, Schullizenz sichtbar. Markt bleibt durch kostenlose Landes-KI unter Druck; die Zahlungsbereitschaft ist weiter unbelegt.",
       "landing_page": "startups/f03/",
       "history": [
         {
@@ -326,10 +334,14 @@
         {
           "round": 107,
           "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 114,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
         }
       ],
-      "last_round": 107,
-      "deepen_index": 9
+      "last_round": 114,
+      "deepen_index": 10
     },
     {
       "id": "f04",
@@ -2285,20 +2297,16 @@
     }
   ],
   "superagent": {
-    "summary": "Alle 21 Startups haben die Finanzplan-Runde 2 abgeschlossen. Fast überall wurden die zu optimistischen Pläne aus Runde 1 korrigiert: Break-even verschiebt sich meist nach hinten, Finanzierungsbedarf steigt, und für jedes Startup gibt es nun ein vorsichtiges Szenario. Robust auch im vorsichtigen Fall sind vor allem PflegeKompass, CRA-Ready, TellerMarge und AnfrageProfi. Der nächste echte Fortschritt hängt nicht mehr an Dokumenten, sondern an Menschen: Anfragen an Behörden, Kammern und Partner versenden und erste Gespräche führen.",
+    "summary": "Alle 21 Startups sind launchbereit; Lauf 114 eröffnet die zweite Landingpage-Runde. Die drei Seiten dieses Pakets sind deutlich besser geworden: klare Headlines mit Zahlen, sichtbare Preise, echte interaktive Elemente und Einwände statt Werbesprache. Die wichtigste Marktnachricht kommt von PflegeKompass: Das am 11.12.2026 im Bundestag beschlossene Pflegeneuordnungsgesetz macht den Entlastungsbetrag ab 2027 quartalsweise verfallend – ein echter Rückenwind für Fristerinnerungen. Der Engpass bleibt unverändert menschlich: Formulardienst, Impressum und echte Gespräche fehlen bei allen.",
     "directives": [
-      "Jeder Pitch nennt ab jetzt das vorsichtige Szenario neben dem Basisszenario.",
-      "Alle versandfertigen Anfragen (Behörden, Kammern, Partner) in einer Liste für Lukas sammeln, damit ein Mensch sie abschicken kann.",
-      "Nächste Vertiefungsrunde (Landingpage) nutzt die neuen, belegten Anlässe (Fristen, Gesetze, Wettbewerber) als Hauptbotschaft.",
-      "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
+      "Jede Landingpage nennt ihre Quellen im Footer und kennzeichnet Annahmen im Rechner als Annahme.",
+      "Keine Kennzahl im Hero ohne verlinkte Primärquelle oder klare Kennzeichnung als Ziel.",
+      "Prüft, ob neue Gesetze oder Fristen zum Jahreswechsel 2027 eure Seite betreffen, und baut sie ein.",
+      "Formular immer mit Rollen-Auswahl, damit wir sehen, welche Zielgruppe wirklich anfragt."
     ],
-    "updated_at": "2026-12-18T05:58:55+00:00"
+    "updated_at": "2026-12-18T07:48:00+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:36:08+00:00",
-      "text": "Lauf 25 startet mit Ben, Clara, Luca"
-    },
     {
       "time": "2026-12-17T16:37:05+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -3094,45 +3102,15 @@
     {
       "time": "2026-12-18T07:39:55+00:00",
       "text": "Lauf 114 startet mit Mara, Jonas, Aylin"
+    },
+    {
+      "time": "2026-12-18T07:48:00+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f01",
-    "f02",
-    "f03"
-  ],
+  "batch": [],
   "session_start_round": 113,
   "thoughts": [
-    {
-      "time": "2026-12-17T22:50:29+00:00",
-      "who": "f09",
-      "kind": "denkt",
-      "text": "Smartlaw-Logik trägt nur, solange der Nebenkosten-Check fest vorgegebene Regeln abarbeitet und kein Mensch den Einzelfall prüft"
-    },
-    {
-      "time": "2026-12-17T22:50:31+00:00",
-      "who": "f09",
-      "kind": "entscheidet",
-      "text": "Jede Regel bekommt Status und Gültigkeitsdatum; keine menschliche Einzelprüfung von Abrechnungen"
-    },
-    {
-      "time": "2026-12-17T22:50:31+00:00",
-      "who": "f09",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:50:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "SchnellZusage: Löschfristen und AGG sauber als Funktionen, Geschäftsmodell bleibt knapp"
-    },
-    {
-      "time": "2026-12-17T22:50:49+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TellerMarge: Steuersatz-Logik und Kartellgrenze überzeugen"
-    },
     {
       "time": "2026-12-17T22:50:49+00:00",
       "who": "superagent",
@@ -4345,6 +4323,36 @@
       "who": "f03",
       "kind": "entscheidet",
       "text": "Interaktives Element: Schwärzungs-Demo direkt im Browser plus Zeitrechner. Headline stellt 'Note bleibt bei Ihnen' nach vorn"
+    },
+    {
+      "time": "2026-12-18T07:47:35+00:00",
+      "who": "f03",
+      "kind": "schreibt",
+      "text": "Schwärzungs-Demo, Zeitrechner, Preise mit Schullizenz, FAQ 'Wir haben doch telli'"
+    },
+    {
+      "time": "2026-12-18T07:47:35+00:00",
+      "who": "f03",
+      "kind": "fertig",
+      "text": "Landingpage v3 abgegeben"
+    },
+    {
+      "time": "2026-12-18T07:47:59+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "PflegeKompass: Pflegereform macht Fristerinnerung zum akuten Schmerzpunkt, Seite sauber belegt"
+    },
+    {
+      "time": "2026-12-18T07:48:00+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KlarBeleg Praxis: provisionsfrei umgesetzt, Modell bleibt ohne Provision schwach"
+    },
+    {
+      "time": "2026-12-18T07:48:00+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "FeedbackFuchs: Schwärzungs-Demo trifft die telli-Lücke, Zahlungsbereitschaft weiter offen"
     }
   ]
 }
