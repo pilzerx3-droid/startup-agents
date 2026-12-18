@@ -18,7 +18,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "entscheidet: Neue Headline rund um den Quartals-Verfall: Ab 2027 verfallen 393 € pro Quartal – Rechner zeigt Reste 2026 bis 30.6.2027 und Quartalsfristen",
       "summaries": {
         "expertise": "Experten-Dossier Pflege: Rund 5,6 Mio. Pflegebedürftige, die große Mehrheit zu Hause versorgt, meist von Angehörigen. Hauptprobleme: Personalmangel und Dokumentationslast in Einrichtungen (DBFK-Umfrage 2026), komplexe Leistungsansprüche, die Angehörige nicht ausschöpfen (Entlastungsbetrag, Verhinderungspflege/Entlastungsbudget seit Juli 2025), lange Wartezeiten bei Beratung. Lücken: digitale Lotsen für Angehörige, einfache Abrechnung des Entlastungsbetrags, Entlastung ambulanter Dienste bei Verwaltung. Fünf Problemfelder benannt; Favorit: Angehörige verlieren Leistungsansprüche, weil Fristen und Anträge zu komplex sind.",
         "idee": "Idee: PflegeKompass, kostenlos für Familien. (1) Leistungs-Check in 5 Minuten: Pflegegrad und Situation eingeben, Übersicht der Ansprüche in Euro (Entlastungsbetrag 131 €/Monat, Entlastungsbudget, Pflegehilfsmittel, Wohnraumanpassung). (2) Fristen-Kalender (Entlastungsbetrag verfällt am 30.6. des Folgejahres). (3) Vermittlung anerkannter Angebote zur Unterstützung im Alltag in der Region, Abrechnung per Abtretung direkt mit der Kasse. Erlös: Vermittlungsprovision der Anbieter. Warum: WIdO-Monitor und Verbraucherportale zeigen, dass ein großer Teil der Anspruchsberechtigten den Entlastungsbetrag nicht nutzt, Hauptgrund fehlende Anbieter und Unwissen. RDG: allgemeine Information und Organisation, keine Einzelfall-Rechtsberatung; Widersprüche verweisen an Pflegeberatung und VdK.",
@@ -3104,37 +3104,6 @@
   "session_start_round": 113,
   "thoughts": [
     {
-      "time": "2026-12-17T22:47:23+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "RetourRadar: Datenminimierung gut, Vernichtungsverbot ehrlich gestrichen"
-    },
-    {
-      "time": "2026-12-17T22:47:36+00:00",
-      "who": "f07",
-      "kind": "liest",
-      "text": "Eigene Risiko-Tabelle v1: Betriebsrat und AGG nur als Stichworte"
-    },
-    {
-      "time": "2026-12-17T22:47:36+00:00",
-      "who": "f07",
-      "kind": "recherchiert",
-      "text": "Entgelttransparenzrichtlinie: Was müssen Arbeitgeber Bewerbenden seit Juni 2026 mitteilen?"
-    },
-    {
-      "time": "2026-12-17T22:48:23+00:00",
-      "who": "f07",
-      "kind": "liest",
-      "text": "Bewerberdaten: bis 6 Monate nach Absage (§ 15 Abs. 4 AGG + § 61b ArbGG + 1 Monat), Talentpool nur mit Einwilligung",
-      "source": "https://www.dr-datenschutz.de/aufbewahrungsfrist-wann-sind-bewerbungen-zu-loeschen/"
-    },
-    {
-      "time": "2026-12-17T22:48:23+00:00",
-      "who": "f07",
-      "kind": "denkt",
-      "text": "Entgelttransparenz: Frist 7.6.2026, deutsches Gesetz unsicher; als optionales Gehaltsfeld vorbereiten statt als Pflicht verkaufen"
-    },
-    {
       "time": "2026-12-17T22:48:26+00:00",
       "who": "f07",
       "kind": "entscheidet",
@@ -4344,6 +4313,38 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: DATEV-Abgrenzung belegt, Einwilligung sauber"
+    },
+    {
+      "time": "2026-12-18T07:41:03+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "Eigene Landingpage v2 und Briefing: Headline zu lang, Preise nur im FAQ, Leistungs-Check nutzt Beträge Stand 2025"
+    },
+    {
+      "time": "2026-12-18T07:41:04+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Aktuelle Leistungsbeträge der Pflegeversicherung 2026 und Suchbegriffe pflegender Angehöriger"
+    },
+    {
+      "time": "2026-12-18T07:42:05+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "BMG-Übersicht Leistungsbeträge 2026: Pflegegeld 347/599/800/990 €, Entlastungsbetrag 131 €, Jahresbetrag 3.539 €",
+      "source": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/P/Pflegeversicherung_Leistungsbeitraege/Uebersicht_Leistungsbetraege_2026.pdf"
+    },
+    {
+      "time": "2026-12-18T07:42:05+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "PNOG am 11.12.2026 im Bundestag: ab 2027 Entlastungsbetrag 393 € pro Quartal ohne Übertrag – Reste verfallen jedes Quartal. Das macht unsere Fristerinnerung viel wertvoller",
+      "source": "https://www.gegen-hartz.de/news/pflegereform-im-bundestag-beschlossen-das-aendert-sich-ab-2027-und-2028-beim-pflegegeld-und-pflegegrad"
+    },
+    {
+      "time": "2026-12-18T07:42:05+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Neue Headline rund um den Quartals-Verfall: Ab 2027 verfallen 393 € pro Quartal – Rechner zeigt Reste 2026 bis 30.6.2027 und Quartalsfristen"
     }
   ]
 }

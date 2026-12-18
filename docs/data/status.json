@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:39:55+00:00",
+  "updated_at": "2026-12-18T07:42:05+00:00",
   "running": true,
   "round": 114,
   "phases": [
@@ -46,7 +46,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "entscheidet: Neue Headline rund um den Quartals-Verfall: Ab 2027 verfallen 393 € pro Quartal – Rechner zeigt Reste 2026 bis 30.6.2027 und Quartalsfristen",
       "score": 884,
       "scores": {
         "problem": 90,
@@ -1923,38 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:41:26+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PflegeKompass: Stipendium.NRW neu belegt, zwei Szenarien, Bochum-Obergrenze ehrlich als unbelegt markiert"
-    },
-    {
-      "time": "2026-12-18T05:41:26+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "KlarBeleg Praxis: provisionsfrei ehrlich gerechnet, Geschäftsmodell sichtbar schwächer"
-    },
-    {
-      "time": "2026-12-18T05:41:27+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FeedbackFuchs: Einzellizenzen tragen keine Vollzeitstelle, Schullizenzen müssen belegt werden"
-    },
-    {
-      "time": "2026-12-18T05:42:13+00:00",
-      "who": "f04",
-      "kind": "liest",
-      "text": "WhatsApp-Bedingungen: KI-Anbieter mit KI als Hauptfunktion seit 15.01.2026 ausgeschlossen; Originaltext für Bots gesperrt, Zitat über TechCrunch",
-      "source": "https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/"
-    },
-    {
-      "time": "2026-12-18T05:42:14+00:00",
-      "who": "f04",
-      "kind": "recherchiert",
-      "text": "WhatsApp-Preise DE ab 01.10.2026: Service-Nachrichten über 1.000/Monat kosten 0,0456 €",
-      "source": "https://chatmaxima.com/de/whatsapp-api-pricing/germany/"
-    },
-    {
       "time": "2026-12-18T05:42:55+00:00",
       "who": "f04",
       "kind": "denkt",
@@ -2422,6 +2390,38 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "KanzleiKompass: DATEV-Abgrenzung belegt, Einwilligung sauber"
+    },
+    {
+      "time": "2026-12-18T07:41:03+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "Eigene Landingpage v2 und Briefing: Headline zu lang, Preise nur im FAQ, Leistungs-Check nutzt Beträge Stand 2025"
+    },
+    {
+      "time": "2026-12-18T07:41:04+00:00",
+      "who": "f01",
+      "kind": "recherchiert",
+      "text": "Aktuelle Leistungsbeträge der Pflegeversicherung 2026 und Suchbegriffe pflegender Angehöriger"
+    },
+    {
+      "time": "2026-12-18T07:42:05+00:00",
+      "who": "f01",
+      "kind": "liest",
+      "text": "BMG-Übersicht Leistungsbeträge 2026: Pflegegeld 347/599/800/990 €, Entlastungsbetrag 131 €, Jahresbetrag 3.539 €",
+      "source": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/P/Pflegeversicherung_Leistungsbeitraege/Uebersicht_Leistungsbetraege_2026.pdf"
+    },
+    {
+      "time": "2026-12-18T07:42:05+00:00",
+      "who": "f01",
+      "kind": "denkt",
+      "text": "PNOG am 11.12.2026 im Bundestag: ab 2027 Entlastungsbetrag 393 € pro Quartal ohne Übertrag – Reste verfallen jedes Quartal. Das macht unsere Fristerinnerung viel wertvoller",
+      "source": "https://www.gegen-hartz.de/news/pflegereform-im-bundestag-beschlossen-das-aendert-sich-ab-2027-und-2028-beim-pflegegeld-und-pflegegrad"
+    },
+    {
+      "time": "2026-12-18T07:42:05+00:00",
+      "who": "f01",
+      "kind": "entscheidet",
+      "text": "Neue Headline rund um den Quartals-Verfall: Ab 2027 verfallen 393 € pro Quartal – Rechner zeigt Reste 2026 bis 30.6.2027 und Quartalsfristen"
     }
   ]
 }
