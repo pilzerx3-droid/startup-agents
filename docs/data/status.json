@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:53:14+00:00",
-  "running": false,
-  "round": 111,
+  "updated_at": "2026-12-18T05:53:16+00:00",
+  "running": true,
+  "round": 112,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f16",
+    "f17",
+    "f18"
+  ],
   "superagent": {
     "summary": "Die Finanzplan-Runde 2 ist jetzt bei 15 von 21 Startups durch. Muster: Wo Runde 1 mit unbelegten Mengen rechnete (Programme je Praxis, Tickets je Club), fällt der Plan deutlich zurück; wo das Modell stabil zahlende Institutionen hat (Kommunen bei FestFertig), verbessert er sich. WeiterStark und FanKasse sind nur mit bestandenen Tests tragfähig. Spitze unverändert: PflegeKompass, CRA-Ready, MeisterZeit.",
     "directives": [
@@ -714,7 +718,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe den einseitigen Begrüßungsbrief für Eltern mit den fünf Erkennungsregeln und dem Codewort-Feld.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 802,
       "scores": {
         "problem": 81,
@@ -1134,7 +1138,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich streiche „steuerfrei nach § 3 Nr. 34a“ aus Pitch und Landingpage und frage pme Familienservice, ob FamilienZentrale als Baustein in deren Verträgen laufen kann.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 782,
       "scores": {
         "problem": 80,
@@ -1638,7 +1642,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich baue den Slash-Befehl /feedback mit Formular als Hauptweg und schreibe den Hinweistext für Playtest-Server.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 730,
       "scores": {
         "problem": 70,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:54:54+00:00",
-      "text": "Lauf 97 startet mit Hannah, Ben, Clara"
-    },
-    {
       "time": "2026-12-17T19:54:58+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T05:53:14+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T05:53:16+00:00",
+      "text": "Lauf 112 startet mit Luca, Sarah, Emil"
     }
   ],
   "thoughts": [
