@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:50:24+00:00",
-  "running": false,
-  "round": 110,
+  "updated_at": "2026-12-18T05:50:27+00:00",
+  "running": true,
+  "round": 111,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f13",
+    "f14",
+    "f15"
+  ],
   "superagent": {
     "summary": "Auch in diesem Paket fallen die Pläne nach der Korrektur realistischer, aber schwächer aus. CRA-Ready bleibt trotz Wegfall der Kanzleiprovision das stärkste Einzelmodell, weil die Meldepflicht seit 11.09.2026 auch Bestandsprodukte trifft und ein Kunde rund 380 € im Monat bringt. HofAkte bekommt mit Start?Zuschuss! Bayern einen passenden Finanzierungsweg; AnspruchKlar ist ehrlich als Nebenprojekt mit Rahmenvertrags-Chance eingeordnet. Ranking-Spitze: PflegeKompass, CRA-Ready, MeisterZeit.",
     "directives": [
@@ -630,7 +634,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich formuliere Eingangsfragen und Praxis-Leitfaden für die Präventions-Positionierung und rechne die Programmpreise brutto mit 19 % neu.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 810,
       "scores": {
         "problem": 80,
@@ -1302,7 +1306,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich lege das Plugin-Repository unter Apache 2.0 an und schreibe den Zustimmungstext für die Kartenhinterlegung.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 774,
       "scores": {
         "problem": 78,
@@ -1386,7 +1390,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich passe den Versicherungsschritt der Checkliste an die Tippgeber-Grenze an und schreibe die Erstnachricht an drei bayerische Gemeinden mit Hinweis auf den Direktauftrag.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 760,
       "scores": {
         "problem": 74,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:54:47+00:00",
-      "text": "Lauf 96 startet mit David, Elif, Paul"
-    },
-    {
       "time": "2026-12-17T19:54:51+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T05:50:24+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T05:50:27+00:00",
+      "text": "Lauf 111 startet mit Hannah, Ben, Clara"
     }
   ],
   "thoughts": [
