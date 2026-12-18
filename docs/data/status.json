@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:48:06+00:00",
+  "updated_at": "2026-12-18T07:48:14+00:00",
   "running": true,
   "round": 115,
   "phases": [
@@ -214,7 +214,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "liest: Superagent-Anweisung: zweiten Kanal (E-Mail oder Web-Upload) zeigen; Rechtsstand: Abrechnung nach Aufmaß statt Festpreis",
       "score": 852,
       "scores": {
         "problem": 86,
@@ -1923,13 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:46:08+00:00",
-      "who": "f09",
-      "kind": "recherchiert",
-      "text": "Mietrechtsreform: Kabinett 29.04.2026, 1. Lesung 09.07., Schlussabstimmung 17.12.2026; Inkrafttreten offen",
-      "source": "https://www.buerger-geld.org/news/finanzen/mietrechtsreform-weiter-nicht-beschlossen-was-bei-indexmiete-moeblierten-wohnungen-und-kuendigung-geplant-ist/"
-    },
-    {
       "time": "2026-12-18T05:47:35+00:00",
       "who": "f07",
       "kind": "denkt",
@@ -2418,6 +2411,12 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "FeedbackFuchs: Schwärzungs-Demo trifft die telli-Lücke, Zahlungsbereitschaft weiter offen"
+    },
+    {
+      "time": "2026-12-18T07:48:14+00:00",
+      "who": "f04",
+      "kind": "liest",
+      "text": "Superagent-Anweisung: zweiten Kanal (E-Mail oder Web-Upload) zeigen; Rechtsstand: Abrechnung nach Aufmaß statt Festpreis"
     }
   ]
 }
