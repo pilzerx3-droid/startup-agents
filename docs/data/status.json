@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:45:53+00:00",
+  "updated_at": "2026-12-18T07:46:19+00:00",
   "running": true,
   "round": 114,
   "phases": [
@@ -1390,7 +1390,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "entscheidet: Interaktives Element: Schwärzungs-Demo direkt im Browser plus Zeitrechner. Headline stellt 'Note bleibt bei Ihnen' nach vorn",
       "score": 758,
       "scores": {
         "problem": 78,
@@ -1923,25 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:44:21+00:00",
-      "who": "f06",
-      "kind": "recherchiert",
-      "text": "Kiwi Sizing kostet 0–27 $/Monat bei 1.254 Bewertungen; Preisdruck auf unsere 79–299 €",
-      "source": "https://apps.shopify.com/kiwi-sizing?locale=en"
-    },
-    {
-      "time": "2026-12-18T05:44:53+00:00",
-      "who": "f06",
-      "kind": "denkt",
-      "text": "Ohne Vernichtungsverbot verkauft nur die Einsparung in Euro; 27 % kennen ihre Retourenkosten nicht"
-    },
-    {
-      "time": "2026-12-18T05:44:53+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Finanzplan v2 abgegeben"
-    },
-    {
       "time": "2026-12-18T05:45:09+00:00",
       "who": "superagent",
       "kind": "bewertet",
@@ -2420,6 +2401,25 @@
       "who": "f02",
       "kind": "fertig",
       "text": "Landingpage v3 abgegeben"
+    },
+    {
+      "time": "2026-12-18T07:46:18+00:00",
+      "who": "f03",
+      "kind": "recherchiert",
+      "text": "telli in NRW seit Dezember 2025 kostenlos für Lehrkräfte – aber personenbezogene Daten dürfen nicht in Prompts",
+      "source": "https://www.schulministerium.nrw/04122025-bereitstellung-des-laendergemeinsamen-ki-chatbots-telli"
+    },
+    {
+      "time": "2026-12-18T07:46:18+00:00",
+      "who": "f03",
+      "kind": "denkt",
+      "text": "Für Korrekturzeit pro Aufsatz finde ich keine belastbare Studie – der Rechner arbeitet mit den Minuten, die die Lehrkraft selbst einträgt"
+    },
+    {
+      "time": "2026-12-18T07:46:19+00:00",
+      "who": "f03",
+      "kind": "entscheidet",
+      "text": "Interaktives Element: Schwärzungs-Demo direkt im Browser plus Zeitrechner. Headline stellt 'Note bleibt bei Ihnen' nach vorn"
     }
   ]
 }
