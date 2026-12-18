@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:44:03+00:00",
+  "updated_at": "2026-12-18T05:44:21+00:00",
   "running": true,
   "round": 108,
   "phases": [
@@ -718,7 +718,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: Kiwi Sizing kostet 0–27 $/Monat bei 1.254 Bewertungen; Preisdruck auf unsere 79–299 €",
       "score": 804,
       "scores": {
         "problem": 80,
@@ -1923,18 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T22:56:10+00:00",
-      "who": "f14",
-      "kind": "denkt",
-      "text": "Mein Wert ist nicht der Code, sondern Clubs und Schwellenlogik; Plugin offen unter Apache 2.0 veröffentlichen statt Lizenzstreit"
-    },
-    {
-      "time": "2026-12-17T22:56:12+00:00",
-      "who": "f14",
-      "kind": "entscheidet",
-      "text": "Plugin unter Apache 2.0, Karte mit 3-D-Secure speichern, 48-Stunden-Link wenn die Bank nachfragt"
-    },
-    {
       "time": "2026-12-17T22:56:12+00:00",
       "who": "f14",
       "kind": "fertig",
@@ -2418,6 +2406,20 @@
       "who": "f05",
       "kind": "fertig",
       "text": "Finanzplan v2 und Formulierungshilfe abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:44:21+00:00",
+      "who": "f06",
+      "kind": "liest",
+      "text": "EHI-Studie: Bearbeitung einer Retoure kostet bei 53 % der Händler bis 10 €, bei 14 % bis 20 €",
+      "source": "https://onlinemarktplatz.de/261783/retourenmanagement-im-e-commerce/"
+    },
+    {
+      "time": "2026-12-18T05:44:21+00:00",
+      "who": "f06",
+      "kind": "recherchiert",
+      "text": "Kiwi Sizing kostet 0–27 $/Monat bei 1.254 Bewertungen; Preisdruck auf unsere 79–299 €",
+      "source": "https://apps.shopify.com/kiwi-sizing?locale=en"
     }
   ]
 }
