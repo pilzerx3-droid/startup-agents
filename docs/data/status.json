@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T05:45:10+00:00",
-  "running": false,
-  "round": 108,
+  "updated_at": "2026-12-18T05:45:12+00:00",
+  "running": true,
+  "round": 109,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Die Finanzplan-Runde 2 korrigiert die zu optimistischen Pläne aus Runde 1 fast überall: Break-even verschiebt sich meist um 4 bis 8 Monate nach hinten, weil Plattformkosten (WhatsApp, Shopify), Lieferkosten und Preisdruck jetzt eingerechnet sind. MeisterZeit bleibt stark, trägt aber ein echtes Kanalrisiko; GrünAntwort gewinnt mit der rechtlich verankerten Wertschöpfungsketten-Regel ein starkes Verkaufsargument; RetourRadar muss seinen Preis gegen billige App-Store-Konkurrenz rechtfertigen. Die Spitze bleibt PflegeKompass vor MeisterZeit.",
     "directives": [
@@ -462,7 +466,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich baue die getrennte Kalkulation für 7 % und 19 % in die Demo ein und frage zwei Wirte, ob ihr Großhändler schon E-Rechnungen als XML schickt.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 816,
       "scores": {
         "problem": 80,
@@ -630,7 +634,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich lege für jede Reformregel einen Kalendereintrag mit Status „beschlossen, noch nicht in Kraft“ an und verfolge den Bundesrat.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 812,
       "scores": {
         "problem": 81,
@@ -1554,7 +1558,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe die einseitige Mustervereinbarung für Betriebsräte und baue die 6-Monats-Löschung in den Postfach-Modus ein.",
+      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
       "score": 742,
       "scores": {
         "problem": 73,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T19:54:34+00:00",
-      "text": "Lauf 94 startet mit Tobias, Lea, Karim"
-    },
-    {
       "time": "2026-12-17T19:54:38+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T05:45:10+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T05:45:12+00:00",
+      "text": "Lauf 109 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
