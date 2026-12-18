@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:51:56+00:00",
+  "updated_at": "2026-12-18T07:53:25+00:00",
   "running": true,
   "round": 115,
   "phases": [
@@ -718,7 +718,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "liest: Superagent will Beispiel-Report mit 10 Problemartikeln in Euro und klare Abgrenzung zu Größentabellen-Apps wie Kiwi (0–27 $/Monat)",
+      "current_activity": "entscheidet: Abgrenzung: Größentabelle hilft dem Kunden bei der Wahl, RetourRadar zeigt dem Händler, welcher Artikel falsch ausfällt und was er kostet. Beispiel-Report mit 10 Artikeln klar als Beispieldaten",
       "score": 798,
       "scores": {
         "problem": 80,
@@ -1923,26 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-18T05:48:43+00:00",
-      "who": "f12",
-      "kind": "recherchiert",
-      "text": "Start?Zuschuss! Bayern: 50 % bis 36.000 €, Jury-Wettbewerb, Gründung max. 2 Jahre",
-      "source": "https://www.bayernportal.de/dokumente/leistung/1868363232175"
-    },
-    {
-      "time": "2026-12-18T05:48:43+00:00",
-      "who": "f12",
-      "kind": "liest",
-      "text": "Sonderprogramm Landwirtschaft digital fördert Hardware, keine eigenständigen Apps",
-      "source": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Bayern/bayerisches-sonderprogramm-landwirtschaft-digital.html"
-    },
-    {
-      "time": "2026-12-18T05:50:04+00:00",
-      "who": "f10",
-      "kind": "denkt",
-      "text": "Ohne Kanzleiprovision steigt der CAC auf ca. 1.400 €, das Modell trägt trotzdem wegen 380 € je Kunde"
-    },
-    {
       "time": "2026-12-18T05:50:04+00:00",
       "who": "f10",
       "kind": "fertig",
@@ -2418,6 +2398,26 @@
       "who": "f06",
       "kind": "liest",
       "text": "Superagent will Beispiel-Report mit 10 Problemartikeln in Euro und klare Abgrenzung zu Größentabellen-Apps wie Kiwi (0–27 $/Monat)"
+    },
+    {
+      "time": "2026-12-18T07:53:25+00:00",
+      "who": "f06",
+      "kind": "recherchiert",
+      "text": "EHI 09/2026: 67,8 % der Modehändler haben über 20 % Retourenquote, über ein Viertel kennt die Kosten je Retoure nicht",
+      "source": "https://retail-news.de/ehi-retourenmanagement-2026-fashion-kosten/"
+    },
+    {
+      "time": "2026-12-18T07:53:25+00:00",
+      "who": "f06",
+      "kind": "liest",
+      "text": "Deloitte-Befragung 04/2026: zwei Drittel schicken Mode vor allem wegen falscher Größe zurück",
+      "source": "https://www.deloitte.com/de/de/our-thinking/industry-thinking/blogs/2026/consumer-industry-briefing-weniger-fashion-retouren-dank-ki.html"
+    },
+    {
+      "time": "2026-12-18T07:53:25+00:00",
+      "who": "f06",
+      "kind": "entscheidet",
+      "text": "Abgrenzung: Größentabelle hilft dem Kunden bei der Wahl, RetourRadar zeigt dem Händler, welcher Artikel falsch ausfällt und was er kostet. Beispiel-Report mit 10 Artikeln klar als Beispieldaten"
     }
   ]
 }
