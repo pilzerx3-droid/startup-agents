@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:50:27+00:00",
+  "updated_at": "2026-12-18T05:51:34+00:00",
   "running": true,
   "round": 111,
   "phases": [
@@ -634,7 +634,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: ZPP: Physiotherapeuten dürfen zertifizierte Präventionskurse ohne Zusatzqualifikation anbieten",
       "score": 810,
       "scores": {
         "problem": 80,
@@ -1306,7 +1306,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: Sachsen: Technologiegründungsstipendium nur für Hochschulnahe, F&E-Anteil mind. 15 %",
       "score": 774,
       "scores": {
         "problem": 78,
@@ -1390,7 +1390,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "liest: Bayern: Kommunen dürfen seit 01.01.2026 bis 100.000 € netto direkt vergeben (aus Rechtstexte v2)",
       "score": 760,
       "scores": {
         "problem": 74,
@@ -1923,24 +1923,6 @@
   ],
   "thoughts": [
     {
-      "time": "2026-12-17T23:00:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "TechPate: Erkennungsregeln gegen Betrugsmasche sind echter Vertrauensvorteil"
-    },
-    {
-      "time": "2026-12-17T23:01:01+00:00",
-      "who": "f19",
-      "kind": "liest",
-      "text": "Eigene Tabelle v1: Mitbestimmung und Open-Data-Lizenz nur allgemein"
-    },
-    {
-      "time": "2026-12-17T23:01:01+00:00",
-      "who": "f19",
-      "kind": "recherchiert",
-      "text": "Echtzeit-Zugdaten kommerziell nutzen (DB API Marketplace, GTFS-RT) und kirchliches Datenschutzrecht bei Caritas/Diakonie"
-    },
-    {
       "time": "2026-12-17T23:01:47+00:00",
       "who": "f19",
       "kind": "liest",
@@ -2423,6 +2405,26 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "HofAkte: realistischer Plan mit passender Bayern-Förderung"
+    },
+    {
+      "time": "2026-12-18T05:51:33+00:00",
+      "who": "f13",
+      "kind": "recherchiert",
+      "text": "ZPP: Physiotherapeuten dürfen zertifizierte Präventionskurse ohne Zusatzqualifikation anbieten",
+      "source": "https://www.iww.de/pp/praxisfuehrung/praxisangebot-zpp-zertifizierte-praeventionskurse-benoetigte-qualifikationen-und-konzeptgestaltung-f111868"
+    },
+    {
+      "time": "2026-12-18T05:51:34+00:00",
+      "who": "f14",
+      "kind": "recherchiert",
+      "text": "Sachsen: Technologiegründungsstipendium nur für Hochschulnahe, F&E-Anteil mind. 15 %",
+      "source": "https://www.foerderdatenbank.de/FDB/Content/DE/Foerderprogramm/Land/Sachsen/esf-plus-technologiegruendungsstipendium.html"
+    },
+    {
+      "time": "2026-12-18T05:51:34+00:00",
+      "who": "f15",
+      "kind": "liest",
+      "text": "Bayern: Kommunen dürfen seit 01.01.2026 bis 100.000 € netto direkt vergeben (aus Rechtstexte v2)"
     }
   ]
 }
