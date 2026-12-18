@@ -126,7 +126,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "entscheidet: Seite richtet sich an Kanzleien: Headline 'Vollständige Belege Ihrer Heilberufe-Mandanten bis zum 5.', zwei Modelle: Mandant zahlt oder Kanzlei-Lizenz",
+      "current_activity": "fertig: Landingpage v3 abgegeben",
       "summaries": {
         "expertise": "Experten-Dossier Finanzen für Selbstständige: ca. 4 Mio. Selbstständige, davon über die Hälfte solo. Seit 2025 Pflicht zum Empfang von E-Rechnungen, ab 2027/2028 schrittweise Pflicht zum Versand (Kleinunternehmer beim Versand ausgenommen, beim Empfang nicht). Schmerzpunkte: Belegchaos, Angst vor Fehlern, Umsatzsteuer-Voranmeldung, teure Steuerberater. Markt dicht besetzt (sevDesk, lexoffice, Qonto, Finom, Taxfix). Lücken: Nischen-Lösungen nach Beruf, E-Rechnungs-Empfang für Nicht-Techniker, Belegnachweis gegenüber Steuerberater. Fünf Problemfelder benannt.",
         "idee": "Idee: KlarBeleg Praxis für rund 100.000+ selbstständige Gesundheitsfachberufe (Schätzung), die meist mit Steuerberater arbeiten, aber Belege chaotisch liefern. Lösung: Konto- und Beleg-Abgleich, Einnahmen aus Kassen- und Privatabrechnung zuordnen, fehlende Belege anfordern, monatliches DATEV-taugliches Übergabepaket. Positionierung: kein Ersatz für den Steuerberater, sondern sein Lieferant – spart Honorar. Gegenüber sevDesk/lexoffice: Fokus auf umsatzsteuerfreie Heilberufe, Kassenabrechnungs-Import, Steuerberater-Zugang. Preis-Idee 15–25 €/Monat. Warum jetzt: E-Rechnungs-Empfangspflicht und steigende Steuerberaterhonorare.",
@@ -3104,18 +3104,6 @@
   "session_start_round": 113,
   "thoughts": [
     {
-      "time": "2026-12-17T22:49:23+00:00",
-      "who": "f08",
-      "kind": "entscheidet",
-      "text": "Netto-Kalkulation mit Steuersatz je Position, Vorschläge als glatte Endpreise, Kartellklausel in den AGB"
-    },
-    {
-      "time": "2026-12-17T22:49:23+00:00",
-      "who": "f08",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
       "time": "2026-12-17T22:49:32+00:00",
       "who": "f09",
       "kind": "liest",
@@ -4345,6 +4333,18 @@
       "who": "f02",
       "kind": "entscheidet",
       "text": "Seite richtet sich an Kanzleien: Headline 'Vollständige Belege Ihrer Heilberufe-Mandanten bis zum 5.', zwei Modelle: Mandant zahlt oder Kanzlei-Lizenz"
+    },
+    {
+      "time": "2026-12-18T07:45:52+00:00",
+      "who": "f02",
+      "kind": "schreibt",
+      "text": "Rechner mit Zeit statt Provision, drei Preiskarten, FAQ 'Wir haben schon DATEV Unternehmen online'"
+    },
+    {
+      "time": "2026-12-18T07:45:53+00:00",
+      "who": "f02",
+      "kind": "fertig",
+      "text": "Landingpage v3 abgegeben"
     }
   ]
 }
