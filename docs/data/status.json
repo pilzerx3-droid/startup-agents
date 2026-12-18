@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:45:12+00:00",
+  "updated_at": "2026-12-18T05:46:08+00:00",
   "running": true,
   "round": 109,
   "phases": [
@@ -466,7 +466,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "liest: Ab 01.01.2027 müssen Lieferanten über 800.000 € Umsatz B2B-Rechnungen elektronisch ausstellen",
       "score": 816,
       "scores": {
         "problem": 80,
@@ -634,7 +634,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: Mietrechtsreform: Kabinett 29.04.2026, 1. Lesung 09.07., Schlussabstimmung 17.12.2026; Inkrafttreten offen",
       "score": 812,
       "scores": {
         "problem": 81,
@@ -1558,7 +1558,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: SMS nach Deutschland kostet 0,08–0,11 € je Nachricht (Twilio 0,112 $)",
       "score": 742,
       "scores": {
         "problem": 73,
@@ -1922,24 +1922,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T22:57:08+00:00",
-      "who": "f15",
-      "kind": "entscheidet",
-      "text": "Start in Bayern; Versicherungsschritt nur Risiken und Kontakt, Büro zahlt feste Lizenz"
-    },
-    {
-      "time": "2026-12-17T22:57:08+00:00",
-      "who": "f15",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:57:24+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "WeiterStark: Heilpraktiker-Grenze ehrlich gelöst, Marge sinkt durch 19 % USt"
-    },
     {
       "time": "2026-12-17T22:57:24+00:00",
       "who": "superagent",
@@ -2419,6 +2401,27 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Preisdruck ehrlich eingepreist, Mehrwert gegenüber billigen Apps noch zeigen"
+    },
+    {
+      "time": "2026-12-18T05:46:08+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "SMS nach Deutschland kostet 0,08–0,11 € je Nachricht (Twilio 0,112 $)",
+      "source": "https://www.twilio.com/de-de/sms/pricing/de"
+    },
+    {
+      "time": "2026-12-18T05:46:08+00:00",
+      "who": "f08",
+      "kind": "liest",
+      "text": "Ab 01.01.2027 müssen Lieferanten über 800.000 € Umsatz B2B-Rechnungen elektronisch ausstellen",
+      "source": "https://www.hogapage.de/nachrichten/wirtschaft/management/e-rechnung-wird-2027-zur-pflicht/"
+    },
+    {
+      "time": "2026-12-18T05:46:08+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Mietrechtsreform: Kabinett 29.04.2026, 1. Lesung 09.07., Schlussabstimmung 17.12.2026; Inkrafttreten offen",
+      "source": "https://www.buerger-geld.org/news/finanzen/mietrechtsreform-weiter-nicht-beschlossen-was-bei-indexmiete-moeblierten-wohnungen-und-kuendigung-geplant-ist/"
     }
   ]
 }

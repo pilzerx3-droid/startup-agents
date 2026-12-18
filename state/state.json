@@ -666,7 +666,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: SMS nach Deutschland kostet 0,08–0,11 € je Nachricht (Twilio 0,112 $)",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -770,7 +770,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "liest: Ab 01.01.2027 müssen Lieferanten über 800.000 € Umsatz B2B-Rechnungen elektronisch ausstellen",
       "summaries": {
         "expertise": "Experten-Dossier Gastronomie: Das Gastgewerbe hat seit Corona real Umsatz verloren (Destatis, real −2,1 % in einem der letzten Jahre), Kosten für Personal, Energie und Wareneinsatz sind stark gestiegen. Seit 1.1.2026 gilt wieder 7 % Mehrwertsteuer auf Speisen; der DEHOGA erwartet trotzdem keine Preissenkungen, weil die Kosten bleiben. Probleme: Personalmangel, schwache Kalkulation, Lebensmittelverschwendung, Bürokratie (Kassen, Allergene, Arbeitszeit). Wettbewerber: Kassensysteme mit Warenwirtschaft (Lightspeed, orderbird, gastronovi), Too Good To Go, Excel. Lücke: einfache Rezept- und Wareneinsatzkalkulation für kleine Betriebe mit Einkaufspreis-Updates. Fünf Problemfelder benannt.",
         "idee": "Felix wählt den Margenalarm: Rechnungen von Metro, Transgourmet & Co. werden ausgelesen, Rezepturen hinterlegt, und bei jeder Preisänderung wird der Wareneinsatz je Gericht neu berechnet. Bezahlt sich in Wochen, wenn ein falsch kalkuliertes Hauptgericht korrigiert wird. Vertrieb später über Kassenanbieter und Gastro-Berater. 49–89 €/Monat.",
@@ -874,7 +874,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Finanzplan und Förderung",
+      "current_activity": "recherchiert: Mietrechtsreform: Kabinett 29.04.2026, 1. Lesung 09.07., Schlussabstimmung 17.12.2026; Inkrafttreten offen",
       "summaries": {
         "expertise": "Experten-Dossier Wohnen & Immobilien: Wohnungsmangel verschärft sich (Mieterbund-Mietenreport 2026: jeder Zweite fürchtet erfolglose Suche), Mieten und Preise steigen weiter (Tagesspiegel). Private Kleinvermieter besitzen den Großteil der Mietwohnungen und klagen über Kosten, Bürokratie und unklare Regulierung (PwC-Befragung 2026, Haus & Grund, ZDF). Viele Änderungen 2026 (Heizungsregeln, CO2-Kosten, Steuern). Wettbewerber: ImmoScout24, Haus & Grund, Vermietet.de, Objego, Hausverwaltungen. Lücke: einfacher, rechtssicherer Begleiter für Kleinvermieter, besonders Nebenkostenabrechnung und Pflichten-Kalender. Fünf Problemfelder benannt.",
         "idee": "Nina grenzt sich von Vermietet.de, Objego und Immocloud ab: Die sind Verwaltungs- und Buchhaltungstools. VermieterLeicht ist ein Lotse: Pflichtenkalender je Objekt (CO2-Kostenaufteilung, Heizungsregeln, Rauchmelder, Mieterhöhungsgrenzen), Nebenkosten-Plausibilitätscheck vor dem Versand und Vorlagen. Bindung durch persönlichen Pflichtenkalender und jährliche Abrechnungsprüfung.",
@@ -3045,24 +3045,6 @@
   "thoughts": [
     {
       "time": "2026-12-17T19:55:03+00:00",
-      "who": "f17",
-      "kind": "schreibt",
-      "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
-    },
-    {
-      "time": "2026-12-17T19:55:03+00:00",
-      "who": "f17",
-      "kind": "fertig",
-      "text": "Leitfaden v2 und Erstnachricht fertig"
-    },
-    {
-      "time": "2026-12-17T19:55:03+00:00",
-      "who": "f18",
-      "kind": "liest",
-      "text": "Lese Markt-Update und Marketing-Plan"
-    },
-    {
-      "time": "2026-12-17T19:55:03+00:00",
       "who": "f18",
       "kind": "schreibt",
       "text": "Schreibe Erstnachricht und Leitfaden v2 mit Preis- und Einwand-Test"
@@ -4275,6 +4257,27 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Preisdruck ehrlich eingepreist, Mehrwert gegenüber billigen Apps noch zeigen"
+    },
+    {
+      "time": "2026-12-18T05:46:08+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "SMS nach Deutschland kostet 0,08–0,11 € je Nachricht (Twilio 0,112 $)",
+      "source": "https://www.twilio.com/de-de/sms/pricing/de"
+    },
+    {
+      "time": "2026-12-18T05:46:08+00:00",
+      "who": "f08",
+      "kind": "liest",
+      "text": "Ab 01.01.2027 müssen Lieferanten über 800.000 € Umsatz B2B-Rechnungen elektronisch ausstellen",
+      "source": "https://www.hogapage.de/nachrichten/wirtschaft/management/e-rechnung-wird-2027-zur-pflicht/"
+    },
+    {
+      "time": "2026-12-18T05:46:08+00:00",
+      "who": "f09",
+      "kind": "recherchiert",
+      "text": "Mietrechtsreform: Kabinett 29.04.2026, 1. Lesung 09.07., Schlussabstimmung 17.12.2026; Inkrafttreten offen",
+      "source": "https://www.buerger-geld.org/news/finanzen/mietrechtsreform-weiter-nicht-beschlossen-was-bei-indexmiete-moeblierten-wohnungen-und-kuendigung-geplant-ist/"
     }
   ]
 }
