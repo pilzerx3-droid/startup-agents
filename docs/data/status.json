@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T05:50:05+00:00",
-  "running": true,
+  "updated_at": "2026-12-18T05:50:24+00:00",
+  "running": false,
   "round": 110,
   "phases": [
     "Einarbeitung & Expertise",
@@ -13,25 +13,21 @@
   ],
   "usage": {
     "month": "2026-12",
-    "runs": 109,
-    "founder_tasks": 326,
+    "runs": 110,
+    "founder_tasks": 329,
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [
-    "f10",
-    "f11",
-    "f12"
-  ],
+  "batch": [],
   "superagent": {
-    "summary": "Die Finanzplan-Runde 2 trennt die Startups jetzt deutlich: TellerMarge bleibt robust und bekommt mit der E-Rechnungspflicht ab 01.01.2027 einen echten 'Warum jetzt'-Anlass. VermieterLeicht und SchnellZusage hängen vollständig an einem noch nicht gewonnenen Partnerkanal (Haus & Grund bzw. JOIN) und erreichen im vorsichtigen Szenario keinen Break-even. Die Spitze bleibt PflegeKompass vor MeisterZeit; TellerMarge rückt näher heran.",
+    "summary": "Auch in diesem Paket fallen die Pläne nach der Korrektur realistischer, aber schwächer aus. CRA-Ready bleibt trotz Wegfall der Kanzleiprovision das stärkste Einzelmodell, weil die Meldepflicht seit 11.09.2026 auch Bestandsprodukte trifft und ein Kunde rund 380 € im Monat bringt. HofAkte bekommt mit Start?Zuschuss! Bayern einen passenden Finanzierungsweg; AnspruchKlar ist ehrlich als Nebenprojekt mit Rahmenvertrags-Chance eingeordnet. Ranking-Spitze: PflegeKompass, CRA-Ready, MeisterZeit.",
     "directives": [
       "Jeder Finanzplan braucht ein Basis- und ein vorsichtiges Szenario; der Pitch nennt das vorsichtige.",
-      "Wer von einem Partnerkanal abhängt, nennt ein Abbruchkriterium und einen Test mit Frist.",
-      "Neue Pflichten (E-Rechnung 2027, Mietrechtsreform) als Anlass in die Erstnachricht einbauen, aber nur mit belegtem Stand.",
+      "Vermittlungsprovisionen an Berufsträger (Anwälte, Steuerberater) sind tabu; Partnermodelle ohne Geldfluss beschreiben.",
+      "Landesförderung passend zum geplanten Sitz wählen (NRW-Stipendium oder Start?Zuschuss! Bayern) und den Sitz im Plan festlegen.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-18T05:47:55+00:00"
+    "updated_at": "2026-12-18T05:50:24+00:00"
   },
   "startups": [
     {
@@ -127,28 +123,24 @@
       "one_liner": "CRA-Pflichten-Paket für kleine Hersteller vernetzter Produkte: SBOM, Schwachstellenprozess und Meldepflicht-Vorbereitung – ab 290 € im Monat.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 8,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "fertig: Finanzplan v2 provisionsfrei abgegeben",
-      "score": 866,
+      "current_activity": "Ich schicke die neue Erstnachricht an 30 Hersteller und messe die Antwortquote.",
+      "score": 868,
       "scores": {
-        "problem": 90,
+        "problem": 91,
         "markt": 80,
         "umsetzbarkeit": 88,
-        "geschaeftsmodell": 81,
-        "qualitaet": 94
+        "geschaeftsmodell": 80,
+        "qualitaet": 95
       },
       "rank": 2,
-      "directive": "Pitch und Finanzplan auf das provisionsfreie Kanzleimodell umstellen und die Bestandsprodukt-Meldepflicht als Anlass für die Erstnachricht an Hersteller nutzen.",
-      "feedback": "Sehr gut: § 49b Abs. 3 BRAO mit BGH IX ZR 89/23 korrekt angewendet, das gegenseitige Empfehlungsgeschäft als Risiko erkannt und gestrichen, CAC ehrlich nach oben korrigiert. CRA-Meldepflicht seit 11.09.2026 inkl. Bestandsprodukte sauber in Produktfunktionen übersetzt. Der Kanzleikanal verliert Anreiz, das drückt das Geschäftsmodell leicht.",
+      "directive": "Erstnachricht an 30 Hersteller vorbereiten (Liste aus IHK-CRA-Veranstaltungen), Antwortquote als Kennzahl festlegen und den Sitz (Bayern oder NRW) für die Förderung entscheiden.",
+      "feedback": "Sehr gute Runde: Provisionsfreies Kanzleimodell sauber begründet, CAC ehrlich erhöht, Kundenzahl von 110 auf 71 korrigiert. Der Anlass 'Meldepflicht gilt auch für Bestandsprodukte' ist belegt und in eine starke, versandfertige Erstnachricht übersetzt. Start?Zuschuss! Bayern passt. Schwäche: Der Tiefpunkt liegt knapp über null, ein langsamer Start kippt das.",
       "pivots": 0,
       "landing_page": "startups/f10/",
       "history": [
-        {
-          "round": 37,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
         {
           "round": 44,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
@@ -184,6 +176,10 @@
         {
           "round": 103,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 110,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
       "summaries": {
@@ -196,7 +192,7 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Anmeldung zu IHK-Webinar Ostwestfalen und BIHK-Webinar Nürnberg (Termine aus Veranstaltungsseiten prüfen), Woche 3–6 Teilnahme + LinkedIn-Nachfassen → 10 Erstgespräche, Woche 7–10 3 Piloten zum halben Preis (SBOM + Monitoring + Playbook), Woche 11–13 Kanzlei-Partner ansprechen mit Pilot-Fallstudien. Konstanz-Seminar 25.02.2027 vor Ort. Erste 100 Kunden nicht in 90 Tagen; Ziel 25 Kunden in 12 Monaten. Kennzahlen: Gespräche→Pilot 30 %, Aufwand je Pilot ≤ 15 h. Abbruch: < 5 Erstgespräche nach 2 Webinaren → Kanzleikanal priorisieren. Menschen-Checkliste inkl. Vermögensschadenhaftpflicht.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für LinkedIn-Ansprache von Geschäftsführern/Entwicklungsleitern kleiner He, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit Modellkorrektur. Die geplante 15-%-Umsatzbeteiligung für empfehlende IT-Kanzleien fällt: § 49b Abs. 3 BRAO verbietet Vorteile für die Vermittlung von Aufträgen, der BGH (IX ZR 89/23, 2024) legt das weit aus und erklärt mandatsbezogene Entgelte für nichtig; nur pauschale, nicht kundenbezogene Entgelte sind zulässig. Neues Modell: Kanzleien bekommen keine Zahlung, sondern eine kostenlose Berater-Ansicht; wir verweisen an mehrere Kanzleien ohne Gegenleistung. CRA-Meldepflicht gilt seit 11.09.2026 auch für Bestandsprodukte (24 h/72 h/Abschlussbericht über ENISA-Plattform); CRA-Ready übernimmt Entwurf und Fristüberwachung, die Meldung bleibt beim Hersteller. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 110 Hersteller in Monat 36, Umsatz ca. 50909 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 800 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan v2 provisionsfrei (§ 49b Abs. 3 BRAO): Kanzleien empfehlen ohne Geldfluss, CAC steigt von 900 auf 1.400 €. Basis: 71 Hersteller nach 36 Monaten, 31.600 €/Monat, Break-even Monat 9, Kasse knapp positiv; vorsichtig 39 Hersteller, Break-even Monat 22, Tiefpunkt ca. -29.100 €. Erstnachricht an Hersteller mit Anlass: CRA-Meldepflicht gilt seit 11.09.2026 auch für Bestandsprodukte (24 h/72 h/14 Tage, Noerr). Förderung: Start?Zuschuss! Bayern (50 %, bis 36.000 €) oder Gründungsstipendium.NRW.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ab wann gilt der Cyber Resilience Act?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Pflicht ist jetzt real, die meisten sind unvorbereitet. Das ist das stärkste Verkaufsargument im ganzen Portfolio. Bitkom-Zahl in Pitch und Seite übernehmen.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 6 zahlende Hersteller in 90 Tagen über LinkedIn-Ansprache von Geschäftsführern/Entwicklungsleitern kleiner Hersteller; Budget ca. 1500 €."
@@ -875,90 +871,6 @@
       }
     },
     {
-      "id": "f12",
-      "founder": "Paul",
-      "background": "Landwirt der dritten Generation",
-      "field": "Landwirtschaft & Regionales",
-      "name": "HofAkte",
-      "one_liner": "Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS – eingerichtet vom Maschinenring.",
-      "status": "launchbereit",
-      "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 8,
-      "progress_pct": 100,
-      "current_activity": "fertig: Finanzplan v2 abgegeben",
-      "score": 800,
-      "scores": {
-        "problem": 80,
-        "markt": 70,
-        "umsetzbarkeit": 85,
-        "geschaeftsmodell": 74,
-        "qualitaet": 91
-      },
-      "rank": 11,
-      "directive": "Pflichtenkatalog vollständig gegen aktuelle Rechtsgrundlagen prüfen und mit einem Maschinenring klären, welche Melktechnik in der Region verbreitet ist und ob Data-Act-Exporte funktionieren.",
-      "feedback": "Gut: Wegfall der Stoffstrombilanz erkannt und als Katalogpflege-Prinzip umgesetzt; Data Act als zweiter Datenweg mit Pflichten als Empfänger durchdacht; HIT-Zugang bleibt sauber getrennt. Ob Hersteller Daten praktisch liefern, ist offen und ehrlich benannt.",
-      "pivots": 0,
-      "landing_page": "startups/f12/",
-      "history": [
-        {
-          "round": 38,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
-        {
-          "round": 45,
-          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
-        },
-        {
-          "round": 54,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 61,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        },
-        {
-          "round": 68,
-          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
-        },
-        {
-          "round": 75,
-          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
-        },
-        {
-          "round": 82,
-          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
-        },
-        {
-          "round": 89,
-          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
-        },
-        {
-          "round": 96,
-          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
-        },
-        {
-          "round": 103,
-          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
-        }
-      ],
-      "summaries": {
-        "Einarbeitung & Expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
-        "Idee & Problem": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
-        "Marktanalyse & Wettbewerb": "Marktanalyse: Bayern hat die meisten Milchviehhalter Deutschlands, Größenordnung gut 20.000 Betriebe mit durchschnittlich unter 60 Kühen (LfL-Statistik Milchwirtschaft 2024, LKV-Jahresbericht MLP 2025; genaue Werte zu verifizieren); Strukturwandel stark (top agrar: −36 % Milchbauern in rund zehn Jahren). Zielsegment 40–150 Kühe geschätzt 8–11 Tsd. Betriebe. Wettbewerber: 365FarmNet (Basis kostenlos, Bausteine kostenpflichtig), LfL-Programme (kostenlos, Einzelanwendungen), Herdenmanagement (LKV-Programme, Melktechnik-Software), Berater/Maschinenringe. Lücke: übergreifender Kontroll-Ordner und Fristen.",
-        "Geschäftsmodell & Preise": "Zahlen aus LfL-Statistik Milchwirtschaft 2024 und LKV-Situationsberichten als Quellen eingetragen (genaue Werte im PDF zu verifizieren, Download aus dem Container gesperrt; Schätzung ca. 22–23 Tsd. Milchviehbetriebe, Ø ca. 50–55 Kühe). Preis 19 €/Monat bzw. 190 €/Jahr. Partnermodell: LKV-Berater und Maschinenringe empfehlen, 25 % Umsatzbeteiligung im 1. Jahr; CAC ca. 50 € statt ca. 150 € direkt. LTV ca. 600 €. 12 Monate: 400 Betriebe, ca. 75 T€ ARR (Schätzung).",
-        "Pitch": "Pitch mit Pilot-Maschinenring: Auswahl über das Kuratorium Bayerischer Maschinen- und Betriebshilfsringe (KBM), Zielregion Oberbayern/Allgäu mit hoher Milchviehdichte; 30 Betriebe im Winter 2027, Einrichtung vor Ort durch Ring-Mitarbeiter. Kontroll-Checkliste als Bild: Tierarzneimittel-Nachweise, Bestandsregister/HIT, Düngebedarfsermittlung, Stoffstrombilanz, Melkhygiene, Futtermittel-Belege, Pflanzenschutz-Sachkunde. Preis 190 €/Jahr. Ask 30 T€.",
-        "MVP & Landingpage": "MVP: Landingpage mit interaktiver Kontroll-Checkliste (8 Nachweise zum Abhaken, Zähler 'bereit x/8', als nicht-amtliche Übersicht gekennzeichnet), Produktnutzen und Anmeldung für Betriebe, Maschinenringe und LKV-Berater. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Ordnerstruktur in einer einfachen Cloud-Ablage je Hof + SMS-Erinnerungen per Dienst, Einrichtung vor Ort durch Paul mit Ring-Mitarbeiter.",
-        "Go-to-Market & Launch-Plan": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
-        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Erzeugerringe und Molkerei-Rundbriefe in Bayern, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
-        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit zwei Funden. (1) Die Stoffstrombilanzverordnung ist seit Juli 2025 aufgehoben; die Düngeverordnung bleibt. HofAkte führt den Pflichtenkatalog deshalb mit Rechtsgrundlage, Stand-Datum und Status je Dokument und wirbt nie mit Pflichten, die weggefallen sind. (2) Der EU Data Act gilt seit 12.09.2025: Landwirte können Daten vernetzter Maschinen (Melkroboter, Sensoren) kostenlos und maschinenlesbar an Dritte wie HofAkte weiterleiten lassen. Das ist ein Produktweg, bringt aber Pflichten als Datenempfänger (Zweckbindung, keine Konkurrenzprodukte, Löschung). HIT-Zugangsdaten werden nie gespeichert. Impressum, Datenschutz, AGB, Maschinenring-Vertrag, 8 Risiken, Prüfpunkte.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 1500 Betriebe in Monat 36, Umsatz ca. 33056 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 0 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (Bayern), EXIST nur mit Hochschule.",
-        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert mit meinen Daten?“) und Passt-zu-mir-Check ergänzt.",
-        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen.",
-        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 100 zahlende Betriebe in 90 Tagen über Erzeugerringe und Molkerei-Rundbriefe in Bayern; Budget ca. 1500 €."
-      }
-    },
-    {
       "id": "f06",
       "founder": "Karim",
       "background": "Logistiker aus dem Onlinehandel",
@@ -979,7 +891,7 @@
         "geschaeftsmodell": 71,
         "qualitaet": 93
       },
-      "rank": 12,
+      "rank": 11,
       "directive": "Auf der Landingpage einen Beispiel-Report zeigen (10 Problemartikel mit Retourenkosten in Euro) und klar gegen günstige Größentabellen-Apps abgrenzen.",
       "feedback": "Ehrliche Runde: Preisdruck durch Kiwi Sizing belegt, Durchschnittspreis gesenkt, Abwanderung erhöht, Break-even von Monat 8 auf 16. Gute Pflichtfragen für Händlergespräche und klares Abbruchkriterium am Pilot. Schwäche: Die Abgrenzung zu günstigen Größen-Apps steht nur als Satz; der Wert 'Ursachen in Euro' ist noch nicht gezeigt.",
       "pivots": 0,
@@ -1040,6 +952,90 @@
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Brauche ich dafür eigene Daten-Leute?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der Druck auf Modehändler steigt weiter. Das Problem ist aktueller denn je; die genauen Quoten aus der EHI-Studie vor dem Verkaufsgespräch nachlesen.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 10 zahlende Shops in 90 Tagen über Shopify App Store; Budget ca. 650 €."
+      }
+    },
+    {
+      "id": "f12",
+      "founder": "Paul",
+      "background": "Landwirt der dritten Generation",
+      "field": "Landwirtschaft & Regionales",
+      "name": "HofAkte",
+      "one_liner": "Der digitale Kontroll-Ordner für Milchviehbetriebe in Bayern mit 40–150 Kühen: alle Pflichtdokumente an einem Ort, Fristen per SMS – eingerichtet vom Maschinenring.",
+      "status": "launchbereit",
+      "phase_index": 7,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 9,
+      "progress_pct": 100,
+      "current_activity": "Ich prüfe den Pflichtenkatalog gegen die LfL-Checkliste 2026 und stelle einem Maschinenring die drei Fragen.",
+      "score": 798,
+      "scores": {
+        "problem": 80,
+        "markt": 70,
+        "umsetzbarkeit": 85,
+        "geschaeftsmodell": 72,
+        "qualitaet": 92
+      },
+      "rank": 12,
+      "directive": "Den Pflichtenkatalog Zeile für Zeile mit Rechtsgrundlage und Stand gegen die LfL-Checkliste 2026 abgleichen und das Ergebnis als Tabelle ablegen; einen Maschinenring für die drei Fragen benennen.",
+      "feedback": "Gute Korrektur des zu optimistischen Plans (Break-even Monat 18 statt 7). Start?Zuschuss! Bayern ist belegt und passend; die ehrliche Feststellung, dass BaySL Digital HofAkte nicht fördert, aber als Gesprächsanlass dient, ist klug. Maschinenring-Fragen sind konkret. Schwäche: Der Pflichtenkatalog ist weiterhin nur als Prüfplan beschrieben, nicht geprüft.",
+      "pivots": 0,
+      "landing_page": "startups/f12/",
+      "history": [
+        {
+          "round": 45,
+          "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
+        },
+        {
+          "round": 54,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 61,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 68,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        },
+        {
+          "round": 75,
+          "event": "Vertiefung freigegeben: Vertiefung: Landingpage verbessern"
+        },
+        {
+          "round": 82,
+          "event": "Vertiefung freigegeben: Vertiefung: Markt- und Wettbewerbs-Update"
+        },
+        {
+          "round": 89,
+          "event": "Vertiefung freigegeben: Vertiefung: Marketing-Inhalte"
+        },
+        {
+          "round": 96,
+          "event": "Vertiefung freigegeben: Vertiefung: Kundengespräche vorbereiten"
+        },
+        {
+          "round": 103,
+          "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 110,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
+        }
+      ],
+      "summaries": {
+        "Einarbeitung & Expertise": "Experten-Dossier Landwirtschaft: Rund 250.000 Betriebe, Strukturwandel hält an. Größte Belastung laut großer bayerischer Online-Umfrage: Dokumentationspflichten und Terminvorgaben (top agrar), DBV fordert Bürokratieabbau (Pflanzenschutz, Düngung, Tierhaltung), Bundestag berät 2026 Gesetze zum Bürokratierückbau im Agrarbereich. Weitere Themen: Hofnachfolge, Preisdruck, Direktvermarktung. Wettbewerber: Farm-Management-Software (365FarmNet, NEXT Farming, Agrirouter), Landhandel-Apps, Maschinenringe, Berater. Lücke: einfache Pflichtendoku per Handy und Sprache, Antrags- und Fristenkalender, Direktvermarktungs-Tools für Hofläden. Fünf Problemfelder benannt.",
+        "Idee & Problem": "Paul startet mit Milchvieh in Bayern und listet die Pflichtdokumente (Düngebedarfsermittlung, Nährstoffvergleich/Aufzeichnung, Pflanzenschutz-Aufzeichnungen, HIT-Meldungen, Tierarzneimittel-Bestandsbuch und Antibiotika-Meldungen, Stallbuch, QM-Milch, Konditionalitäten). HofAkte ist kein weiteres Farm-Management-System, sondern ein Kontroll-Ordner mit Fristenkalender, Foto-Erfassung und Lückenprüfung vor Kontrollen. 29–49 €/Monat, Vertrieb über Maschinenringe und Erzeugergemeinschaften.",
+        "Marktanalyse & Wettbewerb": "Marktanalyse: Bayern hat die meisten Milchviehhalter Deutschlands, Größenordnung gut 20.000 Betriebe mit durchschnittlich unter 60 Kühen (LfL-Statistik Milchwirtschaft 2024, LKV-Jahresbericht MLP 2025; genaue Werte zu verifizieren); Strukturwandel stark (top agrar: −36 % Milchbauern in rund zehn Jahren). Zielsegment 40–150 Kühe geschätzt 8–11 Tsd. Betriebe. Wettbewerber: 365FarmNet (Basis kostenlos, Bausteine kostenpflichtig), LfL-Programme (kostenlos, Einzelanwendungen), Herdenmanagement (LKV-Programme, Melktechnik-Software), Berater/Maschinenringe. Lücke: übergreifender Kontroll-Ordner und Fristen.",
+        "Geschäftsmodell & Preise": "Zahlen aus LfL-Statistik Milchwirtschaft 2024 und LKV-Situationsberichten als Quellen eingetragen (genaue Werte im PDF zu verifizieren, Download aus dem Container gesperrt; Schätzung ca. 22–23 Tsd. Milchviehbetriebe, Ø ca. 50–55 Kühe). Preis 19 €/Monat bzw. 190 €/Jahr. Partnermodell: LKV-Berater und Maschinenringe empfehlen, 25 % Umsatzbeteiligung im 1. Jahr; CAC ca. 50 € statt ca. 150 € direkt. LTV ca. 600 €. 12 Monate: 400 Betriebe, ca. 75 T€ ARR (Schätzung).",
+        "Pitch": "Pitch mit Pilot-Maschinenring: Auswahl über das Kuratorium Bayerischer Maschinen- und Betriebshilfsringe (KBM), Zielregion Oberbayern/Allgäu mit hoher Milchviehdichte; 30 Betriebe im Winter 2027, Einrichtung vor Ort durch Ring-Mitarbeiter. Kontroll-Checkliste als Bild: Tierarzneimittel-Nachweise, Bestandsregister/HIT, Düngebedarfsermittlung, Stoffstrombilanz, Melkhygiene, Futtermittel-Belege, Pflanzenschutz-Sachkunde. Preis 190 €/Jahr. Ask 30 T€.",
+        "MVP & Landingpage": "MVP: Landingpage mit interaktiver Kontroll-Checkliste (8 Nachweise zum Abhaken, Zähler 'bereit x/8', als nicht-amtliche Übersicht gekennzeichnet), Produktnutzen und Anmeldung für Betriebe, Maschinenringe und LKV-Berater. Getestet. Formular zeigt eine Bestätigung, sendet aber noch nicht (Formulardienst mit Konto nötig). MVP-Ansatz: Ordnerstruktur in einer einfachen Cloud-Ablage je Hof + SMS-Erinnerungen per Dienst, Einrichtung vor Ort durch Paul mit Ring-Mitarbeiter.",
+        "Go-to-Market & Launch-Plan": "90-Tage-Plan (Winter): Woche 1–2 KBM anschreiben und Termin; Woche 3–4 Vorstellung bei 3 Maschinenringen in Oberbayern/Allgäu → 1 Pilotring; Woche 5–6 Infoabend im Ring + Rundschreiben; Woche 6–12 Einrichtung vor Ort, 5 Betriebe/Woche → 30 Betriebe; Woche 13 Auswertung. Erste 100 Betriebe bis Monat 9 über 3 Ringe. Kennzahlen: aktive Nutzung nach 4 Wochen, Kontrollbereitschaft. Abbruch: < 15 Betriebe nach Infoabend. Menschen-Checkliste.",
+        "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Erzeugerringe und Molkerei-Rundbriefe in Bayern, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
+        "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit zwei Funden. (1) Die Stoffstrombilanzverordnung ist seit Juli 2025 aufgehoben; die Düngeverordnung bleibt. HofAkte führt den Pflichtenkatalog deshalb mit Rechtsgrundlage, Stand-Datum und Status je Dokument und wirbt nie mit Pflichten, die weggefallen sind. (2) Der EU Data Act gilt seit 12.09.2025: Landwirte können Daten vernetzter Maschinen (Melkroboter, Sensoren) kostenlos und maschinenlesbar an Dritte wie HofAkte weiterleiten lassen. Das ist ein Produktweg, bringt aber Pflichten als Datenempfänger (Zweckbindung, keine Konkurrenzprodukte, Löschung). HIT-Zugangsdaten werden nie gespeichert. Impressum, Datenschutz, AGB, Maschinenring-Vertrag, 8 Risiken, Prüfpunkte.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan v2: Start ab Monat 4, Partnerprovision und SMS in der Marge (80 %), CAC 65 €. Basis: 1.000 Betriebe nach 36 Monaten (statt 1.500), 17.000 €/Monat, Break-even Monat 18 statt 7, Bedarf ca. 15.600 €; vorsichtig Break-even Monat 30. Förderung: Start?Zuschuss! Bayern (50 %, max. 36.000 €, Jury) als Priorität; BaySL Digital fördert nur Hardware, nicht HofAkte, ist aber Gesprächsanlass. Pflichtenkatalog-Prüfplan mit Rechtsgrundlage/Stand je Zeile und drei Fragen an einen Maschinenring (Melktechnik, Data-Act-Export, Einrichtungszusage) fertig.",
+        "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Was passiert mit meinen Daten?“) und Passt-zu-mir-Check ergänzt.",
+        "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Der LKV ist kein Gegner, sondern möglicher Partner: HofAkte bündelt Dokumente, die LKV-Apps erzeugen. Die LfL-Checkliste 2026 als Vorlage für den Kontroll-Ordner nutzen.",
+        "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 100 zahlende Betriebe in 90 Tagen über Erzeugerringe und Molkerei-Rundbriefe in Bayern; Budget ca. 1500 €."
       }
     },
     {
@@ -1723,28 +1719,24 @@
       "one_liner": "Sammelklagen-Finder: führt Betroffene in 5 Minuten zur Anmeldung im Verbandsklageregister – als White-Label-Modul für Rechtsschutzversicherer und Verbraucherzentralen.",
       "status": "launchbereit",
       "phase_index": 7,
-      "phase_name": "Vertiefung: Finanzplan und Förderung",
-      "deepen_count": 8,
+      "phase_name": "Vertiefung: Landingpage verbessern",
+      "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "fertig: Finanzplan v2 und Rollenbeschreibung abgegeben",
-      "score": 728,
+      "current_activity": "Ich stelle einer Verbraucherzentrale und dem vzbv die Frage 'lizenzieren oder selbst bauen' mit der Rollenbeschreibung.",
+      "score": 722,
       "scores": {
         "problem": 70,
-        "markt": 59,
+        "markt": 57,
         "umsetzbarkeit": 81,
-        "geschaeftsmodell": 63,
-        "qualitaet": 91
+        "geschaeftsmodell": 60,
+        "qualitaet": 93
       },
       "rank": 21,
-      "directive": "Eine einseitige Rollenbeschreibung für Verbraucherzentralen schreiben und eine Verbraucherzentrale fragen, ob sie lizenzieren oder selbst bauen würde.",
-      "feedback": "Klarer Fortschritt: § 46 VDuG wörtlich in Produktregeln übersetzt (keine Werktagsverlängerung, eigene Versicherung, keine Anmeldung im Namen), Rollenmodell VZ als Anbieterin nach § 8 Abs. 1 Nr. 4 RDG und § 4 RDG-Grenze für Versicherer sind die richtigen Weichen. Marktbeleg mit 17 Verfahren ist echt, zeigt aber auch, wie klein der Markt bleibt.",
+      "directive": "Den vzbv und eine Verbraucherzentrale mit der Rollenbeschreibung kontaktieren und klären, wer über Werkzeuge für Abhilfeklagen entscheidet; parallel einen Rechtsschutzversicherer als zweiten Kundentyp ansprechen.",
+      "feedback": "Ehrlich und gut belegt: 45 Klagen und 856.000 Beteiligte zeigen, dass der Markt aus wenigen großen Lizenznehmern besteht. Die einseitige Rollenbeschreibung ist klar und rechtlich sauber (Verbraucher sendet selbst, keine Rechtsberatung). Schwäche: Geschäftsmodell trägt keine Person; die Hypothese 'vzbv ist der eigentliche Kunde' muss sofort geprüft werden.",
       "pivots": 0,
       "landing_page": "startups/f11/",
       "history": [
-        {
-          "round": 38,
-          "event": "Phase freigegeben: MVP & Landingpage"
-        },
         {
           "round": 45,
           "event": "Phase freigegeben: Go-to-Market & Launch-Plan"
@@ -1780,6 +1772,10 @@
         {
           "round": 103,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 110,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
       "summaries": {
@@ -1792,7 +1788,7 @@
         "Go-to-Market & Launch-Plan": "90-Tage-Plan: Woche 1–2 Verfahrensdatenbank aus dem Verbandsklageregister aufbauen; Woche 2–4 je 1 Ansprechperson Schaden/Innovation bei ARAG, ROLAND, ADVOCARD (LinkedIn, Innovationsprogramme) → 3 Demo-Termine Woche 5–8; Woche 9–13 Pilotangebot (3 Monate, 5 T€). Parallel kostenlose B2C-Seite für Sichtbarkeit. Abbruch: kein unterschriebener Pilot bis Monat 6 → Projekt einstellen oder an Verbraucherorganisation abgeben. Erste 100 Kunden nicht relevant (B2B, wenige Großkunden). Menschen-Checkliste.",
         "Vertiefung: Kundengespräche vorbereiten": "Kundengespräche Runde 2: Erstnachricht für Direktvertrieb an Rechtsschutzversicherer, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "Vertiefung: Rechtstexte und Risiken": "Rechtstexte v2 mit klarer Rollenverteilung. § 46 VDuG: Anmeldung bis drei Wochen nach Schluss der mündlichen Verhandlung, ohne Wochenend-Verlängerung, mit eigener Versicherung der Richtigkeit durch den Verbraucher; das Register prüft nicht inhaltlich. AnspruchKlar füllt deshalb nie selbst an, sondern bereitet die Angaben vor; der Verbraucher sendet. RDG: Für Verbraucherzentralen trägt deren eigene Befugnis (§ 8 Abs. 1 Nr. 4 RDG), wir sind Auftragsverarbeiter und Technikdienstleister. Für Rechtsschutzversicherer sperrt § 4 RDG Einzelfallprüfungen; dort nur allgemeine Information. Marktbeleg: 17 laufende VZ-Verfahren, bei 10 ist Anmeldung möglich. Impressum, Datenschutz, AGB/Lizenz, 8 Risiken, Prüfpunkte.",
-        "Vertiefung: Finanzplan und Förderung": "Finanzplan 36 Monate: 10 Lizenzkunden (Versicherer/VZ) in Monat 36, Umsatz ca. 15000 €/Monat; Break-even inkl. Gehalt Monat 15; Finanzierungsbedarf ca. 13500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "Vertiefung: Finanzplan und Förderung": "Finanzplan v2: 45 Sammelklagen seit 2018 mit über 856.000 Beteiligten zeigen einen Markt weniger großer Lizenznehmer. Basis: 9 Lizenzkunden nach 36 Monaten, 6.800 €/Monat, Break-even (Teilzeitgehalt) Monat 21, Bedarf ca. 7.600 €; vorsichtig kein Break-even. Ehrlich: in den ersten zwei Jahren ein Nebenprojekt, ein Rahmenvertrag mit vzbv oder großem Versicherer würde das drehen. Einseitige Rollenbeschreibung für Verbraucherzentralen (VZ Inhalt/Recht, AnspruchKlar Technik, Verbraucher sendet selbst) und Frage 'lizenzieren oder selbst bauen' fertig.",
         "Vertiefung: Landingpage verbessern": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das Rechtsberatung?“) und Passt-zu-mir-Check ergänzt.",
         "Vertiefung: Markt- und Wettbewerbs-Update": "Markt-Update: Die Information ist frei verfügbar, der geführte 5-Minuten-Weg zur Anmeldung fehlt. Verbraucherzentralen sind eher Partner als Kunden; Versicherer bleiben Hauptzielgruppe.",
         "Vertiefung: Marketing-Inhalte": "Marketing-Plan: 3 zahlende Lizenzkunden in 90 Tagen über Direktvertrieb an Rechtsschutzversicherer; Budget ca. 1500 €."
@@ -1800,10 +1796,6 @@
     }
   ],
   "log": [
-    {
-      "time": "2026-12-17T19:54:45+00:00",
-      "text": "Superagent hat bewertet und das Ranking aktualisiert"
-    },
     {
       "time": "2026-12-17T19:54:47+00:00",
       "text": "Lauf 96 startet mit David, Elif, Paul"
@@ -1919,27 +1911,13 @@
     {
       "time": "2026-12-18T05:47:57+00:00",
       "text": "Lauf 110 startet mit David, Elif, Paul"
+    },
+    {
+      "time": "2026-12-18T05:50:24+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-17T23:00:29+00:00",
-      "who": "f18",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T23:00:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "PlaytestHub: Discord-Regeln sauber umgesetzt, Markt bleibt klein"
-    },
-    {
-      "time": "2026-12-17T23:00:44+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "FamilienZentrale: Steuerfrei-Argument ehrlich gestrichen, Familienservice-Kanal wird entscheidend"
-    },
     {
       "time": "2026-12-17T23:00:44+00:00",
       "who": "superagent",
@@ -2423,6 +2401,24 @@
       "who": "f12",
       "kind": "fertig",
       "text": "Finanzplan v2 abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:50:24+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "CRA-Ready: auch provisionsfrei das stärkste Einzelmodell"
+    },
+    {
+      "time": "2026-12-18T05:50:24+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnspruchKlar: ehrlich als Nebenprojekt eingeordnet, vzbv-Frage ist entscheidend"
+    },
+    {
+      "time": "2026-12-18T05:50:24+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "HofAkte: realistischer Plan mit passender Bayern-Förderung"
     }
   ]
 }
