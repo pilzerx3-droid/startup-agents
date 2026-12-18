@@ -690,7 +690,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "entscheidet: Demo zeigt die Ein-Klick-Entscheidung der Fachabteilung und die SLA-Ampel; E-Mail/Teams als Standard, SMS optional; Compliance-Paket +20 € sichtbar zum Testen",
       "summaries": {
         "expertise": "Experten-Dossier Personal & Recruiting: Trotz etwas entspannterem Arbeitsmarkt 2026 (Deutsche Bank: Entspannung trügerisch) melden laut DIHK-Fachkräftereport 2025/26 weiterhin viele Betriebe Engpässe. Hauptproblem im Mittelstand: langsame Prozesse, Bewerber springen ab (t3n, IHK „Tempo im Recruiting“), Neueinstellungen werden teurer (Randstad). Ausländische Fachkräfte wichtiger (KfW Research 2026), Anerkennung und Visum komplex. Wettbewerber: StepStone, Indeed, Personio, Join, softgarden. Lücken: Tempo-Assistent für Antworten und Termine, Integrationslotse für ausländische Fachkräfte. Fünf Problemfelder benannt.",
         "idee": "Sophie entscheidet sich für den Tempo-Assistenten statt Integrationsleitfaden, weil Arbeitgeber für schnellere Besetzung zahlen (Vakanzkosten), nicht für Leitfäden. Kein KI-Ranking von Kandidaten. Produkt: SLA-Ampel je Bewerbung, automatische Erinnerungen an Fachbereich, Self-Service-Terminbuchung, Status-Mails an Bewerbende. Preis 149–299 €/Monat.",
@@ -3128,30 +3128,6 @@
   "session_start_round": 113,
   "thoughts": [
     {
-      "time": "2026-12-17T22:54:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar: Rollenmodell mit Verbraucherzentrale klärt das RDG-Risiko, Markt bleibt klein"
-    },
-    {
-      "time": "2026-12-17T22:54:08+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: Data Act als neuer Datenweg, Pflichtenkatalog mit Stand-Datum"
-    },
-    {
-      "time": "2026-12-17T22:54:24+00:00",
-      "who": "f13",
-      "kind": "liest",
-      "text": "Eigene Tabelle v1: MDR und HWG ok, Berufsrecht nur angedeutet"
-    },
-    {
-      "time": "2026-12-17T22:54:24+00:00",
-      "who": "f13",
-      "kind": "recherchiert",
-      "text": "Dürfen Physios ohne Verordnung Selbstzahler-Programme verkaufen, und mit welcher Umsatzsteuer?"
-    },
-    {
       "time": "2026-12-17T22:55:12+00:00",
       "who": "f13",
       "kind": "liest",
@@ -4371,6 +4347,32 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Beispiel-Report in Euro und saubere Abgrenzung zu Größentabellen"
+    },
+    {
+      "time": "2026-12-18T07:54:35+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "Trendence HR-Monitor: 45 % der Azubi-Bewerber finden über eine Woche bis zur Eingangsbestätigung zu lang; Abbruchgrund Nr. 1 späte Rückmeldung (24 %)",
+      "source": "https://www.personalwirtschaft.de/news/recruiting/azubi-recruiting-wie-langsam-ist-zu-langsam-179152/"
+    },
+    {
+      "time": "2026-12-18T07:54:35+00:00",
+      "who": "f07",
+      "kind": "liest",
+      "text": "JobTeaser-Barometer 2026: junge Bewerber akzeptieren max. 19 Tage für den gesamten Prozess, 35 % brechen wegen langer Entscheidungen ab",
+      "source": "https://www.personalwirtschaft.de/?p=201026"
+    },
+    {
+      "time": "2026-12-18T07:54:36+00:00",
+      "who": "f07",
+      "kind": "denkt",
+      "text": "JOIN-Partnerseite war nicht abrufbar – Bedingungen müssen per Mail angefragt werden; auf der Seite nichts behaupten, was nicht bestätigt ist"
+    },
+    {
+      "time": "2026-12-18T07:54:36+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Demo zeigt die Ein-Klick-Entscheidung der Fachabteilung und die SLA-Ampel; E-Mail/Teams als Standard, SMS optional; Compliance-Paket +20 € sichtbar zum Testen"
     }
   ]
 }

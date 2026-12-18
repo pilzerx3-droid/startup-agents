@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:53:57+00:00",
+  "updated_at": "2026-12-18T07:54:36+00:00",
   "running": true,
   "round": 116,
   "phases": [
@@ -1558,7 +1558,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "entscheidet: Demo zeigt die Ein-Klick-Entscheidung der Fachabteilung und die SLA-Ampel; E-Mail/Teams als Standard, SMS optional; Compliance-Paket +20 € sichtbar zum Testen",
       "score": 730,
       "scores": {
         "problem": 73,
@@ -1922,31 +1922,6 @@
     }
   ],
   "thoughts": [
-    {
-      "time": "2026-12-18T05:50:24+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "CRA-Ready: auch provisionsfrei das stärkste Einzelmodell"
-    },
-    {
-      "time": "2026-12-18T05:50:24+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "AnspruchKlar: ehrlich als Nebenprojekt eingeordnet, vzbv-Frage ist entscheidend"
-    },
-    {
-      "time": "2026-12-18T05:50:24+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "HofAkte: realistischer Plan mit passender Bayern-Förderung"
-    },
-    {
-      "time": "2026-12-18T05:51:33+00:00",
-      "who": "f13",
-      "kind": "recherchiert",
-      "text": "ZPP: Physiotherapeuten dürfen zertifizierte Präventionskurse ohne Zusatzqualifikation anbieten",
-      "source": "https://www.iww.de/pp/praxisfuehrung/praxisangebot-zpp-zertifizierte-praeventionskurse-benoetigte-qualifikationen-und-konzeptgestaltung-f111868"
-    },
     {
       "time": "2026-12-18T05:51:34+00:00",
       "who": "f14",
@@ -2418,6 +2393,32 @@
       "who": "superagent",
       "kind": "bewertet",
       "text": "RetourRadar: Beispiel-Report in Euro und saubere Abgrenzung zu Größentabellen"
+    },
+    {
+      "time": "2026-12-18T07:54:35+00:00",
+      "who": "f07",
+      "kind": "recherchiert",
+      "text": "Trendence HR-Monitor: 45 % der Azubi-Bewerber finden über eine Woche bis zur Eingangsbestätigung zu lang; Abbruchgrund Nr. 1 späte Rückmeldung (24 %)",
+      "source": "https://www.personalwirtschaft.de/news/recruiting/azubi-recruiting-wie-langsam-ist-zu-langsam-179152/"
+    },
+    {
+      "time": "2026-12-18T07:54:35+00:00",
+      "who": "f07",
+      "kind": "liest",
+      "text": "JobTeaser-Barometer 2026: junge Bewerber akzeptieren max. 19 Tage für den gesamten Prozess, 35 % brechen wegen langer Entscheidungen ab",
+      "source": "https://www.personalwirtschaft.de/?p=201026"
+    },
+    {
+      "time": "2026-12-18T07:54:36+00:00",
+      "who": "f07",
+      "kind": "denkt",
+      "text": "JOIN-Partnerseite war nicht abrufbar – Bedingungen müssen per Mail angefragt werden; auf der Seite nichts behaupten, was nicht bestätigt ist"
+    },
+    {
+      "time": "2026-12-18T07:54:36+00:00",
+      "who": "f07",
+      "kind": "entscheidet",
+      "text": "Demo zeigt die Ein-Klick-Entscheidung der Fachabteilung und die SLA-Ampel; E-Mail/Teams als Standard, SMS optional; Compliance-Paket +20 € sichtbar zum Testen"
     }
   ]
 }
