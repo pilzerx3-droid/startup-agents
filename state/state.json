@@ -3,8 +3,8 @@
   "created_at": "2026-12-17T13:21:06+00:00",
   "usage": {
     "month": "2026-12",
-    "runs": 112,
-    "founder_tasks": 335
+    "runs": 113,
+    "founder_tasks": 338
   },
   "startups": [
     {
@@ -1962,7 +1962,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 1,
-      "current_activity": "fertig: Finanzplan v2, Beschäftigten-Info und MAV-Kurzfassung abgegeben",
+      "current_activity": "Ich prüfe die ODOS-Vereinbarung des VRS auf kommerzielle Nutzung und frage beim VRR nach Echtzeitdaten.",
       "summaries": {
         "expertise": "Experten-Dossier Reisen & Mobilität: Das Deutschlandticket wurde erneut teurer (vzbv kritisiert, energiezukunft), das Netz bleibt eine Baustelle; Pendler im Nahverkehr erleben laufend Verspätungen und Ausfälle (ZDF heute). Fahrgastrechte gelten auch für Zeitkarten (anteilige Entschädigung, Taxi/Fernverkehr-Nutzung bei Verspätung ab 20 Min.), werden aber selten genutzt, weil Verfahren je Verkehrsverbund unterschiedlich und mühsam sind. Wettbewerber: DB-Fahrgastrechte-Formular, Verbund-Portale, Legal-Tech für Fluggastrechte (keine Bahnpendler-Lösung). Lücke: Pendel-Tagebuch, das Verspätungen automatisch erkennt und Anträge vorbereitet. Fünf Problemfelder benannt.",
         "idee": "Neue Idee nach Pivot: Pendler-Ausfallmanagement für Schichtbetriebe. Problem: kurzfristige Ausfälle zwingen Stationen zum Einspringen aus dem Frei (Hauptbelastung laut BMG-Studie Arbeitsplatzsituation Pflege und Böckler WP 422/2026); Zugausfälle in der Frühschicht sind ein Teil davon. Zahler: Einrichtungsleitung (Pflegeheim) und Lagerleiter, weil Leiharbeit/Einspringen teuer ist (Leiharbeit Pflege ca. 1,5–2× Kosten, Schätzung). Daten: DB-Echtzeit-API (Open Data), Dienstpläne aus Vivendi/Medifox-Export. Schaden je Ausfall-Schicht ca. 150–300 € (Schätzung). Erste Validierung: 10 Pflegedienstleitungen im Ruhrgebiet befragen, wie oft Bahnprobleme Grund für Fehlzeiten sind.",
@@ -1973,22 +1973,22 @@
         "launch": "90-Tage-Plan: Woche 1–4 10 Interviews (Pflegedienstleitungen Ruhrgebiet über LinkedIn, Träger, Pflegemessen; 3 Lagerleitungen), Entscheidung nach Regel in Woche 5; bei 'weiter': Woche 5–7 1 Pilot-Einrichtung mit Betriebsrat/Mitarbeitervertretung, Woche 7–12 Pilot (15 MA, SMS-Skript); Woche 8 Partneranfrage an ordio/CrewLinQ mit Pilotdaten. Erste 100 Kunden nur über Partner (Monat 9–12). Abbruch: Interviewregel nicht erfüllt → Projekt einstellen. Menschen-Checkliste inkl. Betriebsvereinbarung-Vorlage.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Einrichtungsleitungen Pflegeheime NRW (Direktansprache), Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit drei Präzisierungen. (1) Datensparsamkeit: SchichtStart speichert keine Wohnadressen, nur die Verbindung „Starthaltestelle → Zielhaltestelle, Abfahrt“, die Beschäftigte freiwillig selbst eintragen; der Arbeitgeber sieht nur „Ausfall möglich: ja/nein“ je Schicht, keine Wege. (2) Kirchliche Träger (Caritas, Diakonie) unterliegen dem KDG bzw. DSG-EKD mit eigener Aufsicht und eigenen Datenschutzgerichten; AV-Vertrag in zwei Fassungen, Mitbestimmung über MAV statt Betriebsrat. (3) DB-Fahrplandaten stehen unter CC BY 4.0: kommerzielle Nutzung erlaubt, Namensnennung Pflicht, kein Anschein einer DB-Partnerschaft. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 800 Standorte (über Partner) in Monat 36, Umsatz ca. 20000 €/Monat; Break-even inkl. Gehalt Monat 22; Finanzierungsbedarf ca. 41900 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (NRW), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: Erster Dienstplan-Partner ab Monat 9, Gehalt erst ab Jahr 2, 35 € je Standort: Basis 381 Standorte nach 36 Monaten, 13.300 €/Monat, Break-even Monat 19, Bedarf ca. 10.200 € (statt 41.900 €); vorsichtig Break-even Monat 34. Echtzeitquelle geprüft: VRS (Köln/Bonn) liefert GTFS-RT-Istdaten nur nach unterzeichneter ODOS-Nutzervereinbarung; für VRR/Ruhrgebiet ist die Echtzeit-Lizenz nicht belegt; DB-Regionalverkehr braucht eine zweite Quelle. Entscheidung: Pilot in Köln/Bonn. Beschäftigten-Info und MAV-Kurzfassung (freiwillig, keine Wege beim Arbeitgeber, keine Personenauswertung) fertig.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Woher kommen die Störungsdaten?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Der Bedarf ist belegt, ein direkter Wettbewerber wurde nicht gefunden. Das spricht für die Idee, aber auch dafür, die Zahlungsbereitschaft im Pilot früh zu testen.",
         "v-marketing": "Marketing-Plan: 25 zahlende Standorte in 90 Tagen über Einrichtungsleitungen Pflegeheime NRW (Direktansprache); Budget ca. 1100 €."
       },
-      "score": 776,
+      "score": 770,
       "rank": 16,
       "scores": {
         "problem": 76,
-        "markt": 68,
-        "umsetzbarkeit": 83,
-        "geschaeftsmodell": 70,
-        "qualitaet": 91
+        "markt": 66,
+        "umsetzbarkeit": 81,
+        "geschaeftsmodell": 68,
+        "qualitaet": 94
       },
-      "directive": "Beschäftigten-Info und MAV-Kurzfassung schreiben und die Nutzungsbedingungen der konkreten Echtzeitquelle für die Pilotregion belegen.",
-      "feedback": "Gut: Datensparsamkeit (Haltestellenpaar statt Wohnadresse, Arbeitgeber sieht nur ja/nein) entschärft Mitbestimmung und Freiwilligkeit, das kirchliche Datenschutzrecht (KDG, DSG-EKD, MAV) ist für Pflegeheime ein echter, oft übersehener Punkt. CC BY 4.0 für Fahrplandaten belegt, Echtzeitquellen noch offen.",
+      "directive": "Die ODOS-Nutzervereinbarung auf kommerzielle Nutzung prüfen, eine Quelle für DB-Regionalverkehr in Echtzeit belegen und einen Dienstplananbieter (z. B. ordio) für die Partnerschaft anfragen.",
+      "feedback": "Gründliche Datenprüfung: VRS-Echtzeitdaten mit Nutzervereinbarung belegt, VRR ehrlich als offen markiert, Lücke beim DB-Regionalverkehr erkannt. Der Wechsel der Pilotregion nach Köln/Bonn ist folgerichtig. Beschäftigten-Info und MAV-Kurzfassung sind klar und datensparsam. Schwäche: Ohne Regionalzugdaten fehlt ein großer Teil der Pendelwege; das vorsichtige Szenario ist schwach.",
       "landing_page": "startups/f19/",
       "history": [
         {
@@ -2058,10 +2058,14 @@
         {
           "round": 106,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 113,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 106,
-      "deepen_index": 8
+      "last_round": 113,
+      "deepen_index": 9
     },
     {
       "id": "f20",
@@ -2074,7 +2078,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2 und Muster-Erstantwort abgegeben",
+      "current_activity": "Ich bespreche die Muster-Erstantwort mit zwei Installateuren und prüfe Wärmepumpen-Installateure als zweites Gewerk.",
       "summaries": {
         "expertise": "Experten-Dossier Vertrieb & Marketing für KMU: KMU investieren in KI und CRM (Salesforce KI-Index Mittelstand 2026, Haufe-Studie KI im Vertrieb), nutzen CRM aber oft kaum (Computerwoche). Kernproblem: langsame Reaktion auf Anfragen – wer drei Tage braucht, hat den Lead verloren (mybusinessfuture). Wettbewerber: HubSpot, Pipedrive, Salesforce Starter, Agenturen, Chatbots. Lücke: schlanker Anfragen-Assistent, der eingehende Anfragen aus Mail/Formular/Telefon sofort qualifiziert, Antwort und Terminvorschlag entwirft und nachfasst, ohne CRM-Einführung. Fünf Problemfelder benannt.",
         "idee": "Max wählt PV- und Speicher-Installateure: Auftragswert 10.000–30.000 €, Nachfrage 2026 schwächer (ZVEH: E-Handwerk zieht sich teils aus PV zurück), Leads teuer – darum zählt jede Anfrage. Assistent arbeitet im bestehenden Postfach und Webformular: Sofortantwort, Qualifizierungsfragen (Dachfläche, Verbrauch, Fotos), Terminbuchung, Nachfass-Erinnerungen. Preis 149 €/Monat; rechnet sich mit einem zusätzlichen Auftrag pro Quartal.",
@@ -2085,22 +2089,22 @@
         "launch": "90-Tage-Plan: Woche 1–3 40 PV-Installateure direkt anrufen/anschreiben (Branchenverzeichnisse, Google Maps, regional NRW) → 10 Pilotbetriebe; Woche 2–6 Großhändler-Gespräch (Zielliste Krannich, BayWa r.e., Memodo – Vertriebs-/Partnermanagement) mit Pilotdaten ab Woche 6; Woche 4–13 Pilot, Messung Antwortzeit, Terminquote; Woche 13 Umwandlung 7 zahlende. Erste 100 Kunden bis Monat 8 über Großhändler. Abbruch: Terminquote nicht besser als vorher oder < 5 zahlende. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Solarteur-Facebook-Gruppen und Großhändler, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit zwei harten Regeln. (1) Art. 50 AI Act gilt seit 2.8.2026 ohne Aufschub; der AI-Omnibus (VO (EU) 2026/1744) verschob nur Hochrisiko-Pflichten. Als Anbieter eines Systems, das direkt mit Endkunden schreibt, muss AnfrageProfi kenntlich machen, dass eine KI antwortet: fester Hinweis in jeder automatischen Antwort, Name des Ansprechpartners für Rückfragen. (2) Nachfass-Mails: Die Bestandskunden-Ausnahme (§ 7 Abs. 3 UWG) setzt einen Verkauf voraus, eine Anfrage reicht nicht. Deshalb Zustimmungsfrage in der ersten Antwort, höchstens zwei Erinnerungen zur konkreten Anfrage, danach Schluss. Dazu AV-Vertrag, Dachfotos, keine Preis- oder Ertragszusagen, Großhändler-Vertrag, Impressum, Datenschutz, AGB, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 550 Betriebe in Monat 36, Umsatz ca. 99000 €/Monat; Break-even inkl. Gehalt Monat 7; Finanzierungsbedarf ca. 1700 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: Heim-PV im Q1 2026 minus 21 % (BSW-Solar), weitere Förderkürzungen ab 2027 geplant; Abwanderung auf 4 % erhöht, 20 % Großhändleranteil in der Marge. Basis: 169 Betriebe (statt 550), 29.600 €/Monat, Break-even Monat 7, Kasse nie negativ; vorsichtig Break-even um Monat 11–15. Fokus verschiebt sich auf Speicher-Nachrüstung. Muster-Erstantwort mit drei Rückfragen, zwei Terminvorschlägen, Zustimmungsfrage für Erinnerung und KI-Hinweis nach Art. 50 AI Act fertig; Gesprächsfrage an zwei Installateure zur Wirkung auf die Antwortquote.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Antwortet da ein Roboter meinen Kunden?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: Weniger Anfragen machen jede einzelne wertvoller, schnelle Antworten zählen mehr. Den Assistenten stärker auf Speicher-Nachrüstung ausrichten, wo der Markt wächst.",
         "v-marketing": "Marketing-Plan: 30 zahlende Betriebe in 90 Tagen über Solarteur-Facebook-Gruppen und Großhändler; Budget ca. 1500 €."
       },
-      "score": 838,
+      "score": 836,
       "rank": 4,
       "scores": {
         "problem": 84,
-        "markt": 76,
+        "markt": 72,
         "umsetzbarkeit": 88,
-        "geschaeftsmodell": 79,
-        "qualitaet": 92
+        "geschaeftsmodell": 80,
+        "qualitaet": 94
       },
-      "directive": "Muster-Erstantwort mit KI-Hinweis und Zustimmungsfrage fertigstellen und mit zwei Installateuren die Wirkung auf Antwortquoten besprechen.",
-      "feedback": "Präzise: Art. 50 AI Act gilt seit 2.8.2026 ohne Aufschub (nur Hochrisiko verschoben), daraus fester KI-Hinweis im Automatik-Modus; § 7 Abs. 3 UWG korrekt als nicht anwendbar erkannt und Nachfassen auf Zustimmung umgestellt. Ehrlich, dass der Hebel 'Nachfassen' kleiner wird und der Wert in der Antwortgeschwindigkeit liegt.",
+      "directive": "Muster-Erstantwort mit zwei Installateuren testen und die Übertragbarkeit auf Wärmepumpen-Installateure in zwei Gesprächen prüfen.",
+      "feedback": "Ehrliche Korrektur von 550 auf 169 Betriebe; Marktrückgang (Heim-PV minus 21 % im Q1 2026) belegt und in Abwanderung übersetzt. Die Muster-Erstantwort ist sehr gut: konkrete Rückfragen, Terminvorschläge, Zustimmungsfrage und KI-Hinweis. Finanziell weiter robust. Schwäche: schrumpfender Kernmarkt; das zweite Gewerk ist nur eine Idee.",
       "landing_page": "startups/f20/",
       "history": [
         {
@@ -2162,10 +2166,14 @@
         {
           "round": 106,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 113,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 106,
-      "deepen_index": 8
+      "last_round": 113,
+      "deepen_index": 9
     },
     {
       "id": "f21",
@@ -2178,7 +2186,7 @@
       "attempts": 0,
       "status": "launchbereit",
       "pivots": 0,
-      "current_activity": "fertig: Finanzplan v2, Einwilligungsklausel und Kammeranfrage abgegeben",
+      "current_activity": "Ich schicke die Anfrage zu § 62a Abs. 5 an den DStV und kläre die Bedingungen für den DATEV-Marktplatz.",
       "summaries": {
         "expertise": "Experten-Dossier KI-Werkzeuge für Nischen: Destatis (Nov. 2026): mehr als jedes dritte Unternehmen nutzt KI, +11 Prozentpunkte in einem Jahr; Bitkom: Mehrheit der Unternehmen (57 %) nutzt KI, aber nur 27 % schulen Beschäftigte. Die Kluft zwischen großen und kleinen Firmen wächst. Seit Februar 2025 verpflichtet die EU-KI-Verordnung (Art. 4) Betreiber, für ausreichende KI-Kompetenz ihrer Mitarbeitenden zu sorgen. Wettbewerber: generische KI-Assistenten, Schulungsanbieter, IHK-Kurse. Lücken: branchenspezifische KI-Arbeitsabläufe plus nachweisbare Kompetenzschulung für Kleinbetriebe. Fünf Problemfelder benannt.",
         "idee": "Ida prüft: Schulungen allein sind austauschbar (viele Anbieter, kostenlose IHK-Angebote), Nischen-Workflows sind differenzierter und bringen messbare Zeitersparnis. Branche: kleine Steuerkanzleien, weil Fachkräftemangel, viele Mandantenmails, Schweigepflicht als Hürde für generische KI. Produkt: Posteingang-Assistent neben DATEV, plus Pflicht-Schulung als Türöffner. 39 € pro Arbeitsplatz/Monat.",
@@ -2189,22 +2197,22 @@
         "launch": "90-Tage-Plan: Woche 1–3 DStV-Landesverband (Seminar-/Kooperationsabteilung) anfragen, Webinar 'KI im Kanzlei-Posteingang – sicher nach § 62a StBerG' anbieten, Termin ca. Woche 8; Woche 1–6 parallel 5 Pilotkanzleien über LinkedIn/Steuerberaterkammer-Veranstaltungen; Woche 6–12 Pilot (6 Wochen); Woche 8 Webinar → 15 Demos → 5 Kunden; DATEV-Anfrage versenden. Erste 100 Kunden bis Monat 12 über 3 Landesverbände. Abbruch: < 3 Pilotkanzleien bis Woche 6 oder Zeitersparnis < 20 %. Menschen-Checkliste.",
         "v-kunden": "Kundengespräche Runde 2: Erstnachricht für Steuerberaterkammern und Kanzlei-Stammtische, Leitfaden mit Preis- und Einwand-Test, Bestätigungskriterien für 5 Gespräche.",
         "v-recht": "Rechtstexte v2 mit dem vollen Pflichtenkatalog aus § 62a StBerG: Vertrag in Textform, Verschwiegenheitsverpflichtung mit Belehrung über die Strafbarkeit, Kenntnisnahme nur soweit nötig, Unterauftragnehmer ebenfalls in Textform verpflichtet, Auslandsverarbeitung nur bei vergleichbarem Schutzniveau; § 62a gilt neben der DSGVO, ein AV-Vertrag allein reicht nicht. Neu: Weil KanzleiKompass konkrete Mandantenmails auswertet, verlangt § 62a Abs. 5 nach IWW-Auffassung die Einwilligung des Mandanten (umstritten). KanzleiKompass liefert deshalb eine Muster-Einwilligungsklausel für Mandatsvereinbarungen und eine Mandanteninfo mit. Modell bleibt EU-only ohne Training. Impressum, Datenschutz, AGB, 8 Risiken, Prüfpunkte.",
-        "v-finanzen": "Finanzplan 36 Monate: 320 Kanzleien in Monat 36, Umsatz ca. 58438 €/Monat; Break-even inkl. Gehalt Monat 8; Finanzierungsbedarf ca. 2500 €. Förderung: Gründungszuschuss, KfW StartGeld, Landesprogramm (bundesweit), EXIST nur mit Hochschule.",
+        "v-finanzen": "Finanzplan v2: DATEV Copilot (seit Mai 2026, kostenfreie Lizenz) schreibt E-Mails, sortiert aber keinen Posteingang; Lücke besteht, DATEV kann nachziehen. CAC 600 €, Abwanderung 1,5 %, Start ab Monat 4. Basis: 153 Kanzleien (statt 320), 25.900 €/Monat, Break-even Monat 16 statt 8, Bedarf ca. 12.400 €; vorsichtig Break-even Monat 28. Muster-Einwilligungsklausel (§ 62a-Verpflichtung, EU, kein KI-Training, Freigabe durch Mitarbeitende, Widerspruch möglich), Mandanteninfo und versandfertige Anfrage an DStV/Kammer zu § 62a Abs. 5 fertig.",
         "v-landing": "Landingpage v2: SEO-Metadaten, FAQ mit Haupteinwand („Ist das mit der Verschwiegenheitspflicht vereinbar?“) und Passt-zu-mir-Check ergänzt.",
         "v-markt": "Markt-Update: DATEV ist der größte Risikofaktor: Was DATEV integriert, wird schwer verkäuflich. Wir müssen uns auf den Posteingang (Mails sortieren, fehlende Belege) konzentrieren und DATEV ergänzen, nicht ersetzen.",
         "v-marketing": "Marketing-Plan: 15 zahlende Kanzleien in 90 Tagen über Steuerberaterkammern und Kanzlei-Stammtische; Budget ca. 1500 €."
       },
-      "score": 814,
+      "score": 810,
       "rank": 7,
       "scores": {
         "problem": 83,
-        "markt": 72,
+        "markt": 70,
         "umsetzbarkeit": 83,
-        "geschaeftsmodell": 76,
-        "qualitaet": 93
+        "geschaeftsmodell": 75,
+        "qualitaet": 94
       },
-      "directive": "Muster-Einwilligungsklausel und Mandanteninfo fertigstellen und bei DStV oder Kammer anfragen, wie § 62a Abs. 5 für Posteingangs-KI gesehen wird.",
-      "feedback": "Stark: § 62a StBerG vollständig in ein lieferbares 62a-Paket übersetzt, und die Abs.-5-Frage (Mandanteneinwilligung bei Einzelmandat) ehrlich als Einführungshürde benannt, mit Einwilligungsstatus je Mandant als Produktlösung. Die längere Einführung kann den Verkauf bremsen.",
+      "directive": "Bedingungen des DATEV-Marktplatzes (Partnerprogramm, Kosten, Prüfung) belegen und die Kammeranfrage zu § 62a Abs. 5 versenden lassen.",
+      "feedback": "Gute Runde: DATEV Copilot als Wettbewerber belegt und präzise abgegrenzt (kein sortierender Posteingang). Einwilligungsklausel und Mandanteninfo sind konkret und berufsrechtlich durchdacht; die Kammeranfrage zu § 62a Abs. 5 stellt die richtige Frage. Plan ehrlich korrigiert (Break-even Monat 16 statt 8). Schwäche: Abhängigkeit von DATEV bleibt das Hauptrisiko.",
       "landing_page": "startups/f21/",
       "history": [
         {
@@ -2266,27 +2274,27 @@
         {
           "round": 106,
           "event": "Vertiefung freigegeben: Vertiefung: Rechtstexte und Risiken"
+        },
+        {
+          "round": 113,
+          "event": "Vertiefung freigegeben: Vertiefung: Finanzplan und Förderung"
         }
       ],
-      "last_round": 106,
-      "deepen_index": 8
+      "last_round": 113,
+      "deepen_index": 9
     }
   ],
   "superagent": {
-    "summary": "18 von 21 Startups haben die Finanzplan-Runde 2 hinter sich. Das Portfolio teilt sich in drei Gruppen: tragfähig auch vorsichtig gerechnet (PflegeKompass, CRA-Ready, TellerMarge), tragfähig nur mit bestandenem Kanal- oder Preistest (u. a. MeisterZeit, TechPate, FamilienZentrale, FestFertig) und eher Nebenprojekte (PlaytestHub, AnspruchKlar, SchnellZusage, WeiterStark). TechPate hat mit dem Telekom-Service einen ernsten, belegten Preisanker bekommen.",
+    "summary": "Alle 21 Startups haben die Finanzplan-Runde 2 abgeschlossen. Fast überall wurden die zu optimistischen Pläne aus Runde 1 korrigiert: Break-even verschiebt sich meist nach hinten, Finanzierungsbedarf steigt, und für jedes Startup gibt es nun ein vorsichtiges Szenario. Robust auch im vorsichtigen Fall sind vor allem PflegeKompass, CRA-Ready, TellerMarge und AnfrageProfi. Der nächste echte Fortschritt hängt nicht mehr an Dokumenten, sondern an Menschen: Anfragen an Behörden, Kammern und Partner versenden und erste Gespräche führen.",
     "directives": [
-      "Jeder Finanzplan braucht ein Basis- und ein vorsichtiges Szenario; der Pitch nennt das vorsichtige.",
-      "Neue Wettbewerber mit Preis und Datum belegen und die eigene Abgrenzung in einem Satz formulieren.",
-      "Wer nur als Nebenprojekt trägt, sagt das offen und nennt den Hebel, der es ändern würde.",
+      "Jeder Pitch nennt ab jetzt das vorsichtige Szenario neben dem Basisszenario.",
+      "Alle versandfertigen Anfragen (Behörden, Kammern, Partner) in einer Liste für Lukas sammeln, damit ein Mensch sie abschicken kann.",
+      "Nächste Vertiefungsrunde (Landingpage) nutzt die neuen, belegten Anlässe (Fristen, Gesetze, Wettbewerber) als Hauptbotschaft.",
       "Ohne echte Gespräche keine neuen Annahmen; Annahmen als Schätzung kennzeichnen."
     ],
-    "updated_at": "2026-12-18T05:55:29+00:00"
+    "updated_at": "2026-12-18T05:58:55+00:00"
   },
   "log": [
-    {
-      "time": "2026-12-17T16:34:52+00:00",
-      "text": "Lauf 24 startet mit Elif, Paul, Hannah"
-    },
     {
       "time": "2026-12-17T16:36:05+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
@@ -3082,33 +3090,15 @@
     {
       "time": "2026-12-18T05:55:32+00:00",
       "text": "Lauf 113 startet mit Yasmin, Max, Ida"
+    },
+    {
+      "time": "2026-12-18T05:58:55+00:00",
+      "text": "Superagent hat bewertet und das Ranking aktualisiert"
     }
   ],
-  "batch": [
-    "f19",
-    "f20",
-    "f21"
-  ],
+  "batch": [],
   "session_start_round": 106,
   "thoughts": [
-    {
-      "time": "2026-12-17T22:47:07+00:00",
-      "who": "f06",
-      "kind": "fertig",
-      "text": "Rechtstexte v2 abgegeben"
-    },
-    {
-      "time": "2026-12-17T22:47:23+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "MeisterZeit: Aufmaß statt Festpreis und Widerrufsbaustein sind echter Mehrwert für Betriebe"
-    },
-    {
-      "time": "2026-12-17T22:47:23+00:00",
-      "who": "superagent",
-      "kind": "bewertet",
-      "text": "GrünAntwort: UWG-Schwarze-Liste sauber umgesetzt, Stand der VS-Verordnung noch offen"
-    },
     {
       "time": "2026-12-17T22:47:23+00:00",
       "who": "superagent",
@@ -4332,6 +4322,24 @@
       "who": "f21",
       "kind": "fertig",
       "text": "Finanzplan v2, Einwilligungsklausel und Kammeranfrage abgegeben"
+    },
+    {
+      "time": "2026-12-18T05:58:55+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "SchichtStart: gründliche Datenprüfung, Pilot nach Köln/Bonn verlegt"
+    },
+    {
+      "time": "2026-12-18T05:58:55+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "AnfrageProfi: finanziell robust trotz schrumpfendem PV-Markt"
+    },
+    {
+      "time": "2026-12-18T05:58:55+00:00",
+      "who": "superagent",
+      "kind": "bewertet",
+      "text": "KanzleiKompass: DATEV-Abgrenzung belegt, Einwilligung sauber"
     }
   ]
 }
