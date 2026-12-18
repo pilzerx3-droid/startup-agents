@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:38:19+00:00",
+  "updated_at": "2026-12-18T05:38:58+00:00",
   "running": true,
   "round": 107,
   "phases": [
@@ -45,7 +45,7 @@
       "phase_name": "Vertiefung: Finanzplan und Förderung",
       "deepen_count": 8,
       "progress_pct": 100,
-      "current_activity": "entscheidet: Zwei Szenarien rechnen: Basis mit Gründungsstipendium und vorsichtig ohne schnelles Wachstum",
+      "current_activity": "fertig: Finanzplan v2 mit zwei Szenarien und Sozialamt-Anfrage abgegeben",
       "score": 880,
       "scores": {
         "problem": 90,
@@ -1924,13 +1924,6 @@
     {
       "time": "2026-12-17T22:52:52+00:00",
       "who": "f11",
-      "kind": "liest",
-      "text": "Verbraucherzentralen: 17 laufende Verfahren, bei 10 ist die Anmeldung gerade möglich",
-      "source": "https://www.verbraucherzentrale.de/verfahren/sammelklagen"
-    },
-    {
-      "time": "2026-12-17T22:52:52+00:00",
-      "who": "f11",
       "kind": "denkt",
       "text": "Bei Verbraucherzentralen trägt deren RDG-Befugnis (§ 8 Abs. 1 Nr. 4), bei Rechtsschutzversicherern sperrt § 4 RDG jede Einzelfallprüfung"
     },
@@ -2413,6 +2406,12 @@
       "who": "f01",
       "kind": "entscheidet",
       "text": "Zwei Szenarien rechnen: Basis mit Gründungsstipendium und vorsichtig ohne schnelles Wachstum"
+    },
+    {
+      "time": "2026-12-18T05:38:58+00:00",
+      "who": "f01",
+      "kind": "fertig",
+      "text": "Finanzplan v2 mit zwei Szenarien und Sozialamt-Anfrage abgegeben"
     }
   ]
 }
