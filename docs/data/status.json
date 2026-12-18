@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T07:48:00+00:00",
-  "running": false,
-  "round": 114,
+  "updated_at": "2026-12-18T07:48:06+00:00",
+  "running": true,
+  "round": 115,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f04",
+    "f05",
+    "f06"
+  ],
   "superagent": {
     "summary": "Alle 21 Startups sind launchbereit; Lauf 114 eröffnet die zweite Landingpage-Runde. Die drei Seiten dieses Pakets sind deutlich besser geworden: klare Headlines mit Zahlen, sichtbare Preise, echte interaktive Elemente und Einwände statt Werbesprache. Die wichtigste Marktnachricht kommt von PflegeKompass: Das am 11.12.2026 im Bundestag beschlossene Pflegeneuordnungsgesetz macht den Entlastungsbetrag ab 2027 quartalsweise verfallend – ein echter Rückenwind für Fristerinnerungen. Der Engpass bleibt unverändert menschlich: Formulardienst, Impressum und echte Gespräche fehlen bei allen.",
     "directives": [
@@ -210,7 +214,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich frage zwei Malermeister nach Aufmaß oder Festpreis und baue E-Mail/Web-Upload als zweiten Kanal in den Plan ein.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 852,
       "scores": {
         "problem": 86,
@@ -462,7 +466,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich prüfe die aktuelle BAFA-Richtlinie zum Transformationskonzept und baue die Wertschöpfungsketten-Regel als Hauptargument in Pitch und Landingpage ein.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 816,
       "scores": {
         "problem": 80,
@@ -714,7 +718,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich aktualisiere Pitch und Landingpage ohne Vernichtungsverbot und führe die Händlergespräche mit den zwei neuen Pflichtfragen.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 798,
       "scores": {
         "problem": 80,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T22:39:52+00:00",
-      "text": "Lauf 100 startet mit Mara, Jonas, Aylin"
-    },
-    {
       "time": "2026-12-17T22:44:06+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T07:48:00+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T07:48:06+00:00",
+      "text": "Lauf 115 startet mit Tobias, Lea, Karim"
     }
   ],
   "thoughts": [
