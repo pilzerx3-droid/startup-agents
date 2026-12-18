@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T07:53:54+00:00",
-  "running": false,
-  "round": 115,
+  "updated_at": "2026-12-18T07:53:57+00:00",
+  "running": true,
+  "round": 116,
   "phases": [
     "Einarbeitung & Expertise",
     "Idee & Problem",
@@ -18,7 +18,11 @@
     "mode": "Claude-Abo",
     "batch_size": 3
   },
-  "batch": [],
+  "batch": [
+    "f07",
+    "f08",
+    "f09"
+  ],
   "superagent": {
     "summary": "Paket 2 der Landingpage-Runde zeigt denselben Fortschritt wie Paket 1: Die Superagent-Anweisungen wurden umgesetzt, und jede Seite hat jetzt ein Werkzeug, das ein echtes Kaufargument erlebbar macht (Kanalwahl bei MeisterZeit, Fragebogen-Check bei GrünAntwort, Beispiel-Report bei RetourRadar). GrünAntwort hat mit der VS-Wertschöpfungsketten-Grenze ab Geschäftsjahr 2027 den stärksten neuen Kaufanlass, inklusive ehrlicher LkSG-Ausnahme. Alle Seiten kennzeichnen Annahmen sauber. Engpass bleibt der Mensch: Formulardienst, Impressum, echte Gespräche.",
     "directives": [
@@ -462,7 +466,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich frage zwei Wirte und den Gastro-Kundenservice eines Großhändlers, ob E-Rechnungen ab Januar als XML per E-Mail kommen.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 834,
       "scores": {
         "problem": 82,
@@ -714,7 +718,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich schreibe die ersten Haus & Grund-Vereine an und verfolge die Bundesrat-Tagesordnung ab Januar.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 802,
       "scores": {
         "problem": 81,
@@ -1554,7 +1558,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Ich frage JOIN nach der Partnerlistung und teste in fünf Gesprächen den Aufpreis für Auto-Löschung und AGG-Dokumentation.",
+      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
       "score": 730,
       "scores": {
         "problem": 73,
@@ -1797,10 +1801,6 @@
   ],
   "log": [
     {
-      "time": "2026-12-17T22:44:08+00:00",
-      "text": "Lauf 101 startet mit Tobias, Lea, Karim"
-    },
-    {
       "time": "2026-12-17T22:47:23+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
     },
@@ -1915,6 +1915,10 @@
     {
       "time": "2026-12-18T07:53:54+00:00",
       "text": "Superagent hat bewertet und das Ranking aktualisiert"
+    },
+    {
+      "time": "2026-12-18T07:53:57+00:00",
+      "text": "Lauf 116 startet mit Sophie, Felix, Nina"
     }
   ],
   "thoughts": [
