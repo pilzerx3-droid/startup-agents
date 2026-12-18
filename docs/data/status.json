@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:51:48+00:00",
+  "updated_at": "2026-12-18T07:51:56+00:00",
   "running": true,
   "round": 115,
   "phases": [
@@ -718,7 +718,7 @@
       "phase_name": "Vertiefung: Landingpage verbessern",
       "deepen_count": 9,
       "progress_pct": 100,
-      "current_activity": "Arbeitet an: Vertiefung: Landingpage verbessern",
+      "current_activity": "liest: Superagent will Beispiel-Report mit 10 Problemartikeln in Euro und klare Abgrenzung zu Größentabellen-Apps wie Kiwi (0–27 $/Monat)",
       "score": 798,
       "scores": {
         "problem": 80,
@@ -1924,13 +1924,6 @@
   "thoughts": [
     {
       "time": "2026-12-18T05:48:43+00:00",
-      "who": "f11",
-      "kind": "recherchiert",
-      "text": "Verbraucherzentralen: 45 Sammelklagen seit 2018, über 856.000 Beteiligte",
-      "source": "https://www.verbraucherzentrale.de/verfahren/erfolge"
-    },
-    {
-      "time": "2026-12-18T05:48:43+00:00",
       "who": "f12",
       "kind": "recherchiert",
       "text": "Start?Zuschuss! Bayern: 50 % bis 36.000 €, Jury-Wettbewerb, Gründung max. 2 Jahre",
@@ -2419,6 +2412,12 @@
       "who": "f05",
       "kind": "fertig",
       "text": "Landingpage v3 abgegeben"
+    },
+    {
+      "time": "2026-12-18T07:51:56+00:00",
+      "who": "f06",
+      "kind": "liest",
+      "text": "Superagent will Beispiel-Report mit 10 Problemartikeln in Euro und klare Abgrenzung zu Größentabellen-Apps wie Kiwi (0–27 $/Monat)"
     }
   ]
 }
